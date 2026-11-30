@@ -2,7 +2,6 @@
 title: The Parties and Leaders
 blurb: "Who the Pharisees, the Sadducees and the scribes were, who sat on the council and what it could do, and how Samaritans and publicans stood with the rest: the groups Jesus met, each beside the others."
 icon: compass
-status: preview
 review: unread
 sources: [lds-scriptures, bd-pharisees, bd-sadducees, bd-scribe, bd-lawyer, bd-rabbi, bd-sanhedrin, bd-high-priest, bd-annas, bd-caiaphas, bd-elders, bd-nicodemus, bd-gamaliel, bd-herodians, bd-zelotes, bd-essenes, bd-samaritans, bd-publicans, gs-scribe, gs-sanhedrin, ludlow-ensign-jewish-groups, josephus-antiquities, matson-between-testaments, lane-hostility, shannon-torah-mouth, shannon-rabbinic-literature, neusner-cultic-piety, frederick-life-of-paul, grey-priests-levites, trotter-judea-province, welch-legal-cause, huntsman-tuesday, huntsman-monday, ludlow-first-jewish-revolt, pike-dead-sea-scrolls-nt, seely-temple-herod, strathearn-johannine-dialogues, gee-cares-of-this-world, christofferson-first-commandment-re]
 ---
