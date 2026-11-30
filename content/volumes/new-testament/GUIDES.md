@@ -4,7 +4,7 @@ A project note (the build ignores it). It holds the author's decisions about gui
 
 ## State
 
-Planned on 2026-11-20; nothing is written.
+Planned on 2026-11-20; the list and its order were revised on 2026-11-30, when all four Gospels were written and no chapter yet linked to a guide. **Guide 2, *The Parties and Leaders* (file `02-parties-and-leaders`), is written and in preview** (2026-11-30), reviewed and read by Codex; the author has not read it, and no chapter links to it yet. The linking pass starts from the notes that explain each group at most length (the Matthew 3:7, 15:2, 22:23 and 23:2 notes, Luke 5:17, 10:25, 19:2 and 20:1, John 4:9, 11:48 and 18:13, 18:31). Left out of the page for want of a readable source: “the people of the land” at [[John 7:49]], and the claim that a Jew who became a publican was excommunicated, which four sources repeat and none supports.
 
 ## What the author decided (2026-11-20)
 
@@ -25,8 +25,12 @@ Planned on 2026-11-20; nothing is written.
 4. **Temple and Synagogue in Jesus's Day** (a working title). Only what the Old Testament's *The Law, the Covenant and the Temple* does not have, and linking back to it for what a priest, a sacrifice or a feast is: the synagogue; Herod's temple as it stood (the courts, the money changers, Solomon's porch, the veil); the feasts as they were kept then (the pilgrimage, the Passover meal, the water and light of Tabernacles behind John 7–8); the Feast of Dedication ([[John 10:22]]); Sabbath traditions, unless those sit better in guide 2 under the Pharisees and the oral law, which is decided when the two are outlined.
 5. **The land.** Galilee, Samaria, Judea and the country beyond, with a map.
 
+6. **How the Gospels Came to Us** (a working title; added 2026-11-30, author: “Yes, both”). Who wrote each Gospel and for whom, in a few lines that link to each book's page; why the first three tell so much in the same words; why manuscripts differ, and the passages where they do (the ending of Mark, the woman taken in adultery); and what the Joseph Smith Translation is and where the reader finds it. The reason: the Joseph Smith Translation comes up in 74 of the Gospels' 89 chapters and manuscripts in 37, each note handling its own case, and nothing says once what either is.
+
+**The order (2026-11-30),** by how many of the 89 chapters meet each subject: guide 2 first (scribes in 81 chapters, Pharisees in 53), then 4 (synagogue and Passover in 38 each, the Sabbath in 24), then 1 (Herod in 37, Pilate in 22), then 6, then 5, which is worth writing only with its map. **Guide 3, Daily life, waits**: its subjects are scattered (tribute in 28 chapters, the penny in 11, betrothal in 5) and each is answered where it arises; it is written when the notes are seen to repeat something. **Sabbath traditions** are divided: the oral law and the tradition of the elders in guide 2 under the Pharisees, the Sabbath itself in guide 4, each linking to the other. **What Israel expected of the Messiah** (the Son of man, the kingdom of God) is the closing section of guide 1, not a guide of its own. Parables, devils and leprosy stay in the notes; clean and unclean links back to the Old Testament's guide.
+
 Then **the harmony**, whose table is built before the chapters and whose prose is written after them, when there are notes to link to.
 
-Guides 2, 3 and 4 are worth writing before the chapters, so that the chapters link to them instead of each explaining the same thing.
+The chapters were written before any guide, so each guide is followed by a linking pass over the notes that touch its subject (`PAGES.md`, “Afterwards the chapters link to it”).
 
 **Where the rest of the first Rome guide went:** crucifixion and the trial before Pilate are answered in the notes of those chapters; taxes and publicans are in guide 2; a soldier or a centurion is a sentence in the note where he appears. Rome earns a guide of its own with Acts and Paul's letters (provinces, citizenship, the appeal to Caesar, travel), not with the Gospels.
