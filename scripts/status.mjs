@@ -61,7 +61,7 @@ const ranges = (nums) => {
 };
 
 const pushed = git('rev-parse', '--verify', '-q', 'origin/main').trim();
-const proseReviews = parseProseReviews(git('log', '--format=%B%x00', '--grep=^Prose-Review:'));
+const proseReviews = parseProseReviews(git('log', '--format=%H%n%B%x00', '--grep=^Prose-Review:'));
 
 for (const book of await discoverBooks(root)) {
   if (only && book.slug !== only) continue;
@@ -83,7 +83,7 @@ for (const book of await discoverBooks(root)) {
   for (const n of written) {
     const record = proseReviews.get(`${book.slug}/${n}`);
     if (!record) continue; // Historical passes are not retroactively certified.
-    if (record.version === PROSE_REVIEW_VERSION && proseReviewCurrent(record.source, path.join(book.dir, 'chapters', `${String(n).padStart(2, '0')}.yaml`))) {
+    if (record.version === PROSE_REVIEW_VERSION && proseReviewCurrent(record, path.join(book.dir, 'chapters', `${String(n).padStart(2, '0')}.yaml`), record.commit ? git('show', `${record.commit}:${path.relative(root, path.join(book.dir, 'chapters', `${String(n).padStart(2, '0')}.yaml`))}`) || null : null)) {
       done.add(n);
       proseDone.push(n);
     } else {

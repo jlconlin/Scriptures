@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { parseProseReviews, proseSourceHash, withoutLinkingSentences } from '../scripts/prose-review.mjs';
+import { parseProseReviews, proseSourceHash, reviewedProse } from '../scripts/prose-review.mjs';
 
 const project = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 function fixture(t) {
@@ -60,12 +60,14 @@ test('no-edit completion is recorded, unrelated staging is preserved, and later 
   const chapter = path.join(f.root, 'content/demo/chapters/01.yaml'), reviewed = fs.readFileSync(chapter, 'utf8');
   fs.writeFileSync(chapter, reviewed.replace('notes: []\n', 'notes:\n  - ref: 1\n    body: |\n      A note.\n\n      Who they were is described in [A Guide](/demo/guides/a-guide/#who).\n'));
   const base = fs.readFileSync(chapter, 'utf8').replace('\n\n      Who they were is described in [A Guide](/demo/guides/a-guide/#who).', '');
-  assert.equal(withoutLinkingSentences(fs.readFileSync(chapter, 'utf8')), base, 'the linking sentence and its blank line are left out of the hash');
+  assert.equal(reviewedProse(fs.readFileSync(chapter, 'utf8')), base, 'the linking sentence and its blank line are left out of the hash');
   fs.writeFileSync(chapter, reviewed + '\n      See [A Guide](/demo/guides/a-guide/#who).\n');
   const linked = f.run('status.mjs', 'demo');
   assert.equal(linked.status, 0, linked.stderr); assert.match(linked.stdout, /prose check v1 recorded for 1/, 'a linking sentence does not make a review stale');
   fs.writeFileSync(chapter, reviewed + '\n      A new claim, with its source.[@key] See [A Guide](/demo/guides/a-guide/#who).\n');
   assert.match(f.run('status.mjs', 'demo').stdout, /not current for 1/, 'a sentence that cites a source is prose, not a link');
+  fs.writeFileSync(chapter, reviewed + "parallels:\n  - { ref: 'Luke 11:1–4', note: 'Told again' }\n");
+  assert.match(f.run('status.mjs', 'demo').stdout, /prose check v1 recorded for 1/, 'a change to the parallels list does not make a review stale');
   fs.writeFileSync(chapter, reviewed);
   fs.appendFileSync(chapter, '# changed after review\n');
   const stale = f.run('status.mjs', 'demo');
