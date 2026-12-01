@@ -4,7 +4,7 @@ A project note (the build ignores it). It holds the author's decisions about gui
 
 ## State
 
-Planned on 2026-11-20; the list and its order were revised on 2026-11-30, when all four Gospels were written and no chapter yet linked to a guide. **Guide 2, *The Parties and Leaders* (file `02-parties-and-leaders`), is written and live** (2026-11-30, author: “Go live”), reviewed and read by Codex; the author has not read it (`review: unread`). **Fifty-four notes in 37 chapters of the four Gospels link to its sections** (2026-11-30, author: “Link”), each by one sentence at the end of the note. The linked chapters' prose review is not current until they have had their pass (`PROCESS.md`, “A finished chapter that changes later”). Left out of the page for want of a readable source: “the people of the land” at [[John 7:49]], and the claim that a Jew who became a publican was excommunicated, which four sources repeat and none supports.
+Planned on 2026-11-20; the list and its order were revised on 2026-11-30, when all four Gospels were written and no chapter yet linked to a guide. **Guide 2, *The Parties and Leaders* (file `02-parties-and-leaders`), is written and live** (2026-11-30, author: “Go live”), reviewed and read by Codex; the author has not read it (`review: unread`). **Fifty-four notes in 37 chapters of the four Gospels link to its sections** (2026-11-30, author: “Link”), each by one sentence at the end of the note. Left out of the page for want of a readable source: “the people of the land” at [[John 7:49]], and the claim that a Jew who became a publican was excommunicated, which four sources repeat and none supports.
 
 ## What the author decided (2026-11-20)
 

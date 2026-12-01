@@ -12,7 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { driftLine } from './check-docs.mjs';
 import { discoverBooks, discoverVolumes } from '../src/lib/books.mjs';
-import { parseProseReviews, proseSourceHash, PROSE_REVIEW_VERSION } from './prose-review.mjs';
+import { parseProseReviews, proseReviewCurrent, PROSE_REVIEW_VERSION } from './prose-review.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const only = process.argv[2];
@@ -83,7 +83,7 @@ for (const book of await discoverBooks(root)) {
   for (const n of written) {
     const record = proseReviews.get(`${book.slug}/${n}`);
     if (!record) continue; // Historical passes are not retroactively certified.
-    if (record.version === PROSE_REVIEW_VERSION && record.source === proseSourceHash(path.join(book.dir, 'chapters', `${String(n).padStart(2, '0')}.yaml`))) {
+    if (record.version === PROSE_REVIEW_VERSION && proseReviewCurrent(record.source, path.join(book.dir, 'chapters', `${String(n).padStart(2, '0')}.yaml`))) {
       done.add(n);
       proseDone.push(n);
     } else {
