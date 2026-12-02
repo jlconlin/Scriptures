@@ -2,7 +2,6 @@
 title: Temple and Synagogue in Jesus's Day
 blurb: "Where Jesus worshipped and taught: the village synagogue and its Sabbath, Herod's temple court by court, the temple tax and the money changers, the incense and the veil, and the feasts as they were kept when He went up to them."
 icon: compass
-status: preview
 review: unread
 sources: [lds-scriptures, bd-synagogue, bd-temple-of-herod, bd-feasts, bd-sabbath, grey-peter-capernaum, strathearn-sabbath-second-temple, lane-sabbath-synoptic, huntsman-sabbath-john, seely-temple-herod, ogden-jesus-temple, cochran-house-of-prayer, palmer-coin-fish, brown-tamid, kearon-gods-intent, gardner-tabernacles, huntsman-thursday]
 ---

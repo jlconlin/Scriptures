@@ -2,7 +2,6 @@
 title: The Land of the Gospels
 blurb: "Galilee, Samaria, Judea and the country beyond, on one map: where each place the Gospels name lay, who ruled which part, and the roads that led up to Jerusalem."
 icon: map
-status: preview
 review: unread
 sources: [lds-scriptures, sh-nt-geography, bd-ephraim-city, pierce-nt-geography, griffin-jerusalem-nt, skinner-galilee-sketch, skinner-life-jesus, grey-peter-capernaum, huntsman-preludes, josephus-war-3, josephus-antiquities, bible-maps-11, bd-galilee, bd-galilee-sea-of, bd-capernaum, bd-nazareth, bd-cana-of-galilee, bd-nain, bd-bethsaida, bd-chorazin, bd-tiberias, bd-magdalene, bd-samaria, bd-jacobs-well, bd-gerizim-ebal, bd-judea, bd-jerusalem, bd-bethlehem, bd-bethany, bd-olives-mount-of, bd-jericho, bd-emmaus, bd-golgotha, bd-bethabara, bd-machaerus, bd-decapolis, bd-gadara, bd-gergesenes, bd-caesarea-philippi, bd-hermon, bd-jordan-river, bd-herod]
 ---

@@ -2,7 +2,6 @@
 title: Between the Testaments
 blurb: "From Malachi to the Gospels on one timeline: Alexander and the Greek kingdoms, the Maccabees, Rome and the Herods, the governors down to Pilate, and what Israel had come to expect of the Messiah."
 icon: history
-status: preview
 review: unread
 sources: [talmage-jesus-christ-8, bednar-bear-up-burdens, lds-scriptures, matson-between-testaments, brown-holzapfel-lost-500, bd-malachi, bd-apocrypha, bd-alexander, bd-septuagint, bd-dispersion, bd-antiochus-epiphanes, bd-maccabees, bible-chron-ot, bible-chron-nt, josephus-antiquities, holzapfel-king-herod, bd-herod, trotter-judea-province, blumell-wayment-when-born, seely-temple-herod, bd-caesar, bd-pilate, bd-tetrarch, bd-feasts, bd-messiah, hatch-messianism, matson-fourth-gospel, bd-son-of-man, gs-son-of-man, ludlow-son-of-man, bd-john-the-baptist]
 ---

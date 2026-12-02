@@ -2,7 +2,6 @@
 title: How the Gospels Came to Us
 blurb: "Who wrote the four Gospels and for whom, why three of them tell so much in the same words, how the text was copied and where the copies differ, and what the Joseph Smith Translation is and where to find it."
 icon: scroll
-status: preview
 review: unread
 sources: [lds-scriptures, bd-gospels, bd-matthew, bd-mark, bd-luke, bd-john, bd-jst, bd-bible, bd-canon, strathearn-judd-liahona-2023, judd-who-wrote-gospels, farnes-synoptic-gospels, wayment-textual-criticism, wayment-endings-mark, blumell-greek-text-kjv, ellertson-manuscripts, griffin-judd-principles, morrison-plain-precious, sc-knowhy-522, liahona-2015-eighth-article, wirthlin-christians-belief, church-history-topics-jst, jackson-jst-new-testament]
 ---
