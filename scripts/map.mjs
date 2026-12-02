@@ -207,7 +207,7 @@ for (const p of [...(spec.places ?? []), ...(spec.labels ?? []).filter(isRegion)
     const url = `https://www.churchofjesuschrist.org/study/scriptures/bd/${p.bd ?? p.name.toLowerCase().replace(/\s+/g, '-')}?lang=eng`;
     const page = await readPage(url);
     const paras = page.error || page.paras.length > 60 ? [] : page.paras.filter((q) => q.text.length > 25 && !/^(Bible Dictionary|See also)/.test(q.text)).slice(0, 6);
-    const para = paras.find((q) => PLACE_WORDS.test(q.text)) ?? paras[0];
+    const para = (p.bdMatch && paras.find((q) => q.text.includes(p.bdMatch))) || (paras.find((q) => PLACE_WORDS.test(q.text)) ?? paras[0]);
     const sentence = para && bdSentence(para.text);
     if (sentence) bd = { url, text: sentence.trim() };
     else console.warn(`  ${p.name}: no Bible Dictionary entry at ${url} (give \`bd:\`, or \`bd: none\`)`);
