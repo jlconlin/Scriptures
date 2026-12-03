@@ -135,6 +135,9 @@ Pilot first. Then the books most read first, then the rest in canonical order. W
 
 **Pages in hand when a session ended** (remove each line when its page is committed):
 
+- **Leviticus, all three** (2026-12-03): first readings done and saved, with the verdicts, at `.cache/dossiers/leviticus-first-readings.md`. *Accepted for Him*: **edit** (not begun). *I Will Be Sanctified*: **rewrite**; the dossier is `.cache/dossiers/leviticus-i-will-be-sanctified.md` (check that sections 3 to 5 and “For the writer” are filled). *Them That Come Nigh Me*: **rewrite, or a reading path** if its dossier (`.cache/dossiers/leviticus-them-that-come-nigh-me.md`) shows Hebrews and the Church’s sources already make the claim in full.
+- **A dossier is started without `--site all`** (2026-12-03): with it the Psalms dossier ran to 3,750 lines, most of them every use of “ransom” on the site. Tell the researcher to add under 300 lines and that it is the only researcher on the file; two wrote into the Psalms one at once.
+
 
 ## Done when
 
