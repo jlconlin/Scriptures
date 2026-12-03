@@ -53,20 +53,43 @@ Whether a subagent spawned from a Fable session counts against the Fable allowan
 
 ## The pilot
 
-Two pages, through every step, before the rest:
+Two pages, through every step, before the rest (done; results below):
 
 - **Job, *A Daysman Betwixt Us*** (4,120 words): one of the longest and hardest, the worst case.
 - **Genesis, *"Forgive, I Pray Thee Now"*** (`brothers-reconciled`, 2,873 words): a typical page.
 
-The cold reader and Codex both read the page without its sources, so one of them may be more than the page needs (the author, 2026-12-03: "I have a hunch we have too many readers/reviewers"). The pilot runs both and compares what each found that changed the page. If one adds nothing the other missed, the cold reader is dropped, or its two questions are put to Codex, and step 4 is rewritten here.
+**Done 2026-12-03.** Both pages came out as rewritten essays and are committed on the local `main`, not pushed: Genesis at about 1,900 words (from 2,873), Job at 1,700 (from 4,120).
 
-After the pilot, record here: what each page cost per step and per model (`batch-usage.cjs`), what holding two pages open at once added to the Fable spend, how long the new pages came out, and any change to this plan the pilot taught. From the cost, estimate how many pages the Fable refresh covers, and say so here, so the order below can be cut at that line.
+What it cost, from the transcripts (steps are model calls; "reread" is cached context sent again, charged at a fraction):
+
+| Step | Model | Per page |
+|---|---|---|
+| Dossier | Sonnet | 51–58 steps, 36–54k written, 140–170k read fresh, 4–5M reread |
+| Writing, repair, Codex's findings, notes, commit | Fable | about 25 steps, 42k written, 120k read fresh, 5.5M reread |
+| Cold reader | Opus | 2 steps, 1–3k written, 26–58k read |
+| Review | Opus | 16–18 steps, 29k written, 74–88k read fresh, about 1M reread |
+| Codex's reading | Codex | one run of `codex-read.mjs` |
+
+- **Each agent's transcript names its own model** (Sonnet for the researchers, Opus for the readers), so they are not charged as Fable. Whether the account's meters agree is the author's to confirm on the usage page.
+- **How many pages a Fable refresh covers is not estimated yet**: the per-page figures above are known, the size of the allowance is not. The author reads the Fable meter before and after the next few pages and the line is drawn here.
+- **Holding two pages open worked.** Job was drafted while Genesis was with its readers, and Genesis was repaired while Job was with its. The cost is in the "reread" column: the session carried both dossiers (about 850 lines) to the end. Clear the session between books, not between pages.
+
+**The three readers found different things, so all three stay.** The cold reader found the shape (in Genesis the Savior was absent from the opening to the last third; in Job, where each plea was answered from the New Testament in its own section, He was not). The reviewer found the errors: twelve required fixes in Genesis and eleven in Job, among them four statements false to the text, a misread Hebrew word the old page had also misread, and three doctrinally loose sentences. Codex, reading the repaired page, found sentences that claimed more than the paragraph before them had shown (seven and five; ten applied). Nothing one found was found by another. The cold reader is also the cheapest step by far.
+
+**What the writer does differently from the first draft on:**
+
+- The Savior is in every section, not only the opening and the end: each scene says what it shows of Him before the next begins.
+- No teaching manual is cited, *Scripture Helps* included (`STANDARDS.md` §1). Both drafts cited it; the dossier's rows from a manual are finders. Say so in the researcher's brief.
+- A Church footnote is credited by its citation mark, not announced in the sentence ("The Church's footnote says…"), and a scholar is not named unless the sentence needs the name.
+- A claim about a word is a claim about the King James word unless the Hebrew has been checked across the book.
+- Read the verses on either side of every verse the argument turns on (Job 9:34 before 9:35; Gen. 50:16 before 50:17; Gen. 36:6–7 after 33:17). Most of the reviewer's findings were of this kind.
+- Ask for the dossier under 400 lines and say what to cut; Genesis came back at 539.
 
 ## Order of work
 
 Pilot first. Then the books most read first, then the rest in canonical order. Within a book, the order on disk. Rewrite every page of a book before moving to the next, so the book's chapter notes are reworded in one pass.
 
-1. **Pilot:** Job *A Daysman Betwixt Us*; Genesis *"Forgive, I Pray Thee Now"*.
+1. **Pilot (done 2026-12-03):** Job *A Daysman Betwixt Us*; Genesis *"Forgive, I Pray Thee Now"*.
 2. **Genesis:** *One in Another's Place*.
 3. **Exodus** (4): *What Was Offered at Sinai*, *Speak Thou with Us*, *That Ye May Know That I Am the LORD*, *The Firstborn*.
 4. **Psalms** (5): *My Portion for Ever*, *The Promised King and the Broken Crown*, *The Law and the Lost Sheep*, *The Savior Enters the Unanswered Prayer*, *Who Can Ransom a Life?*
