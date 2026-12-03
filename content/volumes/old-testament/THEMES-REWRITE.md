@@ -31,11 +31,14 @@ As `PAGES.md` ("One mind writes it") and `PROCESS.md` describe, with these choic
 1. **Dossier** (`theme-researcher`, Sonnet). Start it with `node scripts/theme-dossier.mjs`, writing to `.cache/dossiers/<book>-<file>.md` (git ignores `.cache/`). The researcher is given the old page as one of its starting points, so the dossier carries what the old page cited, but the old page is not a draft: the writer reads the dossier, not the old prose.
 2. **Writing** (the coordinating Fable session). Reads the whole dossier, decides the outcome above, and for an essay writes the page and its ledger from a blank file. Delete the old page and ledger from the tree first so nothing of the old form is inherited.
 3. **Checks.** `node scripts/check-page.mjs <book> <file>` passes.
-4. **A cold reader** (one Opus agent given only the page, no dossier, no ledger): where did it lose you, and did it leave you with the Savior or with an argument? The writer revises where the answer shows a real problem.
-5. **Review** (`theme-reviewer`, Opus), then repairs by the writer.
-6. **Codex's reading** (`codex-read.mjs`), applied by the writer only where it keeps the pace.
-7. **Chapter notes.** Reword the notes that point to the page so they say what it now argues (`node scripts/occurrences.mjs` or a grep for the page's address finds them); run `merge-sources.mjs <book> <file> --write`.
-8. **Commit and push to `main`.** The page goes live with `review: unread` (`PAGES.md`, "Where a page stands"). One page, one commit, so a session can stop between pages.
+4. **Two readers of the same draft, then one repair.** A cold reader (one Opus agent given only the page, no dossier, no ledger: where did it lose you, and did it leave you with the Savior or with an argument?) and the review (`theme-reviewer`, Opus) both read the draft that passed the checks. The writer repairs once, for both: what the reviewer found, and the cold reader's answer where it shows a real problem.
+5. **Codex's reading** (`codex-read.mjs`) of the repaired page, applied by the writer only where it keeps the pace.
+6. **Chapter notes.** Reword the notes that point to the page so they say what it now argues (`node scripts/occurrences.mjs` or a grep for the page's address finds them); run `merge-sources.mjs <book> <file> --write`.
+7. **Commit.** One page, one commit, so a session can stop between pages. The page carries `review: unread` (`PAGES.md`, "Where a page stands").
+
+**No step waits for another page** (the author, 2026-12-03: "I'd like the next step to start as soon as possible"; "I want Fable to start on the next one while waiting"). Each page goes straight on through its own steps, and each dossier finishes on its own; nothing collects a set before moving. While a page is with its readers (step 4) or with Codex (step 5), the Fable session starts the next page, and returns to repair the earlier one as soon as its readings arrive, before going further with the new one. No more than two pages are open at once. The aim is an even cadence of spending on both sides, Claude's and Codex's, in place of bursts. This is the exception to "One stage at a time" (`AUTHORING.md`, 2026-11-10) for this rewrite.
+
+**Pushing** (the author, 2026-12-03: not one push per page, "that's too much work on the cloudflare side"). Commits gather on the local `main` and are pushed once when a book's pages are all done, or at the end of a session's work if that comes first.
 
 ## Two token pools
 
@@ -43,7 +46,7 @@ Fable has its own allowance, separate from the one the other models draw on, and
 
 - **This week, the shared allowance (Sonnet):** build the dossiers ahead of the writing, in the order below, as many as the week allows. A dossier does not go stale over a week or two. This is the step that makes the Fable week spend its tokens on writing alone.
 - **This week, any Fable left:** the pilot (below).
-- **The Fable refresh:** steps 2, 4's revisions, 5's repairs, 6 and 7, page after page in the order below, using the dossiers already built.
+- **The Fable refresh:** steps 2, 4's repair, 5 and 6, page after page in the order below, using the dossiers already built.
 - **The shared allowance's refresh:** the cold readers, reviewers, and any dossiers not yet built.
 
 Whether a subagent spawned from a Fable session counts against the Fable allowance or the shared one is to be checked on the pilot's `batch-usage.cjs` output, not assumed. If it counts against Fable, the reviewers are run from a separate, non-Fable session instead.
@@ -55,7 +58,9 @@ Two pages, through every step, before the rest:
 - **Job, *A Daysman Betwixt Us*** (4,120 words): one of the longest and hardest, the worst case.
 - **Genesis, *"Forgive, I Pray Thee Now"*** (`brothers-reconciled`, 2,873 words): a typical page.
 
-After the pilot, record here: what each page cost per step and per model (`batch-usage.cjs`), how long the new pages came out, and any change to this plan the pilot taught. From the cost, estimate how many pages the Fable refresh covers, and say so here, so the order below can be cut at that line.
+The cold reader and Codex both read the page without its sources, so one of them may be more than the page needs (the author, 2026-12-03: "I have a hunch we have too many readers/reviewers"). The pilot runs both and compares what each found that changed the page. If one adds nothing the other missed, the cold reader is dropped, or its two questions are put to Codex, and step 4 is rewritten here.
+
+After the pilot, record here: what each page cost per step and per model (`batch-usage.cjs`), what holding two pages open at once added to the Fable spend, how long the new pages came out, and any change to this plan the pilot taught. From the cost, estimate how many pages the Fable refresh covers, and say so here, so the order below can be cut at that line.
 
 ## Order of work
 
@@ -74,4 +79,4 @@ Pilot first. Then the books most read first, then the rest in canonical order. W
 
 ## Done when
 
-Every page in scope is a rewritten essay, a reading path, or deleted with a redirect; each essay passes `check-page.mjs`, has had a cold reader, a review and Codex's reading, runs about 1,500 to 2,000 words, and carries `review: unread`; the chapter notes that point to each page say what it argues; and this file is deleted, with anything that remains true moved to `PAGES.md` or `DECISIONS.md`.
+Every page in scope is a rewritten essay, a reading path, or deleted with a redirect; each essay passes `check-page.mjs`, has had its readers (step 4, as the pilot leaves it) and Codex's reading, runs about 1,500 to 2,000 words, and carries `review: unread`; the chapter notes that point to each page say what it argues; and this file is deleted, with anything that remains true moved to `PAGES.md` or `DECISIONS.md`.
