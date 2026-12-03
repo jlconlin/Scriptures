@@ -159,6 +159,9 @@ Other chapters are being written at the same time. A build warning or error that
 
 Judgment calls the coordinator, writers, and reviewers settled by the standard and this brief, without the author (author, 2026-10-03: “Do not save for me what you can decide on your own”). They are listed so the author can overturn any of them. What still waits for the author is in `OPEN-QUESTIONS.md` at the top of the repository.
 
+**Theme pages**
+- **“Forgive, I Pray Thee Now” (`brothers-reconciled`) was rewritten on 2026-12-03** from a blank file in the voice of `PAGES.md`, “How it reads” (the pilot of `content/volumes/old-testament/THEMES-REWRITE.md`): outcome, a rewritten essay, about 1,900 words where the old page had 2,873. Its thread is a wrong between brothers and the meeting where it must be faced, and it sets Joseph’s “I am Joseph your brother, whom ye sold” beside D&C 45:51–53 as a connection of its own. It no longer makes the brothers’ living apart (33:16–17) a sign of anything, since 36:6–7 gives the reason, and it claims “forgive” only of the King James word.
+
 **Chapters 39–50** (the reviewers left these for the author; the coordinator settled them by the standard and the brief)
 - **Dates for Joseph (41, setting):** the Bible Dictionary gives no year for Joseph, so the setting gives a BYU chapter's “about 1650 BC” for the Hyksos as “one dating,” the way chapter 12 dates Abraham. Kept: a date is “about,” attributed, and given only where a reader needs it.
 - **“The land of Rameses” (47:11):** the note says that if the district was named for Ramses II, the verse uses a later name, and labels that an inference. Kept; the Bible Dictionary itself says “scribes and copyists have left their traces” on the text.
