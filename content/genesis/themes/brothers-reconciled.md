@@ -32,7 +32,7 @@ When he came home he heard that Esau was on the road to meet him with four hundr
 
 Jacob bowed to the ground seven times as he came, “And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept” ([[Gen. 33:4]]). When Jacob pressed the gift on him, Esau said, “I have enough, my brother” ([[Gen. 33:9]]).
 
-The wronged brother runs to meet the one who wronged him, before a word has been said. Jesus seems to have had this meeting in mind when He told of the father who saw his lost son a great way off, “and ran, and fell on his neck, and kissed him” ([[Luke 15:20]]).[@bowen-wrestled-man] And the Lord used the same words of Himself. He told Enoch that when Zion is gathered, “we will fall upon their necks, and they shall fall upon our necks, and we will kiss each other” ([[Moses 7:63]]).
+The wronged brother runs to meet the one who wronged him, before a word has been said. Jesus told of a father who met his lost son in the same way. He saw him a great way off, “and ran, and fell on his neck, and kissed him” ([[Luke 15:20]]).[@bowen-wrestled-man] And the Lord used the same words of Himself. He told Enoch that when Zion is gathered, “we will fall upon their necks, and they shall fall upon our necks, and we will kiss each other” ([[Moses 7:63]]).
 
 The brothers are truly reconciled. But one thing is missing from the chapter. No one says what happened. Esau does not mention the blessing. Jacob comes closest when he urges his gift on Esau a second time and calls it by the name of the thing he took: “Take, I pray thee, my blessing that is brought to thee” ([[Gen. 33:11]]). Genesis leaves it there.
 
@@ -62,7 +62,7 @@ One thing was still unsaid. The brothers had confessed to each other, and to a g
 
 They lived seventeen years in Egypt on his bread. Then their father died, and they were afraid all over again: “Joseph will peradventure hate us, and will certainly requite us all the evil which we did unto him” ([[Gen. 50:15]]). After seventeen years of his kindness they still did not know where they stood with him.
 
-So at last they asked. They did it timidly. First they sent a messenger and put the words in their dead father’s mouth: “Forgive, I pray thee now, the trespass of thy brethren, and their sin; for they did unto thee evil.” Then they said it for themselves: “and now, we pray thee, forgive the trespass of the servants of the God of thy father” ([[Gen. 50:16–17]]). And they came and fell down in front of him.
+So at last they asked. They did it timidly. First they sent a messenger and put the words in their dead father’s mouth: “Forgive, I pray thee now, the trespass of thy brethren, and their sin; for they did unto thee evil.” Then, still through the messenger, they asked in their own name: “and now, we pray thee, forgive the trespass of the servants of the God of thy father” ([[Gen. 50:16–17]]). And they came and fell down in front of him.
 
 It is the first time the word “forgive” is used in the King James text of Genesis. Cain’s words can be read, “My iniquity is too great to be forgiven.” These brothers, who had done nearly what Cain did, ask.
 
@@ -88,6 +88,8 @@ Joseph’s kindness did not wait for his brothers to ask, and the Savior’s lov
 
 But what He purchased is given to those who come and say what they have done. He suffered “that they might not suffer if they would repent” ([[D&C 19:16]]). He told Alma, “if he confess his sins before thee and me, and repenteth in the sincerity of his heart, him shall ye forgive, and I will forgive him also. Yea, and as often as my people repent will I forgive them their trespasses against me” ([[Mosiah 26:29–30]]).
 
-Confession, then, is not a payment, and it is not what makes Him willing. Jacob’s droves of cattle bought nothing from Esau, who had enough. Confession is what Cain would not do, what Jacob never quite did, and what Joseph’s brothers did at last, on their faces, after seventeen years in Egypt.
+Confession, then, is not a payment, and it is not what makes Him willing. Jacob’s droves were not what Esau wanted. “I have enough, my brother,” he said. Confession is what Cain would not do, what Jacob never quite did, and what Joseph’s brothers did at last, on their faces, after seventeen years in Egypt.
+
+And those He forgives are asked to do for others what Joseph did for his brothers. “I, the Lord, will forgive whom I will forgive, but of you it is required to forgive all men” ([[D&C 64:10]]).
 
 The one we have wronged already knows what we did, and He is the one who asks us about it. He is the brother who will say, “I am Jesus that was crucified,” to the people who wounded Him, in the house of His friends.
