@@ -135,7 +135,7 @@ Pilot first. Then the books most read first, then the rest in canonical order. W
 
 **Pages in hand when a session ended** (remove each line when its page is committed):
 
-- **Numbers is done** (2026-12-03): *Between the Dead and the Living* edited, *Pray unto the LORD* rewritten, *Seek Not after Your Own Eyes* deleted with a redirect (its own commit, `f39c0299`, to revert if the author wants the page back). **Deuteronomy** (four pages): first readings done and saved, with the verdicts, at `.cache/dossiers/deuteronomy-first-readings.md`. *He Turned the Curse into a Blessing*: **rewrite**; dossier `.cache/dossiers/deuteronomy-curse-into-blessing.md`. *Let It Suffice Thee*: edited and committed. *For He Is Thy Life* and *Speak Not Thou in Thine Heart*: **edit**, each deeply.
+- **Numbers is done** (2026-12-03): *Between the Dead and the Living* edited, *Pray unto the LORD* rewritten, *Seek Not after Your Own Eyes* deleted with a redirect (its own commit, `f39c0299`, to revert if the author wants the page back). **Deuteronomy** (four pages): first readings done and saved, with the verdicts, at `.cache/dossiers/deuteronomy-first-readings.md`. *He Turned the Curse into a Blessing*: **rewrite**; dossier `.cache/dossiers/deuteronomy-curse-into-blessing.md`. *Let It Suffice Thee* and *For He Is Thy Life*: edited and committed. *Speak Not Thou in Thine Heart*: **edit**, deeply.
 - **A dossier is started without `--site all`** (2026-12-03): with it the Psalms dossier ran to 3,750 lines, most of them every use of “ransom” on the site. Tell the researcher to add under 300 lines and that it is the only researcher on the file; two wrote into the Psalms one at once.
 
 
