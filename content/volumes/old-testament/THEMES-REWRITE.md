@@ -135,7 +135,6 @@ Pilot first. Then the books most read first, then the rest in canonical order. W
 
 **Pages in hand when a session ended** (remove each line when its page is committed):
 
-- **Psalms, *Who Can Ransom a Life?*** (2026-12-03): first reading done, verdict **rewrite**. The old claim is the law’s words for pricing a life, and the Savior is not the subject until about 2,000 words in. The new claim to test: Jesus Christ paid with His own blood the ransom Psalm 49 says no man can give ([[Ps. 49:7–9]]; [[Mark 10:45]]; [[1 Pet. 1:18–19]]), and God redeemed His soul from the grave ([[Ps. 49:15]]; [[Ps. 16:10]] as [[Acts 2:25–32]] preaches it). The dossier is `.cache/dossiers/psalms-who-can-ransom.md`; check that its sections 3 to 5 and “For the writer” are filled before writing, and send the researcher again if they are not. Drop the three manuals the old page cites (`scripture-helps-ps-1`, `cfm-ot-2026-35`, `nt-manual-mark-8-10`).
 - **Job, *My Servant Job*** (2026-12-03): first reading done and saved at `.cache/dossiers/job-my-servant-job-first-reading.md`; verdict **edit** (the claim is the Savior’s; the faults are of manner, and “A servant and a type” and “For him will I accept” do not carry their share). Not yet begun.
 
 ## Done when

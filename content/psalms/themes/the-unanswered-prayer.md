@@ -60,7 +60,7 @@ Latter-day Saints know of one congregation He stood in soon after His death. Pre
 
 The man of Psalm 88 counted himself among the dead and asked, “Shall thy lovingkindness be declared in the grave?” ([[Ps. 88:11]]). He expected no. His psalm gives no answer. But the One who prayed Psalm 22 from the cross went to the dead ([[1 Pet. 3:19]]). To the faithful He came Himself. To the rest He sent messengers from among the righteous, “to carry the light of the gospel to them that were in darkness,” and “thus was the gospel preached to the dead” ([[D&C 138:30]]). God’s lovingkindness was declared in the grave, which the man of Psalm 88 thought could not be.
 
-A psalm had already said that the grave was not beyond the Lord: “if I make my bed in hell, behold, thou art there” ([[Ps. 139:8]]). The essay [Who Can Ransom a Life?](/psalms/themes/who-can-ransom/) follows that verse.
+A psalm had already said that the grave was not beyond the Lord: “if I make my bed in hell, behold, thou art there” ([[Ps. 139:8]]).
 
 ## The disciple’s Psalm 88
 
