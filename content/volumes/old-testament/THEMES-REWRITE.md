@@ -135,7 +135,6 @@ Pilot first. Then the books most read first, then the rest in canonical order. W
 
 **Pages in hand when a session ended** (remove each line when its page is committed):
 
-- **Job, *My Servant Job*** (2026-12-03): first reading done and saved at `.cache/dossiers/job-my-servant-job-first-reading.md`; verdict **edit** (the claim is the Savior’s; the faults are of manner, and “A servant and a type” and “For him will I accept” do not carry their share). Not yet begun.
 
 ## Done when
 
