@@ -135,7 +135,7 @@ Pilot first. Then the books most read first, then the rest in canonical order. W
 
 **Pages in hand when a session ended** (remove each line when its page is committed):
 
-- **Numbers, the two serpent pages** (2026-12-03; Leviticus is committed and pushed): first readings done and saved, with the verdicts, at `.cache/dossiers/numbers-first-readings.md`. *Between the Dead and the Living*: edited and committed. *Pray unto the LORD*: **rewrite**; dossier `.cache/dossiers/numbers-pray-unto-the-lord.md`. *Seek Not after Your Own Eyes*: decided from the same dossier (rewrite, reading path or delete; its serpent half overlaps the page before).
+- **Numbers is done** (2026-12-03): *Between the Dead and the Living* edited, *Pray unto the LORD* rewritten, *Seek Not after Your Own Eyes* deleted with a redirect (its own commit, `f39c0299`, to revert if the author wants the page back). **Deuteronomy is next** (four pages): start with their first readings.
 - **A dossier is started without `--site all`** (2026-12-03): with it the Psalms dossier ran to 3,750 lines, most of them every use of “ransom” on the site. Tell the researcher to add under 300 lines and that it is the only researcher on the file; two wrote into the Psalms one at once.
 
 
