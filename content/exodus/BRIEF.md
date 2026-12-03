@@ -180,6 +180,9 @@ A reviewer does not ask the author whether to do what the standard already says 
 - **A source quoted inside a Church manual** whose own work can't be read is cited as the manual, for what the manual prints, as one view.
 - **What the Restoration adds to a passage** may be said from scripture and the Church's reference works, as addition.
 
+**Theme pages** (the rewrite of `content/volumes/old-testament/THEMES-REWRITE.md`)
+- **“Speak Thou with Us” (`speak-thou-with-us`) was edited in place on 2026-12-03**, not rewritten: its first reading could state the claim, the claim was the Savior’s, and the faults were of manner. Outcome, an edited essay, about 1,930 words where the old page had 2,814. It opens with the Advocate ([[D&C 45:3]]) and brings the Savior into every section. The teaching manuals are gone as sources. Three readings are the page’s own: Isaiah’s Servant who “bare the sin of many, and made intercession” ([[Isa. 53:12]], the verb of Moses’s “forgive”) beside the two things Moses did on the mountain; [[Ex. 32:32–33]] beside [[D&C 45:3–5]]; and [[3 Ne. 15:5]] applied to the refused offer (the Lord who would not let Moses be blotted out came and gave what Moses could not; the page does not say He refused in order to come). Dropped as proof, not as points: the Hebrew counts, the debate over one prophet or many, whether [[Deut. 34:10]] contradicts [[Deut. 18:15]].
+
 What does go to the author: a reading that touches doctrine where the Church's own sources pull two ways, or a faithful scholar's speculation the author may not want on the site.
 
 ## Sources for Exodus
