@@ -133,6 +133,11 @@ Pilot first. Then the books most read first, then the rest in canonical order. W
 
 `node scripts/status.mjs` and `ls content/*/themes/` are the record of what is done; this list is not ticked.
 
+**Pages in hand when a session ended** (remove each line when its page is committed):
+
+- **Psalms, *Who Can Ransom a Life?*** (2026-12-03): first reading done, verdict **rewrite**. The old claim is the law’s words for pricing a life, and the Savior is not the subject until about 2,000 words in. The new claim to test: Jesus Christ paid with His own blood the ransom Psalm 49 says no man can give ([[Ps. 49:7–9]]; [[Mark 10:45]]; [[1 Pet. 1:18–19]]), and God redeemed His soul from the grave ([[Ps. 49:15]]; [[Ps. 16:10]] as [[Acts 2:25–32]] preaches it). The dossier is `.cache/dossiers/psalms-who-can-ransom.md`; check that its sections 3 to 5 and “For the writer” are filled before writing, and send the researcher again if they are not. Drop the three manuals the old page cites (`scripture-helps-ps-1`, `cfm-ot-2026-35`, `nt-manual-mark-8-10`).
+- **Job, *He That Liveth, and Was Dead*** (2026-12-03): first reading done and saved at `.cache/dossiers/job-he-that-liveth-first-reading.md`; it leans to a rewrite (about 65%). Not yet decided or begun.
+
 ## Done when
 
 Every page in scope is an edited or rewritten essay, a reading path, or deleted with a redirect; each essay passes `check-page.mjs`, has had its first reading, its pair reader, its review and Codex's reading, runs about 1,500 to 2,000 words, and carries `review: unread`; the chapter notes that point to each page say what it argues; and this file is deleted, with anything that remains true moved to `PAGES.md` or `DECISIONS.md`.
