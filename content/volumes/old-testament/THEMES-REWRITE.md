@@ -135,7 +135,7 @@ Pilot first. Then the books most read first, then the rest in canonical order. W
 
 **Pages in hand when a session ended** (remove each line when its page is committed):
 
-- **Leviticus, one remains** (2026-12-03): *Accepted for Him* and *I Will Be Sanctified* are committed. *Them That Come Nigh Me* is rewritten in the tree as a short essay (the dossier, `.cache/dossiers/leviticus-them-that-come-nigh-me.md`, found no source that reads Heb. 10:22 against Lev. 10:3) and is with its readers.
+- None. Leviticus's three pages are committed (2026-12-03); Numbers is next.
 - **A dossier is started without `--site all`** (2026-12-03): with it the Psalms dossier ran to 3,750 lines, most of them every use of “ransom” on the site. Tell the researcher to add under 300 lines and that it is the only researcher on the file; two wrote into the Psalms one at once.
 
 
