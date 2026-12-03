@@ -115,6 +115,9 @@ Where this brief elsewhere sends a writer to `hebrew.mjs` and a lexicon page (th
 
 What does go to the author: a reading that touches doctrine where the Church's own sources pull two ways, or a faithful scholar's speculation the author may not want on the site. Expect one or two in a book, not one in three chapters.
 
+**Theme pages** (the rewrite of `content/volumes/old-testament/THEMES-REWRITE.md`)
+- **“The Promised King and the Broken Crown” (`the-broken-crown`) was edited in place on 2026-12-03**, not rewritten: its first reading found a claim about the Savior (the oath to David is kept in the One who swore it) carried inside a second frame, that the later psalms answer Psalm 89, which no source supports. Outcome, an edited essay of about 1,650 words where the old page had about 2,900. The frame, the table, the Hebrew, the dating debate, the pointers and the two teaching manuals are gone; the page opens with [[Acts 13:34]]. Readings that are the page’s own: the crown of thorns ([[Matt. 27:29]]) beside the crown in the dust, and that a throne “for ever” has a King raised “now no more to return to corruption.” The readers caught the edit crediting the singer with [[Ps. 89:52]], which is the doxology of Book Three; the page now says the book, not the singer, closes the psalm with a blessing. The notes at 89:49 and 132:18 were reworded.
+
 ## Divisions
 
 The Psalter's own five books, each closed by a line of praise (41:13; 72:19; 89:52; 106:48; Psalm 150 closing the whole), as *Scripture Helps* and the Student Manual (28-2) both give them. They are in `book.yaml` as Book One to Book Five (keys `psalms1` to `psalms5`):
