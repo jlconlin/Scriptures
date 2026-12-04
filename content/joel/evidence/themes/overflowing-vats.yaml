@@ -1,377 +1,82 @@
 page: overflowing-vats
 claims:
-  # ---------- opening ----------
   - where: 'opening'
-    claim: 'Joel 2:24 and 3:13 as quoted; footnote 2:24a and 3:13d “fats”: OR vats; footnote 3:13c “press”: Rev. 14:19; D&C 76:107; footnote 3:12b “judge”: TG Jesus Christ, Judge; 3:13a “sickle”: Alma 26:5; D&C 4:4'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
-    quote: 'Put ye in the sickle, for the harvest is ripe: come, get you down; for the press is full, the fats overflow; for their wickedness is great.'
+    claim: 'Jehovah, the LORD who speaks in Joel, is the premortal Jesus Christ'
+    key: bd-jehovah
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jehovah?lang=eng'
+    quote: 'Jehovah is the premortal Jesus Christ'
   - where: 'opening'
-    claim: 'Joel 2:24 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
-    quote: 'And the floors shall be full of wheat, and the fats shall overflow with wine and oil.'
-  - where: 'opening'
-    claim: 'yeqeb (H3342) and šûq (H7783, hiphil hēšîqû) stand together in Joel only at 2:24 and 3:13; šûq in the Old Testament only there and Ps. 65:9 (a different stem)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml'
-    quote: 'הֵשִׁ֨יקוּ֙'
-  - where: 'opening'
-    claim: '2:24 wĕhēšîqû hayyĕqābîm'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml'
-    quote: 'וְ/הֵשִׁ֥יקוּ'
-  - where: 'opening'
-    claim: 'Ps. 65:9 (Heb. 65:10) tĕšōqĕqehā, the only other occurrence of šûq, God the subject'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'וַ/תְּשֹׁ֪קְקֶ֡/הָ'
-  - where: 'opening'
-    claim: 'Ps. 65:9 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/65?lang=eng'
-    quote: 'Thou visitest the earth, and waterest it'
-  - where: 'opening'
-    claim: 'Keil on 2:24: the hiphil of šûq “only here and Joel 3:13, to run over, to overflow; pilel, Psalm 65:10”'
-    key: keil-joel
-    url: 'https://biblehub.com/commentaries/kad/joel/2.htm'
-    quote: 'hiphil only here and Joel 3:13, to run over, to overflow; pilel, Psalm 65:10'
-  - where: 'opening'
-    claim: 'Joel 2:25 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
-    quote: 'And I will restore to you the years that the locust hath eaten'
-  - where: 'opening'
-    claim: 'Keil on 3:13: the words of 2:24 “here figuratively employed”'
-    key: keil-joel
-    url: 'https://biblehub.com/commentaries/kad/joel/3.htm'
-    quote: 'is used in Joel 2:24 to denote the most abundant harvest; here it is figuratively employed'
-  - where: 'opening'
-    claim: 'Cambridge on 3:13: “The same words (in a literal sense) Joel 2:24.”'
-    key: cambridge-joel
-    url: 'https://biblehub.com/commentaries/cambridge/joel/3.htm'
-    quote: 'The same words (in a literal sense) Joel 2:24.'
-  - where: 'opening'
-    claim: 'BDB on šûq: “the vats overflow with must, so (accusative omitted) Joel 4:13” (= KJV 3:13), the two verses in one entry'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/7783.htm'
-    quote: 'Joel 2:24 the vats overflow with must, so (accusative omitted) Joel 4:13'
-  - where: 'opening'
-    claim: 'Connection made by this page: Joel’s two overflows are one measure used first of mercy (2:24, the Lord repays) and then of judgment (3:13, the nations’ wickedness is full); Keil, Cambridge and BDB note the repeated words and the figurative use, none reads the two as the book’s one measure'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
-    quote: 'for the press is full, the fats overflow; for their wickedness is great'
-  - where: 'opening'
-    claim: 'D&C 76:107 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
-    quote: 'I have overcome and have trodden the wine-press alone, even the wine-press of the fierceness of the wrath of Almighty God.'
-  # ---------- section “Cut off from your mouth” ----------
-  - where: 'section “Cut off from your mouth”'
-    claim: 'Joel 1:5, 9, 10 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/1?lang=eng'
-    quote: 'Awake, ye drunkards, and weep; and howl, all ye drinkers of wine, because of the new wine; for it is cut off from your mouth.'
-  - where: 'section “Cut off from your mouth”'
-    claim: 'kārat (H3772) in Joel only at 1:5, 1:9, 1:16'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml'
-    quote: 'נִכְרַ֖ת'
-  - where: 'section “Cut off from your mouth”'
-    claim: 'Student Manual 7-5: Judah “drunken with the wine of iniquity”; “The vineyard was to be cut off: Judah would be humbled by the Lord’s almighty hand so they could be drunken no more.”'
-    key: ot-manual-7
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-7?lang=eng'
-    quote: 'Judah had become drunken with the wine of iniquity and would have cause to weep and to howl'
-  - where: 'section “Cut off from your mouth”'
-    claim: 'Student Manual 7-5: “The vineyard was to be cut off … so they could be drunken no more.”'
-    key: ot-manual-7
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-7?lang=eng'
-    quote: 'The vineyard was to be cut off: Judah would be humbled by the Lord’s almighty hand so they could be drunken no more.'
-  - where: 'section “Cut off from your mouth”'
-    claim: 'ʿāsîs (H6071) in Joel only at 1:5 and 3:18; tîrôš (H8492) at 1:10, 2:19, 2:24'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml'
-    quote: 'עָסִ֕יס'
-  - where: 'section “Cut off from your mouth”'
-    claim: '1:10 tîrôš'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml'
-    quote: 'תִּיר֖וֹשׁ'
-  - where: 'section “Cut off from your mouth”'
-    claim: 'BDB on ʿāsîs: “sweet wine (properly pressed out juice)”; Joel 1:5; 4:18; Amos 9:13; in simile Isa. 49:26'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/6071.htm'
-    quote: 'sweet wine (properly pressed out juice)'
-  - where: 'section “Cut off from your mouth”'
-    claim: 'BDB on tîrôš: “must, fresh or new wine”'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/8492.htm'
-    quote: 'must, fresh or new wine'
-  # ---------- section “The fats shall overflow with wine and oil” ----------
-  - where: 'section “The fats shall overflow with wine and oil”'
-    claim: 'Joel 2:12–13, 19, 23, 24, 25 as quoted; footnote 2:24a “fats”: OR vats'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
-    quote: 'turn ye even to me with all your heart, and with fasting, and with weeping, and with mourning'
-  - where: 'section “The fats shall overflow with wine and oil”'
-    claim: 'Joel 2:19 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
-    quote: 'Behold, I will send you corn, and wine, and oil, and ye shall be satisfied therewith'
-  - where: 'section “The fats shall overflow with wine and oil”'
-    claim: 'Keil on 2:24: “the counterpart to Joel 1:10-12”'
-    key: keil-joel
-    url: 'https://biblehub.com/commentaries/kad/joel/2.htm'
-    quote: 'the counterpart to Joel 1:10-12'
-  - where: 'section “The fats shall overflow with wine and oil”'
-    claim: 'Cambridge on 2:24: “The reversal of Joel 1:10-12.”'
-    key: cambridge-joel
-    url: 'https://biblehub.com/commentaries/cambridge/joel/2.htm'
-    quote: 'The reversal of Joel 1:10-12.'
-  - where: 'section “The fats shall overflow with wine and oil”'
-    claim: 'Connection made by this page: in Ps. 65:9 and Joel 2:24 the overflow is the Lord’s giving (God watering the earth; the Lord sending the rain, 2:23), while 3:13 gives another cause, “for their wickedness is great”; the contrast is the page’s, no commentary read remarks on it'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
-    quote: 'he will cause to come down for you the rain, the former rain, and the latter rain in the first month.'
-  - where: 'section “The fats shall overflow with wine and oil”'
-    claim: 'Student Manual 7-10: the years of the locust “indicate generations of oppression for scattered and rejected Israel”; Israel restored to the covenant'
-    key: ot-manual-7
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-7?lang=eng'
-    quote: 'indicate generations of oppression for scattered and rejected Israel'
-  # ---------- section “The press is full, the fats overflow” ----------
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Joel 3:12–13 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
-    quote: 'Let the heathen be wakened, and come up to the valley of Jehoshaphat: for there will I sit to judge all the heathen round about.'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Keil on 3:13: “figuratively employed to denote the great mass of men who are ripe for the judgment”; “their wickedness is great,” which recals Genesis 6:5'
-    key: keil-joel
-    url: 'https://biblehub.com/commentaries/kad/joel/3.htm'
-    quote: 'figuratively employed to denote the great mass of men who are ripe for the judgment'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Keil on 3:13: “their wickedness is great,” which recals Genesis 6:5'
-    key: keil-joel
-    url: 'https://biblehub.com/commentaries/kad/joel/3.htm'
-    quote: 'which recals Genesis 6:5, clearly shows'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Gen. 6:5 “the wickedness of man was great in the earth”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/6?lang=eng'
-    quote: 'And God saw that the wickedness of man was great in the earth'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Cambridge on 3:13: “Here they are meant as a significant indication of the numbers to be judged, as also of their ripeness for judgement: the grapes in the wine-press represent the nations”'
-    key: cambridge-joel
-    url: 'https://biblehub.com/commentaries/cambridge/joel/3.htm'
-    quote: 'the grapes in the wine-press represent the nations'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Cambridge on 3:13: “A second reason, expressed without metaphor, why the judgement is to be put into execution.”'
-    key: cambridge-joel
-    url: 'https://biblehub.com/commentaries/cambridge/joel/3.htm'
-    quote: 'A second reason, expressed without metaphor, why the judgement is to be put into execution.'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Barnes’ Notes on 3:13: “they were ripe in their sins, fit for a harvest, and as full of wickedness as ripe grapes, which fill and overflow the vats, through the abundance of the juice with which they swell”'
-    key: barnes-joel
-    url: 'https://biblehub.com/commentaries/joel/3-13.htm'
-    quote: 'they were ripe in their sins, fit for a harvest, and as full of wickedness as ripe grapes, which fill and overflow the vats, through the abundance of the juice with which they swell'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Old Testament Minute: Joel on 3:9–13: “See also Joel 2:24 and Revelation 14:14–20.”'
-    key: ot-minute-joel
-    url: 'https://scripturecentral.org/archive/books/book/old-testament-minute-joel'
-    quote: 'See also Joel 2:24 and Revelation 14:14–20.'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: '3:13 has no object after hēšîqû; 2:24 has tîrôš wĕyiṣhār'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml'
-    quote: 'הַ/יְקָבִ֔ים'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'BDB on šûq: “(accusative omitted) Joel 4:13”'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/7783.htm'
-    quote: '(accusative omitted) Joel 4:13'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Cambridge on 3:13: the vats overflow “not in consequence of the grapes being trodden, but before they have been trodden, simply through the weight of the superincumbent mass of grapes themselves”'
-    key: cambridge-joel
-    url: 'https://biblehub.com/commentaries/cambridge/joel/3.htm'
-    quote: 'simply through the weight of the superincumbent mass of grapes themselves'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Keil on 3:13: the treading “does not express the idea of wading in blood”'
-    key: keil-joel
-    url: 'https://biblehub.com/commentaries/kad/joel/3.htm'
-    quote: 'does not express the idea of wading in blood'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Gill on 3:13: “denoting the great effusion of blood that will be made”'
-    key: gill-joel
-    url: 'https://biblehub.com/commentaries/joel/3-13.htm'
-    quote: 'denoting the great effusion of blood that will be made'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Rev. 14:19–20 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rev/14?lang=eng'
-    quote: 'And the winepress was trodden without the city, and blood came out of the winepress'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Barnes’ Notes on 3:13 cites Gen. 15:16 “the iniquity of the Amorites was not yet full” and Matt. 23:32 “fill ye up the measure of your fathers”'
-    key: barnes-joel
-    url: 'https://biblehub.com/commentaries/joel/3-13.htm'
-    quote: 'because the "iniquity of the Amorites was not yet full" Genesis 15:16; and our Lord says, "fill ye up the measure of your fathers'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Gen. 15:16 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/15?lang=eng'
-    quote: 'for the iniquity of the Amorites is not yet full'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Matt. 23:32 “Fill ye up then the measure of your fathers”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/23?lang=eng'
-    quote: 'Fill ye up then the measure of your fathers.'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Keil on 3:13: “The angels are first of all summoned to reap the ripe corn”'
-    key: keil-joel
-    url: 'https://biblehub.com/commentaries/kad/joel/3.htm'
-    quote: 'The angels are first of all summoned to reap the ripe corn'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Cambridge on 3:13: “The command is addressed to the ‘mighty ones’ of Joel 3:11.”'
-    key: cambridge-joel
-    url: 'https://biblehub.com/commentaries/cambridge/joel/3.htm'
-    quote: 'The command is addressed to the ‘mighty ones’ of Joel 3:11.'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Barnes’ Notes on 3:13: the speaker “is the Son of Man … they to whom He speaketh are His reapers, the Angels”'
-    key: barnes-joel
-    url: 'https://biblehub.com/commentaries/joel/3-13.htm'
-    quote: 'they to whom He speaketh are His reapers, the Angels'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Ellicott on 3:13: “let the angel-reapers put in their sickle”'
-    key: ellicott-joel
-    url: 'https://biblehub.com/commentaries/joel/3-13.htm'
-    quote: 'let the angel-reapers put in their sickle'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Alma 26:5 and D&C 4:4, the footnote 3:13a targets'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/26?lang=eng'
-    quote: 'Behold, the field was ripe, and blessed are ye, for ye did thrust in the sickle'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Guide to the Scriptures, Harvest: “bringing people into the Church … or to a time of judgment, such as the Second Coming of Jesus Christ”'
-    key: gs-harvest
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/harvest?lang=eng'
-    quote: 'or to a time of judgment, such as the Second Coming of Jesus Christ'
-  # ---------- section “The mountains shall drop down new wine” ----------
-  - where: 'section “The mountains shall drop down new wine”'
-    claim: 'Joel 3:18 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
-    quote: 'the mountains shall drop down new wine, and the hills shall flow with milk, and all the rivers of Judah shall flow with waters, and a fountain shall come forth of the house of the Lord'
-  - where: 'section “The mountains shall drop down new wine”'
-    claim: '3:18 ʿāsîs, the word of 1:5, in Joel only in those two verses'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Joel.xml'
-    quote: 'עָסִ֗יס'
-  - where: 'section “The mountains shall drop down new wine”'
-    claim: 'Cambridge on 3:18: “The words are evidently based upon Amos 9:13”'
-    key: cambridge-joel
-    url: 'https://biblehub.com/commentaries/cambridge/joel/3.htm'
-    quote: 'The words are evidently based upon Amos 9:13'
-  - where: 'section “The mountains shall drop down new wine”'
-    claim: 'Amos 9:13 “the mountains shall drop sweet wine”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/amos/9?lang=eng'
-    quote: 'and the mountains shall drop sweet wine, and all the hills shall melt.'
-  - where: 'section “The mountains shall drop down new wine”'
-    claim: 'Student Manual 7-15: “Upon accepting Jesus Christ as their Redeemer, the Jews will enter into a new era. The very mountains and hills will flow with the riches of heaven.”'
-    key: ot-manual-7
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-7?lang=eng'
-    quote: 'Upon accepting Jesus Christ as their Redeemer, the Jews will enter into a new era. The very mountains and hills will flow with the riches of heaven.'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Footnote 3:13c “press”: Rev. 14:19; D&C 76:107; Rev. 14:19 “the great winepress of the wrath of God”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rev/14?lang=eng'
-    quote: 'and cast it into the great winepress of the wrath of God.'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'D&C 76:107 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
-    quote: 'When he shall deliver up the kingdom, and present it unto the Father, spotless, saying: I have overcome and have trodden the wine-press alone'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'D&C 88:106 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng'
-    quote: 'The Lamb of God hath overcome and trodden the wine-press alone'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'D&C 133:50 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/133?lang=eng'
-    quote: 'I have trodden the wine-press alone, and have brought judgment upon all people; and none were with me'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Isa. 63:3 as quoted'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/63?lang=eng'
-    quote: 'I have trodden the winepress alone; and of the people there was none with me'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Parry, Old Testament Minute: Isaiah 63:3: first coming Gethsemane, Second Coming treading the wicked; “Both acts stain His garments with blood (34:6; Joel 3:13; Lamentations 1:15).”'
-    key: ot-minute-isaiah-63
-    url: 'https://scripturecentral.org/archive/books/book-chapter/isaiah-63'
-    quote: 'Both acts stain His garments with blood (34:6; Joel 3:13; Lamentations 1:15).'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Parry: “At His first coming, Christ symbolically trod the winepress in offering the Atonement in the Garden of Gethsemane; but at the Second Coming, He will tread the wicked in vengeance”'
-    key: ot-minute-isaiah-63
-    url: 'https://scripturecentral.org/archive/books/book-chapter/isaiah-63'
-    quote: 'At His first coming, Christ symbolically trod the winepress in offering the Atonement in the Garden of Gethsemane; but at the Second Coming, He will tread the wicked in vengeance'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Muhlestein: Isa. 63 “refers in large degree to his atoning sufferings in the meridian of time, it is also clear imagery about the wrathful judgment of the Second Coming”; “the red on his garments is the blood of the wicked”'
-    key: muhlestein-savior-sword
-    url: 'https://rsc.byu.edu/vol-20-no-3-2019/savior-sword'
-    quote: 'his atoning sufferings in the meridian of time, it is also clear imagery about the wrathful judgment of the Second Coming'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Muhlestein: “In this case, the red on his garments is the blood of the wicked.”'
-    key: muhlestein-savior-sword
-    url: 'https://rsc.byu.edu/vol-20-no-3-2019/savior-sword'
-    quote: 'In this case, the red on his garments is the blood of the wicked.'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Muhlestein: the same language “is conveyed by the latter-day Jehovah as well (see Doctrine and Covenants 76:107; 88:106)”'
-    key: muhlestein-savior-sword
-    url: 'https://rsc.byu.edu/vol-20-no-3-2019/savior-sword'
-    quote: 'is conveyed by the latter-day Jehovah as well (see Doctrine and Covenants 76:107; 88:106)'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'New Testament Student Manual 55 on Rev. 14:17–20: “God’s judgments upon the wicked and the destruction that will come upon them when they, like grapes on the vine, are fully ripe in iniquity”'
-    key: nt-student-manual-55
-    url: 'https://www.churchofjesuschrist.org/study/manual/new-testament-student-manual/revelation/chapter-55-revelation-12-16?lang=eng'
-    quote: 'God’s judgments upon the wicked and the destruction that will come upon them when they, like grapes on the vine, are fully ripe in iniquity'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Bible Dictionary, Winefat, winepress: “The grapes were placed in the press and then trodden under foot; the juice was collected in the “fat” underneath.”'
+    claim: 'The Bible Dictionary on the winepress and the vat'
     key: bd-winefat-winepress
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/winefat-winepress?lang=eng'
     quote: 'The grapes were placed in the press and then trodden under foot; the juice was collected in the “fat” underneath.'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Lane: “As he treads the winepress alone, he is pleading with us to accept his suffering on our behalf”; Isa. 51:22 “no more drink”'
-    key: lane-winepress
-    url: 'https://rsc.byu.edu/finding-christ-covenant-path/winepress'
-    quote: 'As he treads the winepress alone, he is pleading with us to accept his suffering on our behalf.'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Lane: He wants us to “no more drink” the cup of trembling and the cup of God’s wrath'
-    key: lane-winepress
-    url: 'https://rsc.byu.edu/finding-christ-covenant-path/winepress'
-    quote: 'He wants us to “no more drink” the cup of trembling and the cup of God’s wrath.'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Holland: “the Savior’s solitary task of shouldering alone the burden of our salvation”'
-    key: holland-none-with-him
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2009/04/none-were-with-him?lang=eng'
-    quote: 'the Savior’s solitary task of shouldering alone the burden of our salvation'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Joel 2:25 “the years that the locust hath eaten”; 2:12 “turn ye even to me with all your heart”'
+  - where: 'opening'
+    claim: 'Connection made by this page: Joel’s vats overflow twice (2:24, wine and oil for those who turn; 3:13, the press full of the nations’ wickedness), and the page reads both by the Lord who treads the winepress: once alone in His Atonement, and again at His coming. No source found joins 2:24–25 to 3:13 through Christ; the Church’s footnote at “press” in 3:13 leads to Rev. 14:19 and D&C 76:107.'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
+    quote: 'Put ye in the sickle, for the harvest is ripe: come, get you down; for the press is full, the fats overflow; for their wickedness is great.'
+  - where: 'section “Rend your heart”'
+    claim: 'The Church’s footnote at “rend” in Joel 2:13 leads to 3 Ne. 9:20 and D&C 64:34'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
-    quote: 'turn ye even to me with all your heart'
-  - where: 'section “The press is full, the fats overflow”'
-    claim: 'Cambridge on 3:13 “get you down”: into the wine-press to tread, “here figuratively of the destruction of foes, exactly as Isaiah 63:3”'
-    key: cambridge-joel
-    url: 'https://biblehub.com/commentaries/cambridge/joel/3.htm'
-    quote: 'here figuratively of the destruction of foes, exactly as Isaiah 63:3'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Muhlestein: “the mercy shown to those who follow God will at least partially take the form of destruction for those who oppress them”'
-    key: muhlestein-savior-sword
-    url: 'https://rsc.byu.edu/vol-20-no-3-2019/savior-sword'
-    quote: 'the mercy shown to those who follow God will at least partially take the form of destruction for those who oppress them'
-  - where: 'section “Trodden the wine-press alone”'
-    claim: 'Connection made by this page: on Parry’s and Muhlestein’s readings the press of Gethsemane and of the Second Coming is one press with one Treader, which carries Joel’s one measure (mercy, then judgment) to Christ; the sources read Isaiah 63 so, none names Joel 2:24'
-    key: ot-minute-isaiah-63
-    url: 'https://scripturecentral.org/archive/books/book-chapter/isaiah-63'
-    quote: 'Both acts stain His garments with blood'
+    quote: '3 Ne. 9:20; D&C 64:34'
+  - where: 'section “Rend your heart”'
+    claim: 'Connection made by this page: the call to rend the heart (2:12–13) is followed by the LORD’s pity (2:18), the priests’ plea (2:17), the corn, wine and oil (2:19), the overflowing vats and the years repaid in harvests (2:24–27; the Church’s footnote at “restore” leads to Lev. 26:3–14). The page does not read 2:25 as time given back.'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
+    quote: 'And I will restore to you the years that the locust hath eaten'
+  - where: 'section “The press is full”'
+    claim: 'Connection made by this page: the LORD sits to judge the nations (3:12; the Church’s footnote at “judge”: TG Jesus Christ, Judge), the harvest and the grapes are the nations, and the press is full because their wickedness is great (3:13); Rev. 14:19 and, in a later vision, 19:13, 15 show the winepress of the wrath of God and the one who treads it, whose name is The Word of God.'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rev/19?lang=eng'
+    quote: 'and he treadeth the winepress of the fierceness and wrath of Almighty God'
+  - where: 'section “I have trodden the winepress alone”'
+    claim: 'The Guide to the Scriptures: Gethsemane means “olive press,” and Jesus suffered there for the sins of mankind'
+    key: gs-gethsemane
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/gethsemane?lang=eng'
+    quote: 'In Aramaic, the word gethsemane means “olive press.”'
+  - where: 'section “I have trodden the winepress alone”'
+    claim: 'Elder Robert D. Hales, of the Quorum of the Twelve (October 2011): in Gethsemane the Savior trod the winepress alone'
+    key: hales-waiting
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2011/10/waiting-upon-the-lord-thy-will-be-done?lang=eng'
+    quote: 'He humbly trod the winepress alone'
+  - where: 'section “I have trodden the winepress alone”'
+    claim: 'President James E. Faust, Second Counselor in the First Presidency (October 2001), of the cross'
+    key: faust-atonement-greatest-hope
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2001/10/the-atonement-our-greatest-hope?lang=eng'
+    quote: 'No one could help Him; He was treading the winepress alone.'
+  - where: 'section “I have trodden the winepress alone”'
+    claim: 'David A. Grandy (Religious Studies Center): Christ was both the one treading the winepress and the one trodden'
+    key: grandy-failure-error
+    url: 'https://rsc.byu.edu/good-bad-heavenly/failure-error'
+    quote: 'he was both the one treading the winepress and the one trodden underfoot'
+  - where: 'section “I have trodden the winepress alone”'
+    claim: 'Elder Neal A. Maxwell, of the Quorum of the Twelve (April 2001), on D&C 88:106 and 76:107: the fierceness Christ endured for us'
+    key: maxwell-plow-in-hope
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2001/04/plow-in-hope?lang=eng'
+    quote: 'Given the “fierceness” Christ endured for us'
+  - where: 'section “I have trodden the winepress alone”'
+    claim: 'Elder Neal A. Maxwell, of the Quorum of the Twelve (April 1987): the red attire of the Second Coming signifies the winepress of wrath and also recalls Gethsemane and Calvary'
+    key: maxwell-overcome-as-i-overcame
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1987/04/overcome-even-as-i-also-overcame?lang=eng'
+    quote: 'signifying not only the winepress of wrath, but also to bring to our remembrance how He suffered for each of us in Gethsemane and on Calvary!'
+  - where: 'section “I have trodden the winepress alone”'
+    claim: 'Connection made by this page: Isa. 63:1–6 describes the day of vengeance (the Church’s heading), and D&C 76:106–107 sets the words “I have … trodden the wine-press alone” at the delivering up of the kingdom (its footnote at “alone” leads to Mark 14:37); D&C 88:106 has an angel say them of the Lamb; the footnote at D&C 133:46 “garments” leads to Luke 22:44, Mosiah 3:7 and D&C 19:18. Elder Maxwell (1987) keeps two meanings of the red attire apart, the winepress of wrath and His own suffering, and the page says both. The page names no one who sends the wrath.'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
+    quote: 'I have overcome and have trodden the wine-press alone, even the wine-press of the fierceness of the wrath of Almighty God.'
+  - where: 'section “That they might not suffer”'
+    claim: 'Connection made by this page: D&C 19:16–18 is set beside Joel’s two overflowings: He suffered that those who repent might not suffer, and those who will not must. No source found joins Joel’s two overflowings this way; that the winepress is the cup He drank for us, and that our response to it becomes our judgment, is Jennifer C. Lane’s. In Joel the locusts are the LORD’s own army (2:25), and the page does not call them sin; Alma 7:11 and Elder Wirthlin are brought in for losses made good. Joel 2:32, 3:16, 3:18 and D&C 133:52–53 are brought in for the promise to those who call on Him; 133:53’s “in his pity” is set beside Joel 2:18. Joel 3:18 is not the book’s last verse.'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=eng'
+    quote: 'For behold, I, God, have suffered these things for all, that they might not suffer if they would repent'
+  - where: 'section “That they might not suffer”'
+    claim: 'Jennifer C. Lane (Religious Studies Center): the winepress is the bitter cup that should have been ours'
+    key: lane-winepress
+    url: 'https://rsc.byu.edu/finding-christ-covenant-path/winepress'
+    quote: 'the bitter cup that should have been ours, but Christ drank it for us'
+  - where: 'section “That they might not suffer”'
+    claim: 'Elder Joseph B. Wirthlin, of the Quorum of the Twelve (October 2008)'
+    key: wirthlin-come-what-may
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2008/10/come-what-may-and-love-it?lang=eng'
+    quote: 'The Lord compensates the faithful for every loss.'
