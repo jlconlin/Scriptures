@@ -1,107 +1,992 @@
 page: 12-the-patriarchs
 claims:
-  - where: 'opening'
-    claim: 'Bible Chronology gives no date from Abram to Joshua'
-    key: bible-chron-ot
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng'
-    quote: 'Birth of Abram. Birth of Isaac. Birth of Jacob. Birth of Joseph.'
-  - where: 'opening'
-    claim: 'For the earliest history Church relies on scripture alone'
-    key: bible-chron-intro
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/introduction?lang=eng'
-    quote: 'For the earliest parts of Old Testament history we rely entirely on the scripture itself'
-  - where: 'opening'
-    claim: 'Student Manual estimates Isaac born about 1900 B.C.'
-    key: ot-manual-gen-24-36
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/genesis-24-36-the-covenant-line-continues-with-isaac-and-jacob?lang=eng'
-    quote: 'it is estimated that Isaac was born approximately 1900 B.C.'
-  - where: 'opening'
-    claim: 'Abraham''s life usually dated to Middle Bronze Age I or II, about 2100-1750'
-    key: gee-wanderings
-    url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
-    quote: 'Abraham’s life is usually dated to either the Middle Bronze Age I (MB I; approximately 2100–2000 BC) or the Middle Bronze Age II (MB II; approximately 2000–1750 BC)'
-  - where: 'opening'
-    claim: 'One scheme puts Abraham''s birth about 1943 BC'
-    key: muhlestein-israel-egypt
-    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
-    quote: 'Lundquist posits that Abraham was born in about 1943 BC'
   - where: 'section “The map”'
     claim: 'Ur identified with modern Mugheir'
     key: bd-ur
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ur?lang=eng'
     quote: 'It is identified with modern Mugheir'
   - where: 'section “The map”'
-    claim: 'A number of scholars argue for a northern location; Book of Abraham places Ur at plain of Olishem'
+    claim: 'Abraham''s Ur may have been in the north'
     key: gee-wanderings
     url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
-    quote: 'a number of scholars have argued for a northern location.'
+    quote: 'While the tendency has been to put Ur in the south of Mesopotamia, near the Persian Gulf,[12] a number of scholars have argued for a northern location.'
   - where: 'section “The map”'
-    claim: 'Hoskisson: Ur in northwestern Syria or southcentral Turkey'
+    claim: 'Ur in northwestern Syria or south-central Turkey'
     key: hoskisson-ur
     url: 'https://rsc.byu.edu/pearl-great-price-revelations-god/where-was-ur-chaldees'
     quote: 'the Ur of Abraham is to be found in northwestern Syria or southcentral Turkey'
-  - where: 'section “The events”'
-    claim: 'Pharaoh of Abram probably one of the Hyksos'
+  - where: 'section “The map”'
+    claim: 'The book of Abraham places the altar at the head of the plain of Olishem'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=eng'
+    quote: 'at the head of the plain of Olishem'
+  - where: 'section “The map”'
+    claim: 'The northern Ur lay at the edge of the plain of Olishem'
+    key: gee-wanderings
+    url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
+    quote: 'The Book of Abraham places Ur of the Chaldees at the edge of a plain known as the plain of Olishem (Abraham 1:10)'
+  - where: 'section “A family of herdsmen”'
+    claim: 'Patriarch is Greek for father-ruler; the Hebrew word is father'
+    key: bd-patriarch
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/patriarch?lang=eng'
+    quote: 'The word is of Greek derivation and means father-ruler; the Hebrew word it translates is simply father.'
+  - where: 'section “A family of herdsmen”'
+    claim: 'A patriarch is called an evangelist in D&C 107'
+    key: bd-patriarch
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/patriarch?lang=eng'
+    quote: 'A patriarch is called an evangelist in D&C 107:39–52. As such, patriarch is an ordained office in the Melchizedek Priesthood.'
+  - where: 'section “A family of herdsmen”'
+    claim: 'Patriarch an ordained office; the fathers from Adam to Jacob were patriarchs of this kind'
+    key: bd-patriarch
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/patriarch?lang=eng'
+    quote: 'patriarch is an ordained office in the Melchizedek Priesthood. The fathers from Adam to Jacob were all patriarchs of this kind.'
+  - where: 'section “A family of herdsmen”'
+    claim: 'The family were shepherds, they and their fathers'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/47?lang=eng'
+    quote: 'Thy servants are shepherds, both we, and also our fathers.'
+  - where: 'section “A family of herdsmen”'
+    claim: 'Abraham lived in a tent in Canaan as a pastoral nomad; few archaeological traces'
+    key: gee-wanderings
+    url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
+    quote: 'The second half of Abraham’s life, the time he spent in Canaan, was spent dwelling in a tent'
+  - where: 'section “A family of herdsmen”'
+    claim: 'Pastoral nomad, a lifestyle leaving few traces'
+    key: gee-wanderings
+    url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
+    quote: 'living the life of a pastoral nomad, a “mobile lifestyle [that] leaves few archaeological traces.”'
+  - where: 'section “A family of herdsmen”'
+    claim: 'The families moved with their herds to seasonal grazing, at Beer-sheba, Gerar, Hebron and Shechem'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'moving from place to place as they took their substantial herds to the best grazing areas of the season,[27] and they spent significant amounts of time with their families and flocks in the areas of Beer Sheba, Gerar, and Hebron, as well as frequenting more northern locations such as Shechem.'
+  - where: 'section “A family of herdsmen”'
+    claim: 'A dry century 2200-2100 BC'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'This major crisis, lasting about a century from 2200 to 2100 BC'
+  - where: 'section “A family of herdsmen”'
+    claim: 'Then cooler and more humid'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'The beginning of the Middle Bronze Age witnessed a reversal of these trends as the climate became cooler and more humid through about 1800 BC'
+  - where: 'section “A family of herdsmen”'
+    claim: 'Settlements flourished in places like Beer-sheba and Gerar, dry and barren today'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'allowed settlements to flourish in marginal areas like the biblical Negev and the location of Beersheba and Gerar (see Genesis 20; 21:22–32), locations that are very dry and barren today.'
+  - where: 'section “A family of herdsmen”'
+    claim: 'Abraham very rich'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=eng'
+    quote: 'Abram was very rich in cattle, in silver, and in gold.'
+  - where: 'section “Abraham''s call”'
+    claim: 'Abram son of Terah, born in Ur of the Chaldees'
+    key: bd-abraham
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/abraham?lang=eng'
+    quote: 'Originally called Abram, “exalted father” (Gen. 11:26; 17:5). Son of Terah, born in Ur of the Chaldees (Gen. 11:26–28).'
+  - where: 'section “Abraham''s call”'
+    claim: 'Terah took Abram, Sarai and Lot toward Canaan; they stayed at Haran'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=eng'
+    quote: 'and they went forth with them from Ur of the Chaldees, to go into the land of Canaan; and they came unto Haran, and dwelt there.'
+  - where: 'section “Abraham''s call”'
+    claim: 'His fathers turned to the gods of the heathen'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=eng'
+    quote: 'unto the worshiping of the gods of the heathen'
+  - where: 'section “Abraham''s call”'
+    claim: 'The priest of Pharaoh sought his life'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=eng'
+    quote: 'endeavored to take away my life by the hand of the priest of Elkenah. The priest of Elkenah was also the priest of Pharaoh.'
+  - where: 'section “Abraham''s call”'
+    claim: 'The Lord delivered him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=eng'
+    quote: 'I have heard thee, and have come down to deliver thee'
+  - where: 'section “Abraham''s call”'
+    claim: 'Famine in Ur; Haran died'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=eng'
+    quote: 'the Lord God caused the famine to wax sore in the land of Ur, insomuch that Haran, my brother, died'
+  - where: 'section “Abraham''s call”'
+    claim: 'Abraham left Ur; his father followed to Haran'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=eng'
+    quote: 'also my father followed after me, unto the land which we denominated Haran.'
+  - where: 'section “Abraham''s call”'
+    claim: 'Terah turned again to idolatry in Haran'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=eng'
+    quote: 'my father turned again unto his idolatry, therefore he continued in Haran.'
+  - where: 'section “Abraham''s call”'
+    claim: 'The call'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee'
+  - where: 'section “Abraham''s call”'
+    claim: 'Abram 75 leaving Haran with Lot'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'Abram was seventy and five years old when he departed out of Haran.'
+  - where: 'section “Abraham''s call”'
+    claim: 'Abraham sixty-two when he left Haran'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=eng'
+    quote: 'I, Abraham, was sixty and two years old when I departed out of Haran.'
+  - where: 'section “Abraham''s call”'
+    claim: 'Promise of the land at Shechem; altar'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'Unto thy seed will I give this land: and there builded he an altar'
+  - where: 'section “Abraham''s call”'
+    claim: 'Famine; Abram went down into Egypt'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'there was a famine in the land: and Abram went down into Egypt to sojourn there'
+  - where: 'section “Abraham''s call”'
+    claim: 'Abram''s Pharaoh probably one of the Hyksos or Shepherd kings'
     key: bd-pharaoh
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pharaoh?lang=eng'
     quote: 'The Pharaoh (probably one of the Hyksos or Shepherd kings) visited by Abram'
-  - where: 'section “The events”'
-    claim: 'Melchizedek lived about 2000 B.C.'
-    key: bd-melchizedek
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/melchizedek?lang=eng'
-    quote: 'A notable prophet and leader who lived about 2000 B.C.'
-  - where: 'section “The events”'
-    claim: 'Abrahamic covenant renewed with Isaac and Jacob'
+  - where: 'section “Abraham''s call”'
+    claim: 'Cannot tell whether Abraham met the king of a united Egypt or one of the first Hyksos kings, possibly about 1750'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'We cannot tell whether Sarah’s marriage to and Abraham’s interactions with an Egyptian king were with the ruler of a strong, centralized Egypt, or with the very beginnings of the Hyksos kings of Egypt, possibly around 1750 BC.'
+  - where: 'section “Abraham''s call”'
+    claim: 'A huge influx of people from northeast Syria into Avaris; later known as the Hyksos'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'Just as Abraham’s and Sarah’s lives were beginning, the city of Avaris experienced a huge influx of people from northeast Syria.[36] These people would eventually become known as the Hyksos.'
+  - where: 'section “Abraham''s call”'
+    claim: 'Avaris on the northeastern edge of the Nile Delta'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'the building up of a largely Semitic city on the northeastern edge of the Nile Delta'
+  - where: 'section “Abraham''s call”'
+    claim: 'Lot chose the plain of Jordan toward Sodom'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=eng'
+    quote: 'Lot dwelled in the cities of the plain, and pitched his tent toward Sodom.'
+  - where: 'section “Abraham''s call”'
+    claim: 'Abram settled at Mamre in Hebron'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=eng'
+    quote: 'dwelt in the plain of Mamre, which is in Hebron'
+  - where: 'section “Abraham''s call”'
+    claim: 'Abram rescued Lot'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=eng'
+    quote: 'also brought again his brother Lot'
+  - where: 'section “Abraham''s call”'
+    claim: 'Melchizedek king of Salem, priest'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=eng'
+    quote: 'Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God.'
+  - where: 'section “Abraham''s call”'
+    claim: 'Abram gave him tithes'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=eng'
+    quote: 'And he gave him tithes of all.'
+  - where: 'section “The covenant”'
+    claim: 'Great nation; all families blessed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'I will make of thee a great nation'
+  - where: 'section “The covenant”'
+    claim: 'All families blessed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'and in thee shall all families of the earth be blessed.'
+  - where: 'section “The covenant”'
+    claim: 'Land for ever'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=eng'
+    quote: 'all the land which thou seest, to thee will I give it, and to thy seed for ever.'
+  - where: 'section “The covenant”'
+    claim: 'Seed as the dust'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=eng'
+    quote: 'I will make thy seed as the dust of the earth'
+  - where: 'section “The covenant”'
+    claim: 'Seed as the stars'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/15?lang=eng'
+    quote: 'tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be.'
+  - where: 'section “The covenant”'
+    claim: 'Abram believed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/15?lang=eng'
+    quote: 'and he counted it to him for righteousness.'
+  - where: 'section “The covenant”'
+    claim: 'Everlasting covenant, to be a God to Abraham and his seed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/17?lang=eng'
+    quote: 'for an everlasting covenant, to be a God unto thee, and to thy seed after thee.'
+  - where: 'section “The covenant”'
+    claim: 'Abram 99 when the Lord appeared and made the covenant'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/17?lang=eng'
+    quote: 'when Abram was ninety years old and nine'
+  - where: 'section “The covenant”'
+    claim: 'Land of Canaan an everlasting possession'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/17?lang=eng'
+    quote: 'all the land of Canaan, for an everlasting possession'
+  - where: 'section “The covenant”'
+    claim: 'Circumcision the token'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/17?lang=eng'
+    quote: 'it shall be a token of the covenant betwixt me and you.'
+  - where: 'section “The covenant”'
+    claim: 'Abram means exalted father; Abraham father of a multitude'
+    key: bd-abraham
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/abraham?lang=eng'
+    quote: 'Father of a multitude. Originally called Abram, “exalted father” (Gen. 11:26; 17:5).'
+  - where: 'section “The covenant”'
+    claim: 'Three promised blessings: land, seed, and the gospel'
+    key: goodman-abrahamic-covenant
+    url: 'https://rsc.byu.edu/vol-4-no-3-2003/abrahamic-covenant-foundational-theme-old-testament'
+    quote: 'We can summarize the Lord’s part of the Abrahamic covenant with three promised blessings: land, seed, and the gospel.'
+  - where: 'section “The covenant”'
+    claim: 'Seed to bear the ministry and Priesthood unto all nations'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=eng'
+    quote: 'in their hands they shall bear this ministry and Priesthood unto all nations'
+  - where: 'section “The covenant”'
+    claim: 'Those who receive the gospel counted his seed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=eng'
+    quote: 'as many as receive this Gospel shall be called after thy name, and shall be accounted thy seed'
+  - where: 'section “The covenant”'
+    claim: 'Abraham received the gospel, higher priesthood, celestial marriage, promise to posterity'
+    key: gs-abrahamic-covenant
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/abrahamic-covenant?lang=eng'
+    quote: 'Abraham received the gospel and was ordained to the higher priesthood (D&C 84:14; Abr. 2:11), and he entered into celestial marriage, which is the covenant of exaltation'
+  - where: 'section “The covenant”'
+    claim: 'Promise that the blessings would be offered to his posterity'
+    key: gs-abrahamic-covenant
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/abrahamic-covenant?lang=eng'
+    quote: 'Abraham received a promise that all of the blessings of these covenants would be offered to his mortal posterity'
+  - where: 'section “The covenant”'
+    claim: 'Christ would come through his lineage'
+    key: bd-abraham-covenant
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/abraham-covenant-of?lang=eng'
+    quote: 'Included in the divine promises to Abraham were the assurances that (1) Christ would come through his lineage'
+  - where: 'section “The covenant”'
+    claim: 'Covenant renewed with Isaac and Jacob'
     key: bd-abraham-covenant
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/abraham-covenant-of?lang=eng'
     quote: 'It was renewed with Isaac (Gen. 26:1–4, 24) and again with Jacob (Gen. 28; 35:9–13; 48:3–4).'
-  - where: 'section “The events”'
-    claim: 'Moriah-temple hill identification is a tradition first recorded by Josephus'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Sarai barren'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=eng'
+    quote: 'But Sarai was barren; she had no child.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'After ten years Sarai gave Hagar to Abram to be his wife'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/16?lang=eng'
+    quote: 'after Abram had dwelt ten years in the land of Canaan, and gave her to her husband Abram to be his wife.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Hagar bore Ishmael when Abram was 86'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/16?lang=eng'
+    quote: 'Abram was fourscore and six years old, when Hagar bare Ishmael to Abram.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Heir through the first wife''s maidservant commonly permitted'
+    key: sc-knowhy-838
+    url: 'https://scripturecentral.org/knowhy/why-did-the-lord-tell-abraham-that-neither-his-servant-nor-ishmael-would-be-his-heir'
+    quote: 'The practice of trying to have a natural heir through a secondary wife, the maid-servant of the first wife, was commonly permitted around the time of Abraham as well.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Covenant to be established with Isaac'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/17?lang=eng'
+    quote: 'Sarah thy wife shall bear thee a son indeed; and thou shalt call his name Isaac: and I will establish my covenant with him'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Ishmael to be a great nation'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/17?lang=eng'
+    quote: 'I will make him a great nation.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Isaac born when Abraham was 100'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
+    quote: 'Abraham was an hundred years old, when his son Isaac was born unto him.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Sarah saw Ishmael mocking'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
+    quote: 'And Sarah saw the son of Hagar the Egyptian, which she had born unto Abraham, mocking.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Cast out the bondwoman'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
+    quote: 'Cast out this bondwoman and her son'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'It grieved Abraham'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
+    quote: 'And the thing was very grievous in Abraham’s sight because of his son.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'In Isaac shall thy seed be called'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
+    quote: 'for in Isaac shall thy seed be called.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'God showed Hagar a well'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
+    quote: 'she saw a well of water'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Ishmael dwelt in Paran'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
+    quote: 'And he dwelt in the wilderness of Paran'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Take thine only son to Moriah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng'
+    quote: 'Take now thy son, thine only son Isaac, whom thou lovest, and get thee into the land of Moriah'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Isaac asked where the lamb was'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng'
+    quote: 'but where is the lamb for a burnt offering?'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'God will provide'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng'
+    quote: 'God will provide himself a lamb for a burnt offering'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'The angel stopped him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng'
+    quote: 'Lay not thine hand upon the lad'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Ram offered in his stead'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng'
+    quote: 'offered him up for a burnt offering in the stead of his son.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'In thy seed all nations blessed, because thou hast obeyed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng'
+    quote: 'And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Mount Moriah as the temple hill: a tradition first recorded by Josephus'
     key: bd-moriah
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/moriah?lang=eng'
-    quote: 'a tradition first recorded by the Jewish historian Josephus'
-  - where: 'section “The events”'
-    claim: 'Gee: unlikely Moriah was at Jerusalem'
+    quote: 'Mount Moriah, the hill on which Solomon built the temple (2 Chr. 3:1); a tradition first recorded by the Jewish historian Josephus'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'Solomon built the temple at mount Moriah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/3?lang=eng'
+    quote: 'Then Solomon began to build the house of the LORD at Jerusalem in mount Moriah'
+  - where: 'section “Ishmael and Isaac”'
+    claim: 'The traditional identification may not be accurate; Jerusalem fortified in Abraham''s day'
     key: gee-wanderings
     url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
-    quote: 'It is unlikely that Moriah was at Jerusalem.'
-  - where: 'section “The events”'
-    claim: 'Bible Dictionary counts Joseph''s Pharaoh among the Hyksos'
-    key: bd-pharaoh
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pharaoh?lang=eng'
-    quote: '(2) Pharaoh (also one of the Hyksos) and Joseph (Gen. 39–50).'
-  - where: 'section “The events”'
-    claim: 'Joseph cannot be dated precisely; most likely setting the Hyksos takeover about 1650'
+    quote: 'this traditional identification, which is largely identified as such based on typology, may not be accurate. Jerusalem was a fortified city in Abraham’s day'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Not a wife of the Canaanites'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/24?lang=eng'
+    quote: 'thou shalt not take a wife unto my son of the daughters of the Canaanites'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Go to my kindred'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/24?lang=eng'
+    quote: 'But thou shalt go unto my country, and to my kindred, and take a wife unto my son Isaac.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Rebekah granddaughter of Nahor'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/24?lang=eng'
+    quote: 'Rebekah came out, who was born to Bethuel, son of Milcah, the wife of Nahor, Abraham’s brother'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Isaac forty when he married'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=eng'
+    quote: 'And Isaac was forty years old when he took Rebekah to wife'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Laban''s branch remained at Haran'
+    key: bd-laban
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/laban?lang=eng'
+    quote: 'His branch of the family remained at Haran when Abraham moved on into Canaan.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'The twins struggled'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=eng'
+    quote: 'And the children struggled together within her'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'The elder shall serve the younger'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=eng'
+    quote: 'and the elder shall serve the younger.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Esau a hunter; Jacob in tents'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=eng'
+    quote: 'Esau was a cunning hunter, a man of the field; and Jacob was a plain man, dwelling in tents.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Birthright: right of the firstborn; land and authority to preside'
+    key: bd-birthright
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/birthright?lang=eng'
+    quote: 'Under the patriarchal order, the right or inheritance of the firstborn is known as birthright. This generally included a land inheritance as well as the authority to preside.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Double portion, and also priesthood responsibilities'
+    key: schade-isaac-jacob
+    url: 'https://rsc.byu.edu/creation-sinai/isaac-jacob'
+    quote: 'Although the birthright is often thought of in terms of the double portion of family holdings (see Deuteronomy 21:7), the birthright appears to have also included cultic and priesthood responsibilities'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Abraham: the right of the firstborn from Adam'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=eng'
+    quote: 'even the right of the firstborn, or the first man, who is Adam, or first father, through the fathers unto me.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Firstborn losing birthright through unrighteousness: Esau and Reuben'
+    key: bd-birthright
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/birthright?lang=eng'
+    quote: 'There are several instances in the scriptures of the one who was the firstborn losing his birthright because of unrighteousness and his office being given to another; such is the case with Esau (Gen. 25:24–34; 27) and Reuben (1 Chr. 5:1–2; Jer. 31:9).'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Esau faint'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=eng'
+    quote: 'Esau came from the field, and he was faint'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Sold for bread and pottage; despised'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=eng'
+    quote: 'Then Jacob gave Esau bread and pottage of lentiles; and he did eat and drink, and rose up, and went his way: thus Esau despised his birthright.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Isaac old and blind, meant to bless Esau'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: 'when Isaac was old, and his eyes were dim, so that he could not see, he called Esau his eldest son'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Rebekah put Esau''s raiment on Jacob'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: 'Rebekah took goodly raiment of her eldest son Esau'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Goatskins on his hands'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: 'she put the skins of the kids of the goats upon his hands'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Isaac blessed him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: 'so he blessed him.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Isaac trembled; he shall be blessed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: 'And Isaac trembled very exceedingly'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'yea, and he shall be blessed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: 'yea, and he shall be blessed.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Esau planned to kill Jacob'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: 'then will I slay my brother Jacob.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Rebekah sent Jacob to Laban'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: 'arise, flee thou to Laban my brother to Haran'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'Not a wife of Canaan'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
+    quote: 'Thou shalt not take a wife of the daughters of Canaan.'
+  - where: 'section “Isaac, Rebekah, and the birthright”'
+    claim: 'The blessing of Abraham'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
+    quote: 'And give thee the blessing of Abraham'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Ladder at Bethel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
+    quote: 'a ladder set up on the earth, and the top of it reached to heaven'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Land and seed promised to Jacob'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
+    quote: 'the land whereon thou liest, to thee will I give it, and to thy seed'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'All families blessed in Jacob'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
+    quote: 'in thee and in thy seed shall all the families of the earth be blessed.'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Seven years for Rachel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng'
+    quote: 'I will serve thee seven years for Rachel thy younger daughter.'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Laban gave Leah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng'
+    quote: 'he took Leah his daughter, and brought her to him'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Younger not before the firstborn'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng'
+    quote: 'It must not be so done in our country, to give the younger before the firstborn.'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Seven more years'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng'
+    quote: 'and served with him yet seven other years.'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Twenty years in Laban''s house'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=eng'
+    quote: 'Thus have I been twenty years in thy house'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Rachel died bearing Benjamin'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng'
+    quote: 'as her soul was in departing, (for she died) that she called his name Ben-oni: but his father called him Benjamin.'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Rachel buried on the way to Bethlehem'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng'
+    quote: 'And Rachel died, and was buried in the way to Ephrath, which is Beth-lehem.'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Sons of Leah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng'
+    quote: 'The sons of Leah; Reuben, Jacob’s firstborn, and Simeon, and Levi, and Judah, and Issachar, and Zebulun:'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Sons of Rachel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng'
+    quote: 'The sons of Rachel; Joseph, and Benjamin:'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Sons of Bilhah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng'
+    quote: 'And the sons of Bilhah, Rachel’s handmaid; Dan, and Naphtali:'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Sons of Zilpah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng'
+    quote: 'And the sons of Zilpah, Leah’s handmaid; Gad, and Asher'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'The twelve tribes'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/49?lang=eng'
+    quote: 'All these are the twelve tribes of Israel'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Wrestled until daybreak'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=eng'
+    quote: 'there wrestled a man with him until the breaking of the day.'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Name Israel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=eng'
+    quote: 'Thy name shall be called no more Jacob, but Israel'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Peniel; blessed there'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=eng'
+    quote: 'Jacob called the name of the place Peniel'
+  - where: 'section “Jacob becomes Israel”'
+    claim: 'Esau embraced him; they wept'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=eng'
+    quote: 'And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept.'
+  - where: 'section “Joseph”'
+    claim: 'Joseph at seventeen feeding the flock'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'Joseph, being seventeen years old, was feeding the flock with his brethren'
+  - where: 'section “Joseph”'
+    claim: 'Israel loved Joseph; coat of many colours'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'Now Israel loved Joseph more than all his children, because he was the son of his old age: and he made him a coat of many colours.'
+  - where: 'section “Joseph”'
+    claim: 'Hated him more for his dreams'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'And they hated him yet the more for his dreams, and for his words.'
+  - where: 'section “Joseph”'
+    claim: 'Brothers fed the flock'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'And his brethren went to feed their father’s flock in Shechem.'
+  - where: 'section “Joseph”'
+    claim: 'Cast into a pit'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'And they took him, and cast him into a pit'
+  - where: 'section “Joseph”'
+    claim: 'Ishmeelites carrying spices to Egypt'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'a company of Ishmeelites came from Gilead with their camels bearing spicery and balm and myrrh, going to carry it down to Egypt.'
+  - where: 'section “Joseph”'
+    claim: 'Midianites; sold to Ishmeelites'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'Then there passed by Midianites merchantmen'
+  - where: 'section “Joseph”'
+    claim: 'Sold to Potiphar'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'And the Midianites sold him into Egypt unto Potiphar, an officer of Pharaoh’s, and captain of the guard.'
+  - where: 'section “Joseph”'
+    claim: 'The Lord was with Joseph'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/39?lang=eng'
+    quote: 'And the LORD was with Joseph'
+  - where: 'section “Joseph”'
+    claim: 'Overseer of Potiphar''s house'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/39?lang=eng'
+    quote: 'he made him overseer over his house'
+  - where: 'section “Joseph”'
+    claim: 'Potiphar''s wife'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/39?lang=eng'
+    quote: 'his master’s wife cast her eyes upon Joseph'
+  - where: 'section “Joseph”'
+    claim: 'He refused'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/39?lang=eng'
+    quote: 'But he refused'
+  - where: 'section “Joseph”'
+    claim: 'Put in prison'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/39?lang=eng'
+    quote: 'And Joseph’s master took him, and put him into the prison'
+  - where: 'section “Joseph”'
+    claim: 'Seven years plenty, seven famine'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'Behold, there come seven years of great plenty throughout all the land of Egypt:'
+  - where: 'section “Joseph”'
+    claim: 'Seven years famine'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'And there shall arise after them seven years of famine'
+  - where: 'section “Joseph”'
+    claim: 'Set over all the land of Egypt'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'See, I have set thee over all the land of Egypt.'
+  - where: 'section “Joseph”'
+    claim: 'Thirty years old'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'And Joseph was thirty years old when he stood before Pharaoh king of Egypt.'
+  - where: 'section “Joseph”'
+    claim: 'All countries came to buy'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'And all countries came into Egypt to Joseph for to buy corn'
+  - where: 'section “Joseph”'
+    claim: 'Most likely setting for Joseph: Hyksos taking control about 1650'
     key: muhlestein-israel-egypt
     url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
-    quote: 'we cannot date Joseph precisely, but the most likely setting for Joseph is when the Hyksos began to take control of all of Egypt'
-  - where: 'section “The events”'
-    claim: 'Goshen probably in the eastern delta'
+    quote: 'we cannot date Joseph precisely, but the most likely setting for Joseph is when the Hyksos began to take control of all of Egypt, in about 1650 BC.'
+  - where: 'section “Joseph”'
+    claim: 'Hyksos gained control partly through economic means'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'The Hyksos seem to have gained control of Egypt at least partially, if not largely, through economic means.'
+  - where: 'section “Joseph”'
+    claim: 'Joseph accepting payments including land may be how the Hyksos came to power'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'The story of Joseph accepting all kinds of payments, including land, from the Egyptians in exchange for grain may very well be an account of how the Hyksos came to power (Genesis 47:13–26).'
+  - where: 'section “Joseph”'
+    claim: 'The setting fits but cannot be proved'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'However, while the setting fits the story, we must be clear that we have no way of proving or disproving this hypothesis.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Jacob sent sons to buy corn'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/42?lang=eng'
+    quote: 'get you down thither, and buy for us from thence; that we may live, and not die.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Ten brethren went'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/42?lang=eng'
+    quote: 'And Joseph’s ten brethren went down to buy corn in Egypt.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Joseph made himself known'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng'
+    quote: 'I am Joseph your brother, whom ye sold into Egypt.'
+  - where: 'section “Down into Egypt”'
+    claim: 'God sent me before you'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng'
+    quote: 'And God sent me before you to preserve you a posterity in the earth, and to save your lives by a great deliverance.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Five years of famine remain'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng'
+    quote: 'and yet there are five years'
+  - where: 'section “Down into Egypt”'
+    claim: 'Dwell in Goshen near me'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng'
+    quote: 'And thou shalt dwell in the land of Goshen, and thou shalt be near unto me'
+  - where: 'section “Down into Egypt”'
+    claim: 'Jacob at Beer-sheba'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
+    quote: 'and came to Beer-sheba'
+  - where: 'section “Down into Egypt”'
+    claim: 'Fear not to go down'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
+    quote: 'fear not to go down into Egypt; for I will there make of thee a great nation'
+  - where: 'section “Down into Egypt”'
+    claim: 'Sixty-six came with Jacob'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
+    quote: 'All the souls that came with Jacob into Egypt, which came out of his loins, besides Jacob’s sons’ wives, all the souls were threescore and six'
+  - where: 'section “Down into Egypt”'
+    claim: 'Seventy souls of the house of Jacob in Egypt, with Joseph''s sons'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
+    quote: 'all the souls of the house of Jacob, which came into Egypt, were threescore and ten.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Joseph''s two sons born in Egypt'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
+    quote: 'And the sons of Joseph, which were born him in Egypt, were two souls'
+  - where: 'section “Down into Egypt”'
+    claim: 'Their trade about cattle'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
+    quote: 'Thy servants’ trade hath been about cattle'
+  - where: 'section “Down into Egypt”'
+    claim: 'Shepherds an abomination'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
+    quote: 'that ye may dwell in the land of Goshen; for every shepherd is an abomination unto the Egyptians.'
+  - where: 'section “Down into Egypt”'
+    claim: 'No pasture; dwell in Goshen'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/47?lang=eng'
+    quote: 'for thy servants have no pasture for their flocks; for the famine is sore in the land of Canaan: now therefore, we pray thee, let thy servants dwell in the land of Goshen.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Best of the land'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/47?lang=eng'
+    quote: 'in the best of the land make thy father and brethren to dwell'
+  - where: 'section “Down into Egypt”'
+    claim: 'Goshen: pasture land, between Palestine and the capital, probably eastern delta'
     key: bd-goshen
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/goshen?lang=eng'
-    quote: 'probably in the eastern part of the delta of the Nile.'
+    quote: 'It contained pasture land (Gen. 46:33–34) and lay somewhere between Palestine and the capital of Egypt (46:28–29), probably in the eastern part of the delta of the Nile.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Goshen likely near Avaris/Raameses'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'The Exodus most likely began near Avaris/Raameses, an area that preserves many linguistic remnants of Semitic place-names, including a likely name and location for biblical Goshen.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Pharaohs settled foreigners together in the delta'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'of the Pharaoh settling foreigners together as a group in the delta region of Egypt, just as the Hebrews were apparently settled there in the delta.'
+  - where: 'section “Down into Egypt”'
+    claim: 'The Hebrews, shepherds, given their own enclave'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'This corresponds well with the idea that the Hebrews, who were shepherds, were given their own little enclave'
+  - where: 'section “Down into Egypt”'
+    claim: 'Grew and multiplied'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/47?lang=eng'
+    quote: 'and grew, and multiplied exceedingly.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Beni Hasan tomb, Hyksos evidence from 1890 BC'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'One finds evidence for the Hyksos from as early as 1890 BC in the tomb of a 12th-dynasty official Khnumhotep II, at Beni Hasan in Egypt.'
+  - where: 'section “Down into Egypt”'
+    claim: 'The relief shows people from Canaan, one called Abisha the Hyksos'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'A wall relief in this tomb shows a picture of a number of individuals from Canaan, and refers to one of them as Abisha the Hyksos.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Ephraim and Manasseh are mine'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/48?lang=eng'
+    quote: 'thy two sons, Ephraim and Manasseh, which were born unto thee in the land of Egypt before I came unto thee into Egypt, are mine'
+  - where: 'section “Down into Egypt”'
+    claim: 'Jacob blessed his sons'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/49?lang=eng'
+    quote: 'every one according to his blessing he blessed them.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Birthright to Joseph after Reuben'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/5?lang=eng'
+    quote: 'his birthright was given unto the sons of Joseph the son of Israel'
+  - where: 'section “Down into Egypt”'
+    claim: 'The birthright was Joseph''s'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/5?lang=eng'
+    quote: 'but the birthright was Joseph’s'
+  - where: 'section “Down into Egypt”'
+    claim: 'Buried in Machpelah in Canaan'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/50?lang=eng'
+    quote: 'For his sons carried him into the land of Canaan, and buried him in the cave of the field of Machpelah'
+  - where: 'section “Down into Egypt”'
+    claim: 'Abraham buried Sarah in Machpelah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/23?lang=eng'
+    quote: 'Abraham buried Sarah his wife in the cave of the field of Machpelah'
+  - where: 'section “Down into Egypt”'
+    claim: 'Joseph 110'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/50?lang=eng'
+    quote: 'So Joseph died, being an hundred and ten years old'
+  - where: 'section “Down into Egypt”'
+    claim: 'God will surely visit you'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/50?lang=eng'
+    quote: 'God will surely visit you, and bring you out of this land unto the land which he sware to Abraham, to Isaac, and to Jacob.'
+  - where: 'section “Down into Egypt”'
+    claim: 'Moses and the children of Israel took his bones to Canaan'
+    key: bd-joseph
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/joseph?lang=eng'
+    quote: 'he was kept from burial until Moses and the children of Israel took his bones to Canaan'
+  - where: 'section “Down into Egypt”'
+    claim: 'A new king'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/1?lang=eng'
+    quote: 'Now there arose up a new king over Egypt, which knew not Joseph.'
+  - where: 'section “Down into Egypt”'
+    claim: 'The new king may be the conquering Pharaoh after the Hyksos were expelled'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'If Joseph is in Egypt during the Hyksos period, as is often assumed, this could help to make sense of the line in Exodus 1:8'
+  - where: 'section “Down into Egypt”'
+    claim: 'The Hyksos dynasty ended when they were expelled; a new conquering Pharaoh'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'the Hyksos dynasty, came to an end when the Hyksos were expelled, and that this new conquering Pharaoh was distrustful of all people who were Semites'
+  - where: 'section “When it happened”'
+    claim: 'Bible Chronology gives no date from Abram to Joshua'
+    key: bible-chron-ot
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng'
+    quote: 'Birth of Abram. Birth of Isaac. Birth of Jacob. Birth of Joseph.'
+  - where: 'section “When it happened”'
+    claim: 'For the earliest history we rely on scripture alone'
+    key: bible-chron-intro
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/introduction?lang=eng'
+    quote: 'For the earliest parts of Old Testament history we rely entirely on the scripture itself'
   - where: 'section “The events”'
-    claim: 'Khnumhotep II''s tomb at Beni Hasan shows evidence for the Hyksos from as early as 1890 BC'
+    claim: 'From the Bible alone, counting back from 586 BC, Abraham about 2170-1995 BC, plus or minus 158'
+    key: gee-wanderings
+    url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
+    quote: 'If all we had were the Bible, starting from the fall of Jerusalem in 586 BC and kept track of the cumulative error factors,[3] we would only be able to say that Abraham lived from about 2170 to 1995 BC, ± 158 years.'
+  - where: 'section “When it happened”'
+    claim: 'Usually dated to MB I or MB II, about 2100-1750'
+    key: gee-wanderings
+    url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
+    quote: 'Indeed, Abraham’s life is usually dated to either the Middle Bronze Age I (MB I; approximately 2100–2000 BC) or the Middle Bronze Age II (MB II; approximately 2000–1750 BC) by the other means of argument.'
+  - where: 'section “The events”'
+    claim: 'Twentieth-century scholars: birth 2100-1800'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'The date of Abraham’s birth as discussed by scholars in the twentieth century ranges between 2100 and 1800 BC.'
+  - where: 'section “The events”'
+    claim: 'One scheme: born about 1943 BC'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'Lundquist posits that Abraham was born in about 1943 BC'
+  - where: 'section “The events”'
+    claim: 'Abraham in Egypt about 1890'
     key: sc-knowhy-844
     url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
     quote: 'One finds evidence for the Hyksos from as early as 1890 BC in the tomb of a 12th-dynasty official Khnumhotep II, at Beni Hasan in Egypt.'
   - where: 'section “The events”'
-    claim: 'That was around the time Abraham was in Egypt'
+    claim: 'Abraham in Egypt about 1890'
     key: sc-knowhy-844
     url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
     quote: 'This was around the time that Abraham also was in Egypt.'
+  - where: 'section “When it happened”'
+    claim: 'Beni Hasan about 1890'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'One finds evidence for the Hyksos from as early as 1890 BC in the tomb of a 12th-dynasty official Khnumhotep II, at Beni Hasan in Egypt.'
+  - where: 'section “When it happened”'
+    claim: 'Around the time Abraham was in Egypt'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'This was around the time that Abraham also was in Egypt.'
+  - where: 'section “The events”'
+    claim: 'Abraham in Egypt possibly about 1750'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'or with the very beginnings of the Hyksos kings of Egypt, possibly around 1750 BC. While both are possible, I lean slightly toward the latter.'
+  - where: 'section “When it happened”'
+    claim: 'Joseph cannot be dated precisely'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'we cannot date Joseph precisely, but the most likely setting for Joseph is when the Hyksos began to take control of all of Egypt, in about 1650 BC.'
+  - where: 'section “When it happened”'
+    claim: 'Hyksos controlled all Egypt by about 1650'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'they came to rule more and more of the country until they eventually controlled all of Egypt by about 1650 BC.'
+  - where: 'section “When it happened”'
+    claim: 'Hyksos period lasted 100 years'
+    key: sc-knowhy-844
+    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
+    quote: 'inaugurating a period known as the Hyksos Period, which lasted for 100 years.'
+  - where: 'section “When it happened”'
+    claim: 'Around 1550 Thebes threw off Hyksos control'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'Eventually, around 1550 BC, in the southern city of Thebes, the local rulers gained enough power to throw off Hyksos control.'
+  - where: 'section “The events”'
+    claim: 'Abraham''s life usually 2100-1750'
+    key: gee-wanderings
+    url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
+    quote: 'Indeed, Abraham’s life is usually dated to either the Middle Bronze Age I (MB I; approximately 2100–2000 BC) or the Middle Bronze Age II (MB II; approximately 2000–1750 BC) by the other means of argument.'
+  - where: 'section “The events”'
+    claim: 'Joseph about 1650'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'the most likely setting for Joseph is when the Hyksos began to take control of all of Egypt, in about 1650 BC.'
   - where: 'section “The peoples”'
-    claim: 'Chaldea defined'
+    claim: 'Chaldea south and east of Babylon'
     key: bd-chaldea
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/chaldea?lang=eng'
     quote: 'The portion of Babylonia that lay south and east of Babylon'
   - where: 'section “The peoples”'
-    claim: 'Kasdim may not be the later kaldu'
+    claim: 'The Hebrew word in Ur of the Chaldees may not mean the later Chaldeans'
     key: gee-wanderings
     url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
-    quote: 'which may not be the same thing as the later tribe, the kaldu'
+    quote: 'The Hebrew here uses the word kasdîm rather than Chaldeans, which may not be the same thing as the later tribe, the kaldu, which we now equate with the Chaldeans.'
   - where: 'section “The peoples”'
-    claim: 'Canaan a general name for non-Israelite inhabitants'
+    claim: 'Ur of the Chaldees'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=eng'
+    quote: 'in Ur of the Chaldees.'
+  - where: 'section “The peoples”'
+    claim: 'Canaan a general name for non-Israelite inhabitants west of Jordan'
     key: bd-canaan
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/canaan?lang=eng'
     quote: 'sometimes as a general name for all the non-Israelite inhabitants of the country west of Jordan'
@@ -111,7 +996,12 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/amorites?lang=eng'
     quote: 'northwest Semitic-speaking peoples who lived about the time of Abraham'
   - where: 'section “The peoples”'
-    claim: 'Philistines held the lowland on the Mediterranean coast'
+    claim: 'The Canaanite then in the land'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'And the Canaanite was then in the land.'
+  - where: 'section “The peoples”'
+    claim: 'Philistines on the coastal lowland'
     key: bd-philistines
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/philistines?lang=eng'
     quote: 'the rich lowland on the Mediterranean coast'
@@ -120,6 +1010,11 @@ claims:
     key: bd-gerar
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/gerar?lang=eng'
     quote: 'A place in southwestern Palestine, near Gaza (Gen. 10:19).'
+  - where: 'section “The peoples”'
+    claim: 'Isaac at Gerar'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/26?lang=eng'
+    quote: 'And Isaac went unto Abimelech king of the Philistines unto Gerar.'
   - where: 'section “The peoples”'
     claim: 'Egypt known as Mizraim'
     key: bd-egypt
@@ -131,6 +1026,41 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pharaoh?lang=eng'
     quote: 'The title given to the Egyptian kings; its meaning is “Great House.”'
   - where: 'section “The peoples”'
+    claim: 'Famine took Abram to Egypt'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'And there was a famine in the land: and Abram went down into Egypt to sojourn there'
+  - where: 'section “The peoples”'
+    claim: 'Famine took Jacob''s family to Egypt'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/47?lang=eng'
+    quote: 'for thy servants have no pasture for their flocks; for the famine is sore in the land of Canaan'
+  - where: 'section “The peoples”'
+    claim: 'Hyksos: Egyptianized Semites ruling the eastern delta as kings'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'thus a group of Egyptianized Semites ruled the eastern part of the Nile Delta as Egyptian kings.'
+  - where: 'section “The peoples”'
+    claim: 'Abram''s Pharaoh probably Hyksos'
+    key: bd-pharaoh
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pharaoh?lang=eng'
+    quote: 'The Pharaoh (probably one of the Hyksos or Shepherd kings) visited by Abram'
+  - where: 'section “The peoples”'
+    claim: 'Joseph''s Pharaoh also Hyksos'
+    key: bd-pharaoh
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pharaoh?lang=eng'
+    quote: '(2) Pharaoh (also one of the Hyksos) and Joseph (Gen. 39–50).'
+  - where: 'section “The peoples”'
+    claim: 'Abraham''s Pharaoh cannot be identified for certain'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'We cannot tell whether Sarah’s marriage to and Abraham’s interactions with an Egyptian king were with the ruler of a strong, centralized Egypt, or with the very beginnings of the Hyksos kings of Egypt'
+  - where: 'section “The peoples”'
+    claim: 'Joseph''s Hyksos setting cannot be proved'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'However, while the setting fits the story, we must be clear that we have no way of proving or disproving this hypothesis.'
+  - where: 'section “The peoples”'
     claim: 'Ishmaelites a wandering race'
     key: bd-ishmael
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ishmael?lang=eng'
@@ -141,7 +1071,12 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/midianites?lang=eng'
     quote: 'A powerful confederation of wandering Arab tribes, akin to the Hebrews'
   - where: 'section “The peoples”'
-    claim: 'Edom means Red; Esau, descendants, country in Mount Seir'
+    claim: 'Ishmeelites and Midianites carried Joseph'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'and they brought Joseph into Egypt.'
+  - where: 'section “The peoples”'
+    claim: 'Edom: Esau, descendants, country in Mount Seir'
     key: bd-edom
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
     quote: 'Red. Name of Esau ( Gen. 25:30 ); of his descendants ( Gen. 36 ; 1 Chr. 1:35–42 ); of their country in Mount Seir'
@@ -160,38 +1095,28 @@ claims:
     key: bd-aram
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/aram?lang=eng'
     quote: 'The Arameans therefore had kinship with the Hebrews.'
+  - where: 'section “The peoples”'
+    claim: 'Rebekah daughter of Bethuel the Syrian'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=eng'
+    quote: 'the daughter of Bethuel the Syrian of Padan-aram, the sister to Laban the Syrian.'
+  - where: 'section “The peoples”'
+    claim: 'Laban son of Bethuel the Syrian'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
+    quote: 'unto Laban, son of Bethuel the Syrian'
   - where: 'section “The books of this period”'
-    claim: 'Genesis: beginning of the Abrahamic family; Joseph a preserver of Israel'
+    claim: 'Genesis: the beginning of the Abrahamic family; Joseph a preserver'
     key: bd-genesis
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/genesis?lang=eng'
     quote: 'the beginning of the Abrahamic family leading to the establishment of the house of Israel. Joseph’s role as a preserver of Israel is also given emphasis.'
   - where: 'section “The books of this period”'
-    claim: 'Church statement on the facsimiles: not known how they relate to the text; Jewish authors adapted Egyptian drawings and stories'
-    key: scripture-helps-gen-12-17
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/07-genesis-12-17-abraham-1-2?lang=eng'
-    quote: 'We don’t know how the facsimiles relate to the text. There is evidence that some Jewish authors during the era in which the papyri were created adapted and incorporated Egyptian drawings and stories into their own sacred texts, including those relating to Abraham.'
-  - where: 'section “The events”'
-    claim: 'A wall relief in the tomb shows people from Canaan and calls one Abisha the Hyksos'
-    key: sc-knowhy-844
-    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
-    quote: 'A wall relief in this tomb shows a picture of a number of individuals from Canaan, and refers to one of them as Abisha the Hyksos.'
-  - where: 'section “The peoples”'
-    claim: 'By 1650 BC so many Canaanites lived in Egypt that they took over its north: the Hyksos'
-    key: sc-knowhy-844
-    url: 'https://scripturecentral.org/knowhy/why-were-the-hebrews-allowed-to-settle-in-egypt'
-    quote: 'By 1650 B.C., there were so many of these Canaanites living in Egypt that they took over the northern part of that land, inaugurating a period known as the Hyksos Period'
-  - where: 'section “The peoples”'
-    claim: 'The Hyksos were Egyptianized Semites who ruled the eastern Nile Delta as Egyptian kings'
-    key: muhlestein-israel-egypt
-    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
-    quote: 'a group of Egyptianized Semites ruled the eastern part of the Nile Delta as Egyptian kings'
-  - where: 'section “The peoples”'
-    claim: 'Around 1550 BC the rulers of Thebes threw off Hyksos control'
-    key: muhlestein-israel-egypt
-    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
-    quote: 'Eventually, around 1550 BC, in the southern city of Thebes, the local rulers gained enough power to throw off Hyksos control.'
-  - where: 'section “The peoples”'
-    claim: 'Abraham''s Pharaoh was probably one of the Hyksos or Shepherd kings'
-    key: bd-pharaoh
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pharaoh?lang=eng'
-    quote: 'The Pharaoh (probably one of the Hyksos or Shepherd kings) visited by Abram'
+    claim: 'How the facsimiles relate to the text is not known'
+    key: gt-origins-abraham
+    url: 'https://www.churchofjesuschrist.org/study/manual/gospel-topics/abraham-book-of?lang=eng'
+    quote: 'We don’t know how the facsimiles relate to the text.'
+  - where: 'section “The books of this period”'
+    claim: 'Latter-day revelation on Joseph: JST Gen. 50:24-38; 2 Ne. 3:4-22'
+    key: bd-joseph
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/joseph?lang=eng'
+    quote: 'Latter-day revelation confirms many of the biblical details about Joseph and adds other important facts (see JST Gen. 50:24–38 [Appendix]; 2 Ne. 3:4–22; 4:2; Alma 10:3; 46:23–27).'
