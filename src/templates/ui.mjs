@@ -8,8 +8,9 @@ import { icon } from './layout.mjs';
 export function sectionNav(items, after = '') {
   const links = items.filter(Boolean);
   if (!links.length) return '';
-  // “Outline” names the bar so a reader knows what the line is (author, 2026-10-16).
-  return `<nav class="section-nav" aria-label="Outline of this page"><span class="section-nav-label">Outline</span>${links.map(([id, label]) => `<a href="#${esc(id)}">${esc(label)}</a>`).join('')}${after}</nav>`;
+  // “Outline” names the bar so a reader knows what the line is (author, 2026-10-16). The inner box is nothing to
+  // the bar (display: contents); on a wide screen it is the list that sits beside the text (site.css, “side outline”).
+  return `<nav class="section-nav" aria-label="Outline of this page"><div class="section-nav-in"><span class="section-nav-label">Outline</span>${links.map(([id, label]) => `<a href="#${esc(id)}">${esc(label)}</a>`).join('')}${after}</div></nav>`;
 }
 
 // The same bar for a page whose sections are the <h2 id="…"> headings of rendered Markdown (guides, About).
