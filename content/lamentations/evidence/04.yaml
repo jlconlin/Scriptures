@@ -1,30 +1,5 @@
 chapter: 4
 claims:
-  - where: 'when'
-    claim: 'Guide to the Scriptures dates the book about 586 B.C.'
-    key: gs-lamentations
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/lamentations-book-of?lang=eng'
-    quote: 'The book was written after the fall of the city about 586 B.C.'
-  - where: 'when'
-    claim: 'Bible Dictionary: written some years after the fall of the city'
-    key: bd-lamentations
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/lamentations-book-of?lang=eng'
-    quote: 'The date of the book must be some years after the fall of the city, of which the writer was an eyewitness.'
-  - where: 'setting'
-    claim: 'Guide to the Scriptures: about 586 B.C.'
-    key: gs-lamentations
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/lamentations-book-of?lang=eng'
-    quote: 'The book was written after the fall of the city about 586 B.C.'
-  - where: 'setting'
-    claim: 'Bible Dictionary names Lam. 4 for the scenes in the city and the feelings of the people'
-    key: bd-lamentations
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/lamentations-book-of?lang=eng'
-    quote: 'the scenes in the city and the feelings of the people, Lam. 4'
-  - where: 'setting'
-    claim: 'Bible Dictionary: chapters 1–2 and 4 are acrostics of 22 verses'
-    key: bd-lamentations
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/lamentations-book-of?lang=eng'
-    quote: 'Lam. 1–2; 4 having each 22 verses beginning with the successive letters of the alphabet'
   - where: 'setting'
     claim: 'Siege lasted to the eleventh year of Zedekiah'
     key: lds-scriptures
@@ -45,11 +20,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/52?lang=eng'
     quote: 'overtook Zedekiah in the plains of Jericho'
-  - where: 'setting'
-    claim: 'Keil: this poem sets the calamity as well-merited punishment'
-    key: keil-lamentations
-    url: 'https://biblehub.com/commentaries/kad/lamentations/4.htm'
-    quote: 'the calamity is set forth as a well-merited punishment by God for the grievous sins of the inhabitants of Jerusalem'
+  - where: 'thread'
+    claim: 'The fury is the Lord’s'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lam/4?lang=eng'
+    quote: 'The Lord hath accomplished his fury; he hath poured out his fierce anger'
   - where: 'thread'
     claim: 'Keil divides verses 1–6 and 7–11'
     key: keil-lamentations
@@ -65,6 +40,26 @@ claims:
     key: keil-lamentations
     url: 'https://biblehub.com/commentaries/kad/lamentations/4.htm'
     quote: 'the guilt of the daughter of Zion will come to an end, and then the guilt of the daughter of Edom will be punished'
+  - where: 'setting'
+    claim: 'Judah grew hopeful when Egypt marched; Nebuchadnezzar left briefly to smash the Egyptian army; the blockade lasted over eighteen months'
+    key: tolley-imprisonment
+    url: 'https://rsc.byu.edu/vol-20-no-3-2019/imprisonment-jeremiah-its-historical-context'
+    quote: 'The blockade ultimately lasted over eighteen months. In the spring or summer of 588 BC, Judah became hopeful when the Egyptians began to march toward Jerusalem (Jeremiah 37:5–7). Nebuchadnezzar briefly left the siege of Jerusalem to smash this Egyptian resistance'
+  - where: 'setting'
+    claim: 'Egypt under Apries (Hophra) was ready with offers of help'
+    key: bd-assyria
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/assyria-and-babylonia?lang=eng'
+    quote: 'Egypt, under Necho’s successor Apries (Pharaoh Hophra, Jer. 44:30), was still ready with offers of help.'
+  - where: 'when'
+    claim: 'Guide to the Scriptures dates the book about 586 B.C.'
+    key: gs-lamentations
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/lamentations-book-of?lang=eng'
+    quote: 'The book was written after the fall of the city about 586 B.C.'
+  - where: 'when'
+    claim: 'Bible Dictionary: written some years after the fall of the city'
+    key: bd-lamentations
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/lamentations-book-of?lang=eng'
+    quote: 'The date of the book must be some years after the fall of the city, of which the writer was an eyewitness.'
   - where: 'section 1 plain'
     claim: 'Updated NRSV reads jackals where the King James has sea monsters'
     key: nrsvue

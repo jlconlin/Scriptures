@@ -1,45 +1,10 @@
 chapter: 5
 claims:
-  - where: 'setting'
-    claim: 'Verse 2 begins with nun and verse 6 with mem, so the chapter is not in alphabetical order'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml'
-    quote: 'נַחֲלָתֵ֨/נוּ֙'
-  - where: 'setting'
-    claim: 'Verse 6 begins with Egypt (mem)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Lam.xml'
-    quote: 'מִצְרַ֨יִם֙'
-  - where: 'setting'
-    claim: 'The poet speaks in the name of the congregation'
-    key: keil-lamentations
-    url: 'https://biblehub.com/commentaries/kad/lamentations/5.htm'
-    quote: 'The author of this prayer speaks throughout in the name of the people, or, to speak more correctly, in the name of the congregation'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'The speakers are those still in Judah'
     key: keil-lamentations
     url: 'https://biblehub.com/commentaries/kad/lamentations/5.htm'
     quote: 'This complaint shows, moreover, that it is those in Judea who are speaking.'
-  - where: 'setting'
-    claim: 'Lamentations contains no responses from the Lord'
-    key: scripture-helps-jer-31-33
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/42-jeremiah-31-33-36-38-lamentations-1-3?lang=eng'
-    quote: 'unlike many books in the Old Testament, Lamentations does not contain any responses from the Lord.'
-  - where: 'setting'
-    claim: 'The book captures the suffering before the Lord later showed mercy'
-    key: scripture-helps-jer-31-33
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/42-jeremiah-31-33-36-38-lamentations-1-3?lang=eng'
-    quote: 'It captures only the suffering and longing that the people felt before the Lord later showed mercy to them.'
-  - where: 'setting'
-    claim: 'Ephraim makes the request of Lam. 5:21 in Jer. 31:18 (the Church footnote 21a on “Turn” at Lam. 5:21 lists Jer. 31:18)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/31?lang=eng'
-    quote: 'turn thou me, and I shall be turned; for thou art the Lord my God.'
-  - where: 'thread'
-    claim: 'The description of misery is in two parts marked by the confessions of verses 7 and 16; verses 17–18 introduce the request of 19–22'
-    key: keil-lamentations
-    url: 'https://biblehub.com/commentaries/kad/lamentations/5.htm'
-    quote: 'By this confession, the description given of their misery is divided into two strophes (Lamentations 5:2-7 and Lamentations 5:8-16), which are followed by the request for deliverance (Lamentations 5:19-22), introduced by Lamentations 5:17 and Lamentations 5:18.'
   - where: 'thread'
     claim: 'The confession of verse 16 answers the idea that the speakers thought themselves innocent'
     key: keil-lamentations
@@ -50,6 +15,31 @@ claims:
     key: keil-lamentations
     url: 'https://biblehub.com/commentaries/kad/lamentations/5.htm'
     quote: 'Or, hast Thou indeed utterly rejected us? art thou very wroth against us?'
+  - where: 'setting'
+    claim: 'Nebuchadnezzar made Gedaliah ruler over those who remained in Judah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+    quote: 'And as for the people that remained in the land of Judah, whom Nebuchadnezzar king of Babylon had left, even over them he made Gedaliah the son of Ahikam, the son of Shaphan, ruler.'
+  - where: 'setting'
+    claim: 'Ishmael of the seed royal killed Gedaliah in the seventh month'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+    quote: 'But it came to pass in the seventh month, that Ishmael the son of Nethaniah, the son of Elishama, of the seed royal, came, and ten men with him, and smote Gedaliah, that he died'
+  - where: 'setting'
+    claim: 'The people fled to Egypt for fear of the Chaldeans'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+    quote: 'And all the people, both small and great, and the captains of the armies, arose, and came to Egypt: for they were afraid of the Chaldees.'
+  - where: 'thread'
+    claim: 'The plea rests on the Lord who remains for ever'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lam/5?lang=eng'
+    quote: 'Thou, O Lord, remainest for ever; thy throne from generation to generation.'
+  - where: 'thread'
+    claim: 'Two confessions: the fathers’ sin (v. 7) and the people’s own (v. 16)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lam/5?lang=eng'
+    quote: 'The crown is fallen from our head: woe unto us, that we have sinned!'
   - where: 'section 1 plain'
     claim: '“Orphans” and “widows” in verse 3 are comparisons'
     key: keil-lamentations
