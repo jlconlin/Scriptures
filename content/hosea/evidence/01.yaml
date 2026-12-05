@@ -19,6 +19,21 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
+    claim: 'Jeroboam Ⅱ was the ablest and most successful in war of the kings of Israel'
+    key: bd-jeroboam
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeroboam?lang=eng'
+    quote: 'Jeroboam Ⅱ, of the dynasty of Jehu, the ablest of the kings of Israel, and the most successful in war'
+  - where: 'setting'
+    claim: 'Both kingdoms were prosperous when Hosea’s ministry began under Jeroboam Ⅱ'
+    key: jackson-hosea-marriage
+    url: 'https://rsc.byu.edu/isaiah-prophets/marriage-hosea-jehovahs-covenant-israel'
+    quote: 'His ministry began during the reign of Jeroboam II, when both kingdoms were prosperous and wealthy.'
+  - where: 'setting'
+    claim: 'Israel took prosperity as a sign of God’s pleasure while sliding toward destruction by Assyria'
+    key: vandyke-ogden-twelve
+    url: 'https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets'
+    quote: 'The people of Israel were convinced that material prosperity was an absolute sign of God’s pleasure resting upon them, yet the northern kingdom of Israel was sliding rapidly toward her destruction at the hands of Assyrian forces'
+  - where: 'setting'
     claim: 'Hosea is the only prophet of the northern kingdom who left written prophecies'
     key: bd-hosea
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hosea?lang=eng'
@@ -29,50 +44,30 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hosea?lang=eng'
     quote: 'He began to prophesy during the latter part of the reign of Jeroboam Ⅱ.'
   - where: 'setting'
-    claim: 'The Bible Dictionary has him probably dying before Pekah’s accession in 736 B.C.'
-    key: bd-hosea
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hosea?lang=eng'
-    quote: 'He probably died before the accession of Pekah, 736 B.C.'
-  - where: 'setting'
-    claim: 'Jeroboam Ⅱ was the most successful in war of the kings of Israel'
+    claim: 'Amos and Hosea denounced the idolatry, licentiousness and oppression of the kingdom'
     key: bd-jeroboam
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeroboam?lang=eng'
-    quote: 'Jeroboam Ⅱ, of the dynasty of Jehu, the ablest of the kings of Israel, and the most successful in war'
-  - where: 'setting'
-    claim: 'Both kingdoms were prosperous when Hosea’s ministry began under Jeroboam Ⅱ'
-    key: jackson-hosea-marriage
-    url: 'https://rsc.byu.edu/isaiah-prophets/marriage-hosea-jehovahs-covenant-israel'
-    quote: 'His ministry began during the reign of Jeroboam II, when both kingdoms were prosperous and wealthy.'
-  - where: 'setting'
-    claim: 'The Student Manual prints a reckoning of about 755 to 725 B.C. for the ministry'
-    key: ot-manual-10
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-10?lang=eng'
-    quote: 'We may not be far off from the truth if we date Hosea’s ministry, therefore, from about 755 B.C. to 725 B.C.'
-  - where: 'setting'
-    claim: 'Assyria took Samaria and carried Israel away'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=eng'
-    quote: 'In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away into Assyria'
+    quote: 'Amos and Hosea prophesied during his reign, and denounced the idolatry, licentiousness, and oppression that prevailed throughout the kingdom.'
   - where: 'setting'
     claim: 'Isaiah prophesied in Judah under the same four kings'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/1?lang=eng'
     quote: 'in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah'
   - where: 'setting'
-    claim: 'Scripture Helps divides the book into chapters 1–3 (the command to marry, the children) and 4–14 (warnings and promises)'
-    key: scripture-helps-hosea
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/45-hosea-1-6-10-14-joel?lang=eng'
-    quote: 'Hosea 4–14: Hosea’s prophetic warnings and promises to Israel.'
+    claim: 'By one reckoning Hosea died before Pekah’s accession in 736 B.C.'
+    key: bd-hosea
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hosea?lang=eng'
+    quote: 'He probably died before the accession of Pekah, 736 B.C.'
   - where: 'setting'
-    claim: 'Chapters 1 and 2 are told in the third person, chapter 3 in the first'
-    key: jackson-hosea-marriage
-    url: 'https://rsc.byu.edu/isaiah-prophets/marriage-hosea-jehovahs-covenant-israel'
-    quote: 'The narrative in chapter 3 is in the first person, while that in chapters 1 and 2 is in third person.'
-  - where: 'setting'
-    claim: 'Paul quotes Hosea 2:23 and 1:10 together'
+    claim: 'The heading of Hosea reaches to Hezekiah'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/9?lang=eng'
-    quote: 'As he saith also in Osee, I will call them my people, which were not my people; and her beloved, which was not beloved.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/1?lang=eng'
+    quote: 'in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah'
+  - where: 'setting'
+    claim: 'Assyria took Samaria and carried Israel away'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=eng'
+    quote: 'In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away into Assyria'
 
   # ---------- thread ----------
   - where: 'thread'
@@ -86,10 +81,10 @@ claims:
     url: 'https://rsc.byu.edu/gospel-jesus-christ-old-testament/imagery-hoseas-family-restoration-israel'
     quote: 'Here, the word for introduces a causal clause'
   - where: 'thread'
-    claim: 'Hosea interweaves judgment and the promise of restoration through the book'
-    key: ot-manual-10
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-10?lang=eng'
-    quote: 'Throughout the book, Hosea interweaves the promise of destruction or a curse with the promise of future restoration to favor.'
+    claim: 'Verse 10 moves Hosea’s prophesying from Israel’s separation to its restoration'
+    key: schade-hosea-family
+    url: 'https://rsc.byu.edu/gospel-jesus-christ-old-testament/imagery-hoseas-family-restoration-israel'
+    quote: 'Hosea 1:10 marks a shift in Hosea’s prophesying—from Israel’s separation from God to their eventual restoration with him.'
   - where: 'thread'
     claim: 'Hosea 2:1 calls the children Ammi and Ruhamah'
     key: lds-scriptures

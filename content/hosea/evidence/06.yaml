@@ -9,62 +9,26 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'When and where Hosea ministered'
-    key: scripture-helps-hosea
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/45-hosea-1-6-10-14-joel?lang=eng'
-    quote: 'His ministry took place in the Northern Kingdom of Israel during the latter half of the eighth century BC. Hosea prophesied during a time of great wickedness, when Israel was close to being conquered by the Assyrian empire.'
+    claim: 'Assyria ruled by terror and deportation'
+    key: bd-assyria
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/assyria-and-babylonia?lang=eng'
+    quote: 'They ruled by terror, crushing their enemies by fire and sword or weakening them by wholesale deportations to other parts of their empire.'
   - where: 'setting'
-    claim: 'Ephraim stands for the northern kingdom and Judah for the southern'
-    key: ot-manual-10
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-10?lang=eng'
-    quote: 'Thus, as used here, Judah means the Southern Kingdom, and Ephraim the Northern Kingdom.'
+    claim: 'Tiglath-pileser reigned 744–727'
+    key: tvedtnes-1982-ensign
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1982/08/i-have-a-question/why-were-israel-and-judah-carried-away-captive-instead-of-simply-conquered?lang=eng'
+    quote: 'Tiglath-pileser reigned from 744 to 727 B.C.'
   - where: 'setting'
-    claim: 'Verses 1–3 belong with the end of chapter 5; the chapter division separates them'
-    key: keil-hosea
-    url: 'https://biblehub.com/commentaries/kad/hosea/6.htm'
-    quote: 'The separation of these three verses from the preceding one, by the division of the chapters, is at variance with the close connection in the actual contents'
+    claim: 'His reforms included annexing conquered territory and deporting prisoners of war'
+    key: tvedtnes-1982-ensign
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1982/08/i-have-a-question/why-were-israel-and-judah-carried-away-captive-instead-of-simply-conquered?lang=eng'
+    quote: 'These included the establishment of a standing army, the reorganization of the provinces and annexation of conquered territory, institution of a postal and reporting system, and deportation of prisoners of war.'
   - where: 'setting'
     claim: 'Chapter 5 ends with the Lord withdrawing until they seek Him'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/5?lang=eng'
     quote: 'I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.'
-  - where: 'setting'
-    claim: 'The Septuagint joins 5:15 to 6:1 with “saying”'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/hosea/6.htm'
-    quote: 'In their affliction they will seek me early, saying, Let us go, and return to the Lord our God'
-  - where: 'setting'
-    claim: 'A new address begins at verse 4'
-    key: keil-hosea
-    url: 'https://biblehub.com/commentaries/kad/hosea/6.htm'
-    quote: 'Hosea 6:4-11 form the first strophe.'
-  - where: 'setting'
-    claim: 'Verse 2 has long been read of resurrection, and of Christ’s on the third day'
-    key: keil-hosea
-    url: 'https://biblehub.com/commentaries/kad/hosea/6.htm'
-    quote: 'Many of the fathers, on the other hand, and many of the early Lutheran commentators, have found in them a prediction of the death of Christ and His resurrection on the third day.'
-  - where: 'setting'
-    claim: 'The Savior quotes verse 6 in Matthew 9:13'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/9?lang=eng'
-    quote: 'But go ye and learn what that meaneth, I will have mercy, and not sacrifice'
-  - where: 'setting'
-    claim: 'The Savior quotes verse 6 in Matthew 12:7'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/12?lang=eng'
-    quote: 'But if ye had known what this meaneth, I will have mercy, and not sacrifice, ye would not have condemned the guiltless.'
-  - where: 'setting'
-    claim: 'The Hebrew names Shechem in verse 9, which the King James does not show'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Hosea%206&version=NRSVUE'
-    quote: 'they murder on the road to Shechem'
-  - where: 'setting'
-    claim: 'Verse 7 may name a town called Adam'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Hosea%206&version=NRSVUE'
-    quote: 'But at Adam they transgressed the covenant'
-
-  # ---- thread ----
+  # ---------- thread ----------
   - where: 'thread'
     claim: 'Mercy and knowledge of God are what 4:1 says the land lacks'
     key: lds-scriptures
@@ -81,12 +45,11 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/1?lang=eng'
     quote: 'for the land hath committed great whoredom, departing from the Lord.'
   - where: 'thread'
-    claim: 'Idolatry is called whoredom and adultery: unfaithfulness to the Lord in the worship of false gods'
-    key: ot-manual-10
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-10?lang=eng'
-    quote: 'When the Lord’s people forsake him and worship false gods, their infidelity to Jehovah is described as whoredoms and adultery.'
+    claim: 'The unfaithfulness is going after the Baals and forgetting the Lord'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/2?lang=eng'
+    quote: 'wherein she burned incense to them, and she decked herself with her earrings and her jewels, and she went after her lovers, and forgat me, saith the Lord.'
 
-  # ---- sections ----
   - where: 'section 1 plain'
     claim: '“Prepared as the morning” means as certain as the dawn'
     key: nrsvue

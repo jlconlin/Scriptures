@@ -9,31 +9,6 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'Hosea ministered in the north in the latter half of the eighth century B.C.'
-    key: scripture-helps-hosea
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/45-hosea-1-6-10-14-joel?lang=eng'
-    quote: 'took place in the Northern Kingdom of Israel during the latter half of the eighth century BC'
-  - where: 'setting'
-    claim: 'Israel was then close to conquest by Assyria'
-    key: scripture-helps-hosea
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/45-hosea-1-6-10-14-joel?lang=eng'
-    quote: 'when Israel was close to being conquered by the Assyrian empire'
-  - where: 'setting'
-    claim: 'The first clause of 7:1 continues the sentence of 6:11: the NRSVUE begins the chapter without a capital'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Hosea%207&version=NRSVUE'
-    quote: 'when I would heal Israel'
-  - where: 'setting'
-    claim: 'Samaria is named with Ephraim in 7:1'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/7?lang=eng'
-    quote: 'then the iniquity of Ephraim was discovered, and the wickedness of Samaria'
-  - where: 'setting'
-    claim: 'Hosea began to prophesy late in the reign of Jeroboam II'
-    key: bd-hosea
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hosea?lang=eng'
-    quote: 'He began to prophesy during the latter part of the reign of Jeroboam Ⅱ.'
-  - where: 'setting'
     claim: 'Zachariah, the first king after Jeroboam II, was killed by Shallum, who took the throne'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/15?lang=eng'
@@ -49,26 +24,10 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/15?lang=eng'
     quote: 'and he killed him, and reigned in his room'
   - where: 'setting'
-    claim: 'Pekah was killed by Hoshea, who took the throne; the six kings after Jeroboam II are Zachariah, Shallum, Menahem, Pekahiah, Pekah, and Hoshea'
+    claim: 'Pekah was killed by Hoshea, who took the throne'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/15?lang=eng'
     quote: 'And Hoshea the son of Elah made a conspiracy against Pekah the son of Remaliah, and smote him, and slew him, and reigned in his stead'
-  - where: 'setting'
-    claim: 'Conspiracies weakened Israel during Hosea’s ministry (the manual, printing Sidney B. Sperry)'
-    key: ot-manual-10
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-10?lang=eng'
-    quote: 'During Hosea’s ministry there occurred conspiracies and other internal disturbances that seriously weakened Israel (2 Kings 15).'
-  - where: 'setting'
-    claim: 'The kingdom sought help from Assyria and Egypt'
-    key: ot-manual-10
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-10?lang=eng'
-    quote: 'In desperation the people alternately sought aid from Assyria and Egypt'
-  - where: 'setting'
-    claim: 'Ephraim stands for the northern kingdom'
-    key: ot-manual-10
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-10?lang=eng'
-    quote: 'Because Ephraim (the Northern Kingdom) had mixed with other nations'
-
   # ---------- thread ----------
   - where: 'thread'
     claim: 'The verb “call” in verse 7 (“calleth unto me”) is H7121'
@@ -85,16 +44,6 @@ claims:
     key: bdb
     url: 'https://biblehub.com/hebrew/5920.htm'
     quote: 'they return (but) not upwards (i.e. not God-wards)'
-  - where: 'thread'
-    claim: 'Verse 13 is read “would have redeemed them” in the Church edition’s footnote'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/7?lang=eng'
-    quote: 'OR would have redeemed them'
-  - where: 'thread'
-    claim: 'The banked oven smolders overnight (modern rendering of verse 6)'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Hosea%207&version=NRSVUE'
-    quote: 'all night their anger smolders'
 
   # ---------- sections ----------
   - where: 'section 2 plain'
