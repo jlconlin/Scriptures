@@ -37,7 +37,7 @@ Jonah is 48 verses in four chapters, and it is unlike the other prophets: “not
 
 ## Divisions
 
-**Proposed: two divisions, one for each call** (`book.yaml`). The book marks them itself: “And the word of the LORD came unto Jonah the second time” (3:1) repeats the call of 1:1–2 almost word for word. Chapters 1–2 (`jonahflight`): the first call, the flight, the storm, the fish and the prayer. Chapters 3–4 (`jonahnineveh`): the second call, Nineveh's repentance, Jonah's anger and the gourd. *Scripture Helps* gives no divisions. Scott reads it as “tripartite” and as a chiasm centred on 2:6; the two-part reading is the text's own, and the parallels between the halves (a call; outsiders in danger who cry to God; the Lord sparing them; Jonah's prayer) are worth a sentence in chapter 3's setting.
+**Proposed: two divisions, one for each call** (`book.yaml`). The book marks them itself: “And the word of the LORD came unto Jonah the second time” (3:1) repeats the call of 1:1–2 almost word for word. Chapters 1–2 (`jonahflight`): the first call, the flight, the storm, the fish and the prayer. Chapters 3–4 (`jonahnineveh`): the second call, Nineveh's repentance, Jonah's anger and the gourd. *Scripture Helps* gives no divisions. Scott reads it as “tripartite” and as a chiasm centred on 2:6; the two-part reading is the text's own, and the parallels between the halves (a call; outsiders in danger who cry to God; the Lord sparing them; Jonah's prayer) are worth a sentence in chapter 3's thread.
 
 ## Book-wide conventions
 
