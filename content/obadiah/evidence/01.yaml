@@ -14,32 +14,67 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Shortest book; written after a conquest of Jerusalem, probably 586; Edom descended from Esau; gloated, looted and betrayed'
-    key: scripture-helps-amos
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng'
-    quote: 'Obadiah is the shortest book in the Old Testament. … a nation descended from Isaac’s son Esau. When Jerusalem was captured, the people of Edom refused to help the people of Judah, gloated over their misfortune, looted the goods they left behind, and betrayed them to their enemies.'
+    claim: 'The Babylonians ended the kingdom of Judah in 586, deporting Zedekiah and destroying the temple'
+    key: pike-obadiah-21
+    url: 'https://rsc.byu.edu/prophets-prophecies-old-testament/obadiah-121'
+    quote: 'The Babylonians fully terminated the kingdom of Judah in 586, deporting its last king, Zedekiah, and destroying the temple and much of the city'
+  - where: 'setting'
+    claim: 'Zedekiah blinded'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+    quote: 'And they slew the sons of Zedekiah before his eyes, and put out the eyes of Zedekiah'
+  - where: 'setting'
+    claim: 'The temple, the palace and the houses of Jerusalem burned'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+    quote: 'And he burnt the house of the Lord, and the king’’s house, and all the houses of Jerusalem'
+  - where: 'setting'
+    claim: 'The people left in the city carried away'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+    quote: 'Now the rest of the people that were left in the city … did Nebuzar-adan the captain of the guard carry away.'
+  - where: 'setting'
+    claim: 'The poor left on the land'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+    quote: 'But the captain of the guard left of the poor of the land to be vinedressers and husbandmen.'
+  - where: 'setting'
+    claim: 'Edom lay south of the Dead Sea'
+    key: bd-edom
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
+    quote: 'This country lay south of the Dead Sea, having Moab on the north and the Dead Sea on the northwest.'
+  - where: 'setting'
+    claim: 'Kinship and great mutual hatred, with constant wars'
+    key: bd-edom
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
+    quote: 'In spite of the kinship there seems to have been great mutual hatred, and wars were of constant occurrence'
+  - where: 'setting'
+    claim: 'Edom is Esau'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/36?lang=eng'
+    quote: 'Thus dwelt Esau in mount Seir: Esau is Edom.'
+  - where: 'setting'
+    claim: 'Edom stood on the other side and was as one of the invaders'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/obad/1?lang=eng'
+    quote: 'In the day that thou stoodest on the other side, in the day that the strangers carried away captive his forces, and foreigners entered into his gates, and cast lots upon Jerusalem, even thou wast as one of them.'
   - where: 'setting'
     claim: 'The Bible Dictionary gives the earlier conquest under Jehoram as possible and the Chaldean of 586 as more probable'
     key: bd-obadiah
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/obadiah?lang=eng'
     quote: 'The prophecy was spoken directly after some capture of Jerusalem (possibly by the Philistines and Arabians during the reign of Jehoram, 848–844 B.C., or more probably by the Chaldeans, 586 B.C.)'
   - where: 'setting'
-    claim: 'Ministry fits the 580s; Edom lay south of Judah and the Dead Sea'
-    key: pike-obadiah-21
-    url: 'https://rsc.byu.edu/prophets-prophecies-old-testament/obadiah-121'
-    quote: 'Obadiah contains a prophecy of judgment against Edom, which was located south of Judah and the Dead Sea.'
-  - where: 'setting'
     claim: 'Whether or not the Edomites heard it, the prophecy was for the Judahites among whom Obadiah lived'
     key: pike-obadiah-21
     url: 'https://rsc.byu.edu/prophets-prophecies-old-testament/obadiah-121'
     quote: 'Whether or not this prophecy was ever actually communicated to the Edomites themselves, it had real value for the Judahites among whom Obadiah lived'
-  - where: 'setting'
-    claim: 'Latter-day Saints use “saviors on mount Zion,” from the last verse, of proxy temple work'
-    key: pike-obadiah-21
-    url: 'https://rsc.byu.edu/prophets-prophecies-old-testament/obadiah-121'
-    quote: 'Latter-day Saints have frequently used the phrase “saviors on mount Zion” in relation to proxy temple work for the dead. This phrase comes from the twenty-first, and last verse, of Obadiah'
 
   # ---- thread ----
+  - where: 'thread'
+    claim: 'In the day of Judah’’s destruction Edom looked on, rejoiced and was as one of the invaders'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/obad/1?lang=eng'
+    quote: 'But thou shouldest not have looked on the day of thy brother in the day that he became a stranger; neither shouldest thou have rejoiced over the children of Judah in the day of their destruction'
   - where: 'thread'
     claim: '“Day” comes ten times in verses 11–14, the day of the Babylonian destruction in which Edom took part'
     key: pike-obadiah-21

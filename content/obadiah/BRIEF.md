@@ -28,7 +28,7 @@ Nothing for Obadiah in particular beyond choosing it. The author's standing rule
 
 The book is the chapter. A reader meets twenty-one verses against a neighbor nation and asks plain questions: *Who was Obadiah, and when did he speak? Who is Edom, and why is it called Esau? What did Edom do? Why does this sound like Jeremiah 49? What is “the day of the LORD” here? Who has “drunk upon my holy mountain”? Where are Sepharad and Zarephath? Who are the “saviours,” and how did a verse about Edom become the Latter-day Saint phrase for temple work?* The chapter answers those from the text first.
 
-**The chapter carries the book.** With one chapter there is no second `setting` to share the load: the `setting` (up to about 250 words, `STANDARDS.md` §3) gives the date and the occasion; the `thread` gives the turn at verse 15, where the day of Judah's calamity becomes the day of the LORD on all nations. The book page's intro says who Obadiah was in a sentence and does not repeat the setting.
+**The chapter carries the book.** With one chapter there is no second `setting` to share the load: the `setting` (up to about 250 words, `STANDARDS.md` §3) gives the date and the occasion; the `thread` argues that the day of Judah's calamity becomes the day of the LORD on all nations (the sections show the turn at verse 15). The book page's intro says who Obadiah was in a sentence and does not repeat the setting.
 
 **Say what Obadiah said to Judah before saying what latter-day prophets read in it.** The Church's sources read verse 21 of temple work for the dead, and so does the chapter, but each note first says what the words meant to Judahites after Jerusalem fell. Give the picture, then the reading, and keep them apart (as Amos's brief asks of Amos 8:11–12).
 
