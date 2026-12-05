@@ -14,40 +14,50 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Nineveh was the capital of the Assyrian Empire, which conquered the northern kingdom in 722 BC and exiled many; the prophecies likely date just before 612'
-    key: scripture-helps-micah
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah?lang=eng'
-    quote: 'Nahum was a prophet who prophesied against Nineveh, the capital of the Assyrian Empire. In 722 BC, the Assyrians had conquered the Northern Kingdom of Israel and eventually exiled many of its inhabitants. Nahum’s prophecies likely date to the period just before Nineveh’s fall in 612 BC.'
+    claim: 'Ahaz’s appeal to Assyria ended the war in 732 BC and made Judah Assyria’s vassal'
+    key: sc-knowhy-720
+    url: 'https://scripturecentral.org/knowhy/why-is-ancient-near-eastern-history-and-geography-helpful-for-understanding-isaiah'
+    quote: 'Ahaz asked Assyria for help in defeating the two northern invaders. This ended the war in 732 BC but ultimately made Judah a vassal kingdom to the Assyrian Empire.'
   - where: 'setting'
-    claim: 'Nahum’s Nineveh was not the people who repented under Jonah; they had returned to wickedness; Nineveh a symbol of worldly powers'
-    key: scripture-helps-micah
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah?lang=eng'
-    quote: 'The people of Nineveh in Nahum’s day were not the same people who had repented of their sins after Jonah preached in Nineveh more than a century earlier. By Nahum’s time, the people of Nineveh had returned to their wickedness. The prophet used Nineveh as a symbol of sinful, oppressive, worldly powers that the Lord will ultimately bring down.'
+    claim: 'Assyria carried the rest of Israel into captivity in 721 B.C.'
+    key: bd-captivities
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/captivities-of-the-israelites?lang=eng'
+    quote: 'in 721 B.C. Sargon Ⅱ carried into captivity the rest of Israel (2 Kgs. 17:3), placing them at Halah, Habor, etc. (2 Kgs. 17:6).'
   - where: 'setting'
-    claim: 'Thebes taken about 660 B.C.'
-    key: bd-nahum
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/nahum?lang=eng'
-    quote: 'that of No-amon (Nahum 3:8) or Thebes, in Upper Egypt, taken by Assurbanipal about 660 B.C.'
+    claim: 'Sennacherib took the fenced cities of Judah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=eng'
+    quote: 'Now in the fourteenth year of king Hezekiah did Sennacherib king of Assyria come up against all the fenced cities of Judah, and took them.'
   - where: 'setting'
-    claim: 'Babylon’s revolt in 626 BC'
+    claim: 'Manasseh reigned fifty-five years'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/21?lang=eng'
+    quote: 'Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem.'
+  - where: 'setting'
+    claim: 'Manasseh had to submit wholly to Assyrian vassalage'
     key: vandyke-ogden-twelve
     url: 'https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets'
-    quote: 'Then, in 626 BC, the Babylonians, under the command of Nabopolassar (lived 626–605 BC and was the father of Nebuchadnezzar), defeated Assyrian forces outside Babylon and declared their independence.'
+    quote: 'Manasseh had no choice but to wholly submit to vassalage.'
   - where: 'setting'
-    claim: 'Medes and Babylonians destroyed Asshur in 614 and two years later besieged and razed Nineveh'
+    claim: 'Nineveh was then Assyria’s capital'
     key: vandyke-ogden-twelve
     url: 'https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets'
-    quote: 'Ultimately, the Medes joined the Babylonians and destroyed Asshur (Assyria’s ancient capital) in 614 BC. Two years later they laid siege to Nineveh (the then-current capital) for three months, after which they entered the city and razed it to the ground.'
+    quote: 'Two years later they laid siege to Nineveh (the then-current capital) for three months'
   - where: 'setting'
-    claim: 'The chapter heading reads chapter 1 of the burning of the earth at the Second Coming'
+    claim: 'God spared Nineveh when it turned from its evil way'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/3?lang=eng'
+    quote: 'And God saw their works, that they turned from their evil way; and God repented of the evil, that he had said that he would do unto them; and he did it not.'
+  - where: 'setting'
+    claim: 'Nahum’s contemporaries were still under their oppressors'
+    key: ball-prophets-names
+    url: 'https://rsc.byu.edu/vol-15-no-2-2014/what-name-lessons-names-old-testament-prophets'
+    quote: 'Nahum’s contemporaries would have indeed found some hope and comfort in the prophet’s assurance that their oppressors would eventually be destroyed.'
+  - where: 'setting'
+    claim: 'The book’s heading names no king'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/nahum/1?lang=eng'
-    quote: 'Nahum speaks of the burning of the earth at the Second Coming and of the mercy and power of the Lord.'
-  - where: 'setting'
-    claim: 'The Guide reads chapter 2 as a foreshadowing of the latter days'
-    key: gs-nahum
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/nahum?lang=eng'
-    quote: 'Chapter 2 tells of Nineveh’s destruction, which is a foreshadowing of what will come in the latter days.'
+    quote: 'The burden of Nineveh. The book of the vision of Nahum the Elkoshite.'
 
   # ---- thread ----
   - where: 'thread'
@@ -61,15 +71,10 @@ claims:
     url: 'https://scripturecentral.org/archive/periodicals/magazine-article/nahum-poet-prophet'
     quote: 'but again tells by contrast in the third of the series (verse 7) of His goodness and His mercy to those who take refuge in Him. The fifteenth and final strophe (verse 10) provides a summary and a transition'
   - where: 'thread'
-    claim: 'Verses 11–14 address Assyria and Judah in turn; verse 15 is a hopeful conclusion'
+    claim: 'In the oracle Assyria is punished and Judah redeemed; verse 15 is a hopeful conclusion'
     key: rasmussen-nahum-1962
     url: 'https://scripturecentral.org/archive/periodicals/magazine-article/nahum-poet-prophet'
     quote: 'Assyria and Judah are alternately addressed in the next poem (verses 11-14); the one is to be punished and the other to be redeemed. It concludes with a hopeful verse'
-  - where: 'thread'
-    claim: 'King James 1:15 is Hebrew 2:1'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Nah.xml'
-    quote: 'הִנֵּ֨ה עַל הֶ/הָרִ֜ים רַגְלֵ֤י מְבַשֵּׂר֙'
   - where: 'thread'
     claim: 'Judah would have found comfort in the assurance that its oppressors would be destroyed'
     key: ball-prophets-names
