@@ -9,15 +9,15 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
+    claim: 'Judea was a Persian province until 334 B.C., when it passed to Alexander'
+    key: bd-persia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng'
+    quote: 'Judea was a subject province to the Persian Empire from 530 until 334 B.C., when it passed, along with the other provinces of that empire, into the hands of Alexander the Great.'
+  - where: 'setting'
     claim: 'The headings of 9–14 have no date and no prophet’s name'
     key: keil-zechariah
     url: 'https://biblehub.com/commentaries/kad/zechariah/1.htm'
     quote: 'The last two oracles, which are connected together by the common epithet massȧ'', are distinguished from the first two announcements not only by the fact that the headings contain neither notices as to the time, nor the prophet''s name'
-  - where: 'setting'
-    claim: 'Chapters 9–11 and 12–14 are two corresponding oracles with the same heading'
-    key: keil-zechariah
-    url: 'https://biblehub.com/commentaries/kad/zechariah/9.htm'
-    quote: 'they are two corresponding portions of a greater whole. In the headings, the fact that they have both the common character of a threatening prophecy or proclamation of judgment, is indicated by the application of the same epithet, Massâ'' debhar Yehōvâh'
   - where: 'setting'
     claim: 'Modern critics have challenged the unity of the book'
     key: keil-zechariah
@@ -29,20 +29,10 @@ claims:
     url: 'https://biblehub.com/commentaries/kad/zechariah/1.htm'
     quote: 'The omission of the name of the author from the headings no more disproves the authorship of the Zechariah who lived after the captivity, than the omission of the name from Isaiah 15:1; Isaiah 17:1; Isaiah 19:1, disproves Isaiah''s authorship'
   - where: 'setting'
-    claim: 'A Latter-day Saint commentator reads 9:13’s Greece as a sign of a later or updated text'
-    key: ot-minute-zech
-    url: 'https://archive.bookofmormoncentral.org/content/old-testament-minute-zechariah'
-    quote: 'A clear indication that this is either a later text or was updated to reflect a future time is the reference to Greece.'
-  - where: 'setting'
     claim: 'The Bible Dictionary describes 9–14 as prophecies of the Messiah and the events before the Second Coming'
     key: bd-zechariah
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/zechariah?lang=eng'
     quote: 'Zech. 9–14, prophecies about the Messiah and events preceding His Second Coming.'
-  - where: 'setting'
-    claim: 'Scripture Helps treats the prophecies as revealed through Zechariah'
-    key: scripture-helps-hag-1-2
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/48-haggai-1-2-zechariah-1-4-7-14?lang=eng'
-    quote: 'The Lord revealed through Zechariah many prophecies about the Messiah and the events preceding His Second Coming.'
   - where: 'setting'
     claim: 'In D&C 45 Jesus cites Zechariah’s prophecies of the Day of the Lord'
     key: sc-knowhy-790
@@ -58,13 +48,6 @@ claims:
     key: sc-knowhy-790
     url: 'https://scripturecentral.org/knowhy/why-does-doctrine-and-covenants-45-quote-the-book-of-zechariah'
     quote: 'half of the mountain shall remove toward the north, and half of it toward the south. (14:4)'
-  - where: 'setting'
-    claim: 'The horizon: judgment on the nations, a King of peace over the whole earth, captives redeemed'
-    key: keil-zechariah
-    url: 'https://biblehub.com/commentaries/kad/zechariah/9.htm'
-    quote: 'cause His King to enter Zion, who will establish a kingdom of peace over the whole earth (Zechariah 9:8-10). Those members of the covenant nation who are still in captivity are redeemed'
-
-  # ---- thread ----
   - where: 'thread'
     claim: 'The chapter moves from judgment on the neighbours (1–7) to the King’s entry (8–10) to captives redeemed and victory (11–17)'
     key: keil-zechariah
