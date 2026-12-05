@@ -9,30 +9,30 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'Babylon has fallen; about 539 B.C.'
-    key: ot-manual-28
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-28?lang=eng'
-    quote: 'Babylon, the power that had brought about the captivity is now fallen, and Persia is in the first year of its rule. (539 B.C.)'
+    claim: 'Cyrus conquered Babylon and founded the Persian Empire'
+    key: bd-persia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng'
+    quote: 'Cyrus united the Medes and Persians, conquered Babylon (538 B.C.), and founded the Persian Empire, which extended from Afghanistan to the Mediterranean'
   - where: 'setting'
-    claim: 'Ahasuerus is the name of one Median and two Persian kings; here the Median, father of Darius the Mede'
-    key: bd-ahasuerus
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ahasuerus?lang=eng'
-    quote: 'Old Testament name of one Median and two Persian kings.'
+    claim: 'The father of Darius was Ahasuerus (9:1)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/dan/9?lang=eng'
+    quote: 'In the first year of Darius the son of Ahasuerus, of the seed of the Medes, which was made king over the realm of the Chaldeans'
   - where: 'setting'
     claim: 'The Ahasuerus of Esther is a different king (Xerxes)'
     key: bd-ahasuerus
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ahasuerus?lang=eng'
     quote: 'Esth. 1:1, where Ahasuerus is certainly to be identified with Xerxes.'
   - where: 'setting'
-    claim: 'It is seventy years or nearly so since Daniel was taken'
-    key: ot-manual-28
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-28?lang=eng'
-    quote: 'It is now seventy years or nearly so since I and my family, not to mention many other Jews, were taken into captivity.'
-  - where: 'setting'
-    claim: 'The chapter heading: Daniel fasts, confesses and prays; Gabriel reveals the coming of the Messiah'
+    claim: 'Israel still scattered among the countries; the sanctuary desolate'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/dan/9?lang=eng'
-    quote: 'Daniel fasts, confesses, and prays for all Israel'
+    quote: 'through all the countries whither thou hast driven them'
+  - where: 'setting'
+    claim: 'Jeremiah promised a return after seventy years'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/29?lang=eng'
+    quote: 'That after seventy years be accomplished at Babylon I will visit you'
 
   # ---------- thread ----------
   - where: 'thread'
@@ -47,14 +47,19 @@ claims:
     quote: 'If they shall confess their iniquity, and the iniquity of their fathers'
   - where: 'thread'
     claim: 'The seventy weeks are seventy sevens'
-    key: ot-manual-28
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-28?lang=eng'
-    quote: 'The phrase “seventy weeks” thus refers to seventy periods of sevens.'
+    key: bdb
+    url: 'https://biblehub.com/hebrew/7620.htm'
+    quote: 'period of seven (days, years), heptad, week'
   - where: 'thread'
-    claim: 'The reckoning of the weeks is not settled'
-    key: ot-manual-28
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-28?lang=eng'
-    quote: 'many attempts have been made to do that, resulting in several differing interpretations of the passage'
+    claim: 'The count of the weeks is read in more than one way: as a symbol for an unknown period'
+    key: mcconkie-special-witnesses
+    url: 'https://rsc.byu.edu/sperry-symposium-classics-new-testament/special-witnesses-birth-christ'
+    quote: 'after seventy weeks (a symbol for an unknown period of time)'
+  - where: 'thread'
+    claim: 'The count of the weeks is read in more than one way: as the period from the return to the Messiah'
+    key: eom-daniel-prophecies
+    url: 'https://eom.byu.edu/index.php/Daniel,_Prophecies_of'
+    quote: 'The sixty-nine weeks (Dan. 9:24-26) may be symbolic of the period between the Jews'' return to Jerusalem (537 B.C.) and the coming of Jesus the messiah'
 
   # ---------- sections ----------
   - where: 'section 2 plain'

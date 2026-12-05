@@ -9,32 +9,17 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'Cyrus conquered Babylon in 539 BC'
-    key: scripture-helps-dan
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/44-daniel-1-7?lang=eng'
-    quote: 'lasting into the reign of King Cyrus of Persia, who conquered Babylon in 539 BC.'
-  - where: 'setting'
-    claim: 'Daniel 2:4–7:28 is in Aramaic and the rest of the book, so chapter 8 onward, in Hebrew'
-    key: bd-daniel-book
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/daniel-book-of?lang=eng'
-    quote: 'Dan. 2:4–7:28 is written in Aramaic and the rest in Hebrew.'
-  - where: 'setting'
-    claim: 'The vision of chapter 8 treats the second and third empires of chapter 7'
-    key: ot-manual-28
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-28?lang=eng'
-    quote: 'focuses on the second and third empires spoken of in Daniel 7.'
-  - where: 'setting'
-    claim: 'Most of the chapter was fulfilled between 500 B.C. and the time of Christ, a period the Old Testament hardly records'
-    key: ot-manual-28
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-28?lang=eng'
-    quote: 'Most of what he recorded in this chapter was fulfilled between 500 B.C. and the time of Christ, a period with few Old Testament writings describing it.'
-  - where: 'setting'
-    claim: 'Gabriel is the angel sent to Daniel, to Zacharias, and to Mary'
-    key: bd-gabriel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/gabriel?lang=eng'
-    quote: 'The name of an angel sent to Daniel (Dan. 8:16; 9:21); to Zacharias (Luke 1:11–19); and to Mary (Luke 1:26–38).'
+    claim: 'The Persians were a tribe who in the 8th century B.C. lived east of Elam; Cyrus united the Medes and Persians and conquered Babylon'
+    key: bd-persia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng'
+    quote: 'The Persians were a tribe who in the 8th century B.C. inhabited a district east of Elam. Cyrus united the Medes and Persians, conquered Babylon (538 B.C.), and founded the Persian Empire, which extended from Afghanistan to the Mediterranean, including Asia Minor.'
 
   # ---------- thread ----------
+  - where: 'setting'
+    claim: 'Shushan, in Elam, was under Cyrus the capital of the Persian Empire'
+    key: bd-shushan
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/shushan?lang=eng'
+    quote: 'formerly the capital of Elam; under Cyrus the capital of the Persian Empire'
   - where: 'thread'
     claim: 'The verb of 8:4 (“became great”) is gadal, lemma 1431'
     key: oshb-wlc
