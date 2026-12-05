@@ -11,25 +11,15 @@ claims:
     url: 'https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets'
     quote: 'sometime during the earlier period of Josiah’s reign, the Lord raised up Zephaniah'
   - where: setting
-    claim: 'Chapter 2 is a summons to repent, with the judgment on the nations as the reason'
-    key: keil-zephaniah
-    url: 'https://biblehub.com/commentaries/kad/zephaniah/2.htm'
-    quote: 'now summons his people to repent, and more especially exhorts the righteous to seek the Lord and strive after righteousness and humility, that they may be hidden in the day of the Lord'
-  - where: setting
-    claim: 'Nineveh was destroyed by the Babylonians in 612 B.C., so the oracle was spoken before then'
+    claim: 'Nineveh was destroyed by the Babylonians in 612 B.C.; the rest of the empire vanished soon after'
     key: bowen-ominous-onomastics
     url: 'https://rsc.byu.edu/prophets-prophecies-old-testament/ominous-onomastics'
     quote: 'The Babylonians destroy Nineveh in 612 BC, and the remnant of the Assyrian empire vanishes shortly thereafter.'
-  - where: setting
-    claim: 'Zephaniah preached before Nineveh fell'
-    key: ot-minute-zeph
-    url: 'https://scripturecentral.org/archive/books/book-chapter/zephaniah-1-3'
-    quote: 'Since Nineveh was destroyed in 612 BC by the Babylonians, we know that Zephaniah preached before that time.'
-  - where: setting
-    claim: 'The Church reads Zephaniah as applying to his day and to the judgments before the Second Coming'
-    key: scripture-helps-micah
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah?lang=eng'
-    quote: 'the words of Zephaniah can apply to both his day and the future. The destruction described by Zephaniah can be compared to the destruction of the wicked that will occur before the Second Coming of Jesus Christ.'
+  - where: thread
+    claim: 'The call is to repent and to seek righteousness and humility, so as to be hidden in the day'
+    key: keil-zephaniah
+    url: 'https://biblehub.com/commentaries/kad/zephaniah/2.htm'
+    quote: 'now summons his people to repent, and more especially exhorts the righteous to seek the Lord and strive after righteousness and humility, that they may be hidden in the day of the Lord'
   - where: thread
     claim: 'The four nations stand for the four quarters: Philistines west, Moab and Ammon east, Cushites south, Assyria north'
     key: keil-zephaniah
@@ -55,11 +45,16 @@ claims:
     key: keil-zephaniah
     url: 'https://biblehub.com/commentaries/kad/zephaniah/2.htm'
     quote: 'because Assyria was then the imperial power … this kingdom was not to the north, but to the north-east, of Judah; but inasmuch as the Assyrian armies invaded Palestine from the north, it is regarded by the prophets as situated in the north.'
-  - where: thread
-    claim: 'Zephaniah sees escape only for the humble, in contrast to the proud'
-    key: ot-manual-21
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-21?lang=eng'
-    quote: 'He does not see any way of escape for any but for the humble, whom he mentions in contrast to the proud who have provoked the jealous wrath of God.'
+  - where: setting
+    claim: 'Babylon under Nabopolassar defeated Assyrian forces outside Babylon and declared independence'
+    key: vandyke-ogden-twelve
+    url: 'https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets'
+    quote: 'in 626 BC, the Babylonians, under the command of Nabopolassar … defeated Assyrian forces outside Babylon and declared their independence. … His success encouraged one rebellion after another … These events loosened Assyria’s grip on Judah'
+  - where: setting
+    claim: 'Assyria was then the imperial power'
+    key: keil-zephaniah
+    url: 'https://biblehub.com/commentaries/kad/zephaniah/2.htm'
+    quote: 'because Assyria was then the imperial power'
   - where: section 1 plain
     claim: '“Before the decree bring forth” means before the decree takes effect'
     key: esv

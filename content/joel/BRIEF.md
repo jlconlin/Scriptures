@@ -36,7 +36,7 @@ Joel is 73 verses in three chapters, and one continuous prophecy: ruin (1:2–2:
 
 ## Divisions
 
-*Scripture Helps* does not divide the book. `book.yaml` has one division to a chapter (`locusts`, `trumpet`, `jehoshaphat`); they are only the map on the book page. The book's own turn is in the middle of chapter 2 (“Then will the LORD be jealous for his land,” 2:18), and chapter 2's thread says so.
+*Scripture Helps* does not divide the book. `book.yaml` has one division to a chapter (`locusts`, `trumpet`, `jehoshaphat`); they are only the map on the book page. The book's own turn is in the middle of chapter 2 (“Then will the LORD be jealous for his land,” 2:18), the sections show it, and chapter 2's thread argues what it means.
 
 ## Book-wide conventions
 

@@ -9,10 +9,55 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: '“In those days” of 3:1 is connected with the “afterward” of 2:28'
-    key: ot-minute-joel
-    url: 'https://scripturecentral.org/archive/books/book/old-testament-minute-joel'
-    quote: 'These references to a future time are connected in Joel’s prophecy.'
+    claim: 'Egypt lay to the southwest of the land'
+    key: ogden-1980-testing-ground
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1980/09/the-testing-ground-for-the-covenant-people?lang=eng'
+    quote: 'Egypt to the southwest; Babylonia, Assyria, Aram, and Persia-Media to the east; Phoenicia and Anatolia to the north'
+  - where: 'setting'
+    claim: 'Philistines: coast from Joppa to the Egyptian desert; long struggle for supremacy with Israel'
+    key: bd-philistines
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/philistines?lang=eng'
+    quote: 'the rich lowland on the Mediterranean coast from Joppa to the Egyptian desert. They formed a confederation of five chief cities, namely, Ashdod, Gaza, Ashkelon, Gath, and Ekron, each governed by its “lord.” For many years there was a struggle for supremacy between them and the Israelites'
+  - where: 'setting'
+    claim: 'Phoenicia lay north of the Philistines on the coast'
+    key: bd-phoenicia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/phoenicia?lang=eng'
+    quote: 'The coastland extending from the Philistine territory to the mouth of the Orontes.'
+  - where: 'setting'
+    claim: 'Phoenician trading stations over the Mediterranean; never conquered by Israel'
+    key: bd-phoenicia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/phoenicia?lang=eng'
+    quote: 'having trading stations all over the Mediterranean, Carthage being the most important. Their territory was never conquered by the Israelites'
+  - where: 'setting'
+    claim: 'Israel had most to do with Tyre and Sidon'
+    key: bd-phoenicia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/phoenicia?lang=eng'
+    quote: 'but the Hebrews had most to do with the people of Tyre and Sidon.'
+  - where: 'setting'
+    claim: 'Edom lay south of the Dead Sea'
+    key: bd-edom
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
+    quote: 'This country lay south of the Dead Sea, having Moab on the north and the Dead Sea on the northwest.'
+  - where: 'setting'
+    claim: 'Edom and Israel: kin, yet great hatred and constant wars'
+    key: bd-edom
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
+    quote: 'In spite of the kinship there seems to have been great mutual hatred, and wars were of constant occurrence'
+  - where: 'setting'
+    claim: 'The Lord answered with grain, wine and oil (2:19)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
+    quote: 'Behold, I will send you corn, and wine, and oil, and ye shall be satisfied therewith'
+  - where: 'setting'
+    claim: 'The Spirit on all flesh (2:28)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/2?lang=eng'
+    quote: 'I will pour out my spirit upon all flesh'
+  - where: 'setting'
+    claim: 'The wrongs listed: scattered, land parted, children sold; no date given'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
+    quote: 'whom they have scattered among the nations, and parted my land.'
   - where: 'setting'
     claim: 'The Hebrew text has a fourth chapter of Joel, which is the King James chapter 3'
     key: oshb-wlc
@@ -23,26 +68,6 @@ claims:
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Joel%203&version=NRSVUE'
     quote: '4.1 in Heb'
-  - where: 'setting'
-    claim: 'The date is uncertain'
-    key: bd-joel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/joel?lang=eng'
-    quote: 'it may have been spoken as early as the reign of Joash, before 850 B.C., or even so late as after the Return'
-  - where: 'setting'
-    claim: 'The Church’s chapter heading places the valley of decision as the Second Coming draws near'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
-    quote: 'All nations will be at war—Multitudes will stand in the valley of decision as the Second Coming draws near—The Lord will dwell in Zion.'
-  - where: 'setting'
-    claim: 'Sperry reads chapter 3 of the latter days and the gathering of Israel'
-    key: sperry-moroni-expounds
-    url: 'https://scripturecentral.org/archive/periodicals/journal-article/moroni-expounds-old-testament-scriptures'
-    quote: 'The third and last chapter of the prophecy makes reference to the latter days when Israel is to be gathered.'
-  - where: 'setting'
-    claim: 'Sperry’s outline calls the chapter’s close the blessed state of Israel’s redeemed'
-    key: sperry-moroni-expounds
-    url: 'https://scripturecentral.org/archive/periodicals/journal-article/moroni-expounds-old-testament-scriptures'
-    quote: 'The blessed state of Israel’s redeemed.'
 
   # ---- thread ----
   - where: 'thread'
@@ -50,6 +75,26 @@ claims:
     key: ot-minute-joel
     url: 'https://scripturecentral.org/archive/books/book/old-testament-minute-joel'
     quote: 'The name means “Jehovah judges,” and the “valley of Jehoshaphat” probably symbolizes God’s place of judgment.'
+  - where: 'thread'
+    claim: 'The sentence turns the nations’ deed back on them (3:4, 7)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
+    quote: 'swiftly and speedily will I return your recompence upon your own head'
+  - where: 'thread'
+    claim: 'The harvest of 3:13 is the nations, judged for their wickedness'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
+    quote: 'for there will I sit to judge all the heathen round about.'
+  - where: 'thread'
+    claim: 'The Church’s chapter heading places the valley of decision as the Second Coming draws near'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/3?lang=eng'
+    quote: 'All nations will be at war—Multitudes will stand in the valley of decision as the Second Coming draws near—The Lord will dwell in Zion.'
+  - where: 'thread'
+    claim: 'Chapter 1 mourned the new wine cut off, which 3:18 gives back'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/joel/1?lang=eng'
+    quote: 'because of the new wine; for it is cut off from your mouth.'
 
   # ---- sections ----
   - where: 'section 1 plain'
