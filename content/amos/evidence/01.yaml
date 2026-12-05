@@ -14,32 +14,35 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Uzziah died about 740 B.C. and Jeroboam II about 750 B.C.; Amos was a shepherd of Tekoa, 12 miles south of Jerusalem, with a ministry in the northern kingdom'
-    key: bd-amos
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/amos?lang=eng'
-    quote: 'He was a shepherd (Amos 1:1; 7:14) and a native of Tekoa, 12 miles south of Jerusalem, but his ministry was among those of the northern kingdom of Israel.'
-  - where: 'setting'
-    claim: 'Israel was at peace and prosperous under Jeroboam II'
-    key: matson-amos-kinship
-    url: 'https://rsc.byu.edu/vol-23-no-3-2022/covenants-kinship-caring-destitute-book-amos'
-    quote: 'Instead, the Israelites were enjoying an era of peace and prosperity (2 Kings 14:23–29). In this golden age of the divided monarchy, Amos reprimands the elite of Israelite society'
-  - where: 'setting'
     claim: 'Jeroboam recovered Damascus and Hamath'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/14?lang=eng'
     quote: 'how he warred, and how he recovered Damascus, and Hamath, which belonged to Judah, for Israel'
   - where: 'setting'
-    claim: 'Israel was conquered by Assyria in 722 B.C.'
-    key: scripture-helps-amos
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng'
-    quote: 'Many of the people of Israel rejected the warnings of Amos and the other prophets, and they were conquered by the Assyrians in 722 BC.'
+    claim: 'Jeroboam restored Israel’s border from Hamath to the sea of the plain'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/14?lang=eng'
+    quote: 'He restored the coast of Israel from the entering of Hamath unto the sea of the plain'
   - where: 'setting'
-    claim: 'Chapters 1–2 are one division: judgments on the nations, including Judah and Israel'
-    key: scripture-helps-amos
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=eng'
-    quote: 'Amos 1–2: Prophecies of judgment against various nations, including Judah and Israel, for their wickedness.'
-
-  # ---- thread ----
+    claim: 'Israel was at peace and prosperous, and its society bore no marks of the destruction Amos announced'
+    key: matson-amos-kinship
+    url: 'https://rsc.byu.edu/vol-23-no-3-2022/covenants-kinship-caring-destitute-book-amos'
+    quote: 'Israelite society bore no marks of such destruction. Instead, the Israelites were enjoying an era of peace and prosperity (2 Kings 14:23–29).'
+  - where: 'setting'
+    claim: 'Tiglath-pileser III reigned from 744 B.C.'
+    key: tvedtnes-1982-ensign
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1982/08/i-have-a-question/why-were-israel-and-judah-carried-away-captive-instead-of-simply-conquered?lang=eng'
+    quote: 'Tiglath-pileser reigned from 744 to 727 B.C.'
+  - where: 'setting'
+    claim: 'Tiglath-pileser III conquered and annexed Galilee in 732 B.C.'
+    key: pierce-israelite-refugees
+    url: 'https://rsc.byu.edu/covenant-compassion/experience-israelite-refugees'
+    quote: 'the Assyrian empire, ruled by Tiglath-pileser III, conquered and annexed the Galilee in 732 BC.'
+  - where: 'setting'
+    claim: 'Amos was a shepherd from Judah whose ministry was in the northern kingdom'
+    key: bd-amos
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/amos?lang=eng'
+    quote: 'He was a shepherd (Amos 1:1; 7:14) and a native of Tekoa, 12 miles south of Jerusalem, but his ministry was among those of the northern kingdom of Israel.'
   - where: 'thread'
     claim: 'Where the five nations lie around Israel'
     key: vandyke-ogden-twelve
