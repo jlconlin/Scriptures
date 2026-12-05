@@ -24,7 +24,8 @@
 //   on the site is skipped). An error in a chapter that has a ledger, a warning otherwise.
 // Other rules, warnings only, each under its own heading (STANDARDS.md §3, §1): a source announced in a note, `setting`, `thread`,
 //   `christ`, or `explore`, or in a section of a guide or theme page (“the manual says”, “one commentator notes”); more than a third of a chapter's notes citing a
-//   commentary read on Bible Hub; a `setting` under 120 or over 280 words (the guideline is 150–250).
+//   commentary read on Bible Hub; a `setting` over 175 words (275 in a book of one chapter; the guideline is at most about
+//   150, or 250) or a `thread` over 200 (a ceiling, not a target).
 // Guide and theme pages (PAGES.md), warnings only: a theme page over 4,000 words (the upper limit; a guide is not held to it); a source announced in a guide's text (a theme page, an essay, may name its sources); a `[@key]` cited in a
 //   section whose ledger has no row for that key under that section (`where` “section “Heading”” or “opening”). Information, listed
 //   and not counted as a warning: the page's own connections, the ledger rows whose claim begins “Connection made by this page:”.
@@ -77,7 +78,8 @@ const ANNOUNCE_VERBS = [
   'mentions?', 'maintains?', 'proposes?', 'connects?', 'compares?', 'traces', 'links?',
 ];
 const ANNOUNCED = new RegExp(`\\b(?:${ANNOUNCERS.join('|')})\\s+(?:also |then |here |likewise )?(?:${ANNOUNCE_VERBS.join('|')})\\b`, 'gi');
-const SETTING_WORDS = [120, 280]; // the guideline is 150–250
+const SETTING_WORDS = 175, SETTING_WORDS_ONE = 275; // the guideline is at most about 150 (250 in a book of one chapter), with no minimum
+const THREAD_WORDS = 200; // a ceiling, not a target (STANDARDS.md §6, 2026-12-05)
 const PAGE_WORDS = 4000; // a theme page is an essay; this is its upper limit, not a target (PAGES.md, 2026-10-25)
 // What --repeats leaves out: scripture, lexicons, and dictionary entries are meant to be quoted again.
 const REFERENCE_KEY = /^(?:lds-scriptures|greek-nt|biblehub-interlinear|lxx-|nrsv|niv$|esv$|kjv|oshb|tahot|bdb|halot|strongs|webster|thayer|jst-|mt-sefaria|.*-heading$)/;
@@ -228,7 +230,7 @@ const titled = (text, i) => /\b(?:Elder|President|Bishop|Sister|Brother|Apostle)
 const pageLength = []; // theme pages over the length they should have
 const uncitedSection = []; // a [@key] cited in a section of a guide or theme page that has no ledger row for that section
 const ownConnections = []; // theme pages' own connections (ledger rows “Connection made by this page:”): information, not a warning
-const settingLength = []; // setting outside the length it should have
+const settingLength = []; // setting or thread over the length it should have
 const repeatedQuotes = []; // --repeats: passages quoted in the ledgers of several chapters
 const unusedProposed = []; // proposed sources the chapter does not cite
 const keyNoRow = [], whereNoPart = [], noteNoRow = [], quoteNoRow = []; // per-note ledger coverage (chapters with a ledger)
@@ -350,9 +352,15 @@ for (const book of books) {
       }
       for (const phrase of new Set([...text.matchAll(ANNOUNCED)].map((m) => m[0]))) announced.push(`${label} ${where}: “${phrase}”`);
     }
+    const wordCount = (t) => String(t).trim().split(/\s+/).filter(Boolean).length;
     if (ch.setting !== undefined) {
-      const words = String(ch.setting).trim().split(/\s+/).filter(Boolean).length;
-      if (words < SETTING_WORDS[0] || words > SETTING_WORDS[1]) settingLength.push(`${label}: setting is ${words} words (the guideline is 150–250)`);
+      const one = (await ls(path.join(bdir, 'chapters'), '.yaml')).length === 1;
+      const words = wordCount(ch.setting);
+      if (words > (one ? SETTING_WORDS_ONE : SETTING_WORDS)) settingLength.push(`${label}: setting is ${words} words (the guideline is at most about ${one ? 250 : 150})`);
+    }
+    if (ch.thread !== undefined) {
+      const words = wordCount(ch.thread);
+      if (words > THREAD_WORDS) settingLength.push(`${label}: thread is ${words} words (at most ${THREAD_WORDS})`);
     }
 
     // Chapters with a ledger: the form the chapter page needs. Chapter pages don't render [@key]
@@ -484,7 +492,7 @@ for (const [group, list] of [
   ['[@key] markers in a chapter file (warnings only; STANDARDS.md §6: chapter pages don\'t render them)', markers],
   ['Notes whose first sentence withholds the subject (warnings only; STANDARDS.md §3: the first sentence is the preview card)', openers],
   ['Theme pages titled as a chapter is (warnings only; PAGES.md)', titleClash],
-  ['Chapters whose setting is outside the length it should have (warnings only; STANDARDS.md §3)', settingLength],
+  ['Chapters whose setting or thread is over the length it should have (warnings only; STANDARDS.md §3, §6)', settingLength],
   ['Theme pages over the length they should have (warnings only; PAGES.md)', pageLength],
   ['Citations in a section of a guide or theme page with no ledger row for that key under that section (warnings only; PAGES.md)', uncitedSection],
   ['Passages quoted in the ledgers of three or more chapters (--repeats; warnings only): explain one once and link it', repeatedQuotes],
