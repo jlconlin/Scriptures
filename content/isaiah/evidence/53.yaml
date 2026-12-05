@@ -1,6 +1,21 @@
 # Evidence ledger for Isaiah 53. BDB quotes are copied from BrownDriverBriggs.xml (openscriptures) with tags removed (sed 's/<[^>]*>//g'), one line per quote; the file is a partial transcription.
 chapter: 53
 claims:
+- where: setting
+  claim: The priests of Noah brought Isaiah 52 into Abinadi’s trial (Welch, p. 309)
+  key: isaiah-in-bom
+  url: https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf
+  quote: 'for they knew and introduced Isaiah 52 into the discussion'
+- where: thread
+  claim: 'Delitzsch: the speakers had taken the servant’s sufferings as the punishment of his own sins'
+  key: delitzsch
+  url: https://biblehub.com/commentaries/kad/isaiah/53.htm
+  quote: They looked upon them as the punishment of His own sins
+- where: thread
+  claim: 'Delitzsch: verse 5 gives the true state of the case against their false judgment'
+  key: delitzsch
+  url: https://biblehub.com/commentaries/kad/isaiah/53.htm
+  quote: continues the true state of the case as contrasted with their false judgment
 - where: when
   claim: Isaiah 40–55 is often dated to the Babylonian exile, c. 540 BC
   key: sc-knowhy-91
@@ -11,11 +26,6 @@ claims:
   key: lds-scriptures
   url: https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/12?lang=eng
   quote: Abinadi is imprisoned for prophesying the destruction of the people and the death of King Noah … About 148 B.C.
-- where: setting
-  claim: The Latter-day Saint edition’s chapter heading for Isaiah 53 says Isaiah speaks about the Messiah
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/53?lang=eng
-  quote: Isaiah speaks about the Messiah—His humiliation and sufferings are described—He makes His soul an offering for sin and makes intercession for the transgressors
 - where: section 1 plain
   claim: 'yônēq is a young plant or sapling (plain: “young shoot”)'
   key: bdb
@@ -346,11 +356,6 @@ claims:
   key: isaiah-in-bom
   url: https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf
   quote: 'to catch him in conflict with that scripture and thereby convict him of false prophecy — a capital offense under the law of Moses'
-- where: setting
-  claim: 'The priests were apparently asking why Abinadi bore tidings of doom when Isaiah spoke of good tidings (Welch, p. 294)'
-  key: isaiah-in-bom
-  url: https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf
-  quote: 'they were apparently asking Abinadi why he bore tidings of doom and destruction when Isaiah had declared that the beautiful and true prophet brings good tidings and publishes peace'
 - where: 'note 53:2 “Why Noah’s priests could read it differently”'
   claim: 'The song never names the servant and many of its pronouns lack stated antecedents (Welch, p. 309, summarizing Clines)'
   key: isaiah-in-bom
@@ -461,3 +466,8 @@ claims:
   key: delitzsch
   url: https://biblehub.com/commentaries/kad/isaiah/53.htm
   quote: 'All the references in the New Testament to the Lamb of God (with which the corresponding allusions to the passover are interwoven) spring from this passage in the book of Isaiah.'
+- where: setting
+  claim: "Without the temple the exiles focused their worship on scripture"
+  key: sc-knowhy-719
+  url: "https://scripturecentral.org/knowhy/how-did-jacobs-and-ezekiels-peoples-each-respond-to-exile"
+  quote: "Without the temple, the exiled Jews focused their worship on scripture"

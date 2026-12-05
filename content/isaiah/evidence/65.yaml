@@ -5,31 +5,21 @@ claims:
     key: delitzsch
     url: https://biblehub.com/commentaries/kad/isaiah/65.htm
     quote: The heathenish practices of the exiles are here depicted
-  - where: setting
-    claim: Chapter 65 answers the people's prayer (the lament of 63:7–64:12), but begins with reproach and threat
-    key: delitzsch
-    url: https://biblehub.com/commentaries/kad/isaiah/65.htm
-    quote: After the people have poured out their heart before Jehovah, He announces what they may expect from Him.
-  - where: setting
+  - where: thread
     claim: The Lord's servants are those preserved by sifting out of Jacob and Judah, not the whole people (the line is drawn by faithfulness)
     key: delitzsch
     url: https://biblehub.com/commentaries/kad/isaiah/65.htm
     quote: so will Jehovah for His servants' sake not utterly destroy Israel, but preserve those who are the clusters in the vineyard
-  - where: setting
+  - where: thread
     claim: The Hebrew word for "servants" (ʿăbāday, "my servants") occurs three times in verse 13 (and in verses 8, 9, 14, 15, per the Hebrew word search)
     key: biblehub-interlinear
     url: https://biblehub.com/interlinear/isaiah/65-13.htm
     quote: "Therefore thus saith the Lord GOD, Behold, my servants shall eat, but ye shall be hungry: behold, my servants shall drink, but ye shall be thirsty: behold, my servants shall rejoice"
   - where: setting
-    claim: The Church edition links D&C 101:30 (infant not dying until old, life as the age of a tree) to Isa. 65:20–22
-    key: lds-scriptures
-    url: https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/101?lang=eng
-    quote: "“infant”: Isa. 65:20 (20–22); D&C 45:58; 63:50 (49–50)."
-  - where: setting
-    claim: The Church edition's chapter heading places the chapter's rejoicing in the Millennium
-    key: lds-scriptures
-    url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/65?lang=eng
-    quote: The Lord’s people will rejoice and triumph during the Millennium.
+    claim: The returning exiles found Jerusalem the mere shell of a city
+    key: vandyke-ogden-twelve
+    url: https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets
+    quote: Upon their arrival in Jerusalem, they found the mere shell of a city.
   - where: thread
     claim: The people's practices (gardens, graves, forbidden food, "holy to thee" claim) are rites the commentary describes as heathenish
     key: delitzsch
@@ -290,7 +280,7 @@ claims:
     key: lds-scriptures
     url: https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/101?lang=eng
     quote: "“infant”: Isa. 65:20 (20–22); D&C 45:58; 63:50 (49–50)."
-  - where: setting
+  - where: thread
     claim: WLC lemma 5650 occurs seven times in Isaiah 65 (8, 9, 13 three times, 14, 15), all plural; the 20 occurrences in Isaiah 41–53 are singular and the 11 from 54:17 onward are plural
     key: oshb-wlc
     url: https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml

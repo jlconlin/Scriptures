@@ -11,25 +11,40 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/34?lang=eng'
     quote: 'The Second Coming will be a day of vengeance and judgment'
   - where: setting
-    claim: 'Edom descended from Esau and lay south of the Dead Sea'
+    claim: 'Edom is the name of Esau and his descendants, whose country was Mount Seir'
+    key: bd-edom
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
+    quote: 'Name of Esau (Gen. 25:30); of his descendants (Gen. 36; 1 Chr. 1:35–42); of their country in Mount Seir'
+  - where: setting
+    claim: 'Edom lay south of the Dead Sea, with Moab to its north'
     key: bd-edom
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
     quote: 'This country lay south of the Dead Sea, having Moab on the north and the Dead Sea on the northwest.'
   - where: setting
-    claim: 'Israel and Edom had a long history of hostility'
+    claim: 'Israel and Edom were kin, yet with great mutual hatred and constant wars'
     key: bd-edom
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
     quote: 'In spite of the kinship there seems to have been great mutual hatred, and wars were of constant occurrence'
+  - where: setting
+    claim: 'Under Ahaz the Edomites struck Judah and carried away captives'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/28?lang=eng'
+    quote: 'For again the Edomites had come and smitten Judah, and carried away captives.'
   - where: setting
     claim: 'Edom stood aside and joined in when Jerusalem was taken (condemned in Obadiah)'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/obad/1?lang=eng'
     quote: 'In the day that thou stoodest on the other side, in the day that the strangers carried away captive his forces, and foreigners entered into his gates, and cast lots upon Jerusalem'
-  - where: setting
-    claim: 'Edom stands for the nations / the world (Idumea, D&C 1:36)'
+  - where: thread
+    claim: 'Idumea stands for the world (D&C 1:36)'
     key: bd-idumea
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/idumea?lang=eng'
     quote: 'Edom. Isa. 34:5–6; Ezek. 35:15; 36:5; Mark 3:8. In D&C 1:36 Idumea is used to represent the world.'
+  - where: thread
+    claim: 'tohu with bohu is the formlessness of the primeval earth (Gen. 1:2), also in Isa. 34:11'
+    key: bdb
+    url: 'https://biblehub.com/hebrew/8414.htm'
+    quote: 'formlessness, of primaeval earth Genesis 1:2 (P), of land reduced to primaeval chaos Jeremiah 4:23 (both + וָבֹהוּ and voidness), Isaiah 34:11'
   - where: note 34:1 “A summons to the whole world”
     claim: 'D&C 1:1 opens with the same kind of call to the whole world'
     key: lds-scriptures

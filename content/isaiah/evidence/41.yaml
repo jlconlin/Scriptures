@@ -16,7 +16,12 @@ claims:
     url: 'https://archive.org/stream/cuneiformparalle00roge/cuneiformparalle00roge_djvu.txt'
     quote: 'In 550 Cyrus took Ecbatana and sacked it'
   - where: setting
-    claim: 'Babylon fell to Cyrus in 539 (Rogers; the Church’s chronology table dates the fall to 538)'
+    claim: 'Cyrus united the Medes and Persians and founded the Persian Empire'
+    key: bd-persia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng'
+    quote: 'Cyrus united the Medes and Persians, conquered Babylon (538 B.C.), and founded the Persian Empire'
+  - where: setting
+    claim: 'Babylon was still to fall to Cyrus (539 in Rogers; the Church’s chronology table dates the fall to 538)'
     key: rogers-cuneiform
     url: 'https://archive.org/stream/cuneiformparalle00roge/cuneiformparalle00roge_djvu.txt'
     quote: 'the year 539 has been reached and Nabonidus is busy removing gods from their shrines to Babylon. In that same year Cyrus met Belshazzar'
@@ -25,13 +30,8 @@ claims:
     key: delitzsch
     url: 'https://biblehub.com/commentaries/kad/isaiah/41.htm'
     quote: 'in which, even before the conquest of Babylon, he subjugated all the lands from the heights of Hinduku to the shores of the Aegean Sea'
-  - where: setting
-    claim: 'The nations of the western coasts (the “isles”) were frightened by the course of Cyrus'
-    key: delitzsch
-    url: 'https://biblehub.com/commentaries/kad/isaiah/41.htm'
-    quote: 'We have here a description of the effects which the victorious course of Cyrus had begun to produce in the heathen world.'
-  - where: setting
-    claim: 'The chapter has two stages in the suit: first the Lord points to the conqueror He raised up, then to His foretelling'
+  - where: thread
+    claim: 'In the trial the Lord appeals to the conqueror He raised up and to His foretelling'
     key: delitzsch
     url: 'https://biblehub.com/commentaries/kad/isaiah/41.htm'
     quote: 'In the first stage Jehovah appealed, in support of His deity, to the fact that it was He who had called the oppressor of the nations upon the arena of history. In this second stage He appeals to the fact that He only knows or can predict the future.'

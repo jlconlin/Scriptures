@@ -1,6 +1,21 @@
 # Evidence ledger for Isaiah 54. Read in this audit with curl: Church scripture pages, Delitzsch and BDB (Bible Hub lexicon pages), the Westminster Leningrad Codex (openscriptures/morphhb, all 39 books searched by lemma), KnoWhy 216 and 91 (Scripture Central API).
 chapter: 54
 claims:
+- where: setting
+  claim: Only part of the exiles returned under Cyrus's decree; the rest formed the dispersion
+  key: bd-captivities
+  url: https://www.churchofjesuschrist.org/study/scriptures/bd/captivities-of-the-israelites?lang=eng
+  quote: Only part of the people availed themselves of this permission; the rest remained behind and formed the dispersion.
+- where: thread
+  claim: 'Isa. 54:17 has the plural “servants”; in chapters 41–53 the word is always singular, and from 54:17 on always plural (11 times)'
+  key: oshb-wlc
+  url: https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml
+  quote: <w lemma="5650" morph="HNcmpc" id="23rMj">עַבְדֵ֥י</w>
+- where: thread
+  claim: 'Delitzsch: the idea is here expanded into “the servants of Jehovah”'
+  key: delitzsch
+  url: https://biblehub.com/commentaries/kad/isaiah/54.htm
+  quote: is here expanded into "the servants of Jehovah"
 - where: when
   claim: Isaiah 40–55 is often dated to the Babylonian exile, c. 540 BC
   key: sc-knowhy-91
@@ -11,46 +26,11 @@ claims:
   key: lds-scriptures
   url: https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/20?lang=eng
   quote: Others of the Lord’s people will be gathered to Jerusalem. About A.D. 34.
-- where: setting
-  claim: Chapter 54 follows the Servant’s sacrifice and addresses Jerusalem as the barren woman
+- where: thread
+  claim: 'Delitzsch: chapter 54 follows the Servant’s expiating sacrifice'
   key: delitzsch
   url: https://biblehub.com/commentaries/kad/isaiah/54.htm
   quote: After the "Servant of God" has expiated the sin of His people by the sacrifice of Himself
-- where: setting
-  claim: Zion is earlier the bereaved mother (Isa. 49:21)
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/49?lang=eng
-  quote: I have lost my children, and am desolate , a captive, and removing to and fro?
-- where: setting
-  claim: Zion is earlier the divorced wife (Isa. 50:1)
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/50?lang=eng
-  quote: Where is the bill of your mother’s divorcement , whom I have put away?
-- where: setting
-  claim: Zion is earlier the captive daughter (Isa. 52:2)
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/52?lang=eng
-  quote: O captive daughter of Zion
-- where: setting
-  claim: 3 Nephi 21 is the prophecy of the gathering of Israel, which precedes 3 Nephi 22
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/21?lang=eng
-  quote: Israel will be gathered when the Book of Mormon comes forth
-- where: setting
-  claim: 3 Nephi 22:1 introduces Isaiah 54 with “And then shall that which is written come to pass”; the chapter heading calls it a quotation to compare
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/22?lang=eng
-  quote: 'And then shall that which is written come to pass: Sing, O barren'
-- where: setting
-  claim: The Nephite text differs from the KJV in small readings (3 Ne. 22:9 has “so have I sworn that I would not be wroth with thee.” and omits “nor rebuke thee”)
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/22?lang=eng
-  quote: so have I sworn that I would not be wroth with thee.
-- where: setting
-  claim: Jesus commands the Nephites to search Isaiah (3 Ne. 23:1)
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/23?lang=eng
-  quote: for great are the words of Isaiah
 - where: thread
   claim: The servant is “cut off” yet “shall see his seed” (Isa. 53:8, 10)
   key: lds-scriptures

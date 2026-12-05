@@ -6,26 +6,6 @@ claims:
     url: https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng
     quote: 537 | Decree of Cyrus for the return of the Jews.
   - where: setting
-    claim: Chapter 60 is the high point of the book's addresses to Zion
-    key: delitzsch
-    url: https://biblehub.com/commentaries/kad/isaiah/60.htm
-    quote: we shall find that these addresses to Zion form an ascending series, chapter 60 being the summit to which they rise
-  - where: setting
-    claim: Zion is addressed as a woman, the mother of Israel, as in chapters 49, 50, 52, 54
-    key: delitzsch
-    url: https://biblehub.com/commentaries/kad/isaiah/60.htm
-    quote: which is regarded (as in Isaiah 49:18; Isaiah 50:1; Isaiah 52:1-2; Isaiah 54:1) as a woman, and indeed as the mother of Israel
-  - where: setting
-    claim: The Hebrew of verse 1 addresses Zion in the feminine singular (imperatives qûmî, ʾôrî; suffix 2fs on "your light")
-    key: oshb-wlc
-    url: https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Isa.xml
-    quote: <w lemma="6965 b" morph="HVqv2fs" id="231bW">ק֥וּמִי</w> <w lemma="215" n="1.0" morph="HVqv2fs" id="23VeB">א֖וֹרִי</w> <w lemma="3588 a" morph="HC" id="23vhu">כִּ֣י</w> <w lemma="935" morph="HVqp3ms" id="23x2w">בָ֣א</w> <w lemma="216" n="1" morph="HNcbsc/Sp2fs" id="23gUE">אוֹרֵ֑/ךְ</w>
-  - where: setting
-    claim: Isa. 60 picks up earlier promises (children carried home, kings serving Zion), cross-referenced in the Church edition's footnotes
-    key: lds-scriptures
-    url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/60?lang=eng
-    quote: Isa. 49:22 (20–22); 1 Ne. 19:16 (16–17); A of F 1:10.
-  - where: setting
     claim: Jerusalem had few people in Nehemiah's day
     key: lds-scriptures
     url: https://www.churchofjesuschrist.org/study/scriptures/ot/neh/7?lang=eng
@@ -45,41 +25,11 @@ claims:
     key: lds-scriptures
     url: https://www.churchofjesuschrist.org/study/scriptures/ot/neh/6?lang=eng
     quote: So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days.
-  - where: setting
-    claim: The Wise Men brought gold, frankincense, and myrrh to Jesus
-    key: lds-scriptures
-    url: https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=eng
-    quote: they presented unto him gifts; gold, and frankincense, and myrrh.
-  - where: setting
-    claim: John's New Jerusalem takes up verses 3, 11, and 19–20 (Church edition footnotes link Isa. 60:5, 11, 19 to Rev. 21)
-    key: lds-scriptures
-    url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/60?lang=eng
-    quote: Rev. 21:25 (23–26).
-  - where: setting
-    claim: Isa. 60:19 is cross-referenced to Rev. 21:23
-    key: lds-scriptures
-    url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/60?lang=eng
-    quote: Rev. 21:23; 22:5.
-  - where: setting
-    claim: Isa. 60:3 is read with Rev. 21:24 (nations and kings)
-    key: lds-scriptures
-    url: https://www.churchofjesuschrist.org/study/scriptures/ot/isa/60?lang=eng
-    quote: Isa. 49:22; 55:5; Rev. 21:24.
-  - where: setting
-    claim: The Lord applies "Arise and shine forth" to latter-day Zion
-    key: lds-scriptures
-    url: https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/115?lang=eng
-    quote: Arise and shine forth, that thy light may be a standard for the nations;
   - where: thread
     claim: Zion's light is reflected, not her own; nations move toward it
     key: delitzsch
     url: https://biblehub.com/commentaries/kad/isaiah/60.htm
     quote: All earthly might and majesty station themselves in the light of the divine glory, which is reflected by the church.
-  - where: thread
-    claim: Tarshish ships come from the far west
-    key: delitzsch
-    url: https://biblehub.com/commentaries/kad/isaiah/60.htm
-    quote: with the Tartessus ships, which come from the farthest extremity of the European insular quarter of the globe, at their head
   - where: section 1 plain
     claim: "Zion is told to arise and shine, the light has come (Church footnote: Zion is to arise and be a light to the nations)"
     key: lds-scriptures
@@ -325,11 +275,6 @@ claims:
     key: bd-tarshish
     url: https://www.churchofjesuschrist.org/study/scriptures/bd/tarshish?lang=eng
     quote: kings of Tarshish (Ps. 72:10)
-  - where: setting
-    claim: Huntsman connects the Magi with Isaiah 60:3, 6, including their gifts of gold and incense
-    key: huntsman-wise-men-kings
-    url: https://www.byunewtestamentcommentary.com/?p=632
-    quote: A few verses later some of their gifts, and even the camels that were later assumed to be their conveyance, are mentioned
   - where: note 60:6 “Camels, gold, and incense”
     claim: Huntsman connects the Magi with Isaiah 60:3, 6, including their gifts of gold and incense
     key: huntsman-wise-men-kings
@@ -340,3 +285,8 @@ claims:
     key: huntsman-wise-men-kings
     url: https://www.byunewtestamentcommentary.com/?p=632
     quote: certain Old Testament passages, such as Psalm 69:29 and 72:10, that suggested that kings from among the nations would come to Israel bearing gifts. Particularly significant, however, were passages from the prophet Isaiah.
+  - where: setting
+    claim: "The return under Cyrus's decree, 537 BC (close to a century before Nehemiah's governorship)"
+    key: bible-chron-ot
+    url: "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+    quote: "537 | Decree of Cyrus for the return of the Jews."

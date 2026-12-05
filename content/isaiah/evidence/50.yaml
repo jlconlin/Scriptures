@@ -17,40 +17,45 @@ claims:
   url: https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/6?lang=eng
   quote: 'Jacob recounts Jewish history: The Babylonian captivity and return; the ministry and crucifixion of the Holy One of Israel; the help received from the Gentiles; and the Jews’ latter-day restoration when they believe in the Messiah. About 559–545 B.C.'
 - where: setting
-  claim: 'Verse 10 refers back to “the voice of his servant”; Delitzsch: verses 4–9 are the servant’s words, the prophecy closes with the Lord’s words'
+  claim: A modified, somewhat benevolent internment
+  key: draper-exile
+  url: https://rsc.byu.edu/sperry-symposium-classics-old-testament/prophets-exile
+  quote: Theirs was a kind of modified, somewhat benevolent, internment that allowed them to buy land, open shops, move into civil service
+- where: setting
+  claim: Discomfort and instability in the first years
+  key: draper-exile
+  url: https://rsc.byu.edu/sperry-symposium-classics-old-testament/prophets-exile
+  quote: Though the Jews did suffer some discomfort and instability (especially during the first few years of exile)
+- where: setting
+  claim: Danger of apostasy in Babylon
+  key: draper-exile
+  url: https://rsc.byu.edu/sperry-symposium-classics-old-testament/prophets-exile
+  quote: Judah’s danger of apostatizing in Babylon was real and immediate.
+- where: thread
+  claim: The root sin behind the exile is disobedience to the word of God, a failure to answer His call (Delitzsch on verse 2)
   key: delitzsch
   url: https://biblehub.com/commentaries/kad/isaiah/50.htm
-  quote: Thus far we have the words of the servant.
-- where: setting
-  claim: Delitzsch treats the speaker of verse 4 as the servant of Jehovah
+  quote: The radical sin, however, which has lasted from the time of the captivity down to the present time, is disobedience to the word of God.
+- where: thread
+  claim: Israel has given no answer
   key: delitzsch
   url: https://biblehub.com/commentaries/kad/isaiah/50.htm
-  quote: For there it is one person who speaks; and who is that, but the servant of Jehovah
-- where: setting
-  claim: Church heading of 2 Ne. 7 ties Isaiah 50 to the Messiah (tongue of the learned, back to the smiters)
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/7?lang=eng
-  quote: Isaiah speaks messianically—The Messiah will have the tongue of the learned—He will give His back to the smiters—He will not be confounded—Compare
-- where: setting
-  claim: Jacob’s sermon spans two days (2 Ne. 6–10)
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/9?lang=eng
-  quote: but on the morrow I will declare unto you the remainder of my words.
-- where: setting
-  claim: Jacob says Isaiah's words may be likened to the Nephites, who are of the house of Israel (2 Ne. 6:5)
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/6?lang=eng
-  quote: wherefore, they may be likened unto you, for ye are of the house of Israel
-- where: setting
-  claim: Jacob is Nephi’s brother
-  key: lds-scriptures
-  url: https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/6?lang=eng
-  quote: The words of Jacob, the brother of Nephi
-- where: setting
-  claim: Words addressed to Zion’s children in verse 1
+  quote: Israel has given no answer
+- where: thread
+  claim: The servant submitted to the Lord as teacher in obedience and did not set himself against his calling, knowing it would bring shame and ill-treatment
   key: delitzsch
   url: https://biblehub.com/commentaries/kad/isaiah/50.htm
-  quote: The words are no longer addressed to Zion, but to her children.
+  quote: and he did not set himself against this calling
+- where: thread
+  claim: "“The learned” (limmûdîm) are those taught, disciples"
+  key: bdb
+  url: https://biblehub.com/hebrew/3928.htm
+  quote: 1 taught, as disciples Isaiah 8:16; Isaiah 50:4 (twice in verse); Isaiah 54:13.
+- where: thread
+  claim: God helps those who obey the voice of his servant; those who walk in the light of their own fire lie down in sorrow (Welch)
+  key: isaiah-in-bom
+  url: https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf
+  quote: 'those who obey "the voice of his servant" (Isaiah 50:10, parallel to 2 Nephi 7:10), but those who walk in the light of their own fire "shall lie down in sorrow"'
 - where: section 1 plain
   claim: 'Verse 1–3 paraphrase: Zion’s children addressed; “sackcloth” covering of heavens (plain paraphrase of KJV)'
   key: delitzsch
@@ -91,16 +96,6 @@ claims:
   key: lds-scriptures
   url: https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/7?lang=eng
   quote: Have I put thee away, or have I cast thee off forever?
-- where: setting
-  claim: Jacob read Isaiah 50–51 to reinforce his foretelling of the Messiah recovering Israel a second time; Isa. 50 shows God’s power to deliver and help those who obey the servant, and those who walk in their own fire lie down in sorrow (Welch, p. 27)
-  key: isaiah-in-bom
-  url: https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf
-  quote: He turns to these texts to reinforce the points he had made in chapter 6, especially regarding stage four
-- where: setting
-  claim: Jacob’s preview says the Messiah will set himself again the second time to recover Israel (2 Ne. 6:14, quoted by Welch, p. 27)
-  key: isaiah-in-bom
-  url: https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf
-  quote: the Messiah will set himself again the second time to recover them
 - where: note 50:1 “No divorce papers, no debt”
   claim: The Lord is in debt to no one; He alone can pay the price for the salvation of Israel (Holland, p. 11)
   key: isaiah-in-bom

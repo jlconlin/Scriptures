@@ -7,49 +7,6 @@ claims:
   quote: 'In the opinion of many text-critical scholars, the disputed chapters (mainly chapters 40-66) were written or edited after the time Lehi and Nephi left Jerusalem'
   # Welch, "Authorship of the Book of Isaiah in Light of the Book of Mormon," p. 423 (read in the Scripture Central copy, PDF p. 436)
 - where: "setting"
-  claim: "Most biblical scholars divide Isaiah into three sections, 1–39, 40–55, 56–66"
-  key: "isaiah-in-bom"
-  url: 'https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf'
-  quote: 'Most biblical scholars divide Isaiah into three literary sections, composed of chapters 1-39, 40-55, and 56-66.'
-  # Thompson, p. 137 (PDF p. 150)
-- where: "setting"
-  claim: "In chapters 40–55 Babylon is the enemy, Cyrus is the Gentile king, and the people are in Babylonian exile; 56–66 portray a restored community"
-  key: "isaiah-in-bom"
-  url: 'https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf'
-  quote: 'Cyrus of Persia is the gentile king in chapters 40-55. In chapters 1-39 the people in Jerusalem are threatened by an Assyrian invasion, while chapters 40-55 are directed at Israel in Babylonian exile.'
-  # Thompson, n. 32, p. 149 (PDF p. 162); the next sentences describe 56–66 as "the Jewish community founded once again, Jerusalem inhabited, and the temple rebuilt"
-- where: "setting"
-  claim: "Modern scholarship treats chapters 40–66 as the words of an anonymous prophet around the time of the exile"
-  key: "great-isaiah-scroll"
-  url: 'http://dss.collections.imj.org.il/isaiah'
-  quote: 'Second Isaiah (Deutero-Isaiah, chapters 40-66), comprising the words of an anonymous prophet, who lived some one hundred and fifty years later, around the time of the Babylonian exile'
-- where: "setting"
-  claim: "Chapters 56–66 are the part critical scholars argue most strongly to be post-exilic"
-  key: "isaiah-in-bom"
-  url: 'https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137/ry_and_welch_isaiah_in_the_book_of_mormon_1998_184195e137.pdf'
-  quote: 'have argued most strongly to be post-exilic, do not appear in the Book of Mormon.'
-  # Welch, p. 433 (PDF p. 446); the preceding words, cut by the page break, are about chapters 56-66
-- where: "setting"
-  claim: "Isaiah's authorship defended by what the halves share, \"the Holy One of Israel\" and the interchange of Jacob and Israel"
-  key: "delitzsch"
-  url: 'https://biblehub.com/commentaries/kad/isaiah/40.htm'
-  quote: 'viz., "the Holy One of Israel," runs also through chapters 40-66. And so again do the confirmatory words, "Thus saith Jehovah," and the interchange of the national names Jacob and Israel'
-- where: "setting"
-  claim: "Delitzsch finds the second half shares theme, standpoint, style and ideas with the first"
-  key: "delitzsch"
-  url: 'https://biblehub.com/commentaries/kad/isaiah/40.htm'
-  quote: 'so far as its theme, its standpoint, its style, and its ideas are concerned, is in a state of continuous formation throughout the whole of the first (chapters 1-39)'
-- where: "setting"
-  claim: "The author of 40–66 has the captivity as his standpoint (addressed to exiles)"
-  key: "delitzsch"
-  url: 'https://biblehub.com/commentaries/kad/isaiah/40.htm'
-  quote: 'the author of chapters 40-66 has the captivity as his fixed standpoint'
-- where: "setting"
-  claim: "Isaiah 40:1–11 is the prologue / opening of the new section (Delitzsch)"
-  key: "delitzsch"
-  url: 'https://biblehub.com/commentaries/kad/isaiah/40.htm'
-  quote: 'The first part of this address (Isaiah 40:1-11) may be regarded as the prologue to the whole twenty-seven.'
-- where: "setting"
   claim: "The exiles felt Jehovah had turned away from them (verse 27)"
   key: "delitzsch"
   url: 'https://biblehub.com/commentaries/kad/isaiah/40.htm'
@@ -401,19 +358,28 @@ claims:
   key: "bd-jehovah"
   url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jehovah?lang=eng'
   quote: 'Jehovah is the premortal Jesus Christ and came to earth being born of Mary'
-
-- where: "setting"
-  claim: "Even scholars arguing multiple authorship recognize Isaiah's language and themes throughout the collection"
-  key: "jackson-isaiah-reason-faith"
-  url: "https://rsc.byu.edu/reason-faith/isaiah-book-mormon"
-  quote: 'even critical scholars who argue for multiple authorship see a great deal of Isaiah son of Amoz throughout the entire collection, pointing to language and themes that were carried on in the later chapters.'
 - where: 'note 40:1 “Who is being told to comfort?”'
   claim: "One interpretation places the opening's plural commands and herald voices in the heavenly council"
   key: "mcconkie-premortal-councils"
   url: "https://rsc.byu.edu/apocryphal-writings-latter-day-saints/premortal-existence-foreordinations-heavenly-councils"
   quote: 'suggest that “the setting is the heavenly council in which Yahweh addresses his heralds.”'
-- where: "thread"
-  claim: "The unnamed audience of the plural commands has been interpreted as the heavenly council"
-  key: "mcconkie-premortal-councils"
-  url: "https://rsc.byu.edu/apocryphal-writings-latter-day-saints/premortal-existence-foreordinations-heavenly-councils"
-  quote: 'The audience being addressed is not identified. … suggest that “the setting is the heavenly council in which Yahweh addresses his heralds.”'
+- where: "setting"
+  claim: "Nebuchadnezzar burned the temple, the palace and the houses of Jerusalem"
+  key: "lds-scriptures"
+  url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+  quote: 'And he burnt the house of the Lord, and the king’s house, and all the houses of Jerusalem'
+- where: "setting"
+  claim: "Babylon exiled waves of Judah's elites over some twenty years"
+  key: "matson-between-testaments"
+  url: 'https://rsc.byu.edu/new-testament-history-culture-society/between-testaments'
+  quote: 'Instead of scattering the inhabitants of Judah throughout the empire, the Babylonians focused on exiling waves of Judahite elites over a twenty-year period.'
+- where: "setting"
+  claim: "The exiles were not free to return but were not prisoners"
+  key: "draper-exile"
+  url: 'https://rsc.byu.edu/sperry-symposium-classics-old-testament/prophets-exile'
+  quote: 'were not free to return to their homeland, they were not prisoners, either.'
+- where: "setting"
+  claim: "Nephi read Isaiah to his people from the brass plates"
+  key: "lds-scriptures"
+  url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19?lang=eng'
+  quote: 'I did read many things to them, which were engraven upon the plates of brass'
