@@ -13,55 +13,20 @@ claims:
     quote: 'The exact timing of Malachi’s ministry is uncertain'
   # ---------- setting ----------
   - where: setting
-    claim: 'The Hebrew text of Malachi has three chapters'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml'
-    quote: '<chapter osisID="Mal.3">'
+    claim: 'The biblical and historical records are silent about Judea for the next century and a half (after the time of Malachi, named in the paragraph before)'
+    key: matson-bridging
+    url: 'https://rsc.byu.edu/learn-me/bridging-biblical-gap'
+    quote: 'The biblical and historical records are silent regarding Judea and the events of the next century and a half.'
   - where: setting
-    claim: 'Hebrew 3:23 is the King James 4:5, the verse that names Elijah (the file’s own note gives the numbering)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml'
-    quote: '<note>KJV:Mal.4.5</note>'
+    claim: 'Judea was largely unaffected by Persian politics'
+    key: matson-bridging
+    url: 'https://rsc.byu.edu/learn-me/bridging-biblical-gap'
+    quote: 'Although the Persians engaged in a variety of political and cultural entanglements, the inhabitants of Judea were primarily unaffected by them.'
   - where: setting
-    claim: 'Hebrew 3:19 is the King James 4:1 (and 3:24 is 4:6)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml'
-    quote: '<note>KJV:Mal.4.1</note>'
-  - where: setting
-    claim: 'Hebrew 3:24 is the King James 4:6, the last verse'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml'
-    quote: '<note>KJV:Mal.4.6</note>'
-  - where: setting
-    claim: 'Malachi preached to the Jews in Jerusalem after they returned from exile'
-    key: scripture-helps-mal
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/49-malachi?lang=eng'
-    quote: 'Malachi was a prophet who preached to the Jews in Jerusalem after they returned from Babylonian exile.'
-  - where: setting
-    claim: 'Jesus commanded the Nephites to write the words the Father gave to Malachi'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/24?lang=eng'
-    quote: 'he commanded them that they should write the words which the Father had given unto Malachi'
-  - where: setting
-    claim: 'Moroni quoted chapter 4 to Joseph Smith with a little variation from the Bible'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng'
-    quote: 'he quoted also the fourth or last chapter of the same prophecy, though with a little variation from the way it reads in our Bibles'
-  - where: setting
-    claim: 'Moroni’s visit, when he quoted Malachi, was on September 21, 1823'
-    key: scripture-helps-mal
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/49-malachi?lang=eng'
-    quote: 'When the angel Moroni appeared to the 17-year-old Joseph Smith on the evening of September 21, 1823, he quoted Malachi’s prophecy'
-  - where: setting
-    claim: 'Elijah appeared in the Kirtland Temple on April 3, 1836'
-    key: scripture-helps-mal
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/49-malachi?lang=eng'
-    quote: 'Twelve and a half years later, on April 3, 1836, Elijah appeared to Joseph Smith and Oliver Cowdery in the newly dedicated Kirtland Temple.'
-  - where: setting
-    claim: 'Elijah said in Kirtland that the time spoken of by Malachi had fully come'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/110?lang=eng'
-    quote: 'Behold, the time has fully come, which was spoken of by the mouth of Malachi'
+    claim: 'Judea was a Persian province until it passed to Alexander the Great in 334 B.C.'
+    key: bd-persia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng'
+    quote: 'Judea was a subject province to the Persian Empire from 530 until 334 B.C., when it passed, along with the other provinces of that empire, into the hands of Alexander the Great.'
   # ---------- thread ----------
   - where: thread
     claim: 'The words of verse 1 for the proud and the wicked point back to the people’s complaint in 3:15'
@@ -69,10 +34,25 @@ claims:
     url: 'https://biblehub.com/commentaries/kad/malachi/4.htm'
     quote: 'point back to Malachi 3:15'
   - where: thread
-    claim: 'Malachi 4:2 text (“you that fear my name”) and 4:6 text'
+    claim: 'Those the people called blessed are the ones the fire consumes'
+    key: keil-malachi
+    url: 'https://biblehub.com/commentaries/kad/malachi/4.htm'
+    quote: 'Those who are called blessed by the murmuring nation will be consumed by the fire, as stubble is burned up'
+  - where: thread
+    claim: 'Verse 4: they are to be mindful of the ordinances so that the Lord when He comes may not smite the land with the ban'
+    key: keil-malachi
+    url: 'https://biblehub.com/commentaries/kad/malachi/4.htm'
+    quote: 'These they are to be mindful to observe, that the Lord when He comes may not smite the land with the ban.'
+  - where: thread
+    claim: 'Malachi 4:2 text (“you that fear my name”)'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/mal/4?lang=eng'
     quote: 'But unto you that fear my name shall the Sun of righteousness arise with healing in his wings'
+  - where: thread
+    claim: 'Latter-day teaching reads the roots and branches of verse 1 with the sealing of generations (verse 6)'
+    key: christofferson-sealing-power
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2023/10/15christofferson?lang=eng'
+    quote: 'Without the sealings that create eternal families and link generations here and hereafter, we would be left in eternity with neither roots nor branches—that is, neither ancestry nor posterity.'
   # ---------- note 4:1 The day answers the people’s complaint ----------
   - where: 'note 4:1 “The day answers the people’s complaint”'
     claim: 'zedim, “the proud,” occurs in Malachi in 3:15 (this is the form there)'

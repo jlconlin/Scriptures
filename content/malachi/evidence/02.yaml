@@ -14,20 +14,20 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'The first part of the book (1:1–2:9) is addressed to the priesthood'
-    key: bd-malachi
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/malachi?lang=eng'
-    quote: 'The first part (Mal. 1:1–2:9) is addressed to the priesthood, reproving them for their neglect of service to God.'
+    claim: 'The returning exiles found the land inhabited by peoples with different religious, cultural and political expectations'
+    key: matson-bridging
+    url: 'https://rsc.byu.edu/learn-me/bridging-biblical-gap'
+    quote: 'they found the land they were returning to inhabited by peoples who had different religious, cultural, and political expectations than their own'
   - where: 'setting'
-    claim: 'The second part (2:10–4:6) is addressed to the people: marriage outside the covenant, divorces from wives within the covenant, neglect of tithe paying'
-    key: bd-malachi
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/malachi?lang=eng'
-    quote: 'The second part (2:10–4:6) is addressed to the people, speaking against marriage outside the covenant, divorces from wives within the covenant, and neglect of tithe paying'
+    claim: 'Reestablishing the returned community took more than a hundred years'
+    key: matson-bridging
+    url: 'https://rsc.byu.edu/learn-me/bridging-biblical-gap'
+    quote: 'The reestablishment of these reformed Jewish communities would take over a hundred years to be realized.'
   - where: 'setting'
-    claim: 'Malachi may have been a contemporary of Ezra and Nehemiah'
-    key: scripture-helps-mal
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/49-malachi?lang=eng'
-    quote: 'meaning Malachi may have been a contemporary of Ezra and Nehemiah.'
+    claim: 'The people covenanted not to give their daughters to, or take daughters from, the people of the land'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/10?lang=eng'
+    quote: 'And that we would not give our daughters unto the people of the land, nor take their daughters for our sons'
   - where: 'setting'
     claim: 'Ezra was told that the people, priests and Levites had not separated themselves from the people of the lands'
     key: lds-scriptures
@@ -39,30 +39,15 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/13?lang=eng'
     quote: 'In those days also saw I Jews that had married wives of Ashdod, of Ammon, and of Moab:'
   - where: 'setting'
-    claim: 'Verse 15 is uncertain in the Hebrew (NIV note)'
-    key: niv
-    url: 'https://www.biblegateway.com/passage/?search=Malachi+2%3A10-17&version=NIV'
-    quote: 'Malachi 2:15 The meaning of the Hebrew for the first part of this verse is uncertain.'
+    claim: 'Their children could not speak the Jews’ language'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/13?lang=eng'
+    quote: 'and could not speak in the Jews’ language'
   - where: 'setting'
-    claim: 'Verse 3: translators differ (NIV note, alternative reading)'
-    key: niv
-    url: 'https://www.biblegateway.com/passage/?search=Malachi+2%3A1-9&version=NIV'
-    quote: 'Malachi 2:3 Or will blight your grain'
-  - where: 'setting'
-    claim: 'Verse 12: the NRSVUE note says the traditional text has “arouse”'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Malachi+2%3A10-17&version=NRSVUE'
-    quote: '2.12 Q ms Compare Gk: MT arouse'
-  - where: 'setting'
-    claim: 'Verse 16: the NRSVUE has “I hate” where its note says the Hebrew has “he hates”'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Malachi+2%3A10-17&version=NRSVUE'
-    quote: '2.16 Cn: Heb he hates'
-  - where: 'setting'
-    claim: 'The Savior quoted all of Malachi 3 and 4 to the Nephites'
-    key: bd-malachi
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/malachi?lang=eng'
-    quote: 'All of Mal. 3 and 4 was quoted by the Savior to the Nephites, as recorded in 3 Ne. 24 and 25.'
+    claim: 'Malachi’s message supported the reforms of his contemporaries Nehemiah and Ezra'
+    key: vandyke-ogden-twelve
+    url: 'https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets'
+    quote: 'Malachi’s bold message provided encouragement and credibility to the reforms instituted by his contemporaries Nehemiah (the governor) and Ezra (the priest).'
 
   # ---- thread ----
   - where: 'thread'
@@ -75,11 +60,6 @@ claims:
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Mal.xml'
     quote: 'מַדּ֗וּעַ נִבְגַּד֙ אִ֣ישׁ בְּ/אָחִ֔י/ו לְ/חַלֵּ֖ל בְּרִ֥ית אֲבֹתֵֽי/נוּ'
-  - where: 'thread'
-    claim: 'The book takes the form of a dialogue between the Lord and the people'
-    key: scripture-helps-mal
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/49-malachi?lang=eng'
-    quote: 'Malachi’s writings take a distinctive literary form: a series of exchanges in a dialogue between the Lord and the people.'
   - where: 'thread'
     claim: 'The question of 2:17 is answered in 3:1: the Lord replies that He will come'
     key: keil-malachi
