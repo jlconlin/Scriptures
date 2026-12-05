@@ -17,25 +17,25 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/8?lang=eng'
     quote: 'And it came to pass in the sixth year, in the sixth month, in the fifth day of the month'
   - where: setting
-    claim: 'The Bible Dictionary begins Ezekiel’s ministry in 592 B.C. and places him at Tel Abib on the Chebar'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: 'He settled at Tel Abib on the Chebar and prophesied during a period of 22 years, 592–570 B.C.'
+    claim: 'Manasseh set an idol of the grove in the temple'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/21?lang=eng'
+    quote: 'And he set a graven image of the grove that he had made in the house'
+  - where: setting
+    claim: 'Josiah’s reform did not turn the Lord’s wrath'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=eng'
+    quote: 'Notwithstanding the LORD turned not from the fierceness of his great wrath'
+  - where: setting
+    claim: 'After Josiah idolatry returned in Judah'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'Despite Josiah’s efforts, the hearts of the people failed to turn toward the Lord, and idolatrous attitudes would again show their face in the kingdom of Judah.'
   - where: setting
     claim: 'Ezekiel is with the exiles at Tel-abib by the river Chebar'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/3?lang=eng'
     quote: 'Then I came to them of the captivity at Tel-abib, that dwelt by the river of Chebar'
-  - where: setting
-    claim: 'The siege of Jerusalem begins in the ninth year by the book’s own dates'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/24?lang=eng'
-    quote: 'the king of Babylon set himself against Jerusalem this same day'
-  - where: setting
-    claim: 'The ninth year, tenth month, tenth day is the date of 24:1'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/24?lang=eng'
-    quote: 'Again in the ninth year, in the tenth month, in the tenth day of the month'
   - where: setting
     claim: 'In chapter 4 Ezekiel is told to draw Jerusalem on a tile'
     key: lds-scriptures
@@ -46,33 +46,8 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/4?lang=eng'
     quote: 'and thou shalt lay siege against it. This shall be a sign to the house of Israel.'
-  - where: setting
-    claim: 'In chapter 4 he lies on his side for a set number of days and eats bread made for those days'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/4?lang=eng'
-    quote: 'according to the number of the days that thou shalt lie upon thy side, three hundred and ninety days shalt thou eat thereof'
-  - where: setting
-    claim: 'The acted siege has its own “days”, which 5:2 refers to'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/4?lang=eng'
-    quote: 'till thou hast ended the days of thy siege'
-  - where: setting
-    claim: 'The city of 5:2 is the one portrayed on the tile'
-    key: clarke-commentary
-    url: 'https://biblehub.com/commentaries/clarke/ezekiel/5.htm'
-    quote: 'Another third part he was to cut in small portions about the city, (that figure which he had pourtrayed upon the brick)'
-  - where: setting
-    claim: 'At verse 5 the figure is dropped and the Lord speaks in plain terms'
-    key: clarke-commentary
-    url: 'https://biblehub.com/commentaries/clarke/ezekiel/5.htm'
-    quote: 'The type or allegory is then dropped, and God is introduced declaring in plain terms the vengeance that was coming on the whole nation'
 
   # ---- thread ----
-  - where: thread
-    claim: 'The speech gives the cause of the judgment in verses 5–9 and its nature in verses 10–17'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/5.htm'
-    quote: 'in which the judgment that is announced is laid down as to its cause (5-9) and as to its nature (10-17)'
   - where: thread
     claim: 'The penalties come from the warnings of Leviticus 26 (scatter, and a sword drawn after)'
     key: lds-scriptures
@@ -83,11 +58,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/6?lang=eng'
     quote: 'Yet will I leave a remnant, that ye may have some that shall escape the sword among the nations'
-  - where: thread
-    claim: 'The knife of verse 1 is the Hebrew word for sword (cherev)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ezek.xml'
-    quote: 'חֶ֣רֶב'
 
   # ---- section plains ----
   - where: section 1 plain

@@ -7,25 +7,20 @@ claims:
     quote: 'a priest among the Israelites who were carried away to Babylon in about 597 BC'
 
   - where: 'setting'
+    claim: 'Solomon’s temple was burned and destroyed by Nebuchadnezzar'
+    key: bd-temple-of-solomon
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/temple-of-solomon?lang=eng'
+    quote: 'Finally it was burned to the ground and utterly destroyed by Nebuchadnezzar (2 Kgs. 25:9)'
+  - where: 'setting'
+    claim: 'Cyrus conquered Babylon in 538 B.C.'
+    key: bd-persia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng'
+    quote: 'conquered Babylon (538 B.C.)'
+  - where: 'setting'
     claim: 'Ezekiel was earlier brought in the visions of God to Jerusalem and its temple'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/8?lang=eng'
     quote: 'brought me in the visions of God to Jerusalem, to the door of the inner gate that looketh toward the north'
-  - where: 'setting'
-    claim: 'Chapters 40–48 are the fourth division of the book'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: '(4) 40–48, visions of the reconstruction of the temple and its worship'
-  - where: 'setting'
-    claim: 'Chapters 40–48 are unlike other prophecy'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: 'Ezek. 40–48 is unique in prophecy'
-  - where: 'setting'
-    claim: 'Chapters 47–48 are called the description of the latter-day temple in Jerusalem'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: 'the description of the latter-day temple in Jerusalem'
   - where: 'setting'
     claim: 'The promise of a sanctuary in chapter 37 is joined to the temple of chapters 40–47'
     key: lund-ezekiel
@@ -33,9 +28,14 @@ claims:
     quote: 'The temple will be rebuilt in Jerusalem again (Ezekiel 37:26–28; chapters 40–47).'
   - where: 'setting'
     claim: 'Elder Talmage wrote that the temple of the vision has not been built'
-    key: ot-manual-27
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-27?lang=eng'
+    key: talmage-house-of-the-lord
+    url: 'https://www.gutenberg.org/ebooks/45149.html.images'
     quote: 'Certain it is that the Temple of the vision has not yet been builded.'
+  - where: 'setting'
+    claim: 'Chapters 47–48 are called the description of the latter-day temple in Jerusalem'
+    key: bd-ezekiel
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
+    quote: 'the description of the latter-day temple in Jerusalem'
   - where: 'setting'
     claim: 'Joseph Smith taught that Jerusalem and the temple must be rebuilt before the Savior appears'
     key: ttp-joseph-smith-21
@@ -46,17 +46,17 @@ claims:
     key: ttp-joseph-smith-21
     url: 'https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith/chapter-21?lang=eng'
     quote: 'and all this must be done before the Son of Man will make His appearance'
-  - where: 'setting'
-    claim: 'The same statement of Joseph Smith is given for chapters 40–48'
-    key: scripture-helps-ezek
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/43-ezekiel-1-3-33-34-36-37?lang=eng'
-    quote: 'It will take some time to rebuild the walls of the city and the temple'
 
   - where: 'thread'
-    claim: 'Elder Talmage, as the manual prints him, on the exclusiveness of the plan'
-    key: ot-manual-27
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-27?lang=eng'
-    quote: 'The plan provided for even greater exclusiveness than had characterized the sacred area of the Temple of Solomon'
+    claim: 'Elder Talmage on the double courts and the exclusiveness of the plan'
+    key: talmage-house-of-the-lord
+    url: 'https://www.gutenberg.org/ebooks/45149.html.images'
+    quote: 'The plan provided for even greater exclusiveness than had characterized the sacred area of the Temple of Solomon; the double courts contributed to this end.'
+  - where: 'thread'
+    claim: 'The stairs take the reader progressively higher'
+    key: rennaker-holiness
+    url: 'https://rsc.byu.edu/ascending-mountain-lord/approaching-holiness-sacred-space-ezekiels-temple-vision'
+    quote: 'the audience moves progressively higher up the temple compound'
 
   - where: 'section 2 plain'
     claim: '“Looketh” toward the east is “faces” (footnote 6b)'

@@ -22,20 +22,20 @@ claims:
     quote: 'prophesied during a period of 22 years, 592–570 B.C.'
 
   - where: 'setting'
-    claim: 'The chapter before compares Jerusalem to a vine to be burned'
+    claim: 'Egypt had taxed the people; Babylon had pillaged the temple and treasury and exiled part of the city, leaving it in financial ruin'
+    key: tolley-imprisonment
+    url: 'https://rsc.byu.edu/vol-20-no-3-2019/imprisonment-jeremiah-its-historical-context'
+    quote: 'Egypt had heavily taxed the people (2 Kings 23:33), and Babylon had pillaged the temple and national coffers and had exiled a portion of the inhabitants, leaving the state in financial ruin'
+  - where: 'setting'
+    claim: 'Zedekiah was made king by the king of Babylon'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/15?lang=eng'
-    quote: 'Jerusalem, as a useless vine, will be burned.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/24?lang=eng'
+    quote: 'And the king of Babylon made Mattaniah his father’s brother king in his stead, and changed his name to Zedekiah.'
   - where: 'setting'
-    claim: 'The chapter removes a false confidence in Israel’s election by showing that by nature Israel is no better than other nations'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/16.htm'
-    quote: 'which shows that by nature Israel is no better than other nations'
-  - where: 'setting'
-    claim: 'The chapter divides into sin (2–34), punishment (35–52), and restoration (53–63)'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/16.htm'
-    quote: 'in the second, the announcement of the punishment (vv. 35-52); and in the third, the restoration of Israel to favour (Ezekiel 16:53-63)'
+    claim: 'The siege of Jerusalem begins in the ninth year (24:1–2)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/24?lang=eng'
+    quote: 'the king of Babylon set himself against Jerusalem this same day'
   - where: 'setting'
     claim: 'The Church’s footnotes to the chapter point to Hosea 2'
     key: lds-scriptures
@@ -46,32 +46,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/16?lang=eng'
     quote: 'Jer. 3:7 (7–8, 10); Ezek. 23:2'
-  - where: 'setting'
-    claim: 'The imagery is among the most scathing in scripture and compares idolatry to adultery'
-    key: ot-manual-26
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-26?lang=eng'
-    quote: 'The imagery Ezekiel uses in 16:30–34 is some of the most scathing in all the scriptures. Comparing idolatry to adultery'
-  - where: 'setting'
-    claim: 'The daughter is Jerusalem as representative of the nation; the husband is the Lord'
-    key: ot-manual-26
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-26?lang=eng'
-    quote: 'Daughter indicates Jerusalem, a representative of Judah or Israel. The husband represents the Lord'
-  - where: 'setting'
-    claim: 'The lovers are false gods'
-    key: lund-ezekiel
-    url: 'https://rsc.byu.edu/isaiah-prophets/ezekiel-prophet-judgment-prophet-promise'
-    quote: 'Israel actually gave gifts to her lovers—the false gods (verses 26–34)'
-  - where: 'setting'
-    claim: 'The lovers are also foreign powers: Egypt, Assyria, and the Chaldeans'
-    key: lund-ezekiel
-    url: 'https://rsc.byu.edu/isaiah-prophets/ezekiel-prophet-judgment-prophet-promise'
-    quote: 'Because they had committed whoredoms with Egypt, Assyria, and the Chaldeans, they were facing destruction.'
-  - where: 'setting'
-    claim: 'Chapter 23 tells of two sisters, Samaria and Jerusalem'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/23?lang=eng'
-    quote: 'Two sisters, Samaria and Jerusalem, committed whoredoms by worshipping idols'
-
   - where: 'thread'
     claim: 'The Hebrew verb “remember” (zakar, H2142) stands in 16:22, 43, 60, 61, and 63 (scripts/hebrew.mjs ezekiel --word 2142)'
     key: oshb-wlc

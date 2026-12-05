@@ -24,70 +24,72 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'In the seventh year elders came to inquire of the Lord'
+    claim: 'Zedekiah was weak, vacillating and fearful of public opinion'
+    key: tolley-imprisonment
+    url: 'https://rsc.byu.edu/vol-20-no-3-2019/imprisonment-jeremiah-its-historical-context'
+    quote: 'Zedekiah was a well-intentioned leader (Jeremiah 38:14–16), but he was weak, vacillating, and fearful of public opinion'
+  - where: 'setting'
+    claim: 'Political groups pressed Zedekiah throughout his reign to break his oath to Nebuchadnezzar'
+    key: tolley-imprisonment
+    url: 'https://rsc.byu.edu/vol-20-no-3-2019/imprisonment-jeremiah-its-historical-context'
+    quote: 'Throughout Zedekiah’s reign, various political groups pressured Zedekiah to break his oath of allegiance to Nebuchadnezzar.'
+  - where: 'setting'
+    claim: 'Elders came to inquire of the Lord'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/20?lang=eng'
     quote: 'certain of the elders of Israel came to inquire of the Lord, and sat before me'
   - where: 'setting'
-    claim: 'Chapter 20 begins with the same question to the prophet'
+    claim: 'Chapter 20 answered with the abominations of their fathers'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/20?lang=eng'
-    quote: 'Wilt thou judge them, son of man, wilt thou judge them? cause them to know the abominations of their fathers'
+    quote: 'cause them to know the abominations of their fathers'
   - where: 'setting'
     claim: 'Chapter 20 reviews Israel’s history from Egypt to Ezekiel’s day'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/20?lang=eng'
     quote: 'From the time of their deliverance from Egypt to the day of Ezekiel'
   - where: 'setting'
-    claim: 'Chapter 22 is appended to the prediction of judgment in chapter 21 as a description of the sins that occasion it'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/22.htm'
-    quote: 'To the prediction of the judgment in Ezekiel 21 there is appended another description of the sins of Jerusalem and Israel, by which this judgment is occasioned.'
-  - where: 'setting'
-    claim: 'The chapter contains three words of God, connected in substance and design'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/22.htm'
-    quote: 'The chapter contains three words of God, which are connected together both in substance and design'
-  - where: 'setting'
-    claim: 'The opening question continues the reproof that began at 20:4'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/22.htm'
-    quote: 'proves this address to be a continuation of the reproof of Israel''s sins, which commenced in Ezekiel 20:4'
-  - where: 'setting'
-    claim: 'Chapters 1–24 are the first division of the book, judgment on Jerusalem and the nation'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: '(1) 1–24, prophecies of judgment against Jerusalem and the nation'
-  - where: 'setting'
-    claim: 'Chapter 22 is one of the chapters whose major theme is that Jerusalem will be destroyed'
-    key: lund-ezekiel
-    url: 'https://rsc.byu.edu/isaiah-prophets/ezekiel-prophet-judgment-prophet-promise'
-    quote: 'It is the major theme of chapters 4, 5, 6,7, 8, 9, 11,12, 15, 19, 21, 22, and 24.'
-  - where: 'setting'
-    claim: 'The question that theme answers'
-    key: lund-ezekiel
-    url: 'https://rsc.byu.edu/isaiah-prophets/ezekiel-prophet-judgment-prophet-promise'
-    quote: 'Is Jerusalem really going to be destroyed?'
-  - where: 'setting'
-    claim: 'The list of sins alludes to Leviticus'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/22.htm'
-    quote: 'the allusion to Leviticus 18 and 19 is very obvious'
-  - where: 'setting'
-    claim: 'The review of the ranks is like Zephaniah 3:3–4'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/22.htm'
-    quote: 'which is so similar to the one before us, that Ezekiel appears to have had it in his mind'
-  - where: 'setting'
-    claim: 'Verse 28 repeats chapter 13 on the false prophets'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/22.htm'
-    quote: 'is repeated for the most part verbatim from Ezekiel 13:10'
-  - where: 'setting'
-    claim: 'The gap of verse 30 is that of 13:5'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/22.htm'
-    quote: 'who did not enter into the gap according to Ezekiel 13:5'
+    claim: 'Chapter 21 set the sword of the king of Babylon against Jerusalem'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/21?lang=eng'
+    quote: 'that the sword of the king of Babylon may come'
+
+  # ---------- thread ----------
+  - where: 'thread'
+    claim: '“Blood” heads the charges (verse 3)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/22?lang=eng'
+    quote: 'The city sheddeth blood in the midst of it'
+  - where: 'thread'
+    claim: 'Three words of the Lord, each opening with the same formula (verses 1, 17, 23)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/22?lang=eng'
+    quote: 'the word of the Lord came unto me, saying'
+  - where: 'thread'
+    claim: 'The house of Israel become dross (verse 18)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/22?lang=eng'
+    quote: 'the house of Israel is to me become dross'
+  - where: 'thread'
+    claim: 'Melted in the midst of Jerusalem (verses 19–22)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/22?lang=eng'
+    quote: 'ye shall be melted in the midst thereof'
+  - where: 'thread'
+    claim: 'The princes in the midst thereof (verse 27)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/22?lang=eng'
+    quote: 'Her princes in the midst thereof are like wolves ravening the prey'
+  - where: 'thread'
+    claim: 'The search ends with none found (verse 30)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/22?lang=eng'
+    quote: 'but I found none'
+  - where: 'thread'
+    claim: 'The last word closes with judgment (verse 31)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/22?lang=eng'
+    quote: 'their own way have I recompensed upon their heads'
 
   # ---------- section plain ----------
   - where: 'section 2 plain'

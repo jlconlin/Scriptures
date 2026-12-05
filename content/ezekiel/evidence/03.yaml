@@ -1,6 +1,6 @@
 chapter: 3
 claims:
-  # ---------- when, setting ----------
+  # ---------- when, setting, thread ----------
   - where: 'when'
     claim: 'The vision that chapter 3 continues is dated to the fifth year of king Jehoiachin''s captivity'
     key: lds-scriptures
@@ -12,45 +12,65 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
     quote: 'prophesied during a period of 22 years, 592–570 B.C.'
   - where: 'setting'
-    claim: 'The vision is dated to the fifth year of the captivity and set among the captives by the river of Chebar'
+    claim: 'The exiles lived as a colony at Tel-abib on the Chebar'
+    key: lund-ezekiel
+    url: 'https://rsc.byu.edu/isaiah-prophets/ezekiel-prophet-judgment-prophet-promise'
+    quote: 'which seems to have been a colony of the Jewish exiles on the river Chebar'
+  - where: 'setting'
+    claim: 'Babylon exiled waves of Judah''s elites rather than scattering the people'
+    key: matson-between-testaments
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/between-testaments'
+    quote: 'Instead of scattering the inhabitants of Judah throughout the empire, the Babylonians focused on exiling waves of Judahite elites over a twenty-year period.'
+  - where: 'setting'
+    claim: 'The princes, mighty men, craftsmen and smiths were carried away with Jehoiachin'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/24?lang=eng'
+    quote: 'and all the princes, and all the mighty men of valour, even ten thousand captives, and all the craftsmen and smiths'
+  - where: 'setting'
+    claim: 'Ezekiel was a priest carried away with Jehoiachin, settled at Tel Abib on the Chebar'
+    key: bd-ezekiel
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
+    quote: 'A priest of the family of Zadok, and one of the captives carried away by Nebuchadnezzar along with Jehoiachin. He settled at Tel Abib on the Chebar'
+  - where: 'setting'
+    claim: 'Ezekiel saw the glory of the Lord among the captives by the river of Chebar'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=eng'
     quote: 'as I was among the captives by the river of Chebar, that the heavens were opened, and I saw visions of God.'
   - where: 'setting'
-    claim: 'About 592 B.C.'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: 'prophesied during a period of 22 years, 592–570 B.C.'
+    claim: 'The people are called a rebellious house'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/2?lang=eng'
+    quote: 'And they, whether they will hear, or whether they will forbear, (for they are a rebellious house,) yet shall know that there hath been a prophet among them.'
   - where: 'setting'
     claim: 'The roll was held out in a hand in 2:9–10'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/2?lang=eng'
     quote: 'behold, an hand was sent unto me; and, lo, a roll of a book was therein;'
   - where: 'setting'
-    claim: 'Ezekiel lived at Tel-abib on the Chebar'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: 'He settled at Tel Abib on the Chebar'
-  - where: 'setting'
-    claim: 'The symbolic acts of chapters 4–5 follow, performed in his house'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/3.htm'
-    quote: 'he is to perform in his own house what is commanded him in Ezekiel 4 and 5'
-  - where: 'setting'
-    claim: 'The watchman''s charge returns in Ezekiel 33:7–9'
+    claim: 'He has not yet gone to the exiles: he is told to go to them of the captivity'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/33?lang=eng'
-    quote: 'So thou, O son of man, I have set thee a watchman unto the house of Israel; therefore thou shalt hear the word at my mouth, and warn them from me.'
-  - where: 'setting'
-    claim: 'Chapters 33–39 are the book''s prophecies of restoration, after the judgments of 1–24'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: '(1) 1–24, prophecies of judgment against Jerusalem and the nation; (2) 25–32, prophecies against Israel’s enemies; (3) 33–39, prophecies of restoration'
-  - where: 'setting'
-    claim: 'The dumbness is lifted when word comes that the city is smitten (33:21–22)'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/3?lang=eng'
+    quote: 'And go, get thee to them of the captivity, unto the children of thy people, and speak unto them'
+  - where: 'thread'
+    claim: 'Verse 10: receive the words in the heart'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/33?lang=eng'
-    quote: 'one that had escaped out of Jerusalem came unto me, saying, The city is smitten.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/3?lang=eng'
+    quote: 'Son of man, all my words that I shall speak unto thee receive in thine heart, and hear with thine ears.'
+  - where: 'thread'
+    claim: 'Verse 19: the watchman who warns has delivered his soul though the wicked turn not'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/3?lang=eng'
+    quote: 'Yet if thou warn the wicked, and he turn not from his wickedness, nor from his wicked way, he shall die in his iniquity; but thou hast delivered thy soul.'
+  - where: 'thread'
+    claim: 'Verse 11: whether they will hear or forbear'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/3?lang=eng'
+    quote: 'and tell them, Thus saith the Lord God; whether they will hear, or whether they will forbear.'
+  - where: 'thread'
+    claim: 'Verse 27: he speaks when the Lord opens his mouth; he that heareth, let him hear'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/3?lang=eng'
+    quote: 'But when I speak with thee, I will open thy mouth, and thou shalt say unto them, Thus saith the Lord God; He that heareth, let him hear; and he that forbeareth, let him forbear'
 
   # ---------- section plain ----------
   - where: 'section 2 plain'

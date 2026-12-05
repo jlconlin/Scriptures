@@ -19,10 +19,15 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'Chapters 33–39 are the book’s prophecies of restoration; chapters 25–32 are against Israel’s enemies'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: '(2) 25–32, prophecies against Israel’s enemies; (3) 33–39, prophecies of restoration'
+    claim: 'Jeremiah told the exiles the Lord would visit them after seventy years at Babylon'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/29?lang=eng'
+    quote: 'That after seventy years be accomplished at Babylon I will visit you'
+  - where: 'setting'
+    claim: 'Judah’s land was emptied: the temple and city burned, only the poor left'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
+    quote: 'But the captain of the guard left of the poor of the land to be vinedressers and husbandmen.'
   - where: 'setting'
     claim: 'Chapter 34 promises that the Lord will gather the flock to their own land'
     key: lds-scriptures
@@ -38,28 +43,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/37?lang=eng'
     quote: 'I will open your graves, and cause you to come up out of your graves, and bring you into the land of Israel.'
-  - where: 'setting'
-    claim: 'Chapter 39 continues the prophecy with Gog’s fall and burial'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/39?lang=eng'
-    quote: 'And seven months shall the house of Israel be burying of them, that they may cleanse the land.'
-  - where: 'setting'
-    claim: 'John uses the names Gog and Magog'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rev/20?lang=eng'
-    quote: 'Gog and Magog, to gather them together to battle'
-  - where: 'setting'
-    claim: 'D&C 29:21 appeals to Ezekiel by name'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/29?lang=eng'
-    quote: 'according as it is spoken by the mouth of Ezekiel the prophet'
-
-  # ---------- thread ----------
-  - where: 'thread'
-    claim: 'The chapter falls into three parts: the summons of Gog (1–9), his motive and the Lord’s purpose (10–16), and the judgment (17–23)'
-    key: keil-ezekiel
-    url: 'https://biblehub.com/commentaries/kad/ezekiel/38.htm'
-    quote: 'with the intention of plundering Israel, now dwelling in security, that the Lord may sanctify Himself upon him before all the world (Ezekiel 38:10-16)'
 
   # ---------- note 38:2 Gog ----------
   - where: 'note 38:8 “Two battles under one name”'

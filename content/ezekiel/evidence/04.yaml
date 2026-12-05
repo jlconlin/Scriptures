@@ -16,16 +16,6 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/8?lang=eng'
     quote: 'And it came to pass in the sixth year, in the sixth month, in the fifth day of the month'
   - where: 'setting'
-    claim: 'The book''s first date is the fifth year of Jehoiachin''s captivity'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=eng'
-    quote: 'In the fifth day of the month, which was the fifth year of king Jehoiachin’s captivity,'
-  - where: 'setting'
-    claim: 'About 592 B.C.'
-    key: bd-ezekiel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng'
-    quote: 'prophesied during a period of 22 years, 592–570 B.C.'
-  - where: 'setting'
     claim: 'Ezekiel is a priest'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=eng'
@@ -51,11 +41,6 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/3?lang=eng'
     quote: 'And I will make thy tongue cleave to the roof of thy mouth, that thou shalt be dumb, and shalt not be to them a reprover'
   - where: 'setting'
-    claim: 'Nebuchadnezzar had twice taken captives, and Jerusalem was still intact until the third siege'
-    key: ot-manual-26
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-26?lang=eng'
-    quote: 'Twice Nebuchadnezzar had gone to war against Judah and taken captives both times. Both times, however, he retreated, thinking he had taught Judah a lesson. So Jerusalem was still intact until the third siege'
-  - where: 'setting'
     claim: 'The siege begins in the ninth year, tenth month, tenth day'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/24?lang=eng'
@@ -66,10 +51,25 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/24?lang=eng'
     quote: 'the king of Babylon set himself against Jerusalem this same day'
   - where: 'setting'
-    claim: 'The explanation in chapter 5 begins “This is Jerusalem”'
+    claim: 'Nebuchadnezzar set Zedekiah on the throne after an oath of allegiance to Babylon'
+    key: tolley-imprisonment
+    url: 'https://rsc.byu.edu/vol-20-no-3-2019/imprisonment-jeremiah-its-historical-context'
+    quote: 'Zedekiah was placed on the throne at age twenty-one by Nebuchadnezzar after swearing an oath of allegiance to Babylon (2 Kings 24:17–18).'
+  - where: 'setting'
+    claim: 'Zedekiah joined Egypt and rebelled against Babylon'
+    key: tolley-imprisonment
+    url: 'https://rsc.byu.edu/vol-20-no-3-2019/imprisonment-jeremiah-its-historical-context'
+    quote: 'Zedekiah gave in to the pressures and joined an alliance with Egypt to rebel against Babylon'
+  - where: 'setting'
+    claim: 'The neighbouring kings sent messengers to Zedekiah in Jerusalem'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/5?lang=eng'
-    quote: 'Thus saith the Lord God; This is Jerusalem: I have set it in the midst of the nations and countries that are round about her.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/27?lang=eng'
+    quote: 'and to the king of the Ammonites, and to the king of Tyrus, and to the king of Zidon, by the hand of the messengers which come to Jerusalem unto Zedekiah king of Judah'
+  - where: 'thread'
+    claim: 'The Lord will drive Israel among the Gentiles to eat defiled bread'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/4?lang=eng'
+    quote: 'Even thus shall the children of Israel eat their defiled bread among the Gentiles, whither I will drive them.'
   - where: 'thread'
     claim: 'Ezekiel carries out the siege as God''s representative and at the same time portrays the besieged people'
     key: keil-ezekiel
