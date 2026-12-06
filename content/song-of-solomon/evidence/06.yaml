@@ -8,31 +8,81 @@ claims:
     quote: 'I am come into my garden, my sister, my spouse'
   # setting
   - where: 'setting'
-    claim: 'The daughters of Jerusalem are a group of women who speak in the Song, including at 6:1'
+    claim: 'Solomon died and the ten tribes revolted'
+    key: bible-chron-ot
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng'
+    quote: '975 | Death of Solomon. The ten tribes revolt from Rehoboam.'
+  - where: 'setting'
+    claim: 'The north made Jeroboam king; only Judah followed David’s house'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/12?lang=eng'
+    quote: 'made him king over all Israel: there was none that followed the house of David, but the tribe of Judah only.'
+  - where: 'setting'
+    claim: 'Rehoboam reigned in Jerusalem'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/14?lang=eng'
+    quote: 'he reigned seventeen years in Jerusalem, the city which the Lord did choose out of all the tribes of Israel'
+  - where: 'setting'
+    claim: 'Jeroboam’s household was at Tirzah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/14?lang=eng'
+    quote: 'And Jeroboam’s wife arose, and departed, and came to Tirzah'
+  - where: 'setting'
+    claim: 'Baasha reigned over Israel in Tirzah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/15?lang=eng'
+    quote: 'began Baasha the son of Ahijah to reign over all Israel in Tirzah, twenty and four years.'
+  - where: 'setting'
+    claim: 'Omri bought the hill of Samaria and built a city'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/16?lang=eng'
+    quote: 'And he bought the hill Samaria of Shemer for two talents of silver, and built on the hill'
+  - where: 'setting'
+    claim: 'At the end of chapter 5 she calls him altogether lovely'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/5?lang=eng'
+    quote: 'His mouth is most sweet: yea, he is altogether lovely.'
+  - where: 'setting'
+    claim: 'Who composed the Song is not known'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: 'The Song also occasionally includes comments to and by a group of women, who are several times referred to as “daughters of Jerusalem” (e.g., 1:5; 2:7; 5:8–9; 6:1)'
+    quote: 'there is really no reliable way to know who composed it.'
   - where: 'setting'
-    claim: '5:10–16 and 6:4–7 are among the Song’s descriptions of the body, with 4:1–7 and 7:1–7'
+    claim: 'Its date cannot be fixed with confidence'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: 'Such descriptions, found in Song 4:1–7; 5:10–16; 6:4–7; and 7:1–7 (moving in this last passage in reverse order from foot to head), and which involve metaphorical analogies'
-  - where: 'setting'
-    claim: 'A modern translation marks the speakers with headings (Friends, She, He)'
-    key: niv
-    url: 'https://www.biblegateway.com/passage/?search=Song+of+Songs+6&version=NIV'
-    quote: '§ Friends 6 Where has your beloved gone, most beautiful of women? … § She 2 My beloved has gone down to his garden'
-  - where: 'setting'
-    claim: 'The language of 6:10 occurs three times in the Doctrine and Covenants'
-    key: pike-eliason-song-scripture
-    url: 'https://byustudies.byu.edu/article/is-the-song-of-solomon-scripture'
-    quote: 'variations of this phrase from Song 6:10, “fair as the moon, clear as the sun, and terrible as an army with banners,” occur three times in the Doctrine and Covenants (5:14; 105:31; 109:73)'
-  - where: 'setting'
-    claim: 'Verse 13 is 7:1 in the Hebrew'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Song+of+Songs+6&version=NRSVUE'
-    quote: '6.13 7.1 in Heb'
+    quote: 'There is, however, no way to confidently date the original form of the Song.'
   # thread
+  - where: 'thread'
+    claim: 'The women offer to seek him with her'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/6?lang=eng'
+    quote: 'whither is thy beloved turned aside? that we may seek him with thee.'
+  - where: 'thread'
+    claim: 'She repeats the line of 2:16 reversed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/6?lang=eng'
+    quote: 'I am my beloved’s, and my beloved is mine: he feedeth among the lilies.'
+  - where: 'thread'
+    claim: 'Her eyes overcome him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/6?lang=eng'
+    quote: 'Turn away thine eyes from me, for they have overcome me'
+  - where: 'thread'
+    claim: 'She is the one among queens and concubines, who praise her'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/6?lang=eng'
+    quote: 'My dove, my undefiled is but one; … yea, the queens and the concubines, and they praised her.'
+  - where: 'thread'
+    claim: 'The question of verse 10'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/6?lang=eng'
+    quote: 'Who is she that looketh forth as the morning, fair as the moon, clear as the sun, and terrible as an army with banners?'
+  - where: 'thread'
+    claim: 'The women call her back to look on her'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/6?lang=eng'
+    quote: 'Return, return, O Shulamite; return, return, that we may look upon thee.'
   - where: 'thread'
     claim: '“Terrible” is “awe-inspiring,” of a dignified woman; “army with banners” is bannered hosts'
     key: bdb

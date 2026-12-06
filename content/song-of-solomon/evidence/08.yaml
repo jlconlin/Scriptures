@@ -2,42 +2,77 @@ chapter: 8
 claims:
   # setting
   - where: setting
-    claim: 'The Church’s chapter heading for Song 8 is “Many waters cannot quench love.”'
+    claim: 'A thousand vines at a thousand silverlings'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/7?lang=eng'
+    quote: 'where there were a thousand vines at a thousand silverlings'
+  - where: setting
+    claim: 'Silver plentiful under Solomon'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/10?lang=eng'
+    quote: 'And the king made silver to be in Jerusalem as stones'
+  - where: setting
+    claim: 'In chapter 7 she called him out to the vineyards'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/7?lang=eng'
+    quote: 'Let us get up early to the vineyards; let us see if the vine flourish'
+  - where: setting
+    claim: 'Who composed the Song is not known'
+    key: pike-reading-song
+    url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
+    quote: 'there is really no reliable way to know who composed it.'
+  - where: setting
+    claim: 'Its date cannot be fixed with confidence'
+    key: pike-reading-song
+    url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
+    quote: 'There is, however, no way to confidently date the original form of the Song.'
+
+  # thread
+  - where: thread
+    claim: 'The seal, and love strong as death'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/8?lang=eng'
-    quote: 'Many waters cannot quench love.'
-  - where: setting
+    quote: 'Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death'
+  - where: thread
+    claim: 'Many waters; love not bought'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/8?lang=eng'
+    quote: 'Many waters cannot quench love, neither can the floods drown it: if a man would give all the substance of his house for love, it would utterly be contemned.'
+  - where: thread
     claim: 'Verse 3 repeats 2:6, the embrace'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/2?lang=eng'
     quote: 'His left hand is under my head, and his right hand doth embrace me.'
-  - where: setting
-    claim: 'The last verse echoes 2:17, the roe or young hart on the mountains'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/2?lang=eng'
-    quote: 'be thou like a roe or a young hart upon the mountains of Bether.'
-  - where: setting
+  - where: thread
     claim: 'The question of 8:5 was asked at 3:6'
     key: delitzsch-song
     url: 'https://biblehub.com/commentaries/kad/songs/8.htm'
     quote: 'The third Acts; Sol 3:6, began with a similar question to that with which the sixth here commences.'
-  - where: setting
-    claim: 'Verses 8–9 are presumably the comments of the woman’s brothers, their only passage'
+  - where: thread
+    claim: 'The last verse echoes 2:17, the roe or young hart on the mountains'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/2?lang=eng'
+    quote: 'be thou like a roe or a young hart upon the mountains of Bether.'
+  - where: thread
+    claim: 'Verses 8–9 are presumably the comments of the woman’s brothers'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
     quote: 'one short passage presumably representing the comments of the female’s brothers (8:8–9).'
-  - where: setting
-    claim: 'The Hebrew of 8:6 “Set me” is addressed to a man (masculine imperative), so the woman speaks'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Song.xml'
-    quote: 'שִׂימֵ֨/נִי'
-  - where: setting
-    claim: 'The Hebrew of 8:13 “thou that dwellest” is feminine, so the man speaks to the woman'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Song.xml'
-    quote: 'הַ/יוֹשֶׁ֣בֶת'
-
-  # thread
+  - where: thread
+    claim: 'The brothers on their little sister'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/8?lang=eng'
+    quote: 'what shall we do for our sister in the day when she shall be spoken for?'
+  - where: thread
+    claim: 'She answers: I am a wall'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/8?lang=eng'
+    quote: 'I am a wall, and my breasts like towers'
+  - where: thread
+    claim: 'Her vineyard before her; Solomon’s thousand'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/8?lang=eng'
+    quote: 'My vineyard, which is mine, is before me: thou, O Solomon, must have a thousand'
 
   # 8:1
   - where: 'note 8:1 “If only you were my brother”'

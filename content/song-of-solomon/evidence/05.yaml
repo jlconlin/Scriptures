@@ -1,35 +1,60 @@
 chapter: 5
 claims:
   - where: setting
+    claim: 'The Jews divided the night into three watches, the last the morning watch ending at sunrise'
+    key: bd-watches
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/watches?lang=eng'
+    quote: 'The Jews, like the Babylonians and Greeks, divided the night into three watches, … and the “morning watch,” 2 a.m. till sunrise'
+  - where: setting
+    claim: 'A psalm for Solomon: the watchman keeps the city'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/127?lang=eng'
+    quote: 'except the Lord keep the city, the watchman waketh but in vain.'
+  - where: setting
+    claim: 'Isaiah: watchmen set on the walls of Jerusalem day and night'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/62?lang=eng'
+    quote: 'I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night'
+  - where: setting
     claim: 'Song 4:16 is the woman’s invitation to her beloved to come into his garden'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/4?lang=eng'
     quote: 'Let my beloved come into his garden, and eat his pleasant fruits.'
   - where: setting
-    claim: 'A modern translation heads Song 5:2–8 “Another Dream”'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Song+of+Songs+5&version=NRSVUE'
-    quote: 'Another Dream'
-  - where: setting
-    claim: 'The same translation heads the night search of Song 3:1–4 “Love’s Dream”'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Song+of+Songs+3&version=NRSVUE'
-    quote: 'Love’s Dream'
-  - where: setting
-    claim: 'The daughters of Jerusalem are a group of women who speak with the woman, including at 5:8–9'
+    claim: 'Who composed the Song is not known'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: 'The Song also occasionally includes comments to and by a group of women, who are several times referred to as “daughters of Jerusalem” (e.g., 1:5; 2:7; 5:8–9; 6:1)'
+    quote: 'there is really no reliable way to know who composed it.'
   - where: setting
-    claim: 'The Song has four descriptions of the body, head to foot (the last foot to head): 4:1–7; 5:10–16; 6:4–7; 7:1–7'
+    claim: 'Its date cannot be fixed with confidence'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: 'Such descriptions, found in Song 4:1–7; 5:10–16; 6:4–7; and 7:1–7 (moving in this last passage in reverse order from foot to head)'
-  - where: setting
-    claim: 'In 4:1–7 the man describes the woman'
-    key: pike-reading-song
-    url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: 'the male’s poetic description of the female, beginning with features of her head and moving down her body'
+    quote: 'There is, however, no way to confidently date the original form of the Song.'
+  - where: thread
+    claim: 'She puts him off at the door'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/5?lang=eng'
+    quote: 'I have put off my coat; how shall I put it on? I have washed my feet; how shall I defile them?'
+  - where: thread
+    claim: 'He is gone, and does not answer her call'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/5?lang=eng'
+    quote: 'I opened to my beloved; but my beloved had withdrawn himself, and was gone: my soul failed when he spake: I sought him, but I could not find him; I called him, but he gave me no answer.'
+  - where: thread
+    claim: 'The first night search ended in an embrace'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/3?lang=eng'
+    quote: 'I held him, and would not let him go'
+  - where: thread
+    claim: 'Her message by the daughters of Jerusalem'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/5?lang=eng'
+    quote: 'I charge you, O daughters of Jerusalem, if ye find my beloved, that ye tell him, that I am sick of love.'
+  - where: thread
+    claim: 'Her portrait ends with this is my beloved'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/5?lang=eng'
+    quote: 'This is my beloved, and this is my friend, O daughters of Jerusalem.'
 
   - where: 'note 5:1 “He comes into his garden”'
     claim: 'The man’s words answer her invitation in 4:16'

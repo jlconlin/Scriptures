@@ -1,11 +1,33 @@
 chapter: 3
 claims:
   # setting
-  - where: 'setting'
-    claim: 'The Song alludes to Solomon and his possessions at 3:7, 9, 11, but its ascription to him is doubtful and its author unknown'
+  - where: setting
+    claim: 'The Song alludes to Solomon and his possessions at 3:7, 9, 11, but its ascription to him is doubtful'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
     quote: 'There are, of course, allusions to Solomon and some of his possessions in the Song (1:5; 3:7, 9, 11; 8:11–12) … the LDS Bible Dictionary rightly indicates that the traditional ascription of this book to Solomon “is doubtful.”'
+  - where: setting
+    claim: 'No way to date the Song or know its occasion'
+    key: pike-reading-song
+    url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
+    quote: 'There is, however, no way to confidently date the original form of the Song.'
+
+  # thread
+  - where: thread
+    claim: 'One older reading: the search is a dream, without outward reality but with inner truth'
+    key: delitzsch-song
+    url: 'https://biblehub.com/commentaries/kad/songs/3.htm'
+    quote: 'It is in the very nature of a dream, also, that things thus quickly follow one another without fixed lineaments. … an occurrence without probable external reality, although not without deep inner truth'
+  - where: thread
+    claim: 'The litter was carried by servants, not wheeled'
+    key: sc-knowhy-126
+    url: 'https://scripturecentral.org/knowhy/what-is-the-nature-and-use-of-chariots-in-the-book-of-mormon'
+    quote: 'The rare Hebrew word afiryon, meaning litter, palanquin, or sedan chair, is translated as “chariot” in the KJV (Song of Solomon 3:9). This was a non-wheeled vehicle wherein a rider was carried by servants.'
+  - where: thread
+    claim: 'The crown of 3:11 is a wedding crown'
+    key: bdb
+    url: 'https://biblehub.com/hebrew/5850.htm'
+    quote: 'עֲטָרָה noun feminine crown, wreath … wedding-crown Songs 3:11.'
 
   # note 3:1
   - where: 'note 3:1 “A search by night”'

@@ -2,67 +2,45 @@ chapter: 1
 claims:
   # setting
   - where: setting
-    claim: 'The Song has no narrator; it is spoken words, mostly of a male and a female lover'
+    claim: 'Corn, wine and oil (Deut. 11:14) are grain, grapes and olives'
+    key: ogden-1980-testing-ground
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1980/09/the-testing-ground-for-the-covenant-people?lang=eng'
+    quote: 'that thou mayest gather in thy corn [grains], and thy wine [grapes], and thine oil [olives]'
+  - where: setting
+    claim: 'Who composed the Song cannot be known'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: 'Containing no third-person narration, the Song employs only spoken words, primarily those of its two main characters: a male and a female lover.'
+    quote: 'there is really no reliable way to know who composed it.'
   - where: setting
-    claim: 'A group of women, the daughters of Jerusalem, speak and are spoken to; her brothers once (8:8–9)'
+    claim: 'Nor can it be confidently dated'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: 'The Song also occasionally includes comments to and by a group of women, who are several times referred to as “daughters of Jerusalem” (e.g., 1:5; 2:7; 5:8–9; 6:1), and one short passage presumably representing the comments of the female’s brothers (8:8–9).'
+    quote: 'There is, however, no way to confidently date the original form of the Song.'
+
   - where: setting
-    claim: 'The seminary manual: a collection of poetry and songs of love and affection'
-    key: seminary-ot-teacher-115
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-teacher-manual/introduction-to-the-song-of-solomon/lesson-115-ecclesiastes-and-the-song-of-solomon?lang=eng'
-    quote: 'Summarize the Song of Solomon by explaining that this book is a collection of poetry and songs of love and affection.'
-  - where: setting
-    claim: 'The Bible Dictionary: many beautiful phrases and lyrical prose'
-    key: bd-song-of-solomon
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/song-of-solomon?lang=eng'
-    quote: 'The composition has many beautiful phrases and lyrical prose, often quoted in nonreligious literature.'
-  - where: setting
-    claim: 'The Song never names God'
-    key: pike-reading-song
-    url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: '(1) the Song is devoid of the name of God, (2) it demonstrates no obvious religious intent'
-  - where: setting
-    claim: 'The Church’s footnote above 1:1 gives the JST manuscript note'
+    claim: 'Her brothers made her keeper of the vineyards; the sun has darkened her'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/1?lang=eng'
-    quote: 'Note: The JST manuscript states that “the Songs of Solomon are not inspired writings.”'
-  - where: setting
-    claim: 'The JST makes no revisions to the Song; the note dates to July 1832'
+    quote: 'my mother’s children were angry with me; they made me the keeper of the vineyards'
+
+  # thread
+  - where: thread
+    claim: 'In chapter 1 the woman speaks most of the lines (She 2–4a, 5–7, 12–14, 16), as one modern translation marks them by the gender of the Hebrew forms; some divisions are debatable'
+    key: niv
+    url: 'https://www.biblegateway.com/passage/?search=Song+of+Songs+1&version=NIV'
+    quote: 'The main male and female speakers (identified primarily on the basis of the gender of the relevant Hebrew forms) are indicated by the captions He and She respectively. … In some instances the divisions and their captions are debatable.'
+  - where: thread
+    claim: 'King (1:4) and shepherd (1:7) taken as figurative, not historical'
     key: pike-reading-song
     url: 'https://rsc.byu.edu/vol-15-no-2-2014/reading-song-solomon-latter-day-saint'
-    quote: 'not only provides no revisions at all to the text of the Song, [15] but contains the comment “The Songs of Solomon are not Inspired writings [sic].” [16] This statement dates to July 1832.'
-  - where: setting
-    claim: 'No reason was recorded, and there has been no official Church explanation'
-    key: pike-eliason-song-scripture
-    url: 'https://byustudies.byu.edu/article/is-the-song-of-solomon-scripture'
-    quote: 'What is lacking from Joseph Smith and from his contemporaries is any indication of the reason for this pronouncement.12 There has never been any official Church explanation of Joseph Smith’s comment'
-  - where: setting
-    claim: 'The Church has never published a Bible without the Song'
-    key: pike-eliason-song-scripture
-    url: 'https://byustudies.byu.edu/article/is-the-song-of-solomon-scripture'
-    quote: 'It is after all the institutional Church that has never published an edition of the Bible without the Song of Songs and whose canonical Doctrine and Covenants significantly quotes it.'
-  - where: setting
-    claim: 'A line of 6:10 occurs three times in the Doctrine and Covenants'
-    key: pike-eliason-song-scripture
-    url: 'https://byustudies.byu.edu/article/is-the-song-of-solomon-scripture'
-    quote: 'variations of this phrase from Song 6:10, “fair as the moon, clear as the sun, and terrible as an army with banners,” occur three times in the Doctrine and Covenants (5:14; 105:31; 109:73)'
-  - where: setting
-    claim: 'In chapter 1 the woman speaks most of the lines; the speakers are marked by the gender of the Hebrew forms'
-    key: niv
-    url: 'https://www.biblegateway.com/passage/?search=Song+of+Songs+1&version=NIV'
-    quote: 'The main male and female speakers (identified primarily on the basis of the gender of the relevant Hebrew forms) are indicated by the captions He and She respectively. The words of others are marked Friends.'
-
-  # thread and sections
+    quote: 'Longman, Song, 16, who accepts both of these depictions (1:4, 1:7) as “figurative,” providing a basis on which this literary creation was built, but not as “historical” connections.'
   - where: thread
-    claim: 'Speakers in chapter 1 as one modern translation assigns them: She 2–4a, Friends 4b, She 5–7, Friends 8, He 9–11, She 12–14, He 15, She 16, He 17'
-    key: niv
-    url: 'https://www.biblegateway.com/passage/?search=Song+of+Songs+1&version=NIV'
-    quote: 'In some instances the divisions and their captions are debatable.'
+    claim: 'The story line is unclear, and so is which character speaks'
+    key: mcconkie-poetic-writings
+    url: 'https://rsc.byu.edu/joseph-smith-translation/joseph-smith-poetic-writings'
+    quote: 'Its story line is unclear as is the matter of which of its characters is speaking in many instances.'
+
+  # sections
   - where: section 4 plain
     claim: 'Verse 7: like one who is veiled'
     key: nrsvue
