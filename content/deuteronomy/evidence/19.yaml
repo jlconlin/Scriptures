@@ -6,11 +6,6 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/1?lang=eng'
     quote: 'And it came to pass in the fortieth year, in the eleventh month, on the first day of the month, that Moses spake unto the children of Israel'
   - where: setting
-    claim: 'In the code of laws, a group of laws deals with the administration of justice'
-    key: bd-deuteronomy
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/deuteronomy?lang=eng'
-    quote: 'The next group of laws deals with the administration of justice, while the last group regulates private and social rights.'
-  - where: setting
     claim: 'Numbers commands six cities of refuge for the manslayer'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/35?lang=eng'
@@ -20,16 +15,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/4?lang=eng'
     quote: 'Then Moses severed three cities on this side Jordan toward the sunrising;'
-  - where: setting
-    claim: 'Deuteronomy 19 is not a mere repetition of Numbers 35 but an admonition to carry it out'
-    key: keil-deuteronomy
-    url: 'https://biblehub.com/commentaries/kad/deuteronomy/19.htm'
-    quote: 'The laws concerning the Cities of Refuge for Unintentional Manslayers are not a mere repetition of the laws given in Numbers 35:9-34, but rather an admonition to carry out those laws, with special reference to the future extension of the boundaries of the land.'
-  - where: setting
-    claim: 'The New Testament quotes Deuteronomy 19:15 at 2 Corinthians 13:1'
-    key: bd-deuteronomy
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/deuteronomy?lang=eng'
-    quote: 'Deuteronomy is referenced frequently in the New Testament: … 2 Cor. 13:1, Deut. 19:15'
   - where: thread
     claim: 'One older reading: chapters 19–21 notice the ways a life might be endangered, to awaken reverence for human life'
     key: keil-deuteronomy
@@ -40,6 +25,26 @@ claims:
     key: keil-deuteronomy
     url: 'https://biblehub.com/commentaries/kad/deuteronomy/19.htm'
     quote: 'If Israel neglected this duty, it would bring blood-guiltiness upon itself ("and so blood be upon thee"), because it had not done what was requisite to prevent the shedding of innocent blood.'
+  - where: setting
+    claim: 'Moses gave the kingdoms of Sihon and Og to Gad, Reuben and half of Manasseh'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/32?lang=eng'
+    quote: 'And Moses gave unto them, even to the children of Gad, and to the children of Reuben, and unto half the tribe of Manasseh the son of Joseph, the kingdom of Sihon king of the Amorites, and the kingdom of Og king of Bashan'
+  - where: setting
+    claim: 'The land west of the Jordan was still to be divided among the nine and a half tribes'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/josh/13?lang=eng'
+    quote: 'Now therefore divide this land for an inheritance unto the nine tribes, and the half tribe of Manasseh,'
+  - where: setting
+    claim: 'Three cities of refuge were to be given in the land of Canaan'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/35?lang=eng'
+    quote: 'Ye shall give three cities on this side Jordan, and three cities shall ye give in the land of Canaan, which shall be cities of refuge.'
+  - where: thread
+    claim: 'The landmark law stands here because a man''s possession, his means of support, is closely tied to his life'
+    key: keil-deuteronomy
+    url: 'https://biblehub.com/commentaries/kad/deuteronomy/19.htm'
+    quote: 'on account of the close connection in which a man''s possession as the means of his support stood to the life of the man himself'
   - where: 'note 19:2 “Cities of refuge”'
     claim: 'The six cities were Kedesh, Shechem and Hebron west of Jordan, Bezer, Ramoth and Golan east; refuge for accidental homicide from the avenger of blood'
     key: bd-cities-of-refuge

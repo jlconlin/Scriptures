@@ -7,31 +7,26 @@ claims:
     quote: 'And it came to pass in the fortieth year, in the eleventh month, on the first day of the month, that Moses spake unto the children of Israel'
 
   - where: setting
-    claim: 'Moses speaks in the plains of Moab in the fortieth year after the Exodus'
+    claim: 'A mixed multitude went up out of Egypt with Israel'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/1?lang=eng'
-    quote: 'On this side Jordan, in the land of Moab, began Moses to declare this law'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=eng'
+    quote: 'And a mixed multitude went up also with them; and flocks, and herds, even very much cattle.'
   - where: setting
-    claim: 'The third sermon runs from 29:2 to 30:20'
-    key: seely-self-reference
-    url: 'https://rsc.byu.edu/they-shall-grow-together/rhetoric-self-reference-deuteronomy-book-mormon'
-    quote: 'The book of Deuteronomy contains three sermons delivered by Moses at the plains of Moab (1:1–4:43; 4:44–29:1; 29:2–30:20)'
+    claim: 'The mixed multitude was still among Israel in the wilderness and first fell a lusting'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/11?lang=eng'
+    quote: 'And the mixed multitude that was among them fell a lusting: and the children of Israel also wept again, and said, Who shall give us flesh to eat?'
   - where: setting
-    claim: 'The Exodus generation had largely passed away; those entering the land were children or unborn at Sinai'
-    key: ot-minute-deut-rappleye
-    url: 'https://scripturecentral.org/archive/books/book-chapter/deuteronomy-1-6-8-15-18-29-30-34'
-    quote: 'the original Exodus generation had largely passed away, and those about to enter the land had either been children or not yet born when God made His covenant with Israel at Mount Sinai'
-  - where: setting
-    claim: 'Chapters 29–30 are the covenant ratification, and repeat the covenant pattern on a small scale'
+    claim: 'Moses warns that Israel would be taken back to Egypt in ships and sold, with no one to buy'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/28?lang=eng'
+    quote: 'And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.'
+
+  - where: thread
+    claim: 'In chapters 29–30 the present generation binds itself to the covenant'
     key: ot-minute-deut-rappleye
     url: 'https://scripturecentral.org/archive/books/book-chapter/deuteronomy-1-6-8-15-18-29-30-34'
     quote: 'Deuteronomy chapters 29–30 represent the covenant ratification portion of Deuteronomy. It is here, after Moses laid out all the details of the covenant obligations, that “the present generation of Israelites bound themselves to the covenant'
-  - where: setting
-    claim: 'The small-scale pattern: historical introduction, covenant bond, curses, blessings, final call'
-    key: ot-minute-deut-rappleye
-    url: 'https://scripturecentral.org/archive/books/book-chapter/deuteronomy-1-6-8-15-18-29-30-34'
-    quote: 'A covenant pattern similar to that of the entire book is manifest on a smaller scale in these two chapters'
-
   - where: thread
     claim: 'The chapter argues from the covenant past, present and future toward a call to decision'
     key: ot-minute-deut-rappleye
@@ -43,7 +38,7 @@ claims:
     url: 'https://scripturecentral.org/archive/books/book-chapter/deuteronomy-1-6-8-15-18-29-30-34'
     quote: 'These events provide the historical “basis for Israel’s confidence in Yahweh’s gracious favor”[29] and thus the reason for trusting that if they keep their covenant with Him, they will prosper (see verse 9).'
   - where: thread
-    claim: 'The cursings end chapter 29; the promise of return fills chapter 30'
+    claim: 'After the cursings comes the promise of the ability to return'
     key: muhlestein-everlasting-covenant
     url: 'https://rsc.byu.edu/vol-21-no-2-2020/recognizing-everlasting-covenant-scriptures'
     quote: 'In Deuteronomy, the cursings are repeated again at the end of chapter 29, but the promise of the ability to return fills chapter 30.'
