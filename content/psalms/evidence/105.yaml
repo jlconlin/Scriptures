@@ -17,36 +17,80 @@ claims:
     quote: 'And David gathered all Israel together to Jerusalem, to bring up the ark of the Lord unto his place, which he had prepared for it.'
 
   - where: 'setting'
-    claim: 'The psalm draws its history from the books of Moses and puts it into verse.'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/105.htm'
-    quote: 'and clothes it in a poetic garb'
-  - where: 'setting'
-    claim: 'Psalm 105 is close in subject to Psalm 78, but it retells the history as a hymn and not as a lesson, and it stops with Moses and Joshua.'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/105.htm'
-    quote: 'The recapitulation here, however, is made not with any didactic purpose, but with the purpose of forming a hymn, and does not come down beyond the time of Moses and Joshua.'
-  - where: 'setting'
-    claim: 'The song in 1 Chronicles 16 has Psalm 105:1–15 as its first part (verses 8–22), then Psalm 96, then lines of Psalm 106.'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/105.htm'
-    quote: 'is, so far as its first part is concerned (1 Chronicles 16:8-22), taken from our Psalm'
-  - where: 'setting'
-    claim: 'David gave the song to Asaph and his brethren on the day the ark came to Jerusalem.'
+    claim: 'Taskmasters were set over Israel, who built Pithom and Raamses'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
-    quote: 'Then on that day David delivered first this psalm to thank the Lord into the hand of Asaph and his brethren.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/1?lang=eng'
+    quote: 'Therefore they did set over them taskmasters to afflict them with their burdens. And they built for Pharaoh treasure cities, Pithom and Raamses.'
   - where: 'setting'
-    claim: 'Psalm 106, which follows, tells the same history as a confession of Israel’s sins.'
+    claim: 'Their lives were made bitter in mortar and brick'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
-    quote: 'We have sinned with our fathers, we have committed iniquity, we have done wickedly.'
-
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/1?lang=eng'
+    quote: 'And they made their lives bitter with hard bondage, in mortar, and in brick'
   - where: 'setting'
-    claim: 'Psalm 78 tells the history so that the coming generation will know it.'
+    claim: 'Israel lived near the northeastern delta, with little stone; almost all building was mud brick'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'The Bible places the Israelites near the northeastern delta of the Nile, a place with little stone, dictating that almost all building was done with mud bricks.'
+  - where: 'thread'
+    claim: 'Israel is told to remember His works'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/78?lang=eng'
-    quote: 'That the generation to come might know them, even the children which should be born; who should arise and declare them to their children:'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'Remember his marvellous works that he hath done'
+  - where: 'thread'
+    claim: 'He has remembered His covenant'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'He hath remembered his covenant for ever, the word which he commanded to a thousand generations.'
+  - where: 'thread'
+    claim: 'The covenant in God’s sentence: the land of Canaan'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'Saying, Unto thee will I give the land of Canaan, the lot of your inheritance:'
+  - where: 'thread'
+    claim: 'The heirs were very few and strangers'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'When they were but a few men in number; yea, very few, and strangers in it.'
+  - where: 'thread'
+    claim: 'He called for a famine'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'Moreover he called for a famine upon the land: he brake the whole staff of bread.'
+  - where: 'thread'
+    claim: 'He sent Joseph, sold for a servant'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'He sent a man before them, even Joseph, who was sold for a servant:'
+  - where: 'thread'
+    claim: 'He turned Egypt’s heart to hate His people'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'He turned their heart to hate his people, to deal subtilly with his servants.'
+  - where: 'thread'
+    claim: 'He sent Moses'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'He sent Moses his servant; and Aaron whom he had chosen.'
+  - where: 'thread'
+    claim: 'He spread a cloud'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'He spread a cloud for a covering; and fire to give light in the night.'
+  - where: 'thread'
+    claim: 'He opened the rock'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'He opened the rock, and the waters gushed out'
+  - where: 'thread'
+    claim: 'Verse 42 gives the reason: He remembered His promise'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'For he remembered his holy promise, and Abraham his servant.'
+  - where: 'thread'
+    claim: 'The land was given that they might keep His laws'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'That they might observe his statutes, and keep his laws.'
 
   - where: 'section 1 plain'
     claim: 'The “people” of verse 1 are the peoples, the nations.'

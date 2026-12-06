@@ -1,53 +1,26 @@
 chapter: 148
 claims:
-  # ---- when ----
-  - where: 'when'
-    claim: 'The psalm has no title; the Church edition heads it only with a summary of its contents'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/148?lang=eng'
-    quote: 'Let all things praise the Lord: men and angels, the heavenly bodies, the elements and the earth, and all things thereon.'
-
   # ---- setting ----
   - where: 'setting'
-    claim: 'Each of Psalms 146–150 ends with hallelujah'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/1984.htm'
-    quote: 'Psalm 146:10; Psalm 147:20; Psalm 148:14; Psalm 149:9; Psalm 150:6'
+    claim: 'Genesis pictures the sky as a flat surface separating the waters above from those below'
+    key: shannon-genesis-creation
+    url: 'https://byustudies.byu.edu/article/the-genesis-creation-account-in-its-ancient-context'
+    quote: 'This is how Genesis understands the sky—a flat surface that separates the waters above from the waters below.'
   - where: 'setting'
-    claim: 'Each of Psalms 146–150 begins with hallelujah (hebrew.mjs psalms --word 3050 lists Yah at 146:1, 147:1, 148:1, 149:1 and 150:1, each after the imperative of H1984)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'הַ֥לְלוּ'
+    claim: 'Israel spoke of waters above because of falling rain'
+    key: shannon-genesis-creation
+    url: 'https://byustudies.byu.edu/article/the-genesis-creation-account-in-its-ancient-context'
+    quote: 'The ancient Israelites speak of waters above because of the clear example of falling rain.'
   - where: 'setting'
-    claim: 'Psalm 147, just before, ends by saying that the LORD has dealt with no other nation as with Israel'
+    claim: 'The windows of heaven in Malachi are windows in the sky, and the blessing poured out is rain'
+    key: shannon-genesis-creation
+    url: 'https://byustudies.byu.edu/article/the-genesis-creation-account-in-its-ancient-context'
+    quote: 'The “windows of heaven” here are windows in the sky, and the blessing that the Lord is pouring out is rain.'
+  - where: 'setting'
+    claim: 'At the Flood the windows of heaven were opened'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/147?lang=eng'
-    quote: 'He hath not dealt so with any nation'
-  - where: 'setting'
-    claim: 'Psalm 149, just after, begins with the same call and with praise in the congregation of saints'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/149?lang=eng'
-    quote: 'Praise ye the Lord. Sing unto the Lord a new song, and his praise in the congregation of saints.'
-  - where: 'setting'
-    claim: 'Genesis 1 has the waters above the firmament'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/1?lang=eng'
-    quote: 'And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament: and it was so.'
-  - where: 'setting'
-    claim: 'Genesis 1 has the lights of heaven'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/1?lang=eng'
-    quote: 'And God made two great lights'
-  - where: 'setting'
-    claim: 'Genesis 1 has the great sea creatures (“great whales”)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/1?lang=eng'
-    quote: 'And God created great whales, and every living creature that moveth'
-  - where: 'setting'
-    claim: 'Genesis 1 has the fowl, the cattle and the creeping things'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/1?lang=eng'
-    quote: 'and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/7?lang=eng'
+    quote: 'the same day were all the fountains of the great deep broken up, and the windows of heaven were opened.'
 
   # ---- thread ----
   - where: 'thread'
@@ -56,15 +29,17 @@ claims:
     url: 'https://biblehub.com/commentaries/kad/psalms/148.htm'
     quote: 'The call does not rise step by step from below upwards, but begins forthwith from above in the highest and outermost spheres of creation.'
   - where: 'thread'
-    claim: 'The waters above the heavens are the waters of the second day of creation'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/1?lang=eng'
-    quote: 'And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament: and it was so.'
-  - where: 'thread'
     claim: 'The decree of verse 6 is a bound set for the heavens'
     key: bdb
     url: 'https://biblehub.com/hebrew/2706.htm'
     quote: 'prescribed limit, boundary: of sea Jeremiah 5:22; Proverbs 8:29; Job 26:10; Job 38:10; of heavens Psalm 148:6'
+
+  # ---- when ----
+  - where: 'when'
+    claim: 'The psalm has no title; the Church edition heads it only with a summary of its contents'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/148?lang=eng'
+    quote: 'Let all things praise the Lord: men and angels, the heavenly bodies, the elements and the earth, and all things thereon.'
 
   # ---- section 4 plain ----
   - where: 'section 4 plain'

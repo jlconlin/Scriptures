@@ -1,5 +1,15 @@
 chapter: 137
 claims:
+  - where: 'setting'
+    claim: 'Because the exiles could meet in congregations in Babylon, local synagogues appear to have replaced the temple as the place of worship'
+    key: matson-between-testaments
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/between-testaments'
+    quote: 'Because exiles could meet in congregations in Babylon, local synagogues appear to have replaced the temple as the central place of worship.'
+  - where: 'setting'
+    claim: 'Nebuchadnezzar’s blockade of Jerusalem lasted over eighteen months'
+    key: tolley-imprisonment
+    url: 'https://rsc.byu.edu/vol-20-no-3-2019/imprisonment-jeremiah-its-historical-context'
+    quote: 'Nebuchadnezzar caught wind of the rebellion and moved quickly against Jerusalem, laying siege to the city. The blockade ultimately lasted over eighteen months.'
   # ---- when / setting ----
   - where: 'when'
     claim: 'The large deportations of Judah under Nebuchadnezzar were in 597 and 586 B.C.'
@@ -7,64 +17,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/captivities-of-the-israelites?lang=eng'
     quote: 'in 597 B.C. and again in 586 B.C. there were large deportations under Nebuchadnezzar'
   - where: 'setting'
-    claim: 'The psalm has no title: the Hebrew text of Psalm 137 begins directly with “By the rivers of Babylon” (hebrew.mjs prints no title words before verse 1); its second and third words'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'נַהֲר֨וֹת'
-  - where: 'setting'
     claim: 'Deportations in 597 and 586 B.C.; the captivity closed by the decree of Cyrus in 536 B.C.; only part of the people returned'
     key: bd-captivities
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/captivities-of-the-israelites?lang=eng'
     quote: 'The captivity was brought to a close by the decree of Cyrus in 536 B.C. (Ezra 1:2), who permitted all worshippers of Jehovah to return and build the temple in Jerusalem. Only part of the people availed themselves of this permission'
   - where: 'setting'
-    claim: 'The Babylonian army burned the temple and the city'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
-    quote: 'And he burnt the house of the Lord, and the king’s house, and all the houses of Jerusalem, and every great man’s house burnt he with fire.'
-  - where: 'setting'
     claim: 'The captain of the guard carried away those left in the city'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=eng'
     quote: 'Now the rest of the people that were left in the city, and the fugitives that fell away to the king of Babylon, with the remnant of the multitude, did Nebuzar-adan the captain of the guard carry away.'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'The psalm calls Babylon “there” (sham, H8033) in verse 1'
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'שָׁ֣ם'
-  - where: 'setting'
-    claim: 'Lamentations 4 ends by turning to Edom'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lam/4?lang=eng'
-    quote: 'Rejoice and be glad, O daughter of Edom, that dwellest in the land of Uz; the cup also shall pass through unto thee'
-
-  # ---- thread ----
-  - where: 'thread'
-    claim: '“Remembered” in verse 1 is the verb zakar (H2142)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'בְּ֝/זָכְרֵ֗/נוּ'
-  - where: 'thread'
-    claim: '“Remember” in verse 6 is the same verb (H2142)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֶ֫זְכְּרֵ֥/כִי'
-  - where: 'thread'
-    claim: '“Remember” in verse 7 is the same verb (H2142), an imperative'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'זְכֹ֤ר'
-  - where: 'thread'
-    claim: '“Forget” occurs twice in verse 5, the verb shakach (H7911); the first form'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֶשְׁכָּחֵ֥/ךְ'
-  - where: 'thread'
-    claim: 'The second “forget” of verse 5 (H7911)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'תִּשְׁכַּ֥ח'
-
-  # ---- sections ----
   - where: 'section 1 plain'
     claim: '“They that wasted us required of us mirth” rendered as tormentors asking'
     key: nrsvue
@@ -437,7 +403,7 @@ claims:
     quote: 'Because the spoiler is come upon her, even upon Babylon'
 
   # ---- rows added in review ----
-  - where: 'setting'
+  - where: 'thread'
     claim: 'A lament in which the speaker is “we” is a communal lament'
     key: sc-knowhy-438
     url: 'https://scripturecentral.org/knowhy/why-do-biblical-psalms-of-lament-show-up-in-the-book-of-mormon'

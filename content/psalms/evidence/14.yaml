@@ -7,47 +7,35 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/14?lang=eng'
     quote: 'To the chief Musician, A Psalm of David.'
   - where: setting
-    claim: 'The title ascribes the psalm to David and addresses it to the chief Musician'
+    claim: 'Under Midian Israel made dens in the mountains, caves and strongholds'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/14?lang=eng'
-    quote: 'To the chief Musician, A Psalm of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=eng'
+    quote: 'because of the Midianites the children of Israel made them the dens which are in the mountains, and caves, and strong holds.'
   - where: setting
-    claim: 'Psalm 53 is another version of the same psalm'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 53, which is another version of the same psalm within the book of Psalms'
-  - where: setting
-    claim: 'Psalm 53 says “God” where Psalm 14 says “the LORD” (53:2 beside 14:2), and has “God” in every place (seven times)'
+    claim: 'When Israel had sown, the raiders came up and destroyed the increase of the earth'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/53?lang=eng'
-    quote: 'God looked down from heaven upon the children of men, to see if there were any that did understand, that did seek God.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=eng'
+    quote: 'And so it was, when Israel had sown, that the Midianites came up'
   - where: setting
-    claim: 'The Hebrew of Psalm 14 has the divine name (four times: verses 2, 4, 6, 7) beside Elohim (three times: verses 1, 2, 5)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'יְֽהוָ֗ה'
-  - where: setting
-    claim: 'Paul quotes the psalm to show that Jews and Gentiles are all under sin'
+    claim: 'They left no sustenance for Israel'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/3?lang=eng'
-    quote: 'for we have before proved both Jews and Gentiles, that they are all under sin'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=eng'
+    quote: 'destroyed the increase of the earth, till thou come unto Gaza, and left no sustenance for Israel'
   - where: setting
-    claim: 'Joseph Smith used Psalm 14:1 and 14:3 in his 1832 history of the First Vision'
-    key: lefevre-jst-psalms
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/give-me-right-word-o-lord-jst-changes-psalms'
-    quote: 'During the account of the vision itself, he quoted Psalm 14:3 as part of what the Lord said to him'
+    claim: 'They came as grasshoppers for multitude'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=eng'
+    quote: 'they came as grasshoppers for multitude'
   - where: setting
-    claim: 'The translation of Psalm 14 was most probably finished in January or February 1833'
-    key: wright-bradley-none-good
-    url: 'https://byustudies.byu.edu/article/none-that-doeth-good'
-    quote: 'The most probable dates of completion for the translation of Psalm 14 (January or February 1833) and the writing of the 1832 account (July–September 1832)'
+    claim: 'The Philistines gathered to fight Israel in Saul’s day'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/13?lang=eng'
+    quote: 'And the Philistines gathered themselves together to fight with Israel'
   - where: setting
-    claim: 'The Joseph Smith Translation reworks verses 1–7 and is printed in the appendix with a heading on the loss of truth in the last days and the establishment of Zion'
-    key: jst-ps-14
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/jst/jst-ps/14?lang=eng'
-    quote: 'The Psalmist sees the loss of truth in the last days and looks forward to the establishment of Zion.'
-
-  # ---------- thread ----------
+    claim: 'The people hid in caves, thickets, rocks, high places and pits'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/13?lang=eng'
+    quote: 'then the people did hide themselves in caves, and in thickets, and in rocks, and in high places, and in pits.'
   - where: thread
     claim: 'The Hebrew particle ein (“there is not”) stands in “There is no God” and again in “there is none that doeth good” in verse 1, and twice in verse 3'
     key: oshb-wlc
@@ -68,6 +56,8 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/14.htm'
     quote: 'the generation of the righteous, in opposition to the corrupted humanity of the time'
+
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 3 plain

@@ -9,40 +9,20 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalm 87 is listed among the songs of Zion with Psalms 46, 48, 76, 84 and 122'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'could have acted also as a call to worship: 46, 48, 76, 84, 87, and 122.'
+    claim: 'Cush (Ethiopia) reached from Egypt’s frontier southward and included modern Nubia'
+    key: bd-ethiopia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ethiopia?lang=eng'
+    quote: 'Extended from Syene on the frontier of Egypt southward to the neighborhood of Khartoum, at the junction of the Blue and White Nile. It included the modern Nubia'
   - where: 'setting'
-    claim: 'The words of Psalm 86:9'
+    claim: 'The Ethiopian So made himself lord of all Egypt'
+    key: bd-assyria
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/assyria-and-babylonia?lang=eng'
+    quote: 'the Ethiopian So or Sebech (2 Kgs. 17:4) had made himself lord of all Egypt'
+  - where: 'setting'
+    claim: 'Tirhakah king of Ethiopia came out to fight the Assyrian king'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/86?lang=eng'
-    quote: 'All nations whom thou hast made shall come and worship before thee, O Lord; and shall glorify thy name.'
-  - where: 'setting'
-    claim: 'Psalm 87 has been read as expanding the thought of Psalm 86:9'
-    key: cambridge-psalms
-    url: 'https://biblehub.com/commentaries/cambridge/psalms/87.htm'
-    quote: 'it expands the thought of Psalm 86:9 in the style and the spirit of prophecy'
-  - where: 'setting'
-    claim: 'Psalm 87 has been read as taking up the thought of Psalm 86:9'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/87.htm'
-    quote: 'The mission thought in Psalm 86:9 becomes the ruling thought in this Korahitic Psalm.'
-  - where: 'setting'
-    claim: 'The psalm has been called terse and enigmatic'
-    key: cambridge-psalms
-    url: 'https://biblehub.com/commentaries/cambridge/psalms/87.htm'
-    quote: 'It is terse, abrupt, enigmatic, like a prophetic oracle'
-  - where: 'setting'
-    claim: 'Selah stands at the end of verses 3 and 6'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/87?lang=eng'
-    quote: 'Glorious things are spoken of thee, O city of God. Selah.'
-  - where: 'setting'
-    claim: 'In verse 4 God Himself is the speaker'
-    key: cambridge-psalms
-    url: 'https://biblehub.com/commentaries/cambridge/psalms/87.htm'
-    quote: 'God Himself is the speaker'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=eng'
+    quote: 'And when he heard say of Tirhakah king of Ethiopia, Behold, he is come out to fight against thee'
   - where: 'setting'
     claim: 'One proposed date is Hezekiah’s reign, after the Assyrian army was destroyed and gifts were brought to Jerusalem (2 Chr. 32:23)'
     key: delitzsch-psalms
@@ -68,8 +48,12 @@ claims:
     key: cambridge-psalms
     url: 'https://biblehub.com/commentaries/cambridge/psalms/87.htm'
     quote: 'the mention of Babylon rather than Assyria points to a date after that power had taken the place of Assyria as the mistress of Western Asia'
-
   # ---- thread ----
+  - where: 'thread'
+    claim: 'In verse 4 God Himself is the speaker'
+    key: cambridge-psalms
+    url: 'https://biblehub.com/commentaries/cambridge/psalms/87.htm'
+    quote: 'God Himself is the speaker'
   - where: 'thread'
     claim: '“Was born” is the same Hebrew verb in the same form in verses 4, 5 and 6'
     key: oshb-wlc

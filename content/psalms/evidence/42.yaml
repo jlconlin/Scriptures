@@ -7,25 +7,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/42?lang=eng'
     quote: 'To the chief Musician, Maschil, for the sons of Korah.'
   - where: setting
-    claim: 'Psalm 42 begins the Second Book of Psalms, in which “God” (Elohim) replaces the divine name; the counts are Delitzsch’s'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/42.htm'
-    quote: 'The Second Book of Psalms consists entirely of Elohimic Psalms'
+    claim: 'Hermon is 9,400 feet high and visible from much of Galilee and as far south as Jericho'
+    key: bd-hermon
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hermon?lang=eng'
+    quote: 'A mountain, 9400 feet high, in the extreme northeast of the Holy Land, being the southern point of a range of hills called Anti-Libanus. It is visible not only from a great part of Galilee, but also from various places as far south as Jericho.'
   - where: setting
-    claim: 'By his count the divine name occurs 272 times in Book One and 30 times in Book Two'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/42.htm'
-    quote: 'occurred 272 times and אלהים only 15 times, the relation is here reversed: אלהים occurs 164 times, and יהוה only 30 times'
+    claim: 'The Jordan is formed by springs rising in Mount Hermon and descends to the Sea of Galilee, 682 feet below the Mediterranean'
+    key: bd-jordan-river
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jordan-river?lang=eng'
+    quote: 'formed by the union of several springs rising in Mount Hermon. It passes through the Huleh Valley (the waters of Merom), then descends to the Sea of Galilee, 682 feet below the level of the Mediterranean.'
   - where: setting
-    claim: 'The divine name (LORD) occurs once in Psalm 42, in verse 8 (Hebrew 42:9); hebrew.mjs psalms 42:1-11 shows H3068 only there'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'יְהוָ֨ה'
-  - where: setting
-    claim: 'Elohim (H430) occurs ten times in the psalm (verses 1, 2 twice, 3, 4, 5, 6, 10, 11 twice) and El (H410) three times (verses 2, 8, 9): thirteen in all, each “God” in the King James'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֱלֹהִֽים'
+    claim: 'After May rain hardly ever falls until the end of September'
+    key: bd-rain
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/rain?lang=eng'
+    quote: 'The biblical “latter rain” comes in March and April. Showers may occur in May, but after this, rain hardly ever falls until the end of September'
   - where: setting
     claim: 'One older reading: a Korahite Levite beyond the Jordan with David in Absalom’s time'
     key: delitzsch-psalms
@@ -36,17 +31,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/42.htm'
     quote: 'Reuss (in the Nouvelle Revue de Thologie, 1858) prefers to suppose it is one of those who were carried off with Jeconiah'
-  - where: setting
-    claim: 'Psalm 43 has no title in the Church’s edition and ends with the refrain'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/43?lang=eng'
-    quote: 'Why art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, who is the health of my countenance, and my God.'
-  - where: setting
-    claim: 'The two psalms have long been read as one'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/42.htm'
-    quote: 'an old Midrash reckons 147 Psalms, taking Psalm 42:1 together as one'
-
   # ---------- thread ----------
   - where: thread
     claim: 'The request to God comes only in Psalm 43, the third part'

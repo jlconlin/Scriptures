@@ -9,20 +9,15 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalms 113–118 are the Hallel, recited at the great feasts'
-    key: bd-hallel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hallel?lang=eng'
-    quote: 'A name given to the group of Psalms (113–18) recited by Jews at the great feasts (Matt. 26:30; Mark 14:26).'
+    claim: 'The Jordan runs from the Sea of Galilee through the Arabah to the Dead Sea; its breadth and depth'
+    key: bd-jordan-river
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jordan-river?lang=eng'
+    quote: 'the river makes its way through a deep and intensely hot valley, 66 miles in length, called the Arabah, and finally enters the Dead or Salt Sea, 1292 feet below sea level. The total length of the river is well over 100 miles. The breadth varies from 90 to 100 feet, and the depth from 3 to 12 feet.'
   - where: 'setting'
-    claim: 'Psalm 114 names Egypt; of Psalms 113–118 it is the only one that does (scripts/occurrences.mjs psalms "Egypt": chapters 68, 78, 80, 81, 105, 106, 114, 135, 136)'
+    claim: 'The Jordan overflowed its banks at harvest when Israel came to it'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/114?lang=eng'
-    quote: 'When Israel went out of Egypt'
-  - where: 'setting'
-    claim: 'Paul recalls the sea and the rock and names Christ'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/10?lang=eng'
-    quote: 'for they drank of that spiritual Rock that followed them: and that Rock was Christ.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/josh/3?lang=eng'
+    quote: 'for Jordan overfloweth all his banks all the time of harvest,'
 
   # ---- thread ----
   - where: 'thread'

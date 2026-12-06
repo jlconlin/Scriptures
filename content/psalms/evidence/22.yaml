@@ -8,11 +8,6 @@ claims:
     quote: 'To the chief Musician upon Aijeleth Shahar, A Psalm of David.'
 
   # ---- setting ----
-  - where: 'setting'
-    claim: 'The title of the psalm in the King James Version'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/22?lang=eng'
-    quote: 'To the chief Musician upon Aijeleth Shahar, A Psalm of David.'
   - where: 'note 22:0 “The Deer of the Dawn”'
     claim: 'A modern translation renders the untranslated words “The Deer of the Dawn”'
     key: nrsvue
@@ -23,36 +18,22 @@ claims:
     key: bd-psalms
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/psalms?lang=eng'
     quote: 'The other titles are all probably names of tunes, well known at the time, to which the Psalms were appointed to be sung.'
+
   - where: 'setting'
-    claim: 'The lament is the most common kind of psalm'
-    key: sc-knowhy-438
-    url: 'https://scripturecentral.org/knowhy/why-do-biblical-psalms-of-lament-show-up-in-the-book-of-mormon'
-    quote: 'This form of expressing lament to God was so common that it makes up the largest category of psalm in the biblical Book of Psalms.'
-  - where: 'setting'
-    claim: 'New Testament writers quote or allude to Psalm 22 at least eleven times; it and Isaiah 53 are called twin pillars'
-    key: hopkin-psalm-22
-    url: 'https://byustudies.byu.edu/article/my-god-my-god-why-hast-thou-forsaken-me-psalm-22-and-the-mission-of-christ'
-    quote: 'Psalm 22 was quoted or alluded to at least eleven times by New Testament authors,1 while Isaiah 53 was used at least ten times.2 Indeed, these texts could be considered the twin pillars of Old Testament prophecy regarding Christ.'
-  - where: 'setting'
-    claim: 'The evangelists allude to verses 7–8 and 18, and Hebrews quotes verse 22'
-    key: hopkin-psalm-22
-    url: 'https://byustudies.byu.edu/article/my-god-my-god-why-hast-thou-forsaken-me-psalm-22-and-the-mission-of-christ'
-    quote: 'To the New Testament literary allusions in the chart must be added Hebrews 2:12'
-  - where: 'setting'
-    claim: 'The chapter heading in the Church’s edition calls it a messianic psalm of David'
+    claim: 'Dogs return at evening and go round about the city (a simile in Psalm 59)'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/22?lang=eng'
-    quote: 'A messianic psalm of David—He foretells events in the Messiah’s life'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/59?lang=eng'
+    quote: 'They return at evening: they make a noise like a dog, and go round about the city.'
   - where: 'setting'
-    claim: 'Two ways of understanding a psalm such as Psalm 22: an inspired foretelling, or a prayer out of Israel’s experience later seen fulfilled'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'The second, held by many biblical scholars, is that the Psalms were originally written by inspired authors to reflect the yearnings, experiences, and understanding of Israelites in their time.'
+    claim: 'Ahijah’s curse on Jeroboam’s house: those who die in the city the dogs shall eat'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/14?lang=eng'
+    quote: 'Him that dieth of Jeroboam in the city shall the dogs eat'
   - where: 'setting'
-    claim: 'The two views need not exclude each other'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'For Latter-day Saints, these two viewpoints need not be seen as mutually exclusive.'
+    claim: 'The word against Jezebel: the dogs shall eat her by the wall of Jezreel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/21?lang=eng'
+    quote: 'The dogs shall eat Jezebel by the wall of Jezreel.'
 
   # ---- thread ----
   - where: 'thread'

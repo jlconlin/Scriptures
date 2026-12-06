@@ -14,47 +14,22 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalm 70 before it is David’s by its title, and the psalm itself is anonymous'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/71.htm'
-    quote: 'The Davidic Psalm 70:1-5 is followed by an anonymous Psalm which begins like Psalm 31 and closes like Psalm 35'
-  - where: 'setting'
-    claim: 'The Greek translation gives the psalm a title'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/psalms/71.htm'
-    quote: 'By David, a Psalm sung by the sons of Jonadab, and the first that were taken captive.'
-  - where: 'setting'
-    claim: 'The sons of Jonadab are the Rechabites of Jeremiah 35'
+    claim: 'The law commanded honour for the old'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/35?lang=eng'
-    quote: 'The Rechabites are commended and blessed for their obedience.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/19?lang=eng'
+    quote: 'Thou shalt rise up before the hoary head, and honour the face of the old man, and fear thy God: I am the Lord.'
   - where: 'setting'
-    claim: 'The Rechabites call Jonadab the son of Rechab their father'
+    claim: 'Gray hair is a crown of glory in the way of righteousness'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/35?lang=eng'
-    quote: 'We will drink no wine: for Jonadab the son of Rechab our father commanded us'
-  - where: 'setting'
-    claim: 'The heading in the Church’s edition speaks of David'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/71?lang=eng'
-    quote: 'David praises God with thanksgiving—Who is like unto the Lord!'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/prov/16?lang=eng'
+    quote: 'The hoary head is a crown of glory, if it be found in the way of righteousness.'
 
   # ---- thread ----
   - where: 'thread'
-    claim: '“Continually” in verses 3, 6 and 14 is one Hebrew word (tamid, H8548); verse 3'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'תָּמִ֗יד'
-  - where: 'thread'
-    claim: '“Continually” in verse 14 is the same word'
+    claim: '“Continually” in verse 14 is tamid (H8548)'
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'תָּמִ֣יד'
-  - where: 'thread'
-    claim: '“Righteousness” in verses 2, 15, 16, 19 and 24 is one Hebrew noun (tsedaqah, H6666); verse 2'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'בְּ/צִדְקָתְ/ךָ֗'
   - where: 'thread'
     claim: '“Put to confusion” in verse 1 is the verb bosh (H954)'
     key: oshb-wlc

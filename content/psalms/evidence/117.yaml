@@ -9,30 +9,15 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalm 117 is the shortest psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/117.htm'
-    quote: 'this shortest of all the Psalms, a Hallelujah addressed to the heathen world'
-  - where: 'setting'
-    claim: 'Psalms 113–118 are the Hallel, recited at the great feasts'
-    key: bd-hallel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hallel?lang=eng'
-    quote: 'A name given to the group of Psalms (113–18) recited by Jews at the great feasts (Matt. 26:30; Mark 14:26).'
-  - where: 'setting'
-    claim: 'The singing of Psalms 113–118 was among the ceremonies later added to the Passover'
-    key: bd-feasts
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/feasts?lang=eng'
-    quote: 'In later times the following ceremonies were added: … (3) Ps. 113–18 (the Hallel) were sung.'
-  - where: 'setting'
-    claim: 'Psalm 116 is a thanksgiving psalm that ends in hallelujah, and Psalm 117 follows it'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/117.htm'
-    quote: 'The thanksgiving Psalm ending in Hallelujah is followed by this shortest of all the Psalms'
-  - where: 'setting'
-    claim: 'Psalm 116 ends in the courts of the LORD’s house with “Praise ye the LORD”'
+    claim: 'At the temple’s dedication Solomon prayed for the stranger from a far country, that all people of the earth may know the LORD’s name'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/116?lang=eng'
-    quote: 'In the courts of the Lord’s house, in the midst of thee, O Jerusalem. Praise ye the Lord.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/8?lang=eng'
+    quote: 'Moreover concerning a stranger, that is not of thy people Israel, but cometh out of a far country for thy name’s sake;'
+  - where: 'setting'
+    claim: 'Solomon asks the LORD to answer the stranger so that all people may know and fear Him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/8?lang=eng'
+    quote: 'that all people of the earth may know thy name, to fear thee, as do thy people Israel'
 
   # ---- thread ----
   - where: 'thread'

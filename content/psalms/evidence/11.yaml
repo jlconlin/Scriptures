@@ -7,32 +7,25 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/11?lang=eng'
     quote: 'To the chief Musician, A Psalm of David.'
   - where: setting
-    claim: 'The title addresses the psalm to the chief Musician and ascribes it to David, with no occasion'
+    claim: 'The Judean hill country stands 2,000–3,000 feet'
+    key: bible-maps-14
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-14?lang=eng'
+    quote: '2,000–3,000 ft'
+  - where: setting
+    claim: 'East of the hill country lies the chalky Judean wilderness, then the Jordan Rift'
+    key: ogden-1980-testing-ground
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1980/09/the-testing-ground-for-the-covenant-people?lang=eng'
+    quote: 'the central hill country, and the desolate chalky Judean wilderness; then just forty to fifty miles inland from the Mediterranean is the Jordan Rift'
+  - where: setting
+    claim: 'Pursued by Saul, David hid in a mountain in the wilderness of Ziph'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/11?lang=eng'
-    quote: 'To the chief Musician, A Psalm of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=eng'
+    quote: 'And David abode in the wilderness in strong holds, and remained in a mountain in the wilderness of Ziph.'
   - where: setting
-    claim: 'One older reading places the psalm when Absalom’s rebellion was being prepared in secret'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/11.htm'
-    quote: 'These are indications of the time when the rebellion of Absolom was secretly preparing, but still clearly discernible.'
-  - where: setting
-    claim: 'On that reading the advice comes from David’s friends'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/11.htm'
-    quote: 'David rejects the advice of his friends to save his life by flight.'
-  - where: setting
-    claim: 'The Joseph Smith Translation revises verses 1–5, printed in the appendix, and sets the psalm in the last days'
-    key: jst-ps-11
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/jst/jst-ps/11?lang=eng'
-    quote: 'In the last days the righteous will flee to the mountain of the Lord.'
-
-  # ---------- thread ----------
-  - where: thread
-    claim: 'Modern translations close the advisers’ speech at the end of verse 3'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2011&version=NRSVUE'
-    quote: 'what can the righteous do?”'
+    claim: 'David told Saul he was hunted like a partridge in the mountains'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/26?lang=eng'
+    quote: 'as when one doth hunt a partridge in the mountains'
   - where: thread
     claim: 'Verse 4 begins with the divine name and no conjunction'
     key: oshb-wlc
@@ -58,6 +51,8 @@ claims:
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'יֶחֱז֥וּ'
+
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 1 plain

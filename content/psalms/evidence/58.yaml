@@ -7,52 +7,25 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/58?lang=eng'
     quote: 'To the chief Musician, Al-taschith, Michtam of David.'
   - where: setting
-    claim: 'Psalms 56–60 all carry the word Michtam in their titles'
-    key: bd-psalms
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/psalms?lang=eng'
-    quote: 'Michtam, rendered by some Golden Psalm (Ps. 16; 56–60)'
-  - where: setting
-    claim: 'One older reading assigns the psalm to the time of Absalom'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/58.htm'
-    quote: 'belongs to another period, viz., to the time of Absalom'
-  - where: setting
-    claim: 'On that reading Absalom used the administration of justice to win the people from David'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/58.htm'
-    quote: 'Absalom with his followers had made the administration of justice the means of stealing from David the heart of his people'
-  - where: setting
-    claim: 'Absalom wished aloud to be made judge in the land'
+    claim: 'The law set judges in every town’s gates'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/15?lang=eng'
-    quote: 'Oh that I were made judge in the land, that every man which hath any suit or cause might come unto me, and I would do him justice!'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/16?lang=eng'
+    quote: 'Judges and officers shalt thou make thee in all thy gates'
   - where: setting
-    claim: 'The heading in the Church’s edition takes those addressed to be wicked judges'
+    claim: 'The law forbade judges to take a gift, for a gift blinds the wise'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/58?lang=eng'
-    quote: 'David reproves wicked judges'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/16?lang=eng'
+    quote: 'Thou shalt not wrest judgment; thou shalt not respect persons, neither take a gift: for a gift doth blind the eyes of the wise, and pervert the words of the righteous.'
   - where: setting
-    claim: 'Psalm 82:2 is set beside verse 1 of this psalm'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2058&version=NRSVUE'
-    quote: '58.1 : Ps 82.2'
-  - where: setting
-    claim: 'It has been suggested that the psalm was placed after Psalm 57 because of the teeth in both'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/58.htm'
-    quote: 'This prominent common thought has induced the collector to append the one Michtam of David, to be sung altashcheth, to the other.'
-  - where: setting
-    claim: 'Psalm 57:4 speaks of men whose teeth are spears and arrows'
+    claim: 'Samuel’s sons took bribes and perverted judgment'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/57?lang=eng'
-    quote: 'whose teeth are spears and arrows, and their tongue a sharp sword'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/8?lang=eng'
+    quote: 'And his sons walked not in his ways, but turned aside after lucre, and took bribes, and perverted judgment.'
   - where: setting
-    claim: 'Psalm 57’s title has the same title words'
+    claim: 'The elders asked for a king to judge them like the nations'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/57?lang=eng'
-    quote: 'To the chief Musician, Al-taschith, Michtam of David, when he fled from Saul in the cave.'
-
-  # ---------- thread ----------
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/8?lang=eng'
+    quote: 'now make us a king to judge us like all the nations.'
   - where: thread
     claim: 'In the Hebrew of verse 6 “God” is the first word'
     key: oshb-wlc
@@ -63,6 +36,8 @@ claims:
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'יְהוָֽה'
+
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 1 plain
@@ -112,11 +87,6 @@ claims:
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%2058&version=NRSVUE'
     quote: 'To the leader: Do Not Destroy. Of David. A Miktam.'
-  - where: setting
-    claim: 'Titles of this kind are probably names of tunes'
-    key: bd-psalms
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/psalms?lang=eng'
-    quote: 'The other titles are all probably names of tunes, well known at the time, to which the Psalms were appointed to be sung.'
   - where: 'note 58:0 “Do not destroy”'
     claim: 'The same words stand in the title of Psalm 57'
     key: lds-scriptures

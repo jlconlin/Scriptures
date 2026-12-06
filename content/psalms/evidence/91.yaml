@@ -13,6 +13,16 @@ claims:
     url: 'https://www.churchofjesuschrist.org/learn/articles/psalm-91?lang=eng'
     quote: 'As to the authorship of the 91st Psalm, we cannot say for certain who penned these words, which means we also do not know when they were first written.'
   - where: 'setting'
+    claim: 'Solomon named pestilence among the disasters of the land in his dedication prayer'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/8?lang=eng'
+    quote: 'If there be in the land famine, if there be pestilence, blasting, mildew, locust, or if there be caterpiller; if their enemy besiege them in the land of their cities'
+  - where: 'setting'
+    claim: 'A pestilence in David’s day killed seventy thousand from Dan to Beer-sheba'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/24?lang=eng'
+    quote: 'So the Lord sent a pestilence upon Israel from the morning even to the time appointed: and there died of the people from Dan even to Beer-sheba seventy thousand men.'
+  - where: 'setting'
     claim: 'The Greek heads the psalm “by David”'
     key: lxx-rahlfs
     url: 'https://biblehub.com/sep/psalms/91.htm'
@@ -22,31 +32,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/90?lang=eng'
     quote: 'A Prayer of Moses the man of God.'
-  - where: 'setting'
-    claim: 'Psalm 90:1 calls the LORD “our dwelling place”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/90?lang=eng'
-    quote: 'Lord, thou hast been our dwelling place in all generations.'
-  - where: 'setting'
-    claim: '“Dwelling place” in Psalm 90:1 is ma‘on (Strong’s 4583)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'מָע֣וֹן'
-  - where: 'setting'
-    claim: '“Thy habitation” in Psalm 91:9 is the same noun ma‘on (Strong’s 4583)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'מְעוֹנֶֽ/ךָ'
-  - where: 'setting'
-    claim: 'Psalm 90:16 asks that the LORD’s work appear'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/90?lang=eng'
-    quote: 'Let thy work appear unto thy servants, and thy glory unto their children.'
-  - where: 'setting'
-    claim: 'On one reading the psalm was placed after Psalm 90 because its last verse answers Psalm 90:16'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/91.htm'
-    quote: 'it is only placed in this order because the last verse accords with the last verse but one of Psalm 90'
   - where: 'setting'
     claim: 'It has been suggested that Psalm 91 answers Psalm 90'
     key: church-psalm-91
@@ -62,17 +47,6 @@ claims:
     key: church-psalm-91
     url: 'https://www.churchofjesuschrist.org/learn/articles/psalm-91?lang=eng'
     quote: 'the text does not attribute it to King David—or to anyone else'
-  - where: 'setting'
-    claim: 'The Church’s chapter heading calls it a messianic psalm'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/91?lang=eng'
-    quote: 'A messianic psalm—The Lord will deliver the Messiah from terror, pestilence, and war'
-  - where: 'setting'
-    claim: 'The devil quotes verses 11–12 in Matthew 4:6'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=eng'
-    quote: 'for it is written, He shall give his angels charge concerning thee: and in their hands they shall bear thee up'
-
   # ---- thread ----
   - where: 'thread'
     claim: 'The verb of verse 2 is a first-person form (morphology Vqi1cs), “I say”'

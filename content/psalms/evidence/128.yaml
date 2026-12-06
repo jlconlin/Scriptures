@@ -9,26 +9,28 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'The songs of degrees are fifteen psalms, 120–134, probably sung by pilgrims going up to Jerusalem'
-    key: bd-degrees-songs-of
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
-    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
+    claim: 'Most houses and nearly every village had a small oil press in Old Testament times'
+    key: skinner-autumn-olives
+    url: 'https://rsc.byu.edu/vol-1-no-1-2000/autumn-olives-atonement'
+    quote: 'In Old Testament times, most houses and virtually every village had a small oil press to supply families with the necessities of life deriving from olive cultivation.'
   - where: 'setting'
-    claim: 'Psalm 127 opens with the house built in vain unless the LORD builds it'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/127?lang=eng'
-    quote: 'Except the Lord build the house, they labour in vain that build it: except the Lord keep the city, the watchman waketh but in vain.'
+    claim: 'Olive oil served for cooking, light, medicine and anointing'
+    key: skinner-autumn-olives
+    url: 'https://rsc.byu.edu/vol-1-no-1-2000/autumn-olives-atonement'
+    quote: 'The oil from the fruit (the olives) was used for cooking, lighting, medicine, lubrication, and anointing.'
   - where: 'setting'
-    claim: 'Psalm 127 calls children a heritage of the LORD'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/127?lang=eng'
-    quote: 'Lo, children are an heritage of the Lord: and the fruit of the womb is his reward.'
-  - where: 'setting'
-    claim: 'Psalm 127 ends with the word that begins Psalm 128, and the two were placed together for that reason, in one older reading'
+    claim: 'An olive tree yields its best only after twelve or more years of care, which presupposes settlement and peace, and then bears for hundreds of years'
+    key: skinner-autumn-olives
+    url: 'https://rsc.byu.edu/vol-1-no-1-2000/autumn-olives-atonement'
+    quote: 'Olive trees do not mature quickly, and the best yields come only after twelve or more years of patient care—a circumstance that presupposes a certain degree of settlement and peace. But with only a little attention given, an adult olive tree will continue to produce heavily (usually every other year) for many hundreds of years.'
+
+  # ---------- thread ----------
+  - where: 'thread'
+    claim: 'Psalm 127 ends with the word that begins Psalm 128, and the two supplement one another, in one older reading'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/128.htm'
     quote: 'In both instances they are Psalms placed together, of which one begins with ashrê and one ends with ashrê. In other respects Psalm 128:1-6 and Psalm 127:1-5 supplement one another.'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'One older reading: Psalm 127 shows what makes a man happy as a gift, Psalm 128 as a reward'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/128.htm'
@@ -38,11 +40,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/128.htm'
     quote: 'Every blessing the individual enjoys comes from the God of salvation, who has taken up His abode in Zion, and is perfected in participation in the prosperity of the holy city and of the whole church'
-  - where: 'setting'
-    claim: 'Psalm 112 opens with nearly the same sentence'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/112?lang=eng'
-    quote: 'Praise ye the Lord. Blessed is the man that feareth the Lord, that delighteth greatly in his commandments.'
 
   # ---------- sections ----------
   - where: 'section 1 plain'

@@ -7,15 +7,20 @@ claims:
     url: 'https://biblehub.com/sep/psalms/29.htm'
     quote: 'A Psalm of David'
   - where: setting
-    claim: 'Psalm 29 is listed among the psalms of praise, which open with a call to praise'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms often begin with a command or call to Israel to gather as a community (most importantly, at the temple) and praise the Lord: 8, 19, 29, 33, 47'
+    claim: 'In Elijah’s day the LORD promised to send rain again'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=eng'
+    quote: 'I will send rain upon the earth'
   - where: setting
-    claim: 'After the call, such hymns describe the Lord’s power and mercy and His reign as king'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'the hymns describe the power and the mercy of the Lord, often describing what he has done for Israel in the past and emphasizing his role as the creator and his divine reign as king of Israel'
+    claim: 'The rain rose as a small cloud out of the sea'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=eng'
+    quote: 'Behold, there ariseth a little cloud out of the sea, like a man’s hand.'
+  - where: setting
+    claim: 'Then the sky went black with cloud and wind and a great rain fell'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=eng'
+    quote: 'the heaven was black with clouds and wind, and there was a great rain.'
   - where: setting
     claim: 'The Greek title adds an occasion'
     key: lxx-rahlfs
@@ -36,43 +41,18 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/29.htm'
     quote: 'The only confirmation of the statement of the lxx is to be found in the Sohar'
-  - where: setting
-    claim: 'Psalm 96:7 repeats verse 1 with the kindreds of the people addressed'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/96?lang=eng'
-    quote: 'Give unto the Lord, O ye kindreds of the people, give unto the Lord glory and strength.'
-  - where: setting
-    claim: 'The same lines are in the psalm David delivers in 1 Chronicles 16'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
-    quote: 'Give unto the Lord, ye kindreds of the people, give unto the Lord glory and strength.'
-  - where: setting
-    claim: 'The chapter heading of 1 Chronicles 16 says David delivers a psalm'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
-    quote: 'David delivers a psalm of'
 
   # ---------- thread ----------
   - where: thread
-    claim: 'The voice of the LORD is repeated seven times'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/29.htm'
-    quote: 'is repeated seven times'
+    claim: 'The voice of the LORD is named seven times (verses 3, 4 twice, 5, 7, 8, 9), counted in the text'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/29?lang=eng'
+    quote: 'The voice of the Lord is powerful; the voice of the Lord is full of majesty.'
   - where: thread
     claim: 'The word for strength in verse 1 (H5797) is the word in verse 11'
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'עֹ֭ז'
-  - where: thread
-    claim: 'The divine name stands in the psalm eighteen times (counted in the Hebrew text: twice in each of verses 1–5, 8, 10 and 11, once in verses 7 and 9)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'יְהוָ֗ה'
-  - where: thread
-    claim: 'The name occurs four times in the opening strophe and four in the closing one'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/29.htm'
-    quote: 'Between two tetrastichs, in each of which the name יהוה occurs four times'
   - where: thread
     claim: 'A modern translation prints verse 11 as a wish'
     key: nrsvue

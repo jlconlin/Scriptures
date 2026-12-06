@@ -7,50 +7,10 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/19?lang=eng'
     quote: 'To the chief Musician, A Psalm of David.'
   - where: setting
-    claim: 'The title ascribes the psalm to David and addresses it to the chief Musician'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/19?lang=eng'
-    quote: 'To the chief Musician, A Psalm of David.'
-  - where: setting
-    claim: 'The psalm has been categorized as a wisdom hymn with language like that of Proverbs'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'The psalm has been categorized as a wisdom hymn, with language sometimes reminiscent of that found in parts of the book of Proverbs.'
-  - where: setting
-    claim: 'The psalm divides into praise of God as Creator (1–6) and as Lawgiver (7–14)'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'a hymn of praise to God as Creator (verses 1–6) and a hymn of praise to God as Lawgiver (verses 7–14)'
-  - where: setting
-    claim: 'One older reading supposes the psalm was prompted by the sky by day, as Psalm 8 by the sky at night'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/19.htm'
-    quote: 'if we suppose the Psalm to be called forth by the aspect of the heavens by day, just as Psalm 8:1-9 was by the aspect of the heavens by night'
-  - where: setting
-    claim: 'On that reading it is morning; the psalmist rejoices at the light and prepares for the day’s work'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/19.htm'
-    quote: 'It is morning, and the psalmist rejoices on the one hand at the dawning light of day, and on the other he prepares himself for the days'' work lying before him'
-  - where: setting
-    claim: 'Psalm 18’s title calls David the servant of the LORD, and both psalms call on the LORD as “my rock”'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/19.htm'
-    quote: 'In both Psalms, in the former at the beginning, in the latter at the close, he calls upon Jahve by the name צוּרי, my rock.'
-  - where: setting
-    claim: 'The title of Psalm 18 calls David the servant of the LORD'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/18?lang=eng'
-    quote: 'A Psalm of David, the servant of the'
-  - where: setting
-    claim: 'These points of contact have been offered as the reason a collector placed Psalm 19 after Psalm 18, one on God’s revelation in David’s history and the other in nature and the Law'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/19.htm'
-    quote: 'have concurred to lead the collector to append Psalm 19:1-14, which celebrates God''s revelation of Himself in nature and in the Law, to Psalm 18, which celebrates God''s revelation of Himself in the history of David'
-  - where: setting
-    claim: 'Paul quotes verse 4 in Romans 10:18'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/10?lang=eng'
-    quote: 'their sound went into all the earth, and their words unto the ends of the world'
+    claim: 'The sun was among the greatest objects of Egyptian worship, tied to Re, and the king was both son of Re and Re'
+    key: muhlestein-pharaoh
+    url: 'https://rsc.byu.edu/creation-sinai/what-i-will-do-pharaoh'
+    quote: 'The sun was among the greatest objects of Egyptian worship and was integrally tied to Re and his various syncretistic manifestations. The king was intimately caught up in this association, being both the son of Re and Re himself.'
 
   # ---------- thread ----------
   - where: thread
@@ -63,11 +23,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/19.htm'
     quote: 'in the first part God is called אל according to his relationship of power to the world, and is only mentioned once; whereas in the second part, He is called by His covenant name יהוה, and mentioned seven times'
-  - where: thread
-    claim: 'No sign marks the transition at verse 7 except the change of the divine name'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/19.htm'
-    quote: 'No sign is made use of to mark the transition from the one part to the other, but it is indicated by the introduction of the divine name'
   - where: thread
     claim: 'One reading: the heavens tell God’s glory but not His will'
     key: delitzsch-psalms
@@ -397,11 +352,6 @@ claims:
     key: lxx-rahlfs
     url: 'https://biblehub.com/sep/psalms/19.htm'
     quote: 'the testimony of the Lord is faithful, instructing babes.'
-  - where: setting
-    claim: 'This is truer of the second half than of the first'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'this is truer of this second half of the psalm than the first'
 
   # ---------- note 19:12 ----------
   - where: 'note 19:12 “Faults hidden from the one who commits them”'

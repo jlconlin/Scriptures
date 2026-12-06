@@ -2,15 +2,20 @@ chapter: 64
 claims:
   # ---------- setting ----------
   - where: setting
+    claim: 'Archers of Benjamin, Saul’s tribe, came to David, armed with bows and shooting with either hand'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/12?lang=eng'
+    quote: 'They were armed with bows, and could use both the right hand and the left in hurling stones and shooting arrows out of a bow, even of Saul’s brethren of Benjamin.'
+  - where: setting
+    claim: 'After Saul’s death David bade Judah be taught the bow'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/1?lang=eng'
+    quote: 'Also he bade them teach the children of Judah the use of the bow'
+  - where: setting
     claim: 'The psalm has no feature that fixes it to an occasion in David’s life'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/64.htm'
     quote: 'it is wanting in any specially defined features and cannot with any certainty be identified with one or other of the two great periods of suffering in the life of David'
-  - where: setting
-    claim: 'In Book Two of the Psalms “God” (Elohim) largely takes the place of the divine name'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/42.htm'
-    quote: 'The Second Book of Psalms consists entirely of Elohimic Psalms'
 
   # ---------- thread ----------
   - where: thread

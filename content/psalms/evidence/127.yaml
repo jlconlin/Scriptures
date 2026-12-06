@@ -9,52 +9,67 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'The songs of degrees are Psalms 120–134, fifteen psalms, probably sung by pilgrims going up to Jerusalem; so Psalm 127 is the eighth and the middle one'
-    key: bd-degrees-songs-of
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
-    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
+    claim: 'The typical house of Israel and Judah was the four-room or pillared house, a plan used from the twelfth century B.C. for over six centuries'
+    key: chadwick-lehis-house
+    url: 'https://scripturecentral.org/archive/books/book-chapter/lehis-house-jerusalem-and-land-his-inheritance'
+    quote: 'The typical house found throughout Israel and Judah during the period when Lehi lived is called by archaeologists the “pillared” or “four-room” house.18 The basic plan, which first appeared in the twelfth century BC and which, with improvements and variations, endured for over six centuries'
   - where: 'setting'
-    claim: 'Psalm 122 is a song of degrees whose title names David'
+    claim: 'Three long rooms around an open courtyard and a broad room'
+    key: chadwick-lehis-house
+    url: 'https://scripturecentral.org/archive/books/book-chapter/lehis-house-jerusalem-and-land-his-inheritance'
+    quote: 'The outer three rooms were roofed and formed a squared U around the middle long room, which was an open-air courtyard.'
+  - where: 'setting'
+    claim: 'The front rooms for storage and animals, living areas in the rest'
+    key: chadwick-lehis-house
+    url: 'https://scripturecentral.org/archive/books/book-chapter/lehis-house-jerusalem-and-land-his-inheritance'
+    quote: 'Frequently, the forward chambers in the two outer long rooms were used for storage or as domestic animal stalls. The basic domestic living areas were generally in the chambers of the broad room'
+  - where: 'setting'
+    claim: 'The flat roof was used for living'
+    key: chadwick-lehis-house
+    url: 'https://scripturecentral.org/archive/books/book-chapter/lehis-house-jerusalem-and-land-his-inheritance'
+    quote: 'Domestic activities such as household work, socializing, and even sleeping could take place on the roof in the dry weather that lasted much of the year.'
+  - where: 'setting'
+    claim: 'The house grew with the family by an upper floor, added rooms or a second house attached'
+    key: chadwick-lehis-house
+    url: 'https://scripturecentral.org/archive/books/book-chapter/lehis-house-jerusalem-and-land-his-inheritance'
+    quote: 'Expansion of the house was possible not only by adding an upper floor, but by adding additional long rooms as annexes to the basic plan, or even by building a second four-room structure attached to the first'
+  - where: 'setting'
+    claim: 'Solomon was seven years building the temple'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/122?lang=eng'
-    quote: 'A Song of degrees of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/6?lang=eng'
+    quote: 'So was he seven years in building it.'
   - where: 'setting'
-    claim: 'Psalm 124 is a song of degrees whose title names David'
+    claim: 'Solomon was thirteen years building his own house'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/124?lang=eng'
-    quote: 'A Song of degrees of David.'
-  - where: 'setting'
-    claim: 'Psalm 131 is a song of degrees whose title names David'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/131?lang=eng'
-    quote: 'A Song of degrees of David.'
-  - where: 'setting'
-    claim: 'Psalm 133 is a song of degrees whose title names David'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/133?lang=eng'
-    quote: 'A Song of degrees of David.'
-  - where: 'setting'
-    claim: 'Psalm 127 is counted with the wisdom psalms, which give advice as Proverbs and Ecclesiastes do'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'providing advice on how to successfully live a godly life, similar to the advice found in Proverbs or Ecclesiastes: 37, 49, 73, 112, 127, 128, and 133'
-  - where: 'setting'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/7?lang=eng'
+    quote: 'But Solomon was building his own house thirteen years, and he finished all his house.'
+
+  # ---- thread ----
+  - where: 'thread'
+    claim: 'The psalm shows from the life of the family and the city that everything depends on the blessing of God'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/127.htm'
+    quote: 'The poet proves that everything depends upon the blessing of God from examples taken from the God-ordained life of the family and of the state.'
+  - where: 'thread'
+    claim: 'What is vain is human work when God does not do His part'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/127.htm'
+    quote: 'The perfect in the apodosis affirms what has been done on the part of man to be ineffectual if the former is not done on God''s part'
+  - where: 'thread'
+    claim: 'The heritage is given at the giver’s will, not by hereditary right'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/127.htm'
+    quote: 'denotes an inheritance not according to hereditary right, but in accordance with the free-will of the giver'
+  - where: 'thread'
+    claim: 'The quiver is the house, full of sons, and the gate is where they speak with enemies'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/127.htm'
+    quote: 'Happy is the man - the poet exclaims - who has his quiver, i.e., his house, full of such arrows'
+  - where: 'thread'
     claim: 'The family proclamation quotes verse 3 where it speaks of the duty of husband and wife to their children'
     key: family-proclamation
     url: 'https://www.churchofjesuschrist.org/study/scriptures/the-family-a-proclamation-to-the-world/the-family-a-proclamation-to-the-world?lang=eng'
     quote: 'Husband and wife have a solemn responsibility to love and care for each other and for their children. “Children are an heritage of the Lord” (Psalm 127:3).'
-
-  # ---- thread ----
-  - where: 'thread'
-    claim: 'What verses 1–2 call vain is reliance on human effort alone'
-    key: scripture-helps-ps-102
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/34-psalms-102-103-110-116-119-127-128-135-139-146-150?lang=eng'
-    quote: 'This psalm emphasizes the ineffectiveness of relying on human effort alone to build a house or protect a city.'
-  - where: 'thread'
-    claim: 'Through children, gifts from God, the Lord establishes the household of verses 3–5'
-    key: scripture-helps-ps-102
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/34-psalms-102-103-110-116-119-127-128-135-139-146-150?lang=eng'
-    quote: 'Verses 3–5 declare that it is through children—gifts from God—that the Lord establishes a household that can protect the community.'
 
   # ---- sections ----
   - where: 'section 1 plain'

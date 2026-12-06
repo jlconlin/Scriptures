@@ -1,63 +1,29 @@
 chapter: 54
 claims:
+  # ---- setting (rule of 2026-12-05) ----
+  - where: 'setting'
+    claim: 'Saul sat at Gibeah under a tree with his spear, his servants about him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=eng'
+    quote: 'now Saul abode in Gibeah under a tree in Ramah, having his spear in his hand, and all his servants were standing about him'
+  - where: 'setting'
+    claim: 'Saul complained to the Benjamites that none told him about the son of Jesse'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=eng'
+    quote: 'Hear now, ye Benjamites; will the son of Jesse give every one of you fields and vineyards'
+  - where: 'thread'
+    claim: 'The divine name stands once in the psalm, in verse 6'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'יְהוָ֣ה'
   # ---- when, setting ----
   - where: 'when'
     claim: 'The title ascribes the psalm to David and sets it when the Ziphites informed Saul'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/54?lang=eng'
     quote: 'when the Ziphims came and said to Saul, Doth not David hide himself with us?'
-  - where: 'setting'
-    claim: 'The title ascribes the psalm to David and names the occasion'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/54?lang=eng'
-    quote: 'A Psalm of David, when the Ziphims came and said to Saul'
-  - where: 'setting'
-    claim: 'The psalm is a Maschil, as the two psalms before it are'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/54.htm'
-    quote: 'like the two preceding Psalms'
-  - where: 'setting'
-    claim: 'David was hiding from Saul in the wilderness of Ziph'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=eng'
-    quote: 'And David saw that Saul was come out to seek his life: and David was in the wilderness of Ziph in a wood.'
-  - where: 'setting'
-    claim: 'The Ziphites went to Saul at Gibeah and told him where David was'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=eng'
-    quote: 'Then came up the Ziphites to Saul to Gibeah, saying, Doth not David hide himself with us in strong holds in the wood'
-  - where: 'setting'
-    claim: 'The title has the wording of 1 Samuel 23:19 and 26:1'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/54.htm'
-    quote: 'The form of the inscription of the Psalm is word for word the same as both in 1 Samuel 23:19 and in 1 Samuel 26:1'
-  - where: 'setting'
-    claim: 'The Ziphites inform Saul a second time in 1 Samuel 26'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/26?lang=eng'
-    quote: 'And the Ziphites came unto Saul to Gibeah, saying, Doth not David hide himself in the hill of Hachilah, which is before Jeshimon?'
-  - where: 'setting'
-    claim: 'The Hebrew has “God” (Elohim) in verses 1, 2, 3 and 4'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֱ֭לֹהִים'
-  - where: 'setting'
-    claim: 'The Hebrew has “the Lord” (Adonai) once, in verse 4'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֲ֝דֹנָ֗/י'
-  - where: 'setting'
-    claim: 'The Hebrew has the divine name once, in verse 6'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'שִּׁמְ/ךָ֖'
 
   # ---- thread ----
-  - where: 'thread'
-    claim: 'The psalm falls into two parts divided by the Selah'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/54.htm'
-    quote: 'This short song is divided into two parts by Sela The first half prays for help and answer.'
   - where: 'thread'
     claim: 'In the second half the speaker is certain of being heard and vows thanksgiving'
     key: delitzsch-psalms

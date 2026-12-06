@@ -6,11 +6,6 @@ claims:
     key: ot-minute-psalms-1-20
     url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
     quote: 'The superscription labels the psalm as “a Psalm of David, when he fled from Absalom his son” (see 2 Samuel 15:14).'
-  - where: 'setting'
-    claim: 'The title, as the Church’s edition prints it above the psalm'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/3?lang=eng'
-    quote: 'A Psalm of David, when he fled from Absalom his son.'
   - where: 'note 3:0 “What a psalm’s title is”'
     claim: 'Psalm 3 is the first psalm with a title: in the Hebrew, Psalm 1 opens directly with “Blessed is the man” (hebrew.mjs prints no title for Psalms 1 and 2); this is Psalm 1’s first word'
     key: oshb-wlc
@@ -72,20 +67,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/18?lang=eng'
     quote: 'And the king was much moved, and went up to the chamber over the gate, and wept'
   - where: 'setting'
-    claim: 'The psalm begins as a lament; it is often considered a morning prayer'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 3 is often considered to be a morning prayer for protection because verse 5 can be read as indicating that the psalmist had recently woken up after a night of sleep.'
+    claim: 'David’s sin with Bathsheba was followed by misfortunes that marred his last twenty years; the nation prospered'
+    key: bd-david
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
+    quote: 'His sin with Bathsheba was followed by a series of misfortunes that marred the last 20 years of his life. The nation as a whole was prosperous'
+  - where: 'setting'
+    claim: 'Constant family feuds ended in open rebellion in the case of Absalom'
+    key: bd-david
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
+    quote: 'There were constant family feuds, which, in the case of Absalom and Adonijah, ended in open rebellion.'
   - where: 'note 3:5 “Sleeping and waking”'
     claim: 'Psalm 4 is read as the evening prayer beside it'
     key: ot-minute-psalms-1-20
     url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
     quote: 'If Psalm 3 can be considered a prayer given in the morning, Psalm 4 could be seen as an evening prayer for protection.'
-  - where: 'setting'
-    claim: 'The psalm’s leading features have been matched to the story of Absalom’s revolt: the mockery, the danger by night, the multitudes (Delitzsch)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/3.htm'
-    quote: 'All the leading features of the Psalm accord with it, viz., the mockery of one who is rejected of God 2 Samuel 16:7., the danger by night 2 Samuel 17:1, the multitudes of the people 2 Samuel 15:13; 2 Samuel 17:11'
 
   # ---- thread ----
   - where: 'thread'

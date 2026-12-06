@@ -9,67 +9,15 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'Some copies of the Greek translation add an occasion to the title: when his son pursued him'
+    claim: 'In the flight from Absalom, Ahithophel proposed to pursue David that night with twelve thousand men while he was weary'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/17?lang=eng'
+    quote: 'And I will come upon him while he is weary and weak handed, and will make him afraid: and all the people that are with him shall flee; and I will smite the king only:'
+  - where: 'setting'
+    claim: 'The Greek translation adds an occasion to the title: when his son pursued him'
     key: lxx-rahlfs
     url: 'https://biblehub.com/sep/psalms/143.htm'
     quote: 'A Psalm of David, when his son pursued him.'
-  - where: 'setting'
-    claim: 'Other Greek copies have no title at all; the Greek title names Absalom'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/143.htm'
-    quote: 'In some codices of the lxx this Psalm (as Euthymius also bears witness) has no inscription at all; in others, however, it has the inscription'
-  - where: 'setting'
-    claim: 'Psalm 3 is set in the flight from Absalom by its own title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/3?lang=eng'
-    quote: 'A Psalm of David, when he fled from Absalom his son.'
-  - where: 'setting'
-    claim: 'Psalm 142, the psalm before, is by its title a prayer from the cave'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/142?lang=eng'
-    quote: 'Maschil of David; A Prayer when he was in the cave.'
-  - where: 'setting'
-    claim: 'Psalm 142:3 has the words of verse 4'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/142?lang=eng'
-    quote: 'When my spirit was overwhelmed within me, then thou knewest my path.'
-  - where: 'setting'
-    claim: 'Psalm 142:7 asks that the soul be brought out of prison, as verse 11 asks that it be brought out of trouble'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/142?lang=eng'
-    quote: 'Bring my soul out of prison, that I may praise thy name'
-  - where: 'setting'
-    claim: 'One older reading finds the second half of the psalm made of the language of earlier psalms'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/143.htm'
-    quote: 'In this second half the Psalm seems still more like a reproduction of the thoughts of earlier Psalms.'
-  - where: 'setting'
-    claim: 'Christian tradition counts Psalm 143 the last of the seven penitential psalms'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/143.htm'
-    quote: 'the church has chosen Psalm 143:1-12 for the last of its seven Psalmi poenitentiales'
-  - where: 'setting'
-    claim: 'Paul writes the sentence of verse 2 in Romans 3:20'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/3?lang=eng'
-    quote: 'Therefore by the deeds of the law there shall no flesh be justified in his sight: for by the law is the knowledge of sin.'
-  - where: 'setting'
-    claim: 'Paul writes it again in Galatians 2:16'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/gal/2?lang=eng'
-    quote: 'for by the works of the law shall no flesh be justified.'
-  - where: 'setting'
-    claim: 'Romans 3:20 is tied to verse 2 in a modern translation’s cross-references'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%20143&version=NRSVUE'
-    quote: '143.2 : Job 4.17; 14.3; Ps 130.3; Eccl 7.20; Rom 3.20'
-
-  # ---------- thread ----------
-  - where: 'thread'
-    claim: 'The Selah after verse 6 divides the psalm into two halves'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/143.htm'
-    quote: 'The Sela at the close of Psalm 143:6 divides the Psalm into two halves.'
 
   # ---------- sections ----------
   - where: 'section 2 plain'

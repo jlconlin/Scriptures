@@ -7,41 +7,6 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/26?lang=eng'
     quote: 'A Psalm of David.'
   - where: setting
-    claim: 'Psalms 25–31 stand in the first of the five books of the Psalter'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'Psalms 25–31 appear in what is often identified as the first of five “books” of the Psalter (Psalms 1–41).'
-  - where: setting
-    claim: 'Psalms 25–31 are a series notable for the themes of covenant and temple'
-    key: ot-minute-psalm-26
-    url: 'https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/psalm_26_0fb65f8f28/psalm_26_0fb65f8f28.pdf'
-    quote: 'salm 26 is the next composition in the series of Psalms 25–31, which are notable for their focus on themes of covenant and temple.'
-  - where: setting
-    claim: 'Psalm 26 has been classed with Psalms 25, 27, 28 and 31 as the lament of one person'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'He identified Psalms 25–28 and 31 as individual laments'
-  - where: setting
-    claim: 'Psalms 25 and 26 are bound together by likeness of thought and wording'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/26.htm'
-    quote: 'Psalm 25 and Psalm 26:1-12 are bound together by similarity of thought and expression.'
-  - where: setting
-    claim: 'Psalm 26 lacks the confession of sin that Psalm 25 has three times'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/26.htm'
-    quote: 'that confession of sin which so closely corresponds to the New Testament consciousness (vid., supra p. 43), which is thrice repeated in Psalm 25.'
-  - where: setting
-    claim: 'Psalm 25 confesses sin (verse 7)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/25?lang=eng'
-    quote: 'Remember not the sins of my youth, nor my transgressions'
-  - where: setting
-    claim: 'Psalm 26 is often considered related to the temple entry psalms, 15 and 24'
-    key: ot-minute-psalm-26
-    url: 'https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/psalm_26_0fb65f8f28/psalm_26_0fb65f8f28.pdf'
-    quote: 'Psalm 26 is often considered to be related to the temple entry psalms, Psalms 15 and 24'
-  - where: setting
     claim: 'An older reading sets the psalm in Absalom’s revolt and ties its love of the house to 2 Samuel 15:25'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/26.htm'
@@ -56,18 +21,19 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/15?lang=eng'
     quote: 'he will bring me again, and shew me both it, and his habitation'
+
   - where: setting
-    claim: 'Psalms 25–31 have been set beside the psalm of Nephi'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'The purpose of this essay is to suggest that Psalms 25–31 may have had a particular influence upon Nephi as he wrote his psalm.'
+    claim: 'The ark was set in the tent David had pitched for it'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
+    quote: 'So they brought the ark of God, and set it in the midst of the tent that David had pitched for it'
+  - where: setting
+    claim: 'David: he dwells in cedar, the ark within curtains'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/7?lang=eng'
+    quote: 'See now, I dwell in an house of cedar, but the ark of God dwelleth within curtains.'
 
   # ---------- thread ----------
-  - where: thread
-    claim: 'The word for lovingkindness in verse 3 is hesed (H2617)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'חַ֭סְדְּ/ךָ'
   - where: thread
     claim: 'Verse 9 is where the petition of verse 1 is first spelled out'
     key: delitzsch-psalms

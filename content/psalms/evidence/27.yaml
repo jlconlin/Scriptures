@@ -6,18 +6,23 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/27?lang=eng'
     quote: 'A Psalm of David.'
+  - where: 'setting'
+    claim: 'The law required two or three witnesses to establish a matter'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/19?lang=eng'
+    quote: 'at the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established'
+  - where: 'setting'
+    claim: 'A false witness was to suffer what he had meant to do to his brother'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/19?lang=eng'
+    quote: 'Then shall ye do unto him, as he had thought to have done unto his brother'
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalms 25–31 are all attributed to David'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'All seven of Psalms 25–31 are attributed to King David'
-  - where: 'setting'
-    claim: 'Psalms 25–31 are in the first of the five books of the Psalter'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'Psalms 25–31 appear in what is often identified as the first of five “books” of the Psalter (Psalms 1–41).'
+    claim: 'The speaker faces false witnesses and does not name his enemies'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/27?lang=eng'
+    quote: 'for false witnesses are risen up against me, and such as breathe out cruelty.'
   - where: 'setting'
     claim: 'The Greek translation adds an occasion to the title: before he was anointed'
     key: lxx-rahlfs
@@ -28,16 +33,6 @@ claims:
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'לְ/דָוִ֨ד'
-  - where: 'setting'
-    claim: 'Psalms 26 and 27 have been read together as psalms of love for the temple'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'Psalms 26 and 27 discuss the Psalmist’s love for the temple, which Nephi most certainly shared'
-  - where: 'setting'
-    claim: 'Psalm 27 has been classed as a lament of one person'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'He identified Psalms 25–28 and 31 as individual laments, Psalm 29 as a hymn, and Psalm 30 as a thanksgiving psalm.'
 
   # ---- thread ----
   - where: 'thread'

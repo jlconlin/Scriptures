@@ -6,15 +6,15 @@ claims:
     url: 'https://byustudies.byu.edu/article/temple-worship-and-a-possible-reference-to-a-prayer-circle-in-psalm-24'
     quote: '1. A Psalm of David'
   - where: 'setting'
-    claim: 'The Hebrew title is two words, “of David” and “a psalm” (mizmor, H4210); no occasion follows'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'מִ֫זְמ֥וֹר'
+    claim: 'Jerusalem had the Kidron valley on the east and the Hinnom valley on the west and south'
+    key: bd-jerusalem
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jerusalem?lang=eng'
+    quote: 'On the east was the Valley of the Kidron, dividing the Temple Mountain from the Mount of Olives; on the west and south was the Valley of Hinnom.'
   - where: 'setting'
-    claim: 'The title in translation is “A Psalm of David”'
-    key: parry-psalm-24
-    url: 'https://byustudies.byu.edu/article/temple-worship-and-a-possible-reference-to-a-prayer-circle-in-psalm-24'
-    quote: '1. A Psalm of David'
+    claim: 'Solomon built his temple on Mount Zion'
+    key: bd-zion
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/zion?lang=eng'
+    quote: 'Solomon built his temple on Mount Zion'
   - where: 'setting'
     claim: 'One older reading: the psalm was composed when the ark was brought to Mount Zion (2 Samuel 6)'
     key: delitzsch-psalms
@@ -25,26 +25,7 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/24.htm'
     quote: 'or else, which is rendered the more probable by the description of Jahve as a warrior, at a time when the Ark was brought back to Mount Zion, after having been taken to accompany the army to battle'
-  - where: 'setting'
-    claim: 'The Greek translation adds “on the first day of the week” to the title'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/psalms/24.htm'
-    quote: 'A Psalm for David on the first day of the week.'
-  - where: 'setting'
-    claim: 'The Talmud names Psalm 24 as the psalm sung on Sunday'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'The Talmud even indicated that certain psalms were sung on each day of the week: Sunday, Psalm 24'
-  - where: 'setting'
-    claim: 'The beatitude on the pure in heart rests on Psalm 24'
-    key: skinner-seeing-god
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/seeing-god-his-temple-significant-theme-israels-psalms'
-    quote: 'Jesus Christ used the doctrinal foundation of Psalm 24 to make the same promise, in his Sermon on the Mount, to the pure in heart: they would see God (Matthew 5:8).'
-  - where: 'setting'
-    claim: 'Nephi and Alma use Psalm 24:4 of standing before God'
-    key: sc-knowhy-437
-    url: 'https://scripturecentral.org/knowhy/how-do-the-psalms-quoted-in-the-book-of-mormon-teach-about-the-temple'
-    quote: 'mentioned the requirement of having “a pure heart and clean hands” in the context of “look[ing] up to God” and standing in His presence (Alma 5:18–19)'
+
 
   - where: 'thread'
     claim: 'Psalm 24 is counted among the psalms designed as antiphonal dialogue, a call and response'

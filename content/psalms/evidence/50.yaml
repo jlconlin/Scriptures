@@ -1,5 +1,25 @@
 chapter: 50
 claims:
+  - where: setting
+    claim: 'Under the law an offering had to be the offerer’s own property'
+    key: bd-sacrifices
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/sacrifices?lang=eng'
+    quote: 'Under the law offerings made to God must be the offerer’s own property, properly acquired (Lev. 1:3).'
+  - where: setting
+    claim: 'At the temple’s dedication Solomon offered 22,000 oxen and 120,000 sheep as peace offerings'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/8?lang=eng'
+    quote: 'And Solomon offered a sacrifice of peace offerings, which he offered unto the Lord, two and twenty thousand oxen, and an hundred and twenty thousand sheep. So the king and all the children of Israel dedicated the house of the Lord.'
+  - where: thread
+    claim: 'Verse 14 has the verb “sacrifice” with the noun todah, “thanksgiving”'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'תּוֹדָ֑ה'
+  - where: thread
+    claim: 'Verse 23 has the same verb and noun, “one who sacrifices thanksgiving”'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'זֹבֵ֥חַ'
   # ---- when ----
   - where: 'when'
     claim: 'The title ascribes the psalm to Asaph and gives no occasion'
@@ -8,53 +28,8 @@ claims:
     quote: 'mentioned in the titles of various Psalms.'
 
   # ---- setting ----
-  - where: 'setting'
-    claim: 'The series of psalms of the sons of Korah closes with Psalm 49, just before this psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/50.htm'
-    quote: 'With the preceding Psalm the series of the Korahitic Elohim-Psalms of the primary collection (Psalm 1:1) closes.'
-  - where: 'setting'
-    claim: 'Psalm 51 takes up sacrifice again'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/51?lang=eng'
-    quote: 'For thou desirest not sacrifice; else would I give it: thou delightest not in burnt offering.'
-  - where: 'setting'
-    claim: 'The psalms that bear Asaph’s name are Psalm 50 and Psalms 73–83'
-    key: bd-asaph
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/asaph?lang=eng'
-    quote: 'Ps. 50; 73–83.'
-  - where: 'setting'
-    claim: 'Psalm 50 is the only psalm of Asaph in the first collection; the main group is in the third book'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/50.htm'
-    quote: 'the principal group of them is to be found in the third book (Psalm 73:1), and the primary collection contains only one of them, viz., Psalm 50'
-  - where: 'setting'
-    claim: 'The psalms of Asaph have a prophetic and judicial character, with God introduced as speaking'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/50.htm'
-    quote: 'they are distinguished from the Korahitic Psalms by their prophetically judicial character. As in the prophets, God is frequently introduced as speaking'
-  - where: 'setting'
-    claim: 'The fire and storm are read as heralding the Lawgiver of Sinai, so they recall Sinai'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/50.htm'
-    quote: 'Fire and storm are the harbingers of the Lawgiver of Sinai who now appears as Judge.'
-  - where: 'setting'
-    claim: 'The chapter heading of the Church’s edition reads the psalm of the Second Coming'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/50?lang=eng'
-    quote: 'Asaph speaks of the Second Coming'
 
   # ---- thread ----
-  - where: 'thread'
-    claim: 'Verse 14 has the verb “sacrifice” with the noun todah, “thanksgiving”'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'תּוֹדָ֑ה'
-  - where: 'thread'
-    claim: 'Verse 23 has the same verb and noun, “one who sacrifices thanksgiving”'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'זֹבֵ֥חַ'
 
   # ---- sections ----
   - where: 'section 2 plain'

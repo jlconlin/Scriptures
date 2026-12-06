@@ -1,55 +1,27 @@
 chapter: 134
 claims:
-  # ---------- when ----------
-  - where: 'when'
-    claim: 'The title is “A Song of degrees” and names no author'
+  # ---- setting ----
+  - where: 'setting'
+    claim: 'The burnt offering burned on the altar all night until morning'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/134?lang=eng'
-    quote: 'A Song of degrees.'
-
-  # ---------- setting ----------
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/6?lang=eng'
+    quote: 'It is the burnt offering, because of the burning upon the altar all night unto the morning, and the fire of the altar shall be burning in it.'
   - where: 'setting'
-    claim: 'The songs of degrees are fifteen psalms, 120–134, so Psalm 134 is the last; they were probably pilgrim songs'
-    key: bd-degrees-songs-of
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
-    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
-  - where: 'setting'
-    claim: 'Each verse of the psalm names the temple: the house of the LORD, the sanctuary, Zion'
+    claim: 'The altar fire was never to go out'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/134?lang=eng'
-    quote: 'Lift up your hands in the sanctuary, and bless the Lord.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/6?lang=eng'
+    quote: 'The fire shall ever be burning upon the altar; it shall never go out.'
   - where: 'setting'
-    claim: 'Psalm 133 opens with the same word, “Behold”'
+    claim: 'The lamp was fed with beaten olive oil to burn always'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/133?lang=eng'
-    quote: 'Behold, how good and how pleasant it is for brethren to dwell together in unity!'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/27?lang=eng'
+    quote: 'that they bring thee pure oil olive beaten for the light, to cause the lamp to burn always.'
   - where: 'setting'
-    claim: 'Psalm 133 ends on Zion and the blessing commanded there'
+    claim: 'Aaron and his sons ordered it from evening to morning'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/133?lang=eng'
-    quote: 'for there the Lord commanded the blessing, even life for evermore.'
-  - where: 'setting'
-    claim: 'Psalm 135 opens by addressing the servants of the LORD who stand in His house'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/135?lang=eng'
-    quote: 'Ye that stand in the house of the Lord, in the courts of the house of our God,'
-  - where: 'setting'
-    claim: 'One older reading: the psalm was put at the end of the songs of degrees on purpose and is a fitting close'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/134.htm'
-    quote: 'this antiphon is purposely placed at the end of the collection of Songs of degrees in order to take the place of a final beracha.'
-  - where: 'setting'
-    claim: 'The same reading calls it an appropriate finale'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/134.htm'
-    quote: 'an appropriate finale.'
-
-  # ---------- thread ----------
-  - where: 'thread'
-    claim: 'Psalm 134 is listed among the hymns of praise, which begin with a call to praise the Lord'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms often begin with a command or call to Israel to gather as a community (most importantly, at the temple) and praise the Lord: 8, 19, 29, 33, 47, 65, 66, 78, 93, 95–100, 103–6, 11, 113, 114, 117, 134, 135, 136, and 145–50.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/27?lang=eng'
+    quote: 'Aaron and his sons shall order it from evening to morning before the Lord'
+  # ---- thread ----
   - where: 'thread'
     claim: 'One older reading: the congregation calls to the priests and Levites who have the night service'
     key: delitzsch-psalms
@@ -65,7 +37,15 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/134.htm'
     quote: 'This Psalm consists of a greeting, Psalm 134:1-2, and the reply thereto.'
+  # ---------- when ----------
+  - where: 'when'
+    claim: 'The title is “A Song of degrees” and names no author'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/134?lang=eng'
+    quote: 'A Song of degrees.'
 
+  # ---------- setting ----------
+  # ---------- thread ----------
   # ---------- sections ----------
   - where: 'section 1 plain'
     claim: 'Verse 1 may be rendered “Come, bless the LORD … who stand by night”; verse 2 “to the holy place”'

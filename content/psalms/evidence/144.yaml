@@ -2,55 +2,20 @@ chapter: 144
 claims:
   # ---------- setting ----------
   - where: setting
+    claim: 'David had officers over his storehouses, vineyards, olive trees, herds and flocks, the rulers of his substance'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/27?lang=eng'
+    quote: 'And over the flocks was Jaziz the Hagerite. All these were the rulers of the substance which was king David’s.'
+  - where: setting
+    claim: 'David had an officer over the storehouses in the fields, cities and villages'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/27?lang=eng'
+    quote: 'and over the storehouses in the fields, in the cities, and in the villages, and in the castles, was Jehonathan the son of Uzziah:'
+  - where: setting
     claim: 'The ancient Greek translation adds an occasion to the title: concerning Goliad'
     key: lxx-rahlfs
     url: 'https://biblehub.com/sep/psalms/144.htm'
     quote: 'A Psalm of David concerning Goliad.'
-  - where: setting
-    claim: 'Delitzsch takes the psalm as meant to express what David felt entering the combat with Goliath'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/144.htm'
-    quote: 'it was intended to express the feelings with which David entered upon the single-handed combat with Goliath'
-  - where: setting
-    claim: 'Delitzsch points to 1 Samuel 17:47 as the saying the psalm grew from'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/144.htm'
-    quote: 'Read 1 Samuel 17:47. The Psalm has grown out of this utterance of David.'
-  - where: setting
-    claim: 'The Greek addition is found in only some copies, so it is a tradition and not the Hebrew title'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/144.htm'
-    quote: 'the additional inscription of the lxx (according to Origen only "in a few copies")'
-  - where: setting
-    claim: 'The first strophe imitates Psalm 18'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/144.htm'
-    quote: 'The whole of this first strophe is an imitation of David''s great song of thanksgiving, Psalm 18.'
-  - where: setting
-    claim: 'Psalm 18 has the line about hands taught to war'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/18?lang=eng'
-    quote: 'He teacheth my hands to war, so that a bow of steel is broken by mine arms.'
-  - where: setting
-    claim: 'Verse 3 varies Psalm 8:4 and verse 4 follows Psalm 39'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/144.htm'
-    quote: 'Psalm 144:4 is just such another imitation, like a miniature of Psalm 39:6., Psalm 39:11'
-  - where: setting
-    claim: 'The new song and the ten-stringed instrument recall Psalm 33:2–3'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/144.htm'
-    quote: 'The "new song" calls to mind Psalm 33:3; Psalm 40:4; and'
-  - where: setting
-    claim: 'Delitzsch: the language of verses 12–14 has no assignable earlier model'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/144.htm'
-    quote: 'In Psalm 144:12-14 we hear a language that is altogether peculiar, without any assignable earlier model.'
-  - where: setting
-    claim: 'Psalm 33:12 has the line verse 15 returns to'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/33?lang=eng'
-    quote: 'Blessed is the nation whose God is the Lord; and the people whom he hath chosen for his own inheritance.'
 
   # ---------- thread ----------
   - where: thread
@@ -68,16 +33,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/18?lang=eng'
     quote: 'He bowed the heavens also, and came down: and darkness was under his feet.'
-  - where: thread
-    claim: 'Verse 11 repeats verses 7–8 as a refrain'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/144.htm'
-    quote: 'From the eminence of thanksgiving the song finally descends again to petition, Psalm 144:7-8, being repeated as a refrain.'
-  - where: thread
-    claim: '“Salvation” in verse 10 is victory'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%20144&version=NRSVUE'
-    quote: 'the one who gives victory to kings'
 
   # ---------- sections ----------
   - where: section 1 plain

@@ -14,27 +14,20 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'The title gives the psalm to the sons of Korah'
+    claim: 'Tyre was a commercial seaport allied with David and Solomon'
+    key: bd-tyre
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/tyre?lang=eng'
+    quote: 'an important commercial and seaport town of Syria, in alliance with David (2 Sam. 5:11; 1 Chr. 14:1); with Solomon'
+  - where: 'setting'
+    claim: 'Hiram’s shipmen sailed with Solomon’s navy to Ophir and brought gold'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/45?lang=eng'
-    quote: 'for the sons of Korah'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=eng'
+    quote: 'And they came to Ophir, and fetched from thence gold, four hundred and twenty talents, and brought it to king Solomon.'
   - where: 'setting'
-    claim: 'Psalm 45 is listed among the royal psalms, which Christian readers have read of the Messiah'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms celebrated important events in the lives of royalty, which for Christian readers often reflected the royal life and reign of the Messiah: 2, 18, 20, 21, 45, 72, 89, 101, 110, 132, and 144.'
-  - where: 'setting'
-    claim: 'Who the king was is uncertain'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/45.htm'
-    quote: 'in this Psalm the person of the king who is celebrated is a matter of doubt and controversy'
-  - where: 'setting'
-    claim: 'Hebrews quotes verses 6–7 as said to the Son'
+    claim: 'The ships of Tharshish brought ivory, and Solomon made an ivory throne'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/1?lang=eng'
-    quote: 'But unto the Son he saith, Thy throne, O God, is for ever and ever: a sceptre of righteousness is the sceptre of thy kingdom.'
-
-  # ---- thread ----
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/10?lang=eng'
+    quote: 'once in three years came the navy of Tharshish, bringing gold, and silver, ivory, and apes, and peacocks.'
   - where: 'thread'
     claim: 'The verb of verse 1 means the heart is astir'
     key: bdb

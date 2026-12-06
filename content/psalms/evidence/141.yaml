@@ -1,53 +1,21 @@
 chapter: 141
 claims:
+  - where: 'setting'
+    claim: 'Ezra prayed at the evening sacrifice, kneeling with hands spread out'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/9?lang=eng'
+    quote: 'And at the evening sacrifice I arose up from my heaviness; and having rent my garment and my mantle, I fell upon my knees, and spread out my hands unto the Lord my God'
+  - where: 'setting'
+    claim: 'Daniel was praying about the time of the evening oblation'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/dan/9?lang=eng'
+    quote: 'Yea, whiles I was speaking in prayer, even the man Gabriel'
   # ---------- when / setting ----------
   - where: when
     claim: 'The Church’s edition presents the psalm as David’s; its title is “A Psalm of David” and gives no occasion'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/141?lang=eng'
     quote: 'David pleads with the Lord to hear his prayers—The reproof of the righteous is a kindness.'
-  - where: setting
-    claim: 'One older reading counts Psalms 140–143 as four psalms bound to one another'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/141.htm'
-    quote: 'The four Psalms, Psalm 140:1-13, Psalm 141:1-10, Psalm 142:1-7, and Psalm 143:1-12, are interwoven with one another in many ways'
-  - where: setting
-    claim: 'Psalm 140 has the snare and the gins set for the speaker'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/140?lang=eng'
-    quote: 'The proud have hid a snare for me, and cords; they have spread a net by the wayside; they have set gins for me.'
-  - where: setting
-    claim: 'Psalm 142 has a snare laid in the speaker’s path'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/142?lang=eng'
-    quote: 'In the way wherein I walked have they privily laid a snare for me.'
-  - where: setting
-    claim: 'One older reading places the psalm in Absalom’s revolt, with David cut off from worship on Zion, and calls it an evening hymn'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/141.htm'
-    quote: 'At that time David was driven out of Jerusalem, and consequently cut off from the sacrificial worship of God upon Zion; and our Psalm is an evening hymn of one of those troublous days.'
-  - where: setting
-    claim: 'Incense was burned at evening as well as in the morning'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/30?lang=eng'
-    quote: 'And when Aaron lighteth the lamps at even, he shall burn incense upon it, a perpetual incense before the Lord throughout your generations.'
-  - where: setting
-    claim: 'A lamb was offered each evening'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/29?lang=eng'
-    quote: 'The one lamb thou shalt offer in the morning; and the other lamb thou shalt offer at even:'
-  - where: setting
-    claim: 'A modern translation notes that the meaning of the Hebrew of verses 5–7 is uncertain'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%20141&version=NRSVUE'
-    quote: 'Meaning of Heb of 141.5–7 is uncertain'
-  - where: setting
-    claim: 'The Greek translation reads verse 5 differently from the King James'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/psalms/141.htm'
-    quote: 'but let not the oil of the sinner anoint my head'
-
-  # ---------- sections ----------
   - where: section 2 plain
     claim: 'The “watch” before the mouth is a guard, and the “dainties” are delicacies'
     key: nrsvue
@@ -186,11 +154,6 @@ claims:
     quote: '141.5 Gk: Meaning of Heb uncertain'
 
   # ---------- note 141:7 ----------
-  - where: 'note 141:7 “Verses 6 and 7 are obscure, and translations differ”'
-    claim: 'A modern translation notes that the meaning of the Hebrew of verses 5–7 is uncertain'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%20141&version=NRSVUE'
-    quote: 'Meaning of Heb of 141.5–7 is uncertain'
   - where: 'note 141:7 “Verses 6 and 7 are obscure, and translations differ”'
     claim: 'The verb behind “overthrown” means to let drop'
     key: bdb

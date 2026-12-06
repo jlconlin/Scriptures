@@ -1,42 +1,16 @@
 chapter: 123
 claims:
-  # ---------- when / setting ----------
-  - where: when
-    claim: 'The title of Psalm 123 is “A Song of degrees” and names no author'
+  # ---------- setting ----------
+  - where: setting
+    claim: 'A Hebrew man or woman sold as a servant served six years and went free in the seventh'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/123?lang=eng'
-    quote: 'A Song of degrees.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/15?lang=eng'
+    quote: 'then in the seventh year thou shalt let him go free from thee.'
   - where: setting
-    claim: 'The songs of degrees are fifteen psalms, 120–134, so Psalm 123 is the fourth'
-    key: bd-degrees-songs-of
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
-    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
-  - where: setting
-    claim: 'Psalm 121 opens by lifting the eyes to the hills'
+    claim: 'A servant who loved the house could stay for ever, the ear bored at the door; the same for a maidservant'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/121?lang=eng'
-    quote: 'I will lift up mine eyes unto the hills, from whence cometh my help.'
-  - where: setting
-    claim: 'The Church’s footnote on “lift” in Psalm 123:1 points to Psalm 121:1'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/123?lang=eng'
-    quote: 'Ps. 121:1; Ezek. 18:6.'
-  - where: setting
-    claim: 'Psalm 122 ends with the name “the LORD our God,” which Psalm 123:2 uses'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/122?lang=eng'
-    quote: 'Because of the house of the Lord our God I will seek thy good.'
-  - where: setting
-    claim: 'Psalm 123 is joined to Psalm 122 by the shared divine name'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/123.htm'
-    quote: 'This Psalm is joined to the preceding Psalm by the community of the divine name Jahve our God.'
-  - where: setting
-    claim: 'Psalm 124, the next psalm, is sung by a people the LORD has delivered'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/124?lang=eng'
-    quote: 'If it had not been the Lord who was on our side, now may Israel say;'
-
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/15?lang=eng'
+    quote: 'he shall be thy servant for ever. And also unto thy maidservant thou shalt do likewise.'
   # ---------- thread ----------
   - where: thread
     claim: 'A modern translation renders “dwellest in the heavens” as “enthroned in the heavens”'
@@ -53,7 +27,17 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/123.htm'
     quote: 'The second strophe takes up the "be gracious unto us" as it were in echo. It begins with a Kyrie eleison, which is confirmed in a crescendo manner after the form of steps.'
-
+  - where: thread
+    claim: 'The psalm ends on the scorn of those at ease, with no vow of praise or word of answer'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/123?lang=eng'
+    quote: 'Our soul is exceedingly filled with the scorning of those that are at ease, and with the contempt of the proud.'
+  # ---------- when / setting ----------
+  - where: when
+    claim: 'The title of Psalm 123 is “A Song of degrees” and names no author'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/123?lang=eng'
+    quote: 'A Song of degrees.'
   # ---------- sections ----------
   - where: section 1 plain
     claim: 'The rendering “enthroned” for the King James “dwellest” follows a modern translation'

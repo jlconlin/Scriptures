@@ -7,59 +7,12 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/111?lang=eng'
     quote: 'Praise ye the Lord. I will praise the Lord with my whole heart, in the assembly of the upright, and in the congregation.'
 
-  # ---- setting ----
-  - where: 'setting'
-    claim: 'Psalm 112 opens with “Praise ye the LORD”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/112?lang=eng'
-    quote: 'Praise ye the Lord. Blessed is the man that feareth the Lord, that delighteth greatly in his commandments.'
-  - where: 'setting'
-    claim: 'Psalm 113 opens with “Praise ye the LORD”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/113?lang=eng'
-    quote: 'Praise ye the Lord. Praise, O ye servants of the Lord, praise the name of the Lord.'
-  - where: 'setting'
-    claim: 'Psalms 111–113 have been called a trilogy of hallelujah psalms'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/111.htm'
-    quote: 'begins a trilogy of Hallelujah-Psalms'
-  - where: 'setting'
-    claim: 'The psalm is an acrostic of twenty-two lines, one for each letter'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/111.htm'
-    quote: 'Each consists of twenty-two lines with the twenty-two letters of the alphabet at the beginning,'
-  - where: 'setting'
-    claim: 'Most lines have three words, and the lines are not grouped into stanzas'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/111.htm'
-    quote: 'every line for the most part consists of three words. Both songs are only chains of acrostic lines without any strophic grouping'
-  - where: 'setting'
-    claim: 'The first acrostic line begins after the hallelujah, with a word in aleph (“I will praise”), the third word of verse 1'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אוֹדֶ֣ה'
-  - where: 'setting'
-    claim: 'Psalms 111 and 112 have been called twins in form and contents; 111 celebrates the LORD and 112 those who fear Him'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/111.htm'
-    quote: 'The two Psalms are twin in form as in contents.'
-  - where: 'setting'
-    claim: 'Psalm 112 is about the happiness of those who fear the LORD'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/111.htm'
-    quote: 'celebrates the glory flowing therefrom and the happiness of the "upright" themselves, of those who fear Jahve'
-
   # ---- thread ----
   - where: 'thread'
     claim: '“Sought out of” means studied by; a modern translation of verse 2'
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%20111&version=NRSVUE'
     quote: 'studied by all who delight in them.'
-  - where: 'thread'
-    claim: '“Of” for the agent, where English now says “by,” is an obsolete use'
-    key: webster-1828
-    url: 'https://webstersdictionary1828.com/Dictionary/of'
-    quote: 'This use is obsolete, and we use by in lieu of it.'
 
   # ---- sections ----
   - where: 'section 1 plain'

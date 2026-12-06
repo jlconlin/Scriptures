@@ -14,35 +14,30 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalm 72 is the last psalm of the second of the five books, which ends with a doxology at 72:19'
-    key: ot-manual-psalms
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/the-psalms-songs-from-the-heart-of-israel?lang=eng'
-    quote: 'Psalms 1 through 41, 42 through 72, 73 through 89, 90 through 106, and 107 through 150. At the end of each division, the break is marked with a doxology'
+    claim: 'Solomon’s name means peaceable'
+    key: bd-solomon
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/solomon?lang=eng'
+    quote: 'Peaceable. Son of David and Bathsheba.'
   - where: 'setting'
-    claim: 'Psalm 72 is counted among the royal psalms'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'Royal psalms. These psalms celebrated important events in the lives of royalty, which for Christian readers often reflected the royal life and reign of the Messiah: 2, 18, 20, 21, 45, 72, 89, 101, 110, 132, and 144.'
+    claim: 'Solomon was allied with Egypt'
+    key: bd-egypt
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/egypt?lang=eng'
+    quote: 'we read of an alliance between Solomon and Egypt (1 Kgs. 3:1; 9:16; 10:28)'
   - where: 'setting'
-    claim: 'The heading in the Church’s edition reads the psalm as David speaking of Solomon, a type of the Messiah'
+    claim: 'Solomon married Pharaoh’s daughter'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/72?lang=eng'
-    quote: 'David speaks of Solomon, who is made a type of the Messiah'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/3?lang=eng'
+    quote: 'And Solomon made affinity with Pharaoh king of Egypt, and took Pharaoh’s daughter'
   - where: 'setting'
-    claim: 'Zechariah repeats the wish of verse 8 as a prediction of the King Messiah'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/72.htm'
-    quote: 'the wishes expressed here are of wider compass, and Zechariah repeats them predictively'
+    claim: 'Pharaoh took and burnt Gezer and gave it to his daughter'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=eng'
+    quote: 'For Pharaoh king of Egypt had gone up, and taken Gezer, and burnt it with fire, and slain the Canaanites that dwelt in the city, and given it for a present unto his daughter, Solomon’s wife.'
   - where: 'setting'
-    claim: 'The queen of Sheba brought Solomon gold (1 Kings 10)'
+    claim: 'Solomon’s horses came from Egypt'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/10?lang=eng'
-    quote: 'And she gave the king an hundred and twenty talents of gold, and of spices very great store, and precious stones'
-  - where: 'setting'
-    claim: 'Verses 18–19 are the closing blessing of the second book and verse 20 a note on the collection, distinct from the psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/72.htm'
-    quote: 'The origin of this superscription cannot be the same as that of the doxology, which is only inserted between it and the Psalm'
+    quote: 'And Solomon had horses brought out of Egypt'
 
   # ---- thread ----
   - where: 'thread'

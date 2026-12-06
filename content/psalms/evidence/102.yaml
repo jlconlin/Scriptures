@@ -9,15 +9,15 @@ claims:
 
   # ---------- setting ----------
   - where: setting
-    claim: 'Psalms 90–106 form one section of the book, and many of its psalms describe the day when Israel rests under the Messiah’s reign'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'Psalms 90–106: This section begins with Moses’s prayer for the Lord to have mercy on straying Israel. Many of these psalms describe the millennial day when Israel will find rest under the Messiah’s reign.'
+    claim: 'The exiles in Babylon were not free to return, but were not prisoners; they could buy land, open shops and enter civil service'
+    key: draper-exile
+    url: 'https://rsc.byu.edu/sperry-symposium-classics-old-testament/prophets-exile'
+    quote: 'were not free to return to their homeland, they were not prisoners, either. Theirs was a kind of modified, somewhat benevolent, internment that allowed them to buy land, open shops, move into civil service'
   - where: setting
-    claim: 'The book of Psalms is in five sections'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'The book of Psalms is divided into five sections, each ending with a final expression of praise'
+    claim: 'Jeremiah told the exiles the LORD would bring them back after seventy years at Babylon'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/29?lang=eng'
+    quote: 'That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place.'
   - where: setting
     claim: 'One older reading places the psalm among the exiles in Babylon'
     key: delitzsch-psalms
@@ -33,16 +33,53 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/102.htm'
     quote: 'the poet is a servant of Jahve, who shares the calamity that has befallen Jerusalem and its homeless people'
-  - where: setting
-    claim: 'Hebrews 1:10–12 quotes verses 25–27 in a chain addressed to the Son'
+
+  # ---------- thread ----------
+  - where: thread
+    claim: 'His days are consumed like smoke'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/1?lang=eng'
-    quote: 'And, Thou, Lord, in the beginning hast laid the foundation of the earth; and the heavens are the works of thine hands:'
-  - where: setting
-    claim: 'D&C 124:6 uses the words of verse 13; the revelation is dated 19 January 1841'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'For my days are consumed like smoke, and my bones are burned as an hearth.'
+  - where: thread
+    claim: 'His days are like a declining shadow'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/124?lang=eng'
-    quote: 'For, behold, I am about to call upon them to give heed to the light and glory of Zion, for the set time has come to favor her.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'My days are like a shadow that declineth; and I am withered like grass.'
+  - where: thread
+    claim: 'God has shortened his days'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'He weakened my strength in the way; he shortened my days.'
+  - where: thread
+    claim: 'He asks not to be taken in the midst of his days; the LORD’s years are through all generations'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'I said, O my God, take me not away in the midst of my days: thy years are throughout all generations.'
+  - where: thread
+    claim: '“But thou”: the LORD endures for ever and is remembered unto all generations'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'But thou, O Lord, shalt endure for ever; and thy remembrance unto all generations.'
+  - where: thread
+    claim: 'A record written for a people yet to be created'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'This shall be written for the generation to come: and the people which shall be created shall praise the Lord.'
+  - where: thread
+    claim: 'The heavens and earth wax old like a garment'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'They shall perish, but thou shalt endure: yea, all of them shall wax old like a garment'
+  - where: thread
+    claim: 'The LORD is the same; His years have no end'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'But thou art the same, and thy years shall have no end.'
+  - where: thread
+    claim: 'The last line is about the servants’ children'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
+    quote: 'The children of thy servants shall continue, and their seed shall be established before thee.'
 
   # ---------- sections ----------
   - where: section 2 plain

@@ -1,41 +1,21 @@
 chapter: 140
 claims:
+  - where: 'setting'
+    claim: 'A serpent might bite one who broke through a hedge'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/eccl/10?lang=eng'
+    quote: 'whoso breaketh an hedge, a serpent shall bite him'
+  - where: 'setting'
+    claim: 'Amos pictures a man bitten by a serpent as he leaned on the wall of his house'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/amos/5?lang=eng'
+    quote: 'or went into the house, and leaned his hand on the wall, and a serpent bit him'
   # ---------- when / setting / thread ----------
   - where: when
     claim: 'The Church’s edition heads the psalm as a prayer of David for deliverance from his enemies; the title names David and gives no occasion'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/140?lang=eng'
     quote: 'David prays for deliverance from his enemies—The Lord maintains the cause of the poor and afflicted.'
-  - where: setting
-    claim: 'Delitzsch proposes that the psalm may be explained from the rebellion of Absalom'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/140.htm'
-    quote: 'may be explained from the circumstances of the rebellion of Absalom'
-  - where: setting
-    claim: 'Delitzsch finds Psalms 58 and 64 very similar to this psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/140.htm'
-    quote: 'Psalm 58:1-11 and Psalm 64:1-10 are very similar.'
-  - where: setting
-    claim: 'Psalm 141 prays to be kept from snares and gins'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/141?lang=eng'
-    quote: 'Keep me from the snares which they have laid for me, and the gins of the workers of iniquity.'
-  - where: setting
-    claim: 'Psalm 142 speaks of a snare laid secretly in the speaker’s way'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/142?lang=eng'
-    quote: 'In the way wherein I walked have they privily laid a snare for me.'
-  - where: setting
-    claim: 'Paul quotes verse 3 in Romans 3:13'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/3?lang=eng'
-    quote: 'the poison of asps is under their lips'
-  - where: thread
-    claim: 'Delitzsch says that at verse 12 (his 13, by the Hebrew numbering) the mood changes and the rage has spent itself'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/140.htm'
-    quote: 'With Psalm 140:13 the mood and language now again become cheerful, the rage has spent itself'
   - where: thread
     claim: 'The “evil speaker” of verse 11 is rendered “the slanderer” in the NRSVUE'
     key: nrsvue

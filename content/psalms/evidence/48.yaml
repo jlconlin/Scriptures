@@ -1,58 +1,33 @@
 chapter: 48
 claims:
+  - where: setting
+    claim: 'Uzziah built and fortified towers in Jerusalem'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/26?lang=eng'
+    quote: 'Moreover Uzziah built towers in Jerusalem at the corner gate, and at the valley gate, and at the turning of the wall, and fortified them.'
+  - where: setting
+    claim: 'He set engines on the towers and bulwarks'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/26?lang=eng'
+    quote: 'And he made in Jerusalem engines, invented by cunning men, to be on the towers and upon the bulwarks, to shoot arrows and great stones withal.'
+  - where: thread
+    claim: 'The verb “saw” of verse 5 (the kings) is the verb “seen” of verse 8 (the congregation)'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'רָ֭אוּ'
+  - where: thread
+    claim: 'The verb “seen” of verse 8 is the same Hebrew verb, in the first person plural'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'רָאִ֗ינוּ'
   # when, setting
   - where: 'when'
     claim: 'The title gives the psalm to the sons of Korah and names no occasion'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/48?lang=eng'
     quote: 'A Song and Psalm for the sons of Korah.'
-  - where: 'setting'
-    claim: 'Psalm 48 is joined to Psalms 46 and 47 by the thought of the LORD exalted above the peoples'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/48.htm'
-    quote: 'It is connected with Psalm 46:1-11 and Psalm 47:1-9 by the fundamental thought of the exaltation of Jahve above the peoples of the earth'
-  - where: 'setting'
-    claim: 'In Psalm 48 the song of thanksgiving has become a song in praise of Jerusalem'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/48.htm'
-    quote: 'the song of thanksgiving for victory has become a song in praise of Jerusalem'
-  - where: 'setting'
-    claim: 'Psalms 46–48 are three Korahite psalms taken together'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/46.htm'
-    quote: 'It is indeed equally admissible to refer these three Korahitic Psalms'
-  - where: 'setting'
-    claim: 'Psalm 48 is counted among the songs of Zion, which celebrate the temple at Mount Zion'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'Songs of Zion. These psalms celebrate the location of the temple at Mount Zion'
-  - where: 'setting'
-    claim: 'The list of the songs of Zion includes Psalm 48'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'could have acted also as a call to worship: 46, 48, 76, 84, 87, and 122.'
-  - where: 'setting'
-    claim: 'Jesus calls Jerusalem the city of the great King in the Sermon on the Mount'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=eng'
-    quote: 'neither by Jerusalem; for it is the city of the great King.'
 
   # thread
-  - where: 'thread'
-    claim: 'The verb “saw” of verse 5 (the kings) is the verb “seen” of verse 8 (the congregation)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'רָ֭אוּ'
-  - where: 'thread'
-    claim: 'The verb “seen” of verse 8 is the same Hebrew verb, in the first person plural'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'רָאִ֗ינוּ'
-  - where: 'thread'
-    claim: 'The “daughters of Judah” of verse 11 are rendered as the towns of Judah'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2048&version=NRSVUE'
-    quote: 'let the towns of Judah rejoice'
 
   # section plain renderings
   - where: 'section 1 plain'

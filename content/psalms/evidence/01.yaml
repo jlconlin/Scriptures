@@ -7,60 +7,20 @@ claims:
     url: 'https://biblehub.com/commentaries/kad/psalms/1.htm'
     quote: 'These two anonymous hymns are only so far related, as that the one is adapted to form the proaemium of the Psalter from its ethical, the other from its prophetic character.'
   - where: 'setting'
-    claim: 'The psalm has no title: the Hebrew text of verse 1 begins with the word ashre, with no title words before it'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אַ֥שְֽׁרֵי'
+    claim: 'The rain falls October to early December and in January–February; after May it hardly falls until the end of September'
+    key: bd-rain
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/rain?lang=eng'
+    quote: 'In Palestine rain begins to fall in October and continues in November and early December (the “early rain”). During January and February the vital “winter rain” soaks the soil and fills the cisterns.'
   - where: 'setting'
-    claim: 'The psalm bears no superscription and gives no indication of its date'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/1.htm'
-    quote: 'But since it contains no indications of contemporary history whatever, we give up the attempt to define more minutely the date of its composition'
+    claim: 'After May rain hardly ever falls until the end of September'
+    key: bd-rain
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/rain?lang=eng'
+    quote: 'Showers may occur in May, but after this, rain hardly ever falls until the end of September'
   - where: 'setting'
-    claim: 'The Hebrew name of the book is Tehillim, “Praises”'
-    key: bd-psalms
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/psalms?lang=eng'
-    quote: 'The Psalms collectively are called in Hebrew Tehillim or “Praises,”'
-  - where: 'setting'
-    claim: 'The first two psalms introduce the whole collection'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'The first two psalms serve as an introduction to the entire collection.'
-  - where: 'setting'
-    claim: 'Some traditions count Psalms 1 and 2 as one psalm framed by “blessed” (1:1 and 2:12)'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'Some traditions view the first two psalms as a single psalm enclosed by the word happy—or “blessed” in the King James Version'
-  - where: 'setting'
-    claim: 'The Hebrew word for “Blessed” in Psalm 2:12 is the same word (ashre, Strong’s 835) as in 1:1'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אַ֝שְׁרֵ֗י'
-  - where: 'setting'
-    claim: 'The book is 150 poems; when it was compiled is not known exactly, and most scholars place it after the Babylonian exile'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'It is unknown exactly when the book of Psalms was compiled, but most scholars agree that it was likely assembled after the Babylonian exile.'
-  - where: 'setting'
-    claim: 'The book has five sections, each ending with praise'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'The book of Psalms is divided into five sections, each ending with a final expression of praise:'
-  - where: 'setting'
-    claim: 'Psalm 1 is often categorized as a wisdom psalm because, like Proverbs, it distinguishes the “two ways”'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 1 is often categorized as a wisdom psalm because of its similarity to other wisdom literature in the Bible such as Proverbs, which present a distinction between the “two ways”'
-  - where: 'setting'
-    claim: 'Jeremiah 17:8 has the same tree by the water'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/17?lang=eng'
-    quote: 'For he shall be as a tree planted by the waters, and that spreadeth out her roots by the river'
-  - where: 'setting'
-    claim: 'Joshua is charged to meditate on the law day and night'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/josh/1?lang=eng'
-    quote: 'This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night'
+    claim: 'Israel lies at the southern edge of the European storm belt, so in some years parts of the land get no rain'
+    key: ogden-1980-testing-ground
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1980/09/the-testing-ground-for-the-covenant-people?lang=eng'
+    quote: 'Israel sits at the southern edge of the European storm belt systems, which means that in some years parts of the land may be untouched by rain.'
 
   # ---- thread ----
   - where: 'thread'
@@ -68,11 +28,6 @@ claims:
     key: ot-minute-psalms-1-20
     url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
     quote: 'The psalm can be divided into three distinct segments:'
-  - where: 'thread'
-    claim: 'Verse 4 opens with three Hebrew words, “not so the wicked” (lo, ken, ha-resha‘im)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'כֵ֥ן'
   - where: 'thread'
     claim: 'The last Hebrew word of the psalm is the verb “perish”'
     key: oshb-wlc

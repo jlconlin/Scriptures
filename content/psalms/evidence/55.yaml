@@ -1,41 +1,32 @@
 chapter: 55
 claims:
+  # ---- setting (rule of 2026-12-05) ----
+  - where: 'setting'
+    claim: 'The watchmen go about the city'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/3?lang=eng'
+    quote: 'The watchmen that go about the city found me'
+  - where: 'setting'
+    claim: 'The keepers of the walls'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/song/5?lang=eng'
+    quote: 'the keepers of the walls took away my veil from me.'
+  - where: 'setting'
+    claim: 'Watchmen set on Jerusalem’s walls day and night'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/62?lang=eng'
+    quote: 'I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night'
+  - where: 'setting'
+    claim: 'The title ascribes the psalm to David and gives no occasion'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/55?lang=eng'
+    quote: 'To the chief Musician on Neginoth, Maschil, A Psalm of David.'
   # ---- when / setting ----
   - where: 'when'
     claim: 'The title ascribes the psalm to David and gives no occasion'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/55?lang=eng'
     quote: 'To the chief Musician on Neginoth, Maschil, A Psalm of David.'
-  - where: 'setting'
-    claim: 'The title ascribes the psalm to David and gives no occasion'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/55?lang=eng'
-    quote: 'To the chief Musician on Neginoth, Maschil, A Psalm of David.'
-  - where: 'setting'
-    claim: 'One older reading finds the friend in Ahithophel, who went over to Absalom'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/55.htm'
-    quote: 'This Old Testament Judas is none other than Ahithphel, the right hand of Absalom.'
-  - where: 'setting'
-    claim: 'Ahithophel was David’s counsellor and joined Absalom’s conspiracy'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/15?lang=eng'
-    quote: 'And Absalom sent for Ahithophel the Gilonite, David’s counsellor, from his city, even from Giloh'
-  - where: 'setting'
-    claim: 'The divine name (the LORD) stands in the psalm at verse 16'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'וַ֝/יהוָ֗ה'
-  - where: 'setting'
-    claim: 'The divine name stands in the psalm a second and last time at verse 22 (hebrew.mjs psalms --word 3068 lists two verses of Psalm 55)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'יְהוָ֨ה'
-  - where: 'setting'
-    claim: 'Psalm 41 is another psalm with a complaint of a faithless friend'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/55.htm'
-    quote: 'the faithless bosom friend, over whom the complaint concerning malicious foes here, as in Psalm 41:1-13, lingers with special sadness'
 
   # ---- thread ----
   - where: 'thread'
@@ -49,7 +40,7 @@ claims:
     url: 'https://biblehub.com/commentaries/kad/psalms/55.htm'
     quote: 'David again has the one faithless foe among the multitude of the rebels before his mind.'
   - where: 'thread'
-    claim: 'The psalm moves through sorrow, anger and confidence, the last beginning at verse 16 (Hebrew 17)'
+    claim: 'Confidence prevails from verse 16 (Hebrew 17)'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/55.htm'
     quote: 'In the third group confidence prevails, the tone that is struck up in Psalm 55:17 being carried forward.'

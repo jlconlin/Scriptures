@@ -9,25 +9,25 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'The chapter heading in the Church’s edition identifies the truth out of the earth as the Book of Mormon'
+    claim: 'Cyrus’s decree ended the captivity, and only part of the people returned'
+    key: bd-captivities
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/captivities-of-the-israelites?lang=eng'
+    quote: 'Only part of the people availed themselves of this permission'
+  - where: 'setting'
+    claim: 'The returned exiles found the shell of a city, and the temple’s rebuilding was slowed by crop failures, drought and poverty'
+    key: vandyke-ogden-twelve
+    url: 'https://rsc.byu.edu/vol-4-no-3-2003/amos-through-malachi-major-teachings-twelve-prophets'
+    quote: 'Upon their arrival in Jerusalem, they found the mere shell of a city. Nevertheless, the small band began at once to rebuild the temple (see Ezra 5:16). Progress was slow, however, as a series of setbacks such as crop failures, drought, and the onset of extreme poverty'
+  - where: 'setting'
+    claim: 'Haggai said the heaven was stayed from dew and the earth from her fruit'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/85?lang=eng'
-    quote: 'Truth will spring out of the earth (the Book of Mormon), and righteousness will look down from heaven.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hag/1?lang=eng'
+    quote: 'Therefore the heaven over you is stayed from dew, and the earth is stayed from her fruit.'
   - where: 'setting'
     claim: 'One older reading takes verses 1–3 as the words of a people returned from exile'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/85.htm'
     quote: 'certainly sound as though they came from the lips of a people restored to their fatherland'
-  - where: 'setting'
-    claim: 'Moses 7:62 has the pair of Psalm 85:11, righteousness from heaven and truth out of the earth'
-    key: sc-evidence-534
-    url: 'https://scripturecentral.org/evidence/intertextuality-with-1-enoch-and-psalm-85'
-    quote: 'In Moses 7:62–63, readers encounter an instance of strong multi-layer intertextuality with Psalm 85:10–11.'
-  - where: 'setting'
-    claim: 'One older reading calls the psalm’s allegory Isaiah’s manner and names Isaiah 45:8'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/85.htm'
-    quote: 'are mentioned under a charming allegory exactly after Isaiah''s manner, Isaiah 32:16., Isaiah 45:8; Isaiah 59:14'
 
   # ---- thread ----
   - where: 'thread'
@@ -40,11 +40,6 @@ claims:
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'שַׁ֝֗בְתָּ'
-  - where: 'thread'
-    claim: 'A modern translation’s cross-references set Habakkuk 2:1 beside verse 8'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2085&version=NRSVUE'
-    quote: '85.8 : Hab 2.1; Zech 7.9'
   - where: 'thread'
     claim: 'The final verse has the LORD present and walking in the land'
     key: delitzsch-psalms

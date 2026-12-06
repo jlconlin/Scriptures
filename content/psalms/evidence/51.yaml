@@ -1,103 +1,63 @@
 chapter: 51
 claims:
+  - where: setting
+    claim: 'In the season of war Joab and Israel besieged Rabbah of the Ammonites while David stayed in Jerusalem (2 Sam. 11:1)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/11?lang=eng'
+    quote: 'And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbah. But David tarried still at Jerusalem.'
+  - where: setting
+    claim: 'David lay with Bathsheba, and she conceived (chapter heading of 2 Samuel 11)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/11?lang=eng'
+    quote: 'David lies with Bathsheba, and she conceives'
+  - where: setting
+    claim: 'Uriah is “the Hittite,” and Nathan charges David with killing him and taking his wife (2 Sam. 12:9)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng'
+    quote: 'thou hast killed Uriah the Hittite with the sword, and hast taken his wife to be thy wife'
+  - where: setting
+    claim: 'Nathan’s parable of the poor man’s one ewe lamb (2 Sam. 12:3)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng'
+    quote: 'But the poor man had nothing, save one little ewe lamb'
+  - where: setting
+    claim: 'David passes sentence on the rich man before Nathan names him (2 Sam. 12:5)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng'
+    quote: 'the man that hath done this thing shall surely die'
+  - where: setting
+    claim: 'The tie to this occasion is the title’s'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/51?lang=eng'
+    quote: 'To the chief Musician, A Psalm of David, when Nathan the prophet came unto him, after he had gone in to Bath-sheba.'
+  - where: thread
+    claim: '“Blot out” (machah, H4229) is in verse 1 and again closes verse 9: hebrew.mjs psalms --word 4229 lists Ps 51:1 and 51:9; this is the form in verse 9'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'מְחֵֽה'
+  - where: thread
+    claim: '“Wash” (kabas, H3526) of verse 2 returns in verse 7'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'תְּ֝כַבְּסֵ֗/נִי'
+  - where: thread
+    claim: 'The first part closes by returning to the language of the opening'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/51.htm'
+    quote: 'Here the first part of the Psalm closes; the close recurs to the language of the opening'
+  - where: thread
+    claim: 'The prayer for forgiveness is followed by a prayer for renewing, beginning at verse 10'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/51.htm'
+    quote: 'In the second part, the prayer for justification is followed by the prayer for renewing.'
   # ---- when / setting ----
   - where: 'when'
     claim: 'The psalm’s title, as the Church’s edition prints it above the psalm'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/51?lang=eng'
     quote: 'To the chief Musician, A Psalm of David, when Nathan the prophet came unto him, after he had gone in to Bath-sheba.'
-  - where: 'setting'
-    claim: 'The title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/51?lang=eng'
-    quote: 'To the chief Musician, A Psalm of David, when Nathan the prophet came unto him, after he had gone in to Bath-sheba.'
-  - where: 'setting'
-    claim: 'The psalm is attributed to David and believed to have been written sometime after Nathan’s rebuke'
-    key: scripture-helps-ps-49
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/33-psalms-49-51-61-66-69-72-77-78-85-86?lang=eng'
-    quote: 'Psalm 51 is attributed to David. It is believed to have been written sometime after Nathan rebuked David for his sin against Bathsheba and the arranged death of her husband, Uriah.'
-  - where: 'setting'
-    claim: 'The story: David lay with Bathsheba, she conceived, and he arranged Uriah’s death (chapter heading of 2 Samuel 11)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/11?lang=eng'
-    quote: 'David lies with Bathsheba, and she conceives'
-  - where: 'setting'
-    claim: 'David took her as his wife, and the thing displeased the Lord (2 Sam. 11:27)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/11?lang=eng'
-    quote: 'David sent and fetched her to his house, and she became his wife, and bare him a son. But the thing that David had done displeased the Lord.'
-  - where: 'setting'
-    claim: 'Uriah is “the Hittite,” and Nathan charges David with killing him and taking his wife (2 Sam. 12:9)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng'
-    quote: 'thou hast killed Uriah the Hittite with the sword, and hast taken his wife to be thy wife'
-  - where: 'setting'
-    claim: 'Nathan’s parable of the poor man’s one ewe lamb (2 Sam. 12:3 and the chapter heading)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng'
-    quote: 'But the poor man had nothing, save one little ewe lamb'
-  - where: 'setting'
-    claim: 'David passes sentence on the rich man before Nathan names him (2 Sam. 12:5)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng'
-    quote: 'the man that hath done this thing shall surely die'
-  - where: 'setting'
-    claim: 'In the Hebrew title Nathan’s coming is the verb bo (H935), an infinitive'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'בְּֽ/בוֹא'
-  - where: 'setting'
-    claim: 'David’s going in to Bathsheba is the same verb bo (H935) in the title'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'בָּ֝֗א'
-  - where: 'setting'
-    claim: 'Psalm 51 is known as a penitential psalm, a psalm of repentance'
-    key: sc-knowhy-325
-    url: 'https://scripturecentral.org/knowhy/why-did-lehi-quote-from-a-psalm-of-repentance-in-his-dream'
-    quote: 'Psalm 51 is known as a penitential psalm, a psalm of repentance, and is traditionally associated with King David’s plea to God for mercy and forgiveness after the Bathsheba incident'
-  - where: 'setting'
-    claim: 'Psalm 32 is tied to the same fall'
-    key: bd-david
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
-    quote: 'David’s fall gave occasion to Ps. 51 and 32.'
-  - where: 'setting'
-    claim: 'Paul quotes verse 4 (Rom. 3:4)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/3?lang=eng'
-    quote: 'as it is written, That thou mightest be justified in thy sayings, and mightest overcome when thou art judged.'
-  - where: 'setting'
-    claim: 'Lehi prays the words of verse 1 in his dream'
-    key: sc-knowhy-325
-    url: 'https://scripturecentral.org/knowhy/why-did-lehi-quote-from-a-psalm-of-repentance-in-his-dream'
-    quote: 'Psalm 51:1 from the Old Testament is very similar to this prayer of Lehi.'
-  - where: 'setting'
-    claim: 'The risen Lord asks the offering of verse 17 of all (3 Ne. 9:20)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=eng'
-    quote: 'And ye shall offer for a sacrifice unto me a broken heart and a contrite spirit.'
 
   # ---- thread ----
-  - where: 'thread'
-    claim: '“Blot out” (machah, H4229) is in verse 1 and again closes verse 9: hebrew.mjs psalms --word 4229 lists Ps 51:1 and 51:9; this is the form in verse 9'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'מְחֵֽה'
-  - where: 'thread'
-    claim: '“Wash” (kabas, H3526) of verse 2 returns in verse 7'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'תְּ֝כַבְּסֵ֗/נִי'
-  - where: 'thread'
-    claim: 'The first part closes by returning to the language of the opening'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/51.htm'
-    quote: 'Here the first part of the Psalm closes; the close recurs to the language of the opening'
-  - where: 'thread'
-    claim: 'The prayer for forgiveness is followed by a prayer for renewing, beginning at verse 10'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/51.htm'
-    quote: 'In the second part, the prayer for justification is followed by the prayer for renewing.'
 
   # ---- sections ----
   - where: 'section 1 plain'

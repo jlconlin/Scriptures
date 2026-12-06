@@ -7,37 +7,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/59?lang=eng'
     quote: 'To the chief Musician, Al-taschith, Michtam of David; when Saul sent, and they watched the house to kill him.'
   - where: setting
-    claim: 'The story the title names: Saul sent messengers to David’s house to watch him and kill him in the morning'
+    claim: 'The women sang David’s praise above Saul’s'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/19?lang=eng'
-    quote: 'Saul also sent messengers unto David’s house, to watch him, and to slay him in the morning'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/18?lang=eng'
+    quote: 'And the women answered one another as they played, and said, Saul hath slain his thousands, and David his ten thousands.'
   - where: setting
-    claim: 'Michal let David down through a window and he escaped'
+    claim: 'Saul eyed David from then on'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/19?lang=eng'
-    quote: 'So Michal let David down through a window: and he went, and fled, and escaped.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/18?lang=eng'
+    quote: 'And Saul eyed David from that day and forward.'
   - where: setting
-    claim: 'One older reading: the title does not mean the psalm was composed on the night before the flight'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/59.htm'
-    quote: 'This inscription is no more intended to imply that the Psalm was composed on that night before the flight'
-  - where: setting
-    claim: 'On that reading a title of this kind gives the historical groundwork of the song in a general way'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/59.htm'
-    quote: 'only sets forth in a general way the historical groundwork of the song'
-  - where: setting
-    claim: 'Psalm 57’s title also sets its psalm in Saul’s pursuit of David'
+    claim: 'Saul gave Michal to David to be a snare to him'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/57?lang=eng'
-    quote: 'To the chief Musician, Al-taschith, Michtam of David, when he fled from Saul in the cave.'
-  - where: setting
-    claim: 'The Church’s chapter heading: David prays to be delivered from his enemies'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/59?lang=eng'
-    quote: 'David prays to be delivered from his enemies—God rules in Jacob unto the ends of the earth.'
-
-  # ---------- thread ----------
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/18?lang=eng'
+    quote: 'And Saul said, I will give him her, that she may be a snare to him, and that the hand of the Philistines may be against him.'
   - where: thread
     claim: 'Verse 14 has the verbs of verse 6 with “and” added: verse 6'
     key: oshb-wlc
@@ -58,6 +41,13 @@ claims:
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'אֲזַמֵּ֑רָה'
+  - where: thread
+    claim: 'Morning is named once in the psalm, in verse 16 (hebrew.mjs psalms 59:1-17)'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'לַ/בֹּ֗קֶר'
+
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 1 plain
@@ -425,11 +415,6 @@ claims:
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'יִשְׂחַק'
-  - where: thread
-    claim: 'Morning is named once in the psalm, in verse 16 (hebrew.mjs psalms 59:1-17)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'לַ/בֹּ֗קֶר'
   - where: 'note 59:0 “The night at David’s house”'
     claim: 'Michal laid an image in the bed and told the messengers David was sick'
     key: lds-scriptures

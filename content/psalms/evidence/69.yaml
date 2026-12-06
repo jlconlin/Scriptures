@@ -9,30 +9,25 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Paul quotes the psalm as David’s'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/11?lang=eng'
-    quote: 'And David saith, Let their table be made a snare, and a trap, and a stumblingblock, and a recompence unto them:'
+    claim: 'The Day of Atonement was the only fast the law ordered; fasting showed sorrow, with rent garments and sackcloth'
+    key: bd-fasts
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/fasts?lang=eng'
+    quote: 'The Day of Atonement appears to be the only fast ordered by the law.'
   - where: 'setting'
-    claim: 'Peter quotes the psalm as spoken by the Holy Ghost through David'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/1?lang=eng'
-    quote: 'which the Holy Ghost by the mouth of David spake before concerning Judas'
+    claim: 'Fasting was a natural way of showing sorrow, combined with rending garments and sackcloth'
+    key: bd-fasts
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/fasts?lang=eng'
+    quote: 'It was regarded as a natural way of showing sorrow. Along with the fasting were often combined other ceremonies, such as rending of the garments, putting on sackcloth'
   - where: 'setting'
-    claim: 'After Psalm 22 no psalm is referred to in the New Testament in so many ways; the list of New Testament uses'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/69.htm'
-    quote: 'after Psalm 22 there is no Psalm referred to in so many ways as Psalm 69.'
-  - where: 'setting'
-    claim: 'The Church’s heading calls it a messianic psalm of David'
+    claim: 'David fasted and lay all night on the earth for the child'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/69?lang=eng'
-    quote: 'A messianic psalm of David'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng'
+    quote: 'David therefore besought God for the child; and David fasted, and went in, and lay all night upon the earth.'
   - where: 'setting'
-    claim: 'The Savior’s words in John 15:25 are the wording of verse 4'
+    claim: 'Ahab rent his clothes, put on sackcloth and fasted'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/john/15?lang=eng'
-    quote: 'They hated me without a cause.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/21?lang=eng'
+    quote: 'he rent his clothes, and put sackcloth upon his flesh, and fasted, and lay in sackcloth, and went softly.'
 
   # ---- thread ----
   - where: 'thread'

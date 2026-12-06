@@ -6,36 +6,87 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
     quote: 'Bless the Lord, O my soul. O Lord my God, thou art very great; thou art clothed with honour and majesty.'
-  - where: setting
-    claim: 'The ancient Greek translation heads the psalm “A Psalm of David”'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/psalms/104.htm'
-    quote: 'A Psalm of David. Bless the Lord, O my soul.'
-  - where: setting
-    claim: 'Psalm 103 opens and closes with the same line (occurrences.mjs psalms "Bless the LORD, O my soul": 103:1, 103:2, 103:22 and 104:1 only; 104:35 has “Bless thou the LORD, O my soul”)'
+  - where: 'setting'
+    claim: 'Lebanon is a long range of limestone hills in the north, eight or nine thousand feet high, a land of forests'
+    key: bd-lebanon
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/lebanon?lang=eng'
+    quote: 'A long range of limestone hills in the extreme north of Palestine, rising to a height of eight or nine thousand feet. It is still a land of forests'
+  - where: 'setting'
+    claim: 'Solomon asked for cedars hewn out of Lebanon'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
-    quote: 'bless the Lord, O my soul.'
-  - where: setting
-    claim: 'One reading of the pair: Psalm 103 praises God’s rule in the kingdom of grace, Psalm 104 His rule in the kingdom of nature'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/104.htm'
-    quote: "God's rule in the kingdom of nature, as there in the kingdom of grace, is the theme of praise"
-  - where: setting
-    claim: 'The psalm’s subject is providence sustaining all forms of life (the Church’s chapter heading)'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/5?lang=eng'
+    quote: 'Now therefore command thou that they hew me cedar trees out of Lebanon'
+  - where: 'thread'
+    claim: 'Providence sustains all forms of life (the Church’s chapter heading); the psalm describes what God does'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
     quote: 'Through His providence He sustains all forms of life'
-  - where: setting
-    claim: 'Hebrews 1:7 quotes verse 4'
+  - where: 'thread'
+    claim: 'He sends the springs into the valleys'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/1?lang=eng'
-    quote: 'And of the angels he saith, Who maketh his angels spirits, and his ministers a flame of fire.'
-  - where: setting
-    claim: 'Psalm 145:15–16 has the lines of verses 27–28 again'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'He sendeth the springs into the valleys, which run among the hills.'
+  - where: 'thread'
+    claim: 'He waters the hills'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/145?lang=eng'
-    quote: 'The eyes of all wait upon thee; and thou givest them their meat in due season.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'He watereth the hills from his chambers'
+  - where: 'thread'
+    claim: 'He causes grass to grow for the cattle, and herb for man'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'He causeth the grass to grow for the cattle, and herb for the service of man'
+  - where: 'thread'
+    claim: 'The wild goats and conies have their homes'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'The high hills are a refuge for the wild goats; and the rocks for the conies.'
+  - where: 'thread'
+    claim: 'Man is given wine, oil and bread'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'And wine that maketh glad the heart of man, and oil to make his face to shine, and bread which strengtheneth man’s heart.'
+  - where: 'thread'
+    claim: 'The lions lie down in their dens; man goes out to his work'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'The sun ariseth, they gather themselves together, and lay them down in their dens.'
+  - where: 'thread'
+    claim: 'Man goes out to his work until evening'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'Man goeth forth unto his work and to his labour until the evening.'
+  - where: 'thread'
+    claim: 'The exclamation of verse 24'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'O Lord, how manifold are thy works!'
+  - where: 'thread'
+    claim: 'All wait upon Him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'These wait all upon thee; that thou mayest give them their meat in due season.'
+  - where: 'thread'
+    claim: 'He opens His hand and they are filled'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'thou openest thine hand, they are filled with good.'
+  - where: 'thread'
+    claim: 'He hides His face, takes their breath'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'Thou hidest thy face, they are troubled: thou takest away their breath, they die, and return to their dust.'
+  - where: 'thread'
+    claim: 'He sends forth His spirit and they are created'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'Thou sendest forth thy spirit, they are created'
+  - where: 'thread'
+    claim: 'The line asking that sinners be consumed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
+    quote: 'Let the sinners be consumed out of the earth, and let the wicked be no more.'
+
 
   # ---------- plain-words renderings ----------
   - where: 'section 1 plain'

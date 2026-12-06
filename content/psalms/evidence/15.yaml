@@ -7,42 +7,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/15?lang=eng'
     quote: 'A Psalm of David.'
   - where: setting
-    claim: 'An older commentary holds that nothing is certain about the occasion except that the psalm assumes Zion as the holy mountain and the ark already removed to the tent there (2 Sam. 6:17)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/15.htm'
-    quote: 'Nothing can be maintained with any certainty except that the Psalm assumes the elevation of Zion to the special designation of "the holy mountain" and the removal of the Ark to the'
+    claim: 'The ark was kept at Kirjath-jearim in the house of Abinadab'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=eng'
+    quote: 'And the men of Kirjath-jearim came, and fetched up the ark of the LORD, and brought it into the house of Abinadab in the hill'
   - where: setting
-    claim: 'The ark was set in a tent David pitched for it'
+    claim: 'David and Israel brought up the ark with shouting and trumpet'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/6?lang=eng'
-    quote: 'in the midst of the tabernacle that David had pitched for it'
+    quote: 'So David and all the house of Israel brought up the ark of the LORD with shouting, and with the sound of the trumpet.'
   - where: setting
-    claim: 'Psalm 15 is classified as an entrance liturgy, and Psalm 24 is another of the type'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 15 has been classified as an entrance liturgy or temple entry psalm. Psalm 24 is another psalm of this type.'
-  - where: setting
-    claim: 'Isaiah 33:13–16 has been called a variation of this psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/15.htm'
-    quote: 'Isaiah 33:13-16 is a fine variation of this Psalm.'
-  - where: setting
-    claim: 'Isaiah 33:14 asks who shall dwell with the devouring fire, and verse 15 answers with a list'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/33?lang=eng'
-    quote: 'Who among us shall dwell with the devouring fire? who among us shall dwell with everlasting burnings?'
-  - where: setting
-    claim: 'One reading: Psalm 14 closes with a longing for salvation out of Zion and Psalm 15 says whom that salvation will avail'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/15.htm'
-    quote: 'closed with a longing for the salvation out of Zion. Psalm 15:1-5 answers the question: who belongs to this'
-  - where: setting
-    claim: 'The same reading: the psalm answers whom the future salvation shall avail'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/15.htm'
-    quote: 'and whom shall the future salvation avail?'
-
-  # ---------- thread ----------
+    claim: 'Psalms 101, 15, 68 and 24 were probably composed for the removal of the ark to Jerusalem'
+    key: bd-david
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
+    quote: 'A series consisting of Ps. 101, 15, 68, 24 was probably composed on the occasion of the removal of the Ark to Jerusalem.'
   - where: thread
     claim: 'Verse 2 gives three general characteristics'
     key: delitzsch-psalms
@@ -63,6 +41,8 @@ claims:
     key: ot-minute-psalms-1-20
     url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
     quote: 'There are five positive qualifications (“walketh uprightly,” “speaketh the truth”) and five negative qualifications (“backbiteth not,” “nor doeth evil”).'
+
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 1 plain

@@ -9,30 +9,15 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalm 111 opens with the same “Praise ye the LORD”'
+    claim: 'In the sabbatical year debts between Israelites were released'
+    key: bd-sabbatical-year
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/sabbatical-year?lang=eng'
+    quote: 'A release of debts owed by Israelite to Israelite was made.'
+  - where: setting
+    claim: 'The law warned against refusing the poor as the year of release drew near, and commanded giving'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/111?lang=eng'
-    quote: 'Praise ye the Lord. I will praise the Lord with my whole heart, in the assembly of the upright, and in the congregation.'
-  - where: 'setting'
-    claim: 'Psalms 111 and 112 are both alphabetic, each of twenty-two lines beginning with the twenty-two letters'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/111.htm'
-    quote: 'both are sententious, and both alphabetical. Each consists of twenty-two lines with the twenty-two letters of the alphabet at the beginning'
-  - where: 'setting'
-    claim: 'The alphabet begins at “Blessed” (aleph), after the hallelujah, which stands outside it; the lines run two to a verse through verse 8 and three in verses 9 and 10 (hebrew.mjs psalms 112:1-10: the line-opening words run aleph to tav, verse 9 with pe, tsade, qof and verse 10 with resh, shin, tav)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אַשְׁרֵי'
-  - where: 'setting'
-    claim: 'Psalm 112 celebrates those whose conduct follows the divine pattern, as Psalm 111 celebrated God’s government'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/112.htm'
-    quote: 'is now followed by another coinciding with it in structure … which celebrates the men whose conduct is ordered after the divine pattern.'
-  - where: 'setting'
-    claim: 'Paul quotes verse 9 in 2 Corinthians 9:9'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/9?lang=eng'
-    quote: '(As it is written, He hath dispersed abroad; he hath given to the poor: his righteousness remaineth for ever.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/15?lang=eng'
+    quote: 'Beware that there be not a thought in thy wicked heart, saying, The seventh year, the year of release, is at hand; and thine eye be evil against thy poor brother, and thou givest him nought'
 
   # ---- thread ----
   - where: 'thread'
@@ -45,6 +30,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/111?lang=eng'
     quote: 'He hath made his wonderful works to be remembered: the Lord is gracious and full of compassion.'
+  - where: 'thread'
+    claim: 'Psalms 111 and 112 are both alphabetic, each of twenty-two lines beginning with the twenty-two letters'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/111.htm'
+    quote: 'both are sententious, and both alphabetical. Each consists of twenty-two lines with the twenty-two letters of the alphabet at the beginning'
 
   # ---- sections ----
   - where: 'section 2 plain'

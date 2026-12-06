@@ -7,37 +7,32 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/37?lang=eng'
     quote: 'A Psalm of David.'
   - where: 'setting'
-    claim: 'The psalm is an alphabetic acrostic made of short proverb-like sayings, with thoughts that recur'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/37.htm'
-    quote: 'in shorter utterances of the proverbial form following the order of the letters of the alphabet, and not without some repetitions and recurrences to a previous thought'
+    claim: 'The covenant blessing: Israel would lend to many nations and not borrow'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/28?lang=eng'
+    quote: 'thou shalt lend unto many nations, and thou shalt not borrow'
   - where: 'setting'
-    claim: 'Most of the sayings are four lines long'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/37.htm'
-    quote: 'The structure of the proverbial utterances is almost entirely tetrastichic'
+    claim: 'The covenant curse: the stranger would lend to Israel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/28?lang=eng'
+    quote: 'He shall lend to thee, and thou shalt not lend to him'
   - where: 'setting'
-    claim: 'Proverbs 24:19 has the same Hebrew verb form as the psalm’s “Fret not thyself”'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/2734.htm'
-    quote: 'Psalm 37:1; Psalm 37:7; Psalm 37:8; Proverbs 24:19 heat oneself in vexation'
+    claim: 'An Israelite was to lend to a poor brother what he needed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/15?lang=eng'
+    quote: 'But thou shalt open thine hand wide unto him, and shalt surely lend him sufficient for his need'
   - where: 'setting'
     claim: 'Psalms 49 and 73 and the book of Job deal with the same trouble as Psalm 37'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/73.htm'
     quote: 'the doubts respecting the moral order of the world are set at rest in exactly the same way as in Psalm 37; Psalm 49, and in the Book of Job'
-  - where: 'setting'
-    claim: 'Latter-day revelation repeats the promise to the meek'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng'
-    quote: 'the poor and the meek of the earth shall inherit it'
-  - where: 'setting'
-    claim: 'The Savior’s beatitude of the meek rests on Psalm 37:11'
-    key: skinner-beatitudes
-    url: 'https://rsc.byu.edu/sermon-mount-latter-day-scripture/israels-ancient-psalms'
-    quote: 'There is no mistaking the direct influence of and foundation laid by Psalm 37:11 for this beatitude'
 
   # ---- thread ----
+  - where: 'thread'
+    claim: 'The psalm is an acrostic of short proverb-like sayings, with thoughts that recur'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/37.htm'
+    quote: 'in shorter utterances of the proverbial form following the order of the letters of the alphabet, and not without some repetitions and recurrences to a previous thought'
   - where: 'thread'
     claim: 'The Hebrew verb behind “fret” occurs in the psalm at verses 1, 7 and 8 (hebrew.mjs psalms --word 2734)'
     key: oshb-wlc

@@ -9,20 +9,15 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalms 113–118 are the Hallel, recited at the great feasts'
-    key: bd-hallel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hallel?lang=eng'
-    quote: 'A name given to the group of Psalms (113–18) recited by Jews at the great feasts (Matt. 26:30; Mark 14:26).'
-  - where: 'setting'
-    claim: 'Psalm 107 opens with the same sentence'
+    claim: 'Solomon’s temple was founded on great hewed stones'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/107?lang=eng'
-    quote: 'O give thanks unto the Lord, for he is good: for his mercy endureth for ever.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/5?lang=eng'
+    quote: 'And the king commanded, and they brought great stones, costly stones, and hewed stones, to lay the foundation of the house.'
   - where: 'setting'
-    claim: 'The psalm has been called a thanksgiving liturgy for entrance to the sanctuary'
-    key: frederick-use-of-ot
-    url: 'https://rsc.byu.edu/prophets-prophecies-old-testament/use-old-testament-new-testament-gospels'
-    quote: 'In context, Psalm 118 is a “thanksgiving liturgy related to entrance to the sanctuary,” one that commemorates Jehovah’s devotion and favor toward Israel.'
+    claim: 'The stone was made ready before it was brought, with no tool of iron heard in the house'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/6?lang=eng'
+    quote: 'built of stone made ready before it was brought thither: so that there was neither hammer nor axe nor any tool of iron heard in the house, while it was in building.'
   - where: 'setting'
     claim: 'One older reading dates the psalm after the exile'
     key: delitzsch-psalms
@@ -33,26 +28,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/118.htm'
     quote: 'In connection with this reference of the Psalm to the post-exilic dedication of the Temple, Psalm 118:19-20, too, now present no difficulty.'
-  - where: 'setting'
-    claim: 'The crowds at the entry into Jerusalem shouted verses 25 and 26'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=eng'
-    quote: 'Hosanna to the Son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest.'
-  - where: 'setting'
-    claim: 'Jesus quoted verses 22 and 23 of Himself in the temple'
-    key: wayment-psalms-matthew
-    url: 'https://rsc.byu.edu/sperry-symposium-classics-new-testament/jesus-use-psalms-matthew'
-    quote: 'The following day He again entered the temple. On this occasion, His authority to do such things as cleanse the temple was challenged. His response, in part, includes the parable of the vineyard'
-  - where: 'setting'
-    claim: 'Peter quoted verse 22 before the council'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/4?lang=eng'
-    quote: 'This is the stone which was set at nought of you builders, which is become the head of the corner.'
-  - where: 'setting'
-    claim: 'The New Testament cites or alludes to the psalm at least fifteen times, by one count'
-    key: wayment-psalms-matthew
-    url: 'https://rsc.byu.edu/sperry-symposium-classics-new-testament/jesus-use-psalms-matthew'
-    quote: 'Psalm 118 is, in fact, cited or alluded to at least fifteen times in the New Testament, if we do not count the occurrences where different gospel writers have recorded the same event.'
 
   # ---- thread ----
   - where: 'thread'
@@ -60,6 +35,18 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=eng'
     quote: 'The Lord is my strength and song, and he is become my salvation'
+  - where: 'thread'
+    claim: 'The psalm has been called a thanksgiving liturgy for entrance to the sanctuary'
+    key: frederick-use-of-ot
+    url: 'https://rsc.byu.edu/prophets-prophecies-old-testament/use-old-testament-new-testament-gospels'
+    quote: 'In context, Psalm 118 is a “thanksgiving liturgy related to entrance to the sanctuary,” one that commemorates Jehovah’s devotion and favor toward Israel.'
+
+  # ---- explore ----
+  - where: 'explore'
+    claim: 'Psalms 113–118 are the Hallel'
+    key: bd-hallel
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hallel?lang=eng'
+    quote: 'A name given to the group of Psalms (113–18) recited by Jews at the great feasts (Matt. 26:30; Mark 14:26).'
 
   # ---- sections ----
   - where: 'section 2 plain'

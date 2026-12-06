@@ -9,67 +9,37 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Moses spoke the words of verse 1 when the ark set forward'
+    claim: 'The ark went before Israel in the wilderness to search out a resting place'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/10?lang=eng'
-    quote: 'And it came to pass, when the ark set forward, that Moses said, Rise up, Lord, and let thine enemies be scattered'
+    quote: 'and the ark of the covenant of the Lord went before them in the three days’ journey, to search out a resting place for them.'
   - where: 'setting'
-    claim: 'One proposed occasion is David bringing the ark to Zion'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/68.htm'
-    quote: 'The first is the bringing home of the Ark of the covenant to Zion'
+    claim: 'The cloud of the LORD was over them by day'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/10?lang=eng'
+    quote: 'And the cloud of the Lord was upon them by day, when they went out of the camp.'
+  - where: 'setting'
+    claim: 'Psalms 101, 15, 68 and 24 were probably composed for the removal of the ark to Jerusalem'
+    key: bd-david
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
+    quote: 'A series consisting of Ps. 101, 15, 68, 24 was probably composed on the occasion of the removal of the Ark to Jerusalem.'
+  - where: 'setting'
+    claim: 'Joab besieged Rabbah of the Ammonites'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/11?lang=eng'
+    quote: 'and they destroyed the children of Ammon, and besieged Rabbah.'
+  - where: 'setting'
+    claim: 'The ark was in tents with the army'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/11?lang=eng'
+    quote: 'The ark, and Israel, and Judah, abide in tents'
   - where: 'setting'
     claim: 'The other proposed occasion is the war with Ammon and Syria, when the ark went with the army'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/68.htm'
     quote: 'A far more appropriate occasion is, therefore, to be found in the Syro-Ammonitish war of David, in which the Ark was taken with them by the people'
-  - where: 'setting'
-    claim: 'Psalm 68 is placed with the Song of Deborah and the blessing of Moses in the earliest stage of Hebrew'
-    key: sc-knowhy-853
-    url: 'https://scripturecentral.org/knowhy/why-does-the-old-testament-contain-poems-in-the-middle-of-stories'
-    quote: 'the Song of Deborah (Judges 5), the Blessings of Jacob (Genesis 49) and of Moses (Deuteronomy 33)'
-  - where: 'setting'
-    claim: 'Psalm 68 is named among the texts in the earliest stage of the language'
-    key: sc-knowhy-853
-    url: 'https://scripturecentral.org/knowhy/why-does-the-old-testament-contain-poems-in-the-middle-of-stories'
-    quote: 'some of the Psalms (such as Psalm 68) are all written in this earliest stage of the language'
-  - where: 'setting'
-    claim: 'The word behind “Princes” (verse 31) occurs only here and its meaning is unknown'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/2831.htm'
-    quote: 'meaning unknown'
-  - where: 'setting'
-    claim: 'The verb behind “leap” (verse 16) occurs only here'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/7520.htm'
-    quote: 'Psalm 68:17 (figurative of mountains, with accusative)'
-  - where: 'setting'
-    claim: 'A modern translation marks the Hebrew of verse 30 as uncertain'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2068&version=NRSVUE'
-    quote: 'Meaning of Heb of 68.30 is uncertain'
-  - where: 'setting'
-    claim: 'Moses’s words, Moses’s blessing and Deborah’s style are heard in the psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/68.htm'
-    quote: 'It is a Psalm in the style of Deborah'
-  - where: 'setting'
-    claim: 'Deuteronomy 33:2 is set beside verse 17'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2068&version=NRSVUE'
-    quote: '68.17 : Deut 33.2; Dan 7.10'
 
   # ---- thread ----
-  - where: 'thread'
-    claim: 'The psalm has been divided into two halves at verse 18 (Hebrew verse 19)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/68.htm'
-    quote: 'the whole divides itself into two halves, vv. 2-19, 20-35'
-  - where: 'thread'
-    claim: 'The first half dwells on God’s deed, the second on its effect on His people and the nations'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/68.htm'
-    quote: 'the first dwells more upon the mighty deed God has wrought, the second upon the impressions it produces upon the church and upon the peoples of the earth'
   - where: 'thread'
     claim: 'Verse 4 has the participle “rider”'
     key: oshb-wlc

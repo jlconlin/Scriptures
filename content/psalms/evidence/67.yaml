@@ -7,30 +7,25 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/67?lang=eng'
     quote: 'To the chief Musician on Neginoth, A Psalm or Song.'
   - where: setting
-    claim: 'The ancient Greek translation adds David to the title'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/psalms/67.htm'
-    quote: 'For the end, a Psalm of David among the Hymns.'
-  - where: setting
-    claim: 'One reading takes the psalm as a harvest thanksgiving, sung with the harvest already gathered in'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/67.htm'
-    quote: 'so this Psalm contemplates, as it seems, the harvest as already gathered in, in the light of the redemptive history'
-  - where: setting
-    claim: 'The same commentary heads the psalm a harvest thanksgiving song'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/67.htm'
-    quote: 'Harvest Thanksgiving Song'
-  - where: setting
-    claim: 'The Church’s chapter heading calls the psalm messianic'
+    claim: 'The tribe of Levi was set apart to bless in the LORD’s name'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/67?lang=eng'
-    quote: 'A messianic psalm'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/10?lang=eng'
+    quote: 'At that time the Lord separated the tribe of Levi, to bear the ark of the covenant of the Lord, to stand before the Lord to minister unto him, and to bless in his name, unto this day.'
   - where: setting
-    claim: 'The psalm opens with words of the priests’ blessing of Numbers 6'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/67.htm'
-    quote: 'The Psalm begins (Psalm 67:1) with words of the priest''s benediction in Numbers 6:24-26.'
+    claim: 'The words of the blessing were given to Aaron and his sons'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/6?lang=eng'
+    quote: 'Speak unto Aaron and unto his sons, saying, On this wise ye shall bless the children of Israel, saying unto them,'
+  - where: setting
+    claim: 'Aaron lifted his hand toward the people and blessed them after the offerings'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/9?lang=eng'
+    quote: 'And Aaron lifted up his hand toward the people, and blessed them, and came down from offering of the sin offering, and the burnt offering, and peace offerings.'
+  - where: setting
+    claim: 'At Hezekiah’s Passover the priests the Levites blessed the people'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/30?lang=eng'
+    quote: 'Then the priests the Levites arose and blessed the people: and their voice was heard, and their prayer came up to his holy dwelling place, even unto heaven.'
 
   # ---------- thread ----------
   - where: thread
@@ -44,15 +39,15 @@ claims:
     url: 'https://biblehub.com/commentaries/kad/psalms/67.htm'
     quote: 'is repeated three times, in order that the whole may bear the impress of the blessing of the priest, which is threefold'
   - where: thread
-    claim: 'The priests’ blessing has three lines, each beginning “The LORD”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/6?lang=eng'
-    quote: 'The Lord make his face shine upon thee, and be gracious unto thee:'
-  - where: thread
     claim: 'In verses 3–5 the Hebrew has plural “peoples,” as a modern translation prints'
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%2067&version=NRSVUE'
     quote: 'Let the peoples praise you, O God'
+  - where: thread
+    claim: 'The verb behind “govern” means lead, guide'
+    key: bdb
+    url: 'https://biblehub.com/hebrew/5148.htm'
+    quote: 'verb lead, guide'
 
   # ---------- sections ----------
   - where: section 1 plain

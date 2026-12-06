@@ -1,40 +1,49 @@
 chapter: 150
 claims:
-  - where: 'when'
-    claim: 'The Gospel Library prints no title above Psalm 150; under the chapter heading the text begins with verse 1'
+  # ---- setting ----
+  - where: 'setting'
+    claim: 'Laban would have sent Jacob away with songs, tabret and harp'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/150?lang=eng'
-    quote: 'Praise ye the Lord. Praise God in his sanctuary: praise him in the firmament of his power.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=eng'
+    quote: 'that I might have sent thee away with mirth, and with songs, with tabret, and with harp?'
   - where: 'setting'
-    claim: 'The book of Psalms is in five sections, each ending in praise'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'The book of Psalms is divided into five sections, each ending with a final expression of praise:'
-  - where: 'setting'
-    claim: 'Each of Psalms 146–150 ends with hallelujah'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/1984.htm'
-    quote: 'Psalm 146:10; Psalm 147:20; Psalm 148:14; Psalm 149:9; Psalm 150:6'
-  - where: 'setting'
-    claim: 'Each of Psalms 146–150 begins with hallelujah (hebrew.mjs psalms --word 3050 lists Yah at 146:1, 147:1, 148:1, 149:1 and 150:1, each after the imperative of H1984)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'הַ֥לְלוּ'
-  - where: 'setting'
-    claim: 'Chronicles puts psalteries, harps and cymbals in the hands of the Levites at the temple'
+    claim: 'Harp, viol, tabret and pipe were in their feasts'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/5?lang=eng'
-    quote: 'Also the Levites which were the singers, all of them of Asaph, of Heman, of Jeduthun, with their sons and their brethren, being arrayed in white linen, having cymbals and psalteries and harps'
-  - where: 'thread'
-    claim: 'The verb to praise (H1984) occurs thirteen times in the six verses: three in verse 1 and two in each of verses 2–6; ten are imperatives between the opening and closing hallelujah (count from hebrew.mjs psalms 150:1-6)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'תְּהַלֵּ֥ל'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/5?lang=eng'
+    quote: 'And the harp, and the viol, the tabret, and pipe, and wine, are in their feasts'
+  - where: 'setting'
+    claim: 'There was singing in the vineyards and shouting at the vintage'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/16?lang=eng'
+    quote: 'in the vineyards there shall be no singing, neither shall there be shouting: the treaders shall tread out no wine in their presses; I have made their vintage shouting to cease.'
+  - where: 'setting'
+    claim: 'David played the harp to refresh Saul'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/16?lang=eng'
+    quote: 'David took an harp, and played with his hand: so Saul was refreshed, and was well'
+  - where: 'setting'
+    claim: 'The Bible Dictionary lists the secular use of music (Isa. 16:10 among the references)'
+    key: bd-music
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/music?lang=eng'
+    quote: 'For its secular use see Num. 10:2–9; Josh. 6:4, 8; Judg. 7:8–19; 11:34; 1 Sam. 18:6; Isa. 16:10; Jer. 48:33.'
+  - where: 'setting'
+    claim: 'The building of the temple gave an impetus to music and led to a large choir for its services'
+    key: bd-music
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/music?lang=eng'
+    quote: 'The building of the temple gave an impetus to the study of music and led to the formation of a large choir for the proper performance of services'
+
+  # ---- thread ----
   - where: 'thread'
     claim: 'Psalm 146, a neighbor, gives its reasons for praise at length'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/146?lang=eng'
     quote: 'Which executeth judgment for the oppressed: which giveth food to the hungry. The Lord looseth the prisoners:'
+
+  - where: 'when'
+    claim: 'The Gospel Library prints no title above Psalm 150; under the chapter heading the text begins with verse 1'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/150?lang=eng'
+    quote: 'Praise ye the Lord. Praise God in his sanctuary: praise him in the firmament of his power.'
   - where: 'section 2 plain'
     claim: '“Excellent greatness” is in Hebrew the abundance of His greatness'
     key: bdb

@@ -7,32 +7,27 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/36?lang=eng'
     quote: 'To the chief Musician, A Psalm of David the servant of the Lord.'
   - where: setting
+    claim: 'Moses promised a land of brooks, fountains and springs'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/8?lang=eng'
+    quote: 'a land of brooks of water, of fountains and depths that spring out of valleys and hills'
+  - where: setting
+    claim: 'Hezekiah’s tunnel ran about 1,770 feet through limestone, bringing the Gihon spring inside Jerusalem’s walls to the pool of Siloam'
+    key: bd-hezekiahs-tunnel
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hezekiahs-tunnel?lang=eng'
+    quote: 'An elaborate engineering scheme extending about 1770 feet through limestone rock, bringing the waters of Gihon spring inside the walls of Jerusalem to the pool of Siloam.'
+  - where: setting
     claim: 'One older commentary groups Psalms 12, 14, 36 and 37 as complaints about the corruption of the time, not about particular events'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/36.htm'
     quote: 'In These Psalms David complains of the moral corruption of his generation. They are all merely reflections of the character of the time, not of particular occurrences.'
-  - where: setting
-    claim: 'The psalm moves from complaint to praise and only then to prayer'
+
+  # ---------- thread ----------
+  - where: thread
+    claim: 'After complaint and praise comes prayer'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/36.htm'
     quote: 'Now for the first time, in the concluding hexastich, after complaint and commendation comes the language of prayer.'
-  - where: setting
-    claim: 'The wicked of verse 1 is singular in Hebrew; the wicked of verse 11 are plural'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'רְ֝שָׁעִ֗ים'
-  - where: setting
-    claim: 'The wicked of verse 1 is a singular form in Hebrew'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'לָ֭/רָשָׁע'
-  - where: setting
-    claim: 'Paul quotes verse 1 in Romans 3:18'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/3?lang=eng'
-    quote: 'There is no fear of God before their eyes.'
-
-  # ---------- thread ----------
   - where: thread
     claim: 'At verse 5 the psalm turns from the wicked to the mercy of God'
     key: delitzsch-psalms

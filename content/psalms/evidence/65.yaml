@@ -7,15 +7,20 @@ claims:
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'לְ/דָוִ֥ד'
   - where: setting
-    claim: 'Psalm 65 is listed among the psalms of praise, which often begin with a call to gather and praise the Lord'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms often begin with a command or call to Israel to gather as a community (most importantly, at the temple) and praise the Lord: 8, 19, 29, 33, 47, 65, 66'
+    claim: 'Barley harvest came first: Ruth and Naomi reached Bethlehem at its beginning'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=eng'
+    quote: 'they came to Beth-lehem in the beginning of barley harvest.'
   - where: setting
-    claim: 'The psalms of praise are now thought to belong to national festival gatherings'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms, once thought of as synagogue hymns, are now thought to mark times of national festival gatherings'
+    claim: 'The feast of weeks marked the firstfruits of wheat harvest; the feast of ingathering came at the year’s end'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/34?lang=eng'
+    quote: 'And thou shalt observe the feast of weeks, of the firstfruits of wheat harvest, and the feast of ingathering at the year’s end.'
+  - where: setting
+    claim: 'At the reaping a sheaf of the firstfruits was brought to the priest'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/23?lang=eng'
+    quote: 'then ye shall bring a sheaf of the firstfruits of your harvest unto the priest'
   - where: setting
     claim: 'One older reading: the speakers are the congregation gathered at the sanctuary on Zion'
     key: delitzsch-psalms
@@ -36,21 +41,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/65.htm'
     quote: 'But there is nothing to indicate that in Psalm 65:11 the retrospect changes into a looking forward.'
-  - where: setting
-    claim: 'Rain in the land begins in October'
-    key: bd-rain
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/rain?lang=eng'
-    quote: 'In Palestine rain begins to fall in October and continues in November and early December'
-  - where: setting
-    claim: 'The latter rain comes in March and April'
-    key: bd-rain
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/rain?lang=eng'
-    quote: 'The biblical “latter rain” comes in March and April.'
-  - where: setting
-    claim: 'The Gospels tell of Jesus stilling the sea'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/8?lang=eng'
-    quote: 'Then he arose, and rebuked the winds and the sea; and there was a great calm.'
 
   # ---------- thread ----------
   - where: thread

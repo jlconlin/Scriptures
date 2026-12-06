@@ -1,13 +1,31 @@
 chapter: 147
 claims:
-  # ---- when ----
-  - where: 'when'
-    claim: 'The psalm has been read of the restoration under Ezra and Nehemiah (given as a reading, not a fact)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/147.htm'
-    quote: 'It is the tone of the restoration-period of Ezra and Nehemiah that meets us sounding forth out of this and the two following Psalms'
-
   # ---- setting ----
+  - where: 'setting'
+    claim: 'Nehemiah was appointed governor of Judea in 444 B.C.'
+    key: bible-chron-ot
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng'
+    quote: '444 | Nehemiah appointed governor of Judea.'
+  - where: 'setting'
+    claim: 'Jerusalem lay waste and its gates burned when Nehemiah came'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/2?lang=eng'
+    quote: 'Ye see the distress that we are in, how Jerusalem lieth waste, and the gates thereof are burned with fire'
+  - where: 'setting'
+    claim: 'The neighbours laughed the builders to scorn'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/2?lang=eng'
+    quote: 'But when Sanballat the Horonite, and Tobiah the servant, the Ammonite, and Geshem the Arabian, heard it, they laughed us to scorn'
+  - where: 'setting'
+    claim: 'The wall was finished in fifty-two days'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/6?lang=eng'
+    quote: 'So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days.'
+  - where: 'setting'
+    claim: 'The dedication of the wall was kept with thanksgiving, singing and instruments'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/12?lang=eng'
+    quote: 'to keep the dedication with gladness, both with thanksgivings, and with singing, with cymbals, psalteries, and with harps'
   - where: 'setting'
     claim: 'One older reading hears the period of Ezra and Nehemiah in the psalm'
     key: delitzsch-psalms
@@ -18,21 +36,22 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/147.htm'
     quote: 'the reference to the Feast of the Dedication of the walls is very probable'
-  - where: 'setting'
-    claim: 'The dedication of the wall was kept with thanksgiving, singing and instruments'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/12?lang=eng'
-    quote: 'to keep the dedication with gladness, both with thanksgivings, and with singing, with cymbals, psalteries, and with harps'
-  - where: 'setting'
-    claim: 'In the Greek, verse 12 begins a new psalm with its own heading (verses 1–11 carry the Greek number 146; verse 12 on do not)'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/psalms/147.htm'
-    quote: 'Alleluia, a Psalm of Aggaeus and Zacharias. Praise the Lord, O Jerusalem; praise thy God, O Sion.'
-  - where: 'setting'
-    claim: 'The Greek makes verses 12–20 a psalm by themselves'
+
+  # ---- thread ----
+  - where: 'thread'
+    claim: 'The horse and the legs are a warrior’s strength'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/147.htm'
-    quote: 'In the lxx this strophe is a Psalm (Lauda Jerusalem) of itself.'
+    quote: 'but only that God has no pleasure in the warrior''s horse and in athletic strength'
+
+  # ---- when ----
+  - where: 'when'
+    claim: 'The psalm has been read of the restoration under Ezra and Nehemiah (given as a reading, not a fact)'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/147.htm'
+    quote: 'It is the tone of the restoration-period of Ezra and Nehemiah that meets us sounding forth out of this and the two following Psalms'
+
+  # ---- parallels ----
   - where: 'parallels'
     claim: 'Isaiah 40:26 has the stars brought out by number and called by names'
     key: lds-scriptures
@@ -48,13 +67,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/61?lang=eng'
     quote: 'he hath sent me to bind up the brokenhearted'
-
-  # ---- thread ----
-  - where: 'thread'
-    claim: 'The horse and the legs are a warrior’s strength'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/147.htm'
-    quote: 'but only that God has no pleasure in the warrior''s horse and in athletic strength'
 
   # ---- sections ----
   - where: 'section 1 plain'

@@ -1,69 +1,16 @@
 chapter: 136
 claims:
-  # ---- when ----
-  - where: 'when'
-    claim: 'The psalm has no title; the Gospel Library page goes from the chapter heading to verse 1'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/136?lang=eng'
-    quote: 'Give thanks unto God for all things, for His mercy endures forever.'
-
   # ---- setting ----
   - where: 'setting'
-    claim: 'The refrain stands twenty-six times, at the end of every verse'
-    key: parry-refrain
-    url: 'https://rsc.byu.edu/preserved-translation/refrain'
-    quote: 'For his mercy endureth forever is found twenty-six times in Psalm 136 (at the end of every verse).'
-  - where: 'setting'
-    claim: 'Psalm 136 was known as the “Great Hallel”; the Hallel is Psalms 113–118'
-    key: bd-hallel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hallel?lang=eng'
-    quote: 'A name given to the group of Psalms (113–18) recited by Jews at the great feasts (Matt. 26:30; Mark 14:26). Ps. 136 was generally known as the “Great Hallel.”'
-  - where: 'setting'
-    claim: 'The refrain is sung before the ark in David’s day'
+    claim: 'David made instruments for four thousand Levites to praise the LORD'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
-    quote: 'O give thanks unto the Lord; for he is good; for his mercy endureth for ever.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/23?lang=eng'
+    quote: 'four thousand praised the Lord with the instruments which I made, said David, to praise therewith.'
   - where: 'setting'
-    claim: 'The refrain is sung at the dedication of Solomon’s temple'
+    claim: 'At Solomon’s dedication the Levites played David’s instruments, the priests sounded trumpets, and all Israel stood'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/5?lang=eng'
-    quote: 'praised the Lord, saying, For he is good; for his mercy endureth for ever: that then the house was filled with a cloud'
-  - where: 'setting'
-    claim: 'The refrain is sung when the second temple’s foundation is laid'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=eng'
-    quote: 'because he is good, for his mercy endureth for ever toward Israel'
-  - where: 'setting'
-    claim: 'Psalm 135 sets the LORD above all gods'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/135?lang=eng'
-    quote: 'For I know that the Lord is great, and that our Lord is above all gods.'
-  - where: 'setting'
-    claim: 'Psalm 135 has the smiting of Egypt’s firstborn'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/135?lang=eng'
-    quote: 'Who smote the firstborn of Egypt, both of man and beast.'
-  - where: 'setting'
-    claim: 'Psalm 135:10–12 has the kings, Sihon and Og, and the heritage, in nearly the words of 136:17–22'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/135?lang=eng'
-    quote: 'Who smote great nations, and slew mighty kings;'
-  - where: 'setting'
-    claim: 'Verses 17–22 are taken from Psalm 135:10–12 with slight change'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/136.htm'
-    quote: 'The words are taken over, as are the six lines of Psalm 136:17-22 in the main, from Psalm 135:10-12, with only a slight alteration in the expression.'
-  - where: 'setting'
-    claim: 'The titles of verses 2–3 and the phrase of verse 12 are also in Deuteronomy 10:17 and 4:34 (the source says they were taken from there; the chapter says only that the wording is shared)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/136.htm'
-    quote: 'Psa 136:2 and Psalm 136:3 (God of gods and Lord of lords) are taken from Deuteronomy 10:17; Psalm 136:12 (with a strong hand and stretched-out arm) from Deuteronomy 4:34'
-  - where: 'setting'
-    claim: 'Deuteronomy 4:34 speaks of the deliverance from Egypt by a stretched out arm'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/4?lang=eng'
-    quote: 'by a mighty hand, and by a stretched out arm, and by great terrors, according to all that the Lord your God did for you in Egypt before your eyes'
-
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/7?lang=eng'
+    quote: 'the Levites also with instruments of musick of the Lord, which David the king had made to praise the Lord, because his mercy endureth for ever, when David praised by their ministry; and the priests sounded trumpets before them, and all Israel stood.'
   # ---- thread ----
   - where: 'thread'
     claim: 'Up to verse 9 the psalm praises the Creator; from verse 10 the God of Israel’s history'
@@ -75,7 +22,15 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/136.htm'
     quote: 'the closing verse, which recurs to the beginning'
+  # ---- when ----
+  - where: 'when'
+    claim: 'The psalm has no title; the Gospel Library page goes from the chapter heading to verse 1'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/136?lang=eng'
+    quote: 'Give thanks unto God for all things, for His mercy endures forever.'
 
+  # ---- setting ----
+  # ---- thread ----
   # ---- note 136:1 ----
   - where: 'note 136:1 “An answer sung at the LORD’s house”'
     claim: 'At the bringing in of the ark the singers and trumpeters sang the refrain and the house was filled with a cloud'
@@ -266,21 +221,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
     quote: 'We have sinned with our fathers, we have committed iniquity, we have done wickedly.'
-  - where: 'setting'
-    claim: 'Psalm 106 begins with the call to give thanks and the refrain'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
-    quote: 'O give thanks unto the Lord; for he is good: for his mercy endureth for ever.'
-  - where: 'setting'
-    claim: 'Psalm 107 begins with the call to give thanks and the refrain'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/107?lang=eng'
-    quote: 'O give thanks unto the Lord, for he is good: for his mercy endureth for ever.'
-  - where: 'setting'
-    claim: 'Psalm 118 begins with the call to give thanks and the refrain'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/118?lang=eng'
-    quote: 'O give thanks unto the Lord; for he is good: because his mercy endureth for ever.'
   - where: 'explore'
     claim: 'Nehemiah 9 tells the same history as a confession (the chapter heading)'
     key: lds-scriptures

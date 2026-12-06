@@ -9,25 +9,10 @@ claims:
 
   # ---------- setting ----------
   - where: setting
-    claim: 'Psalm 44 follows Psalms 42–43 as a second Korahite psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/44.htm'
-    quote: 'with its counterpart Psalm 43:1-5, if followed by a second, to which a place is here assigned by manifold accords with Psalm 42-43'
-  - where: setting
-    claim: 'The divine name (H3068) does not occur in Psalm 44; hebrew.mjs psalms 44:1-26 shows Elohim (H430) and El (H410) throughout, e.g. the first word of verse 1'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֱלֹהִ֤ים'
-  - where: setting
-    claim: '“Lord” in verse 23 is the title adonai (H136), not the divine name'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֲדֹנָ֑/י'
-  - where: setting
-    claim: 'Laments, Psalm 44 among those listed, likely arose from crises when the community gathered to sacrifice and pray'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These likely arose from times of national or personal crisis, when the community gathered (at the temple, if possible) in order to offer sacrifice and pray for deliverance: 12, 22, 23, 44, 60'
+    claim: 'Amos condemns Gaza for delivering a whole captivity to Edom'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/amos/1?lang=eng'
+    quote: 'because they carried away captive the whole captivity, to deliver them up to Edom'
   - where: setting
     claim: 'The psalm has been placed in the time of the Maccabees'
     key: delitzsch-psalms
@@ -38,28 +23,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/44.htm'
     quote: 'Thus we seem consequently driven back to the time of David'
-  - where: setting
-    claim: 'One older reading calls Psalm 44 the twin of Psalm 60'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/44.htm'
-    quote: 'whether the Psalm does not admit, with Psalm 60:1-12, with which it forms a twin couple, of being understood as the offspring of a similar situation'
-  - where: setting
-    claim: 'The line of verse 9 (Hebrew verse 10) recurs almost word for word in Psalm 60'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/44.htm'
-    quote: 'in which Psalm Psa 44:10 recurs almost word for word'
-  - where: setting
-    claim: 'The title of Psalm 60 gives it to David at war'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/60?lang=eng'
-    quote: 'Michtam of David, to teach; when he strove with Aram-naharaim and with Aram-zobah'
-  - where: thread
-    claim: 'The usual elements of a lament, whose order can be rearranged'
-    key: sc-knowhy-438
-    url: 'https://scripturecentral.org/knowhy/why-do-biblical-psalms-of-lament-show-up-in-the-book-of-mormon'
-    quote: 'although the order can be rearranged: (1) invocation, (2) complaint, (3) confession of trust, (4) petition, and (5) vow of praise'
-
-  # ---------- sections ----------
   - where: 'section 1 plain'
     claim: 'Verse 2: the fathers are the ones planted and set free'
     key: nrsvue

@@ -1,5 +1,35 @@
 chapter: 49
 claims:
+  - where: setting
+    claim: 'Isaiah’s woe on those who join house to house and field to field'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/5?lang=eng'
+    quote: 'Woe unto them that join house to house, that lay field to field, till there be no place, that they may be placed alone in the midst of the earth!'
+  - where: setting
+    claim: 'Micah’s charge against those who seize fields and houses and oppress a man and his heritage'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/micah/2?lang=eng'
+    quote: 'And they covet fields, and take them by violence; and houses, and take them away: so they oppress a man and his house, even a man and his heritage.'
+  - where: thread
+    claim: 'Among men a life could sometimes be bought back with money, but no ransom can be given to God'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/49.htm'
+    quote: 'Among men certainly it is possible under some circumstances for one who is delivered over to death to be freed by money'
+  - where: thread
+    claim: 'The verb “redeem” in verse 15 (Hebrew 49:16) is the verb of verse 7 (Hebrew 49:8): H6299 in both'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'יִפְדֶּ֣ה'
+  - where: thread
+    claim: 'The contrast of the psalm is that no man can redeem another and God only can'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/49.htm'
+    quote: 'no man can redeem another, Elohim only can redeem man'
+  - where: thread
+    claim: 'Death is the shepherd of the flock in verse 14'
+    key: nrsvue
+    url: 'https://www.biblegateway.com/passage/?search=Psalm%2049&version=NRSVUE'
+    quote: 'Death shall be their shepherd'
   # ---- when ----
   - where: 'when'
     claim: 'The title gives the psalm to the sons of Korah and names no occasion'
@@ -8,68 +38,8 @@ claims:
     quote: 'To the chief Musician, A Psalm for the sons of Korah.'
 
   # ---- setting ----
-  - where: 'setting'
-    claim: 'The sons of Korah were descendants of Korah who sang at the temple'
-    key: scripture-helps-ps-49
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/33-psalms-49-51-61-66-69-72-77-78-85-86?lang=eng'
-    quote: 'The sons of Korah were some of Korah’s descendants who eventually functioned as priestly musicians and sang at the temple.'
-  - where: 'setting'
-    claim: 'Psalms 42 and 44–49 carry the name of the sons of Korah, so Psalm 49 closes the first run (the others are 84–85 and 87–88)'
-    key: scripture-helps-ps-49
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/33-psalms-49-51-61-66-69-72-77-78-85-86?lang=eng'
-    quote: 'The sons of Korah are mentioned in Psalms 42; 44–49; 84–85; and 87–88.'
-  - where: 'setting'
-    claim: 'The psalm is a teaching poem in which the poet addresses men as a preacher'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/49.htm'
-    quote: 'The poet here steps forward as a preacher in the midst of men.'
-  - where: 'setting'
-    claim: 'The psalm is counted among the didactic psalms'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/4912.htm'
-    quote: 'didactic psalms Psalm 49:5; Psalm 78:2.'
-  - where: 'setting'
-    claim: 'The psalm has an introduction and two parts marked out by a refrain'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/49.htm'
-    quote: 'the two parts of the sermon following thereupon, Psalm 49:6, Psalm 49:14, which are marked out by a refrain, in which there is only a slight variation of expression'
-  - where: 'setting'
-    claim: 'God (Elohim) is named in verse 7 (Hebrew 49:8)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'לֵ/אלֹהִ֣ים'
-  - where: 'setting'
-    claim: 'Nephi’s psalm may echo verse 15'
-    key: hilton-psalms-bom
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/old-testament-psalms-book-mormon'
-    quote: 'O Lord, wilt thou redeem my soul [Psalm 49:15]?'
-  - where: 'setting'
-    claim: 'Verse 15 was taught in general conference of the Atonement of Jesus Christ'
-    key: curtis-redemption
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2011/10/redemption?lang=eng'
-    quote: 'The Psalmist wrote, “But God will redeem my soul from the power of the grave” (Psalm 49:15).'
 
   # ---- thread ----
-  - where: 'thread'
-    claim: 'Among men a life could sometimes be bought back with money, but no ransom can be given to God'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/49.htm'
-    quote: 'Among men certainly it is possible under some circumstances for one who is delivered over to death to be freed by money'
-  - where: 'thread'
-    claim: 'The verb “redeem” in verse 15 (Hebrew 49:16) is the verb of verse 7 (Hebrew 49:8): H6299 in both'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'יִפְדֶּ֣ה'
-  - where: 'thread'
-    claim: 'The contrast of the psalm is that no man can redeem another and God only can'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/49.htm'
-    quote: 'no man can redeem another, Elohim only can redeem man'
-  - where: 'thread'
-    claim: 'Death is the shepherd of the flock in verse 14'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2049&version=NRSVUE'
-    quote: 'Death shall be their shepherd'
 
   # ---- sections ----
   - where: 'section 1 plain'

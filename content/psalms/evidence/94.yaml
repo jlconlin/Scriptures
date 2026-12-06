@@ -7,35 +7,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/94?lang=eng'
     quote: 'The Lord will judge the earth and all men'
   - where: setting
-    claim: 'The ancient Greek translation gives the psalm a title: a psalm of David for the fourth day of the week'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/psalms/94.htm'
-    quote: 'A Psalm of David for the fourth day of the week.'
-  - where: setting
-    claim: 'Delitzsch reports a Talmudic tradition that the psalm was the Wednesday song in the temple liturgy'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/94.htm'
-    quote: 'that it was the Wednesday song in the Temple liturgy'
-  - where: setting
-    claim: 'Delitzsch sets the ascription to David aside and calls the psalm post-Davidic'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/94.htm'
-    quote: 'however, is worthless. It is a post-Davidic Psalm'
-  - where: setting
-    claim: 'Delitzsch dates the psalm among the latest in the book'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/94.htm'
-    quote: 'Accordingly the Psalm is one of the latest, but not necessarily a Maccabaean Psalm.'
-  - where: setting
-    claim: 'Psalm 93 opens with “The LORD reigneth”'
+    claim: 'A prophet’s widow told Elisha the creditor had come to take her two sons as bondmen'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/93?lang=eng'
-    quote: 'The Lord reigneth, he is clothed with majesty'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/4?lang=eng'
+    quote: 'Thy servant my husband is dead; and thou knowest that thy servant did fear the Lord: and the creditor is come to take unto him my two sons to be bondmen.'
   - where: setting
-    claim: 'Paul quotes verse 11 in 1 Corinthians 3:20'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/3?lang=eng'
-    quote: 'And again, The Lord knoweth the thoughts of the wise, that they are vain.'
+    claim: 'A widow is a woman who has lost her husband and with him her means of economic support'
+    key: seely-cry-widow
+    url: 'https://rsc.byu.edu/vol-23-no-3-2022/cry-widow-fatherless-stranger'
+    quote: 'A widow (Hebrew ‘almānā; 55 uses in the OT) is a woman who has lost her husband and therefore her means of economic support.'
+  - where: setting
+    claim: 'Widowhood was associated with poverty, indebtedness and vulnerability to exploitation'
+    key: seely-cry-widow
+    url: 'https://rsc.byu.edu/vol-23-no-3-2022/cry-widow-fatherless-stranger'
+    quote: 'In terms of financial security, widowhood in the Old Testament was associated with poverty, [15] indebtedness (see 2 Kings 4:1), and vulnerability to exploitation.'
 
   # ---------- thread ----------
   - where: thread
@@ -48,11 +33,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/94.htm'
     quote: 'The Psalm closes with an anadiplosis, just as it began with one'
-  - where: thread
-    claim: 'A modern translation renders verse 22 as accomplished: the LORD has become my stronghold'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2094&version=NRSVUE'
-    quote: 'But the Lord has become my stronghold'
   - where: thread
     claim: 'Delitzsch hears prophetic certainty in the verbs of verses 22 and 23'
     key: delitzsch-psalms

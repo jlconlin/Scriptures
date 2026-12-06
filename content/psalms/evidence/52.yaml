@@ -1,21 +1,37 @@
 chapter: 52
 claims:
+  # ---------- setting (rule of 2026-12-05) ----------
+  - where: setting
+    claim: 'Edom lay south of the Dead Sea and was not within the limits of the land of Israel'
+    key: bd-edom
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
+    quote: 'This country lay south of the Dead Sea, having Moab on the north and the Dead Sea on the northwest. It was not included within the limits of the land of Israel'
+  - where: setting
+    claim: 'Edom was Esau’s name and his descendants’; Israel and Edom were kin, yet hated each other and were constantly at war'
+    key: bd-edom
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng'
+    quote: 'In spite of the kinship there seems to have been great mutual hatred, and wars were of constant occurrence'
+  - where: setting
+    claim: 'Saul fought against Edom among his enemies on every side'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/14?lang=eng'
+    quote: 'fought against all his enemies on every side, against Moab, and against the children of Ammon, and against Edom'
+  - where: setting
+    claim: 'Saul demanded of his servants why none told him of David'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=eng'
+    quote: 'there is none that sheweth me that my son hath made a league with the son of Jesse'
+  - where: setting
+    claim: 'Doeg the Edomite, set over Saul’s servants, answered with what he saw at Nob'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=eng'
+    quote: 'Then answered Doeg the Edomite, which was set over the servants of Saul, and said, I saw the son of Jesse coming to Nob'
   # ---------- when / setting ----------
   - where: when
     claim: 'The title ascribes the psalm to David and names the occasion as Doeg’s report to Saul'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/52?lang=eng'
     quote: 'A Psalm of David, when Doeg the Edomite came and told Saul'
-  - where: setting
-    claim: 'It is one of eight psalms whose titles assign them to the time of Saul’s persecution of David'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/52.htm'
-    quote: 'are assigned to the time of his persecution by Saul'
-  - where: setting
-    claim: 'Psalms 52–55 are a run of four psalms each headed a Maschil of David'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/52.htm'
-    quote: 'begins a series of Elohimic'
 
   # ---------- thread ----------
   - where: thread

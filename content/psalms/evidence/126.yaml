@@ -1,54 +1,53 @@
 chapter: 126
 claims:
+  # ---------- setting ----------
+  - where: setting
+    claim: 'The returning congregation numbered 42,360'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/2?lang=eng'
+    quote: 'The whole congregation together was forty and two thousand three hundred and threescore'
+  - where: setting
+    claim: 'Besides 7,337 servants and maids, with two hundred singing men and women'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/2?lang=eng'
+    quote: 'Beside their servants and their maids, of whom there were seven thousand three hundred thirty and seven: and there were among them two hundred singing men and singing women.'
+  - where: setting
+    claim: 'Cyrus’s proclamation told the LORD’s people to go up to Jerusalem and build the house of the LORD'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=eng'
+    quote: 'let him go up to Jerusalem, which is in Judah, and build the house of the Lord God of Israel'
+  - where: setting
+    claim: 'At the foundation of the second temple ancient men who had seen the first wept, and many shouted for joy'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=eng'
+    quote: 'who were ancient men, that had seen the first house, when the foundation of this house was laid before their eyes, wept with a loud voice; and many shouted aloud for joy'
+  # ---------- thread ----------
+  - where: thread
+    claim: 'On Delitzsch’s reading the redemption came so suddenly that it seemed at first a dream and not real'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/126.htm'
+    quote: 'the redemption that broke upon us so suddenly seemed to us at first not to be a reality but a beautiful dream'
+  - where: thread
+    claim: 'The streams of verse 4 are the watercourses of the Negev, the south country'
+    key: nrsvue
+    url: 'https://www.biblegateway.com/passage/?search=Psalm%20126&version=NRSVUE'
+    quote: 'like the watercourses in the Negeb'
+  - where: thread
+    claim: 'Delitzsch: the streams of the Negev disappear in summer and return in winter'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/126.htm'
+    quote: 'thirsts for the rain-water streams, which disappear in the summer season and regularly return in the winter season'
+  - where: thread
+    claim: 'The promise is said twice: the saying of verse 5 and the picture of verse 6'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/126?lang=eng'
+    quote: 'They that sow in tears shall reap in joy.'
   # ---------- when / setting ----------
   - where: when
     claim: 'The psalm’s title is “A Song of degrees” and names no author; the psalm looks back on the LORD turning the captivity of Zion'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/126?lang=eng'
     quote: 'When the Lord turned again the captivity of Zion, we were like them that dream.'
-  - where: setting
-    claim: 'The songs of degrees are fifteen psalms, 120–134 (Psalm 126 is the seventh)'
-    key: bd-degrees-songs-of
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
-    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
-  - where: setting
-    claim: 'The return from Babylon followed the decree of Cyrus of Persia, who let the Jews go back to build the temple'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=eng'
-    quote: 'King Cyrus of Persia lets the Jews go back to Jerusalem to build the temple'
-  - where: setting
-    claim: 'Delitzsch takes the singers to be the exiles back in their land, looking back on their release'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/126.htm'
-    quote: 'It is the exiles at home again upon the soil of their fatherland who here cast back a glance into the happy time when their destiny suddenly took another turn'
-  - where: setting
-    claim: 'Psalm 85 has the same shape: thanks for the captivity of Jacob brought back, then a prayer to be turned (Delitzsch makes the comparison)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/126.htm'
-    quote: 'which also gives thanks for the restoration of the captive ones of Israel on the one hand, and on the other hand has to complain of the wrath that is still not entirely removed, and prays for a national restoration'
-  - where: setting
-    claim: 'Psalm 126 follows a psalm that also names Zion (Delitzsch: the word Zion connects the two)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/126.htm'
-    quote: 'which the favourite word Zion connects with the preceding Psalm'
-  - where: setting
-    claim: 'D&C 31, 33 and 75 promise sheaves to those sent to preach the gospel'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/33?lang=eng'
-    quote: 'Laborers are called to declare the gospel in the eleventh hour'
-
-  # ---------- thread ----------
-  - where: thread
-    claim: 'Verses 1–3 are a look back at the past; Delitzsch reports that some expositors read them of the future and rejects that reading'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/126.htm'
-    quote: 'There are expositors indeed who also transfer the grateful retrospect with which this Song of degrees (Psalm 126:1-3)'
-  - where: thread
-    claim: 'The streams of verse 4 are the watercourses of the Negev, the south country'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%20126&version=NRSVUE'
-    quote: 'like the watercourses in the Negeb'
-
   # ---------- sections ----------
   - where: section 1 plain
     claim: 'Verse 2’s “singing” is rendered “shouts of joy,” and “the heathen” are the nations'
@@ -84,11 +83,6 @@ claims:
     quote: 'When the Lord restored the fortunes of Zion'
 
   # ---------- note 126:1 dream ----------
-  - where: thread
-    claim: 'On Delitzsch’s reading the redemption came so suddenly that it seemed at first a dream and not real'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/126.htm'
-    quote: 'the redemption that broke upon us so suddenly seemed to us at first not to be a reality but a beautiful dream'
 
   # ---------- note 126:2 ----------
   - where: 'note 126:2 “The nations say it before Israel does”'
@@ -229,11 +223,6 @@ claims:
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%20126&version=NRSVUE'
     quote: 'Or brought back those who returned to Zion'
-  - where: thread
-    claim: 'Delitzsch: the streams of the Negev disappear in summer and return in winter'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/126.htm'
-    quote: 'thirsts for the rain-water streams, which disappear in the summer season and regularly return in the winter season'
   - where: 'note 126:4 “Dry streambeds that run again”'
     claim: 'Delitzsch: the streams of the Negev disappear in summer and return in winter'
     key: delitzsch-psalms

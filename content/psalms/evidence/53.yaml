@@ -1,51 +1,42 @@
 chapter: 53
 claims:
+  # ---------- setting (rule of 2026-12-05) ----------
+  - where: setting
+    claim: 'David took the bones of Saul and Jonathan from the men of Jabesh-gilead, who had taken them from where the Philistines hanged them'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/21?lang=eng'
+    quote: 'And David went and took the bones of Saul and the bones of Jonathan his son from the men of Jabesh-gilead, which had stolen them from the street of Beth-shan, where the Philistines had hanged them'
+  - where: setting
+    claim: 'The bones were buried in the sepulchre of Kish, Saul’s father'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/21?lang=eng'
+    quote: 'And the bones of Saul and Jonathan his son buried they in the country of Benjamin in Zelah, in the sepulchre of Kish his father'
+  - where: setting
+    claim: 'Among the curses of the law: the carcase left to the birds and beasts'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/28?lang=eng'
+    quote: 'And thy carcase shall be meat unto all fowls of the air, and unto the beasts of the earth, and no man shall fray them away.'
+  - where: setting
+    claim: 'Jeremiah: the bones of Judah’s kings and Jerusalem’s inhabitants brought out of their graves'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/8?lang=eng'
+    quote: 'they shall bring out the bones of the kings of Judah, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, out of their graves'
+  - where: setting
+    claim: 'Jeremiah: they shall not be gathered nor buried'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/8?lang=eng'
+    quote: 'they shall not be gathered, nor be buried; they shall be for dung upon the face of the earth.'
+  - where: thread
+    claim: 'Psalm 53 is another version of Psalm 14'
+    key: ot-minute-psalms-1-20
+    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
+    quote: 'Psalm 53, which is another version of the same psalm within the book of Psalms'
   # ---------- when / setting ----------
   - where: when
     claim: 'The title ascribes the psalm to David and names no occasion'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/53?lang=eng'
     quote: 'To the chief Musician upon Mahalath, Maschil, A Psalm of David.'
-  - where: setting
-    claim: 'The title ascribes the psalm to David and gives two performance terms (Mahalath, Maschil) beside the address to the chief Musician'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/53?lang=eng'
-    quote: 'To the chief Musician upon Mahalath, Maschil, A Psalm of David.'
-  - where: setting
-    claim: 'Psalm 53 is another version of Psalm 14'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 53, which is another version of the same psalm within the book of Psalms'
-  - where: setting
-    claim: 'Psalm 14 has “the LORD” where Psalm 53 has “God” (14:2 beside 53:2)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/14?lang=eng'
-    quote: 'The Lord looked down from heaven upon the children of men, to see if there were any that did understand, and seek God.'
-  - where: setting
-    claim: 'The name of God stands seven times in each psalm; in Psalm 53 all seven are Elohim'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/53.htm'
-    quote: 'In both recensions of the Psalm the name of God occurs seven times. In Psalm 14:1-7 it reads three times Elohim and four times Jahve; in the Psalm before us it is all seven times Elohim'
-  - where: setting
-    claim: 'Psalm 53:1 has “abominable iniquity” and 53:3 “gone back”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/53?lang=eng'
-    quote: 'Corrupt are they, and have done abominable iniquity: there is none that doeth good.'
-  - where: setting
-    claim: 'Psalm 14:1 has “abominable works” and 14:3 “gone aside”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/14?lang=eng'
-    quote: 'They are corrupt, they have done abominable works, there is none that doeth good.'
-  - where: setting
-    claim: 'Psalm 14 has two verses (5–6) on God with the righteous and the poor man’s refuge, where Psalm 53 has one verse (5)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/14?lang=eng'
-    quote: 'Ye have shamed the counsel of the poor, because the Lord is his refuge.'
-  - where: setting
-    claim: 'One older commentary takes Psalm 53 to be a later variation of Psalm 14'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/53.htm'
-    quote: 'Psalm 53:1-6 is a later variation of Psalm 14:1-7'
 
   # ---------- thread ----------
   - where: thread

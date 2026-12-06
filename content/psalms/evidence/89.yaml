@@ -9,36 +9,20 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'The Psalter is in five books, the third being Psalms 73 through 89'
-    key: ot-manual-psalms
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/the-psalms-songs-from-the-heart-of-israel?lang=eng'
-    quote: 'Psalms 1 through 41, 42 through 72, 73 through 89, 90 through 106, and 107 through 150'
+    claim: 'David’s family held Judah’s throne until the Exile, and Judah outlived the more populous northern kingdom by 135 years'
+    key: bd-judah-kingdom
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/judah-kingdom-of?lang=eng'
+    quote: 'the supreme power remained in the hands of the family of David until the Exile. It consequently managed to exist for 135 years after the downfall of the more populous and more powerful kingdom of Israel.'
   - where: 'setting'
-    claim: 'Each of the five books ends with a doxology; Book Three’s is 89:52'
-    key: ot-manual-psalms
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/the-psalms-songs-from-the-heart-of-israel?lang=eng'
-    quote: 'At the end of each division, the break is marked with a doxology, or formal declaration of God’s power and glory (see Psalms 41:13; 72:19; 89:52; 106:48).'
-  - where: 'setting'
-    claim: 'Psalm 89 is counted among the royal psalms, which concern the Israelite king'
-    key: larsen-dust-crown
-    url: 'https://interpreterfoundation.org/journal/from-dust-to-exalted-crown-royal-and-temple-themes-common-to-the-psalms-and-the-dead-sea-scrolls'
-    quote: 'including Psalms 2, 18, 20, 21, 45, 72, 89, 101, 110, 132, 144, and possibly others — are thus designated due to their content, which includes mentions of the Israelite monarchy'
-  - where: 'setting'
-    claim: 'The heading in the Church’s edition calls Psalm 89 a messianic psalm'
+    claim: 'Nathan’s promise: David’s throne established for ever'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/89?lang=eng'
-    quote: 'A messianic psalm'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/7?lang=eng'
+    quote: 'thy throne shall be established for ever'
   - where: 'setting'
-    claim: 'Paul’s “I have found David” in Acts 13:22 is cross-referenced to verse 20'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2089&version=NRSVUE'
-    quote: '89.20 : 1 Sam 16.1, 12; Acts 13.22'
-  - where: 'setting'
-    claim: 'The titles of Rev. 1:5 are drawn from verses 27 and 37'
-    key: cambridge-psalms
-    url: 'https://biblehub.com/commentaries/cambridge/psalms/89.htm'
-    quote: 'in language borrowed from this verse and Psalm 89:37'
-
+    claim: 'Large deportations under Nebuchadnezzar in 597 and 586 B.C.'
+    key: bd-captivities
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/captivities-of-the-israelites?lang=eng'
+    quote: 'in 597 B.C. and again in 586 B.C. there were large deportations under Nebuchadnezzar'
   # ---- thread ----
   - where: 'thread'
     claim: 'The Hebrew word behind “mercy” (hesed) stands seven times in the psalm: verses 1, 2, 14, 24, 28, 33, 49'

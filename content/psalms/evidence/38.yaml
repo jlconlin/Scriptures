@@ -9,52 +9,22 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'The Church’s chapter heading reads the psalm as David sorrowing for sins that rest on him as a disease'
+    claim: 'A leper went with rent clothes crying Unclean, and dwelt alone outside the camp'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/38?lang=eng'
-    quote: 'David sorrows for his sins—They rest as a disease upon him—He asks the Lord to be compassionate.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/13?lang=eng'
+    quote: 'And the leper in whom the plague is, his clothes shall be rent, and his head bare, and he shall put a covering upon his upper lip, and shall cry, Unclean, unclean.'
   - where: 'setting'
-    claim: 'Psalm 38 is called a penitential psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/38.htm'
-    quote: 'The Penitential Psalm, 38, is placed immediately after Psalm 37'
+    claim: 'The leper dwelt alone outside the camp'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/13?lang=eng'
+    quote: 'All the days wherein the plague shall be in him he shall be defiled; he is unclean: he shall dwell alone; without the camp shall his habitation be.'
   - where: 'setting'
-    claim: 'The church has reckoned seven penitential psalms: 6, 32, 38, 51, 102, 130, 143'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/6.htm'
-    quote: 'the first of the seven (probably selected with reference to the seven days of the week) Psalmi paenitentiales (Psalm 6:1, Psalm 32:1, Psalm 38:1, Psalm 51:1, Psalm 102:1, Psalm 130:1, Psalm 143:1)'
-  - where: 'setting'
-    claim: 'One older reading: it begins like Psalm 6, and if David’s adultery is the occasion, Psalms 6, 38, 51 and 32 form a series in that order'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/38.htm'
-    quote: 'then Psalm 6:1-10; 38; 51; Psalm 32:1-11 form a chronological series'
-  - where: 'setting'
-    claim: 'The first verse has the same two verbs as Psalm 6:1 (verb “rebuke” identical in both)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'תוֹכִיחֵ֑/נִי'
-  - where: 'setting'
-    claim: 'Psalm 6 contains no confession of sin'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/6.htm'
-    quote: 'Because the Psalm contains no confession of sin'
+    claim: 'At verse 11 his friends have been read as treating him as a leper, within sight but at a distance'
+    key: cambridge-psalms
+    url: 'https://biblehub.com/commentaries/cambridge/psalms/38.htm'
+    quote: 'His friends treat him as a leper, standing over against him, within sight but at a distance.'
 
   # ---------- thread ----------
-  - where: 'thread'
-    claim: 'The psalm has been laid out in three main parts'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/38.htm'
-    quote: 'It consists of three main paragraphs'
-  - where: 'thread'
-    claim: 'The names of God mark the parts: the divine name first in verse 1, Adonai first in verse 9, both in the third part'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/38.htm'
-    quote: 'The way in which the names of God are brought in is well conceived.'
-  - where: 'thread'
-    claim: 'Verse 9 opens with Adonai (“Lord”), not the divine name (hebrew.mjs psalms 38:9, word 1, H136)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֲֽדֹנָ/י'
   - where: 'thread'
     claim: 'The psalm’s last Hebrew word is “my salvation” (hebrew.mjs psalms 38:22, word 4, H8668)'
     key: oshb-wlc
@@ -65,11 +35,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/38.htm'
     quote: 'No lighting up of the darkness of wrath takes place.'
-  - where: 'thread'
-    claim: 'The second part (from verse 9) goes on in a calmer tone'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/38.htm'
-    quote: 'he goes on in a somewhat calmer tone'
 
   # ---------- sections ----------
   - where: 'section 1 plain'

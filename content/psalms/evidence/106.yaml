@@ -9,47 +9,88 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'The psalm is anonymous and is a hallelujah psalm'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/106.htm'
-    quote: 'With this anonymous Psalm begins the series of the strictly Hallelujah-Psalms'
+    claim: 'Jerusalem fell to Babylon in 586 B.C. (the walls breached)'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'The Babylonians eventually breached the walls of Jerusalem in 586 BC.'
   - where: 'setting'
-    claim: 'Verse 48 is the blessing that closes the Fourth Book'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/106.htm'
-    quote: 'together with the Beracha (Psalm 106:48) which closes the Fourth Book of the Psalms'
-  - where: 'setting'
-    claim: 'Psalms 78, 105 and 106 recite the history with three different purposes'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/106.htm'
-    quote: 'In Psalm 78 it is didactic; in Psalm 105 hymnic; and here in Psalm 106 penitential.'
-  - where: 'setting'
-    claim: 'Its kin are the prayers of confession: Solomon’s, Daniel’s, and the Levites’ in Nehemiah 9'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/106.htm'
-    quote: 'Solomon''s prayer at the dedication of the Temple, 1 Kings 8. And to this kind of tephilla, the Vidduj, belong, beyond the range of the Psalter, the prayer of Daniel'
-  - where: 'setting'
-    claim: 'The Levites’ prayer in Nehemiah 9 confesses the calf and the fathers’ provocations'
+    claim: 'Jews were in Moab, Ammon, Edom and all the countries, and heard of the remnant under Gedaliah'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/9?lang=eng'
-    quote: 'Yea, when they had made them a molten calf, and said, This is thy God that brought thee up out of Egypt, and had wrought great provocations;'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40?lang=eng'
+    quote: 'when all the Jews that were in Moab, and among the Ammonites, and in Edom, and that were in all the countries, heard that the king of Babylon had left a remnant of Judah'
   - where: 'setting'
-    claim: 'Chronicles gives the song as delivered by David to Asaph and his brethren'
+    claim: 'They returned from where they were driven'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
-    quote: 'Then on that day David delivered first this psalm to thank the Lord into the hand of Asaph and his brethren.'
-  - where: 'setting'
-    claim: 'Chronicles puts the first verse and the last two of the psalm at the end of that song'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/106.htm'
-    quote: 'in 1 Chronicles 16:34-36, puts the first and last verses of this Psalm (Psalm 106:1, Psalm 106:47), together with the Beracha (Psalm 106:48)'
-
-  # ---- thread ----
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40?lang=eng'
+    quote: 'Even all the Jews returned out of all places whither they were driven, and came to the land of Judah, to Gedaliah'
+  - where: 'thread'
+    claim: 'The fathers remembered not His mercies'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'they remembered not the multitude of thy mercies'
+  - where: 'thread'
+    claim: 'They soon forgat His works'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'They soon forgat his works; they waited not for his counsel:'
+  - where: 'thread'
+    claim: 'They forgat God their saviour'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'They forgat God their saviour, which had done great things in Egypt;'
+  - where: 'thread'
+    claim: 'He remembered for them His covenant'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'And he remembered for them his covenant, and repented according to the multitude of his mercies.'
+  - where: 'thread'
+    claim: 'The singer asks “Remember me”'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'Remember me, O Lord, with the favour that thou bearest unto thy people'
+  - where: 'thread'
+    claim: 'The singers confess with their fathers'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'We have sinned with our fathers, we have committed iniquity, we have done wickedly.'
   - where: 'thread'
     claim: 'Psalm 105 opens its history from the covenant God remembered (its wilderness without murmuring is the subject of the site’s note on Ps. 105:40, to which the thread points)'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
     quote: 'He hath remembered his covenant for ever, the word which he commanded to a thousand generations.'
+  - where: 'thread'
+    claim: 'Moses stood in the breach'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'had not Moses his chosen stood before him in the breach, to turn away his wrath'
+  - where: 'thread'
+    claim: 'Phinehas stood up and the plague was stayed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'Then stood up Phinehas, and executed judgment: and so the plague was stayed.'
+  - where: 'thread'
+    claim: '“Nevertheless” after the first sin'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'Nevertheless he saved them for his name’s sake'
+  - where: 'thread'
+    claim: '“Nevertheless” after the last'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'Nevertheless he regarded their affliction, when he heard their cry:'
+  - where: 'thread'
+    claim: 'The psalm opens with “his mercy endureth for ever”'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'O give thanks unto the Lord; for he is good: for his mercy endureth for ever.'
+  - where: 'thread'
+    claim: 'It ends with “Save us”'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/106?lang=eng'
+    quote: 'Save us, O Lord our God, and gather us from among the heathen'
+
+
+  # ---- thread ----
 
   # ---- sections ----
   - where: 'section 3 plain'

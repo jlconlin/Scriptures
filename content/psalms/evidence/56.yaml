@@ -1,36 +1,47 @@
 chapter: 56
 claims:
+  # ---- setting (rule of 2026-12-05) ----
+  - where: setting
+    claim: 'Gath means winepress; a Philistine city; birthplace of Goliath'
+    key: bd-gath
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/gath?lang=eng'
+    quote: 'Winepress. One of the five cities of the Philistines (Josh. 11:22); the men of the place were punished on account of the Ark (1 Sam. 5:8; 6:17; 7:14). It was the birthplace of Goliath (1 Sam. 17)'
+  - where: setting
+    claim: 'Goliath was the Philistine giant killed by David'
+    key: bd-goliath
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/goliath?lang=eng'
+    quote: 'The Philistine giant killed by David (1 Sam. 17).'
+  - where: setting
+    claim: 'Goliath was of Gath'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=eng'
+    quote: 'And there went out a champion out of the camp of the Philistines, named Goliath, of Gath'
+  - where: setting
+    claim: 'Four born to the giant in Gath fell by David and his servants'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/21?lang=eng'
+    quote: 'These four were born to the giant in Gath, and fell by the hand of David, and by the hand of his servants.'
+  - where: setting
+    claim: 'The priest at Nob gave David Goliath’s sword'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/21?lang=eng'
+    quote: 'The sword of Goliath the Philistine, whom thou slewest in the valley of Elah, behold, it is here wrapped in a cloth behind the ephod'
+  - where: setting
+    claim: 'David said there is none like it; then he fled to Achish king of Gath'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/21?lang=eng'
+    quote: 'And David said, There is none like that; give it me.'
+  - where: thread
+    claim: 'The divine name stands once in the psalm, at verse 10'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'בַּ֝/יהוָ֗ה'
   # ---------- when / setting ----------
   - where: when
     claim: 'The title ascribes the psalm to David and places it when the Philistines took him in Gath'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/56?lang=eng'
     quote: 'To the chief Musician upon Jonath-elem-rechokim, Michtam of David, when the Philistines took him in Gath.'
-  - where: setting
-    claim: 'David fled from Saul to Achish the king of Gath'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/21?lang=eng'
-    quote: 'And David arose, and fled that day for fear of Saul, and went to Achish the king of Gath.'
-  - where: setting
-    claim: 'The title of Psalm 34 points to the same episode (David changing his behaviour)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/34?lang=eng'
-    quote: 'A Psalm of David, when he changed his behaviour before Abimelech; who drove him away, and he departed.'
-  - where: setting
-    claim: 'Psalm 34 and Psalm 56 are assigned to the same time, the sojourn in Philistia'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/56.htm'
-    quote: 'carries us back into the time of Saul, to the same time of the sojourn in Philistia to which Psalm 34 is assigned'
-  - where: setting
-    claim: 'The psalm says “God” nine times and “the LORD” once (verse 10)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'בַּ֝/יהוָ֗ה'
-  - where: setting
-    claim: 'On one older reading the psalm was placed after Psalm 55 because of that psalm’s dove'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/56.htm'
-    quote: 'no Psalm could be more appropriately appended, according to the mode of arrangement adopted by the collector'
   - where: 'note 56:13 “The light of the living, and Psalm 116”'
     claim: 'The last verse stands nearly word for word in Psalm 116:8–9'
     key: lds-scriptures

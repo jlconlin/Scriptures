@@ -7,62 +7,22 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/39?lang=eng'
     quote: 'To the chief Musician, even to Jeduthun, A Psalm of David.'
   - where: setting
-    claim: 'Psalm 38:13 has the sufferer as a dumb man who does not open his mouth'
+    claim: 'The law told Israel to love the stranger, for they had been strangers in Egypt'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/38?lang=eng'
-    quote: 'But I, as a deaf man, heard not; and I was as a dumb man that openeth not his mouth.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/10?lang=eng'
+    quote: 'Love ye therefore the stranger: for ye were strangers in the land of Egypt.'
   - where: setting
-    claim: 'The shared silence has been given as the reason Psalms 38 and 39 stand together'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/39.htm'
-    quote: 'This forms a prominent characteristic common to the two Psalms, which fully warranted their being placed together as a pair.'
-  - where: setting
-    claim: 'Both psalms bear Jeduthun’s name and describe human nothingness in the same language'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/39.htm'
-    quote: 'Both Psalms bear the name of Jeduthun side by side with the name of David at their head; both describe the nothingness of everything human in the same language'
-  - where: setting
-    claim: 'Psalm 62 has been judged still more closely related to Psalm 39 than Psalm 38 is'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/39.htm'
-    quote: 'which is still more closely related to Psalm 39:1-13'
-  - where: setting
-    claim: 'Psalm 62:9 calls men vanity'
+    claim: 'The forgotten sheaf, the olives and the grapes left at harvest were for the stranger, the fatherless and the widow'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/62?lang=eng'
-    quote: 'Surely men of low degree are vanity, and men of high degree are a lie: to be laid in the balance, they are altogether lighter than vanity.'
-  - where: setting
-    claim: 'Psalm 62 carries Jeduthun’s name in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/62?lang=eng'
-    quote: 'To the chief Musician, to Jeduthun, A Psalm of David.'
-  - where: setting
-    claim: 'David uses the words of verse 12 again in his prayer at the offering for the temple'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/29?lang=eng'
-    quote: 'For we are strangers before thee, and sojourners, as were all our fathers: our days on the earth are as a shadow, and there is none abiding.'
-  - where: setting
-    claim: 'Hebrews 11:13 and 1 Peter 2:11 are tied to verse 12 by a modern translation’s cross-references'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2039&version=NRSVUE'
-    quote: '39.12 : Ps 56.8; 102.1; Heb 11.13; 1 Pet 2.11'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/24?lang=eng'
+    quote: 'it shall be for the stranger, for the fatherless, and for the widow'
 
   # ---------- thread ----------
   - where: thread
-    claim: 'The Hebrew particle akh (Strong’s 389) stands in verse 5'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אַ֥ךְ'
-  - where: thread
-    claim: 'The same particle stands twice in verse 6 and once in verse 11 (hebrew.mjs --word 389: Ps 39:5, 39:6 twice, 39:11)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אַ֤ךְ'
-  - where: thread
-    claim: 'Verse 7’s “And now” is the customary way to begin a turning point'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/39.htm'
-    quote: 'It is customary to begin a distinct turning-point of a discourse with ועתּה: and now'
+    claim: 'The word behind “vanity” is rendered “a mere breath” in a modern translation'
+    key: nrsvue
+    url: 'https://www.biblegateway.com/passage/?search=Psalm%2039&version=NRSVUE'
+    quote: 'Surely everyone stands as a mere breath.'
 
   # ---------- sections ----------
   - where: section 1 plain

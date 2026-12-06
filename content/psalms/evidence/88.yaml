@@ -9,21 +9,30 @@ claims:
 
   # ---------- setting ----------
   - where: setting
-    claim: 'Psalm 87 is cheerful and Psalm 88 gloomy, and they stand together as contrasts'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/88.htm'
-    quote: 'Psalm 88 is as gloomy as Psalm 87:1-7 is cheerful; they stand near one another as contrasts.'
+    claim: 'Solomon’s wisdom excelled that of the east country and of Egypt'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/4?lang=eng'
+    quote: 'And Solomon’s wisdom excelled the wisdom of all the children of the east country, and all the wisdom of Egypt.'
   - where: setting
-    claim: 'Psalm 88 has been called the darkest of the laments'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/88.htm'
-    quote: 'this Psalm 88 is the darkest, gloomiest, of all the plaintive Psalms'
+    claim: 'People came from all kings of the earth to hear Solomon’s wisdom'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/4?lang=eng'
+    quote: 'And there came of all people to hear the wisdom of Solomon, from all kings of the earth, which had heard of his wisdom.'
   - where: setting
-    claim: '“The grave” in verse 3 is Sheol in Hebrew'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'לִ/שְׁא֥וֹל'
-
+    claim: 'Kings names a Heman among the wise men Solomon surpassed'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/4?lang=eng'
+    quote: 'For he was wiser than all men; than Ethan the Ezrahite, and Heman, and Chalcol, and Darda, the sons of Mahol'
+  - where: setting
+    claim: 'Chronicles names Heman a singer'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/6?lang=eng'
+    quote: 'Of the sons of the Kohathites: Heman a singer, the son of Joel, the son of Shemuel,'
+  - where: setting
+    claim: 'The speaker has been afflicted and ready to die from his youth'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/88?lang=eng'
+    quote: 'I am afflicted and ready to die from my youth up'
   # ---------- thread ----------
   - where: thread
     claim: 'The cry of verse 1 is the verb tsa‘aq'

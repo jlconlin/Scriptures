@@ -1,39 +1,31 @@
 chapter: 125
 claims:
-  # ---------- when ----------
-  - where: when
-    claim: 'The title is only “A Song of degrees”; it names no author'
+  - where: 'setting'
+    claim: 'The king of Assyria laid a tribute of silver and gold on Hezekiah'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/125?lang=eng'
-    quote: 'A Song of degrees.'
-
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=eng'
+    quote: 'And the king of Assyria appointed unto Hezekiah king of Judah three hundred talents of silver and thirty talents of gold.'
   # ---------- setting ----------
   - where: setting
-    claim: 'The songs of degrees are fifteen psalms, 120–134'
-    key: bd-degrees-songs-of
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
-    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
+    claim: 'Judea was a subject province of Persia from 530 until 334 B.C.'
+    key: bd-persia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng'
+    quote: 'Judea was a subject province to the Persian Empire from 530 until 334 B.C., when it passed, along with the other provinces of that empire, into the hands of Alexander the Great.'
   - where: setting
-    claim: 'One older reading: the people are under foreign rule, and that is the temptation to fall away'
+    claim: 'The returned people confessed that their land yielded its increase to the kings set over them'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/9?lang=eng'
+    quote: 'And it yieldeth much increase unto the kings whom thou hast set over us because of our sins: also they have dominion over our bodies, and over our cattle, at their pleasure, and we are in great distress.'
+  - where: setting
+    claim: 'One older reading: the people are under foreign rule'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/125.htm'
-    quote: 'The people are under foreign dominion. In this lies the seductive inducement to apostasy.'
+    quote: 'The people are under foreign dominion.'
   - where: setting
     claim: 'The same reading judges the psalm late from its expressions'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/125.htm'
     quote: 'That this Psalm is one of the latest, appears from the circumstantial expression "the upright in their hearts," instead of the old one, "the upright of heart,"'
-  - where: setting
-    claim: 'Psalm 124 thanks the LORD for an escape from the snare'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/124?lang=eng'
-    quote: 'Our soul is escaped as a bird out of the snare of the fowlers: the snare is broken, and we are escaped.'
-  - where: setting
-    claim: 'Psalm 126 looks back on the return of Zion’s captivity'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/126?lang=eng'
-    quote: 'When the Lord turned again the captivity of Zion, we were like them that dream.'
-
   # ---------- thread ----------
   - where: thread
     claim: 'The rod lies on the land now; the promise is that it will not last'
@@ -50,6 +42,13 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/125?lang=eng'
     quote: 'Do good, O Lord, unto those that be good, and to them that are upright in their hearts.'
+  # ---------- when ----------
+  - where: when
+    claim: 'The title is only “A Song of degrees”; it names no author'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/125?lang=eng'
+    quote: 'A Song of degrees.'
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 1 plain

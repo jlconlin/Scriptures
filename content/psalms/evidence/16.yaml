@@ -2,30 +2,20 @@ chapter: 16
 claims:
   # ---------- setting ----------
   - where: setting
-    claim: 'Michtam stands in the titles of Psalm 16 and of five later psalms, 56–60'
-    key: bdb
-    url: 'https://biblehub.com/hebrew/4387.htm'
-    quote: 'Psalm 56:1; Psalm 57:1; Psalm 58:1; Psalm 59:1'
-  - where: setting
-    claim: 'Peter quoted verses 8–11 at Pentecost; the psalm has been read as messianic since New Testament times'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 16 has been interpreted as a messianic psalm since at least New Testament times. The Apostle Peter quoted verses 8–11 of the psalm in his inspired speech at Pentecost'
-  - where: setting
-    claim: 'Paul quoted verse 10 in a synagogue in Antioch'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Paul, preaching in a synagogue in Antioch, also quoted from Psalm 16:10'
-  - where: setting
-    claim: 'Peter names David as the speaker of the psalm'
+    claim: 'Moses commanded that the land be divided among the tribes by lot'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng'
-    quote: 'For David speaketh concerning him, I foresaw the Lord always before my face'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/26?lang=eng'
+    quote: 'Notwithstanding the land shall be divided by lot: according to the names of the tribes of their fathers they shall inherit.'
   - where: setting
-    claim: 'The Church’s edition heads the psalm as messianic'
+    claim: 'Joshua cast lots for the tribes at Shiloh'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/16?lang=eng'
-    quote: 'A messianic psalm of David'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/josh/18?lang=eng'
+    quote: 'And Joshua cast lots for them in Shiloh'
+  - where: setting
+    claim: 'The land was not to be sold for ever, because it was the Lord’s'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/25?lang=eng'
+    quote: 'The land shall not be sold for ever: for the land is mine'
 
   # ---------- thread ----------
   - where: thread
@@ -39,10 +29,10 @@ claims:
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'לִ/שְׁא֑וֹל'
   - where: thread
-    claim: 'Sheol is the place where all people go after death'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'This refers to the place where all people go after death, regardless of their moral character.'
+    claim: 'The “lines” of verse 6 are the measuring cords that marked off land'
+    key: bdb
+    url: 'https://biblehub.com/hebrew/2256.htm'
+    quote: 'measuring-cord, line'
 
   # ---------- sections ----------
   - where: section 1 plain

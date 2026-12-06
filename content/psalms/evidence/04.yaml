@@ -7,57 +7,32 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/4?lang=eng'
     quote: 'To the chief Musician on Neginoth, A Psalm of David.'
   - where: setting
-    claim: 'Psalm 4 is like Psalm 3 in many ways, which may be why the two stand together'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 4 is similar to Psalm 3 in many ways and complements its themes, which may be why they were placed in proximity to each other in the biblical collection of psalms.'
-  - where: setting
-    claim: 'If Psalm 3 is a morning prayer, Psalm 4 can be seen as an evening prayer for protection'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'If Psalm 3 can be considered a prayer given in the morning, Psalm 4 could be seen as an evening prayer for protection.'
-  - where: setting
-    claim: 'Psalm 3 is taken as a morning prayer because its speaker has woken after a night of sleep (verse 5)'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 3 is often considered to be a morning prayer for protection because verse 5 can be read as indicating that the psalmist had recently woken up after a night of sleep.'
-  - where: setting
-    claim: 'Psalm 3:2 opens with the Hebrew words “many” and “saying”'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֹמְרִ֪ים'
-  - where: setting
-    claim: 'Psalm 4:6 opens with the same two Hebrew words (the adjective “many” and the participle “saying”)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֹמְרִים֮'
-  - where: setting
-    claim: 'The wording of Psalm 3:2 in the King James Version'
+    claim: 'The ark was set in the tent David pitched for it'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/3?lang=eng'
-    quote: 'Many there be which say of my soul, There is no help for him in God. Selah.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
+    quote: 'So they brought the ark of God, and set it in the midst of the tent that David had pitched for it'
   - where: setting
+    claim: 'David appointed Levites to minister, record, thank and praise before the ark'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
+    quote: 'And he appointed certain of the Levites to minister before the ark of the Lord, and to record, and to thank and praise the Lord God of Israel:'
+  - where: setting
+    claim: 'Asaph led with cymbals; others played psalteries and harps'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=eng'
+    quote: 'and Jeiel with psalteries and with harps; but Asaph made a sound with cymbals;'
+  - where: setting
+    claim: 'The titles mainly say how the psalms were sung or accompanied'
+    key: bd-psalms
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/psalms?lang=eng'
+    quote: 'They mainly refer to the manner in which the words were to be sung or accompanied.'
+
+  # ---------- thread ----------
+  - where: thread
     claim: 'Verse 6 uses the words of the priestly blessing of Numbers 6'
     key: sc-knowhy-212
     url: 'https://scripturecentral.org/knowhy/why-did-jesus-allude-to-the-priestly-blessing-in-numbers-6'
     quote: 'See, e.g., Psalms 4:6; 31:16; 44:3; 67:1; 80:1, 3, 7, 19; 89:15; Daniel 9:17.'
-  - where: setting
-    claim: 'The Greek translation of verse 4 reads “Be ye angry, and sin not”'
-    key: lxx-rahlfs
-    url: 'https://biblehub.com/sep/psalms/4.htm'
-    quote: 'Be ye angry, and sin not; feel compunction upon your beds for what ye say in your hearts.'
-  - where: setting
-    claim: 'Ephesians 4:26 has the same sentence'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/eph/4?lang=eng'
-    quote: 'Be ye angry, and sin not: let not the sun go down upon your wrath:'
-  - where: setting
-    claim: 'The Greek of verse 4 is compared with Ephesians 4:26'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/4.htm'
-    quote: 'The lxx has rendered it correctly: ὀργίζεσθε καὶ μὴ ἁμαρτάνετε (cf. Ephesians 4:26)'
-
-  # ---------- thread ----------
   - where: thread
     claim: 'A modern translation renders “God of my righteousness” as “God of my right”'
     key: nrsvue

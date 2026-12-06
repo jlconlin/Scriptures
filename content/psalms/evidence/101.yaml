@@ -7,25 +7,15 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/101?lang=eng'
     quote: 'A Psalm of David.'
   - where: setting
-    claim: 'Psalm 101 is listed among the royal psalms'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'Royal psalms. These psalms celebrated important events in the lives of royalty, which for Christian readers often reflected the royal life and reign of the Messiah: 2, 18, 20, 21, 45, 72, 89, 101, 110, 132, and 144.'
-  - where: setting
-    claim: 'Psalm 103 is the other psalm of Book Four (90–106) with David’s name in its title (the titles of 90–106 were listed from data/kjv/psalms.titles.json; only 101 and 103 name David)'
+    claim: 'David’s officers: Joab over the host, Jehoshaphat recorder, Zadok and Ahimelech priests, Seraiah scribe, Benaiah over the Cherethites and Pelethites, David’s sons chief rulers'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
-    quote: 'A Psalm of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/8?lang=eng'
+    quote: 'And Joab the son of Zeruiah was over the host; and Jehoshaphat the son of Ahilud was recorder'
   - where: setting
-    claim: 'The psalm has been placed, with Psalms 15, 68 and 24, at the removal of the ark to Jerusalem, as probable'
-    key: bd-david
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
-    quote: 'A series consisting of Ps. 101, 15, 68, 24 was probably composed on the occasion of the removal of the Ark to Jerusalem.'
-  - where: setting
-    claim: 'Psalms 90–106 are one of the five sections of the book (Book Four)'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'Psalms 90–106: This section begins with Moses’s prayer for the Lord to have mercy on straying Israel.'
+    claim: 'Benaiah was over the Cherethites and Pelethites, and David’s sons were chief rulers'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/8?lang=eng'
+    quote: 'and David’s sons were chief rulers'
 
   # ---------- sections ----------
   - where: section 1 plain
@@ -59,12 +49,7 @@ claims:
     url: 'https://www.biblegateway.com/passage/?search=Psalm+101&version=NRSVUE'
     quote: 'I will not tolerate.'
 
-  # ---------- setting (motto), then note 101:2 question ----------
-  - where: setting
-    claim: 'One older reading takes Psalm 99:4 as the motto of Psalm 101'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/101.htm'
-    quote: "Can there be any more appropriate motto for it than what is said of Jahve's government in Psalm 99:4?"
+  # ---------- note 101:2 question ----------
   - where: 'note 101:2 “The one question among the vows”'
     claim: 'The Greek translation reads the line as the King James does'
     key: lxx-rahlfs

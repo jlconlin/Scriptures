@@ -1,33 +1,26 @@
 chapter: 132
 claims:
-  # ---- when ----
-  - where: 'when'
-    claim: 'The psalm prays for an anointed king for David’s sake, so David is past and the king is of his line'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/132?lang=eng'
-    quote: 'How he sware unto the Lord, and vowed unto the mighty God of Jacob;'
-
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalm 132 has eighteen verses; the next longest song of degrees, Psalm 122, has nine (counted with scripts/show.mjs for Psalms 120–134: 7, 8, 9, 4, 8, 5, 6, 5, 6, 8, 8, 3, 18, 3, 3)'
+    claim: 'Bethlehem Ephratah is called little among the thousands of Judah'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/132?lang=eng'
-    quote: 'Lord, remember David, and all his afflictions:'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/micah/5?lang=eng'
+    quote: 'But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah'
   - where: 'setting'
-    claim: 'Psalm 132 is listed among the royal psalms'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'Royal psalms. These psalms celebrated important events in the lives of royalty, which for Christian readers often reflected the royal life and reign of the Messiah: 2, 18, 20, 21, 45, 72, 89, 101, 110, 132, and 144.'
+    claim: 'Ephrathites were a family of Bethlehem-judah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=eng'
+    quote: 'the name of his two sons Mahlon and Chilion, Ephrathites of Beth-lehem-judah.'
   - where: 'setting'
-    claim: 'It is the only psalm that names the ark (scripts/occurrences.mjs psalms "ark" finds one verse, 132:8)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/132.htm'
-    quote: 'It is the only Psalm in which the sacred Ark is mentioned.'
+    claim: 'David was the son of Jesse the Ephrathite of Bethlehem'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=eng'
+    quote: 'Now David was the son of that Ephrathite of Beth-lehem-judah, whose name was Jesse'
   - where: 'setting'
-    claim: 'The psalm has long been understood as commemorating David’s finding of the ark and its transfer to Jerusalem'
-    key: larsen-ascending-hill
-    url: 'https://journal.interpreterfoundation.org/ascending-into-the-hill-of-the-lord-what-the-psalms-can-tell-us-about-the-rituals-of-the-first-temple/'
-    quote: 'has long been understood to have been composed to commemorate King David’s finding of the Ark and its transfer to Jerusalem'
+    claim: 'The LORD had given David rest from his enemies when he proposed to build'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/7?lang=eng'
+    quote: 'when the king sat in his house, and the Lord had given him rest round about from all his enemies;'
   - where: 'setting'
     claim: 'David brought the ark to his city and set it in a tent'
     key: lds-scriptures
@@ -39,21 +32,24 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/7?lang=eng'
     quote: 'Also the Lord telleth thee that he will make thee an house.'
   - where: 'setting'
-    claim: 'Solomon’s dedicatory prayer ends with the words of verses 8–10'
+    claim: 'The psalm has long been understood as commemorating David’s finding of the ark and its transfer to Jerusalem'
+    key: larsen-ascending-hill
+    url: 'https://journal.interpreterfoundation.org/ascending-into-the-hill-of-the-lord-what-the-psalms-can-tell-us-about-the-rituals-of-the-first-temple/'
+    quote: 'has long been understood to have been composed to commemorate King David’s finding of the Ark and its transfer to Jerusalem'
+  # ---- thread ----
+  - where: 'thread'
+    claim: 'The LORD’s answer gives more than the prayer asked: priests clothed with salvation, saints shouting aloud'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/6?lang=eng'
-    quote: 'turn not away the face of thine anointed: remember the mercies of David thy servant.'
-  - where: 'setting'
-    claim: 'Peter takes up the oath of verse 11 at Pentecost, in its words (sworn, fruit of his loins, his throne)'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/132?lang=eng'
+    quote: 'I will also clothe her priests with salvation: and her saints shall shout aloud for joy.'
+  # ---- when ----
+  - where: 'when'
+    claim: 'The psalm prays for an anointed king for David’s sake, so David is past and the king is of his line'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng'
-    quote: 'knowing that God had sworn with an oath to him, that of the fruit of his loins'
-  - where: 'setting'
-    claim: 'D&C 109 is the prayer at the dedication of the Kirtland Temple, and its last verse uses the words of verse 16'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/109?lang=eng'
-    quote: 'Prayer offered at the dedication of the temple at Kirtland, Ohio, March 27, 1836.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/132?lang=eng'
+    quote: 'How he sware unto the Lord, and vowed unto the mighty God of Jacob;'
 
+  # ---- setting ----
   # ---- note 1 ----
   - where: 'note 132:1 “What David swore, and what it cost him”'
     claim: 'David told Nathan that he lived in cedar while the ark was in a tent'

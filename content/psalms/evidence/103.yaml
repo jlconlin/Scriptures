@@ -9,63 +9,68 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'The psalm before this one is the prayer of an afflicted man'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
-    quote: 'The psalmist offers a prayer of the afflicted'
-  - where: 'setting'
-    claim: 'Psalm 102 has the speaker withered like grass'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
-    quote: 'My days are like a shadow that declineth; and I am withered like grass.'
-  - where: 'setting'
-    claim: 'Psalm 102 looks for mercy on Zion'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
-    quote: 'Thou shalt arise, and have mercy upon Zion: for the time to favour her, yea, the set time, is come.'
-  - where: 'setting'
-    claim: 'The Hebrew sentence “Bless the LORD, O my soul” stands in Psalms 103:1, 2, 22 and 104:1, 35'
+    claim: 'The east wind came from the desert, often violent and scorching'
     key: bdb
-    url: 'https://biblehub.com/hebrew/1288.htm'
-    quote: 'Psalm 103:1; Psalm 103:2; Psalm 103:22; Psalm 104:1; Psalm 104:35'
+    url: 'https://biblehub.com/hebrew/6921.htm'
+    quote: 'east wind, often as violent and scorching, from desert on southeast'
   - where: 'setting'
-    claim: 'Psalm 104 opens with the sentence'
+    claim: 'What the east wind touched withered'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
-    quote: 'Bless the Lord, O my soul. O Lord my God, thou art very great; thou art clothed with honour and majesty.'
-  - where: 'setting'
-    claim: 'Psalm 104 closes with the sentence'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/17?lang=eng'
+    quote: 'shall it not utterly wither, when the east wind toucheth it? it shall wither in the furrows where it grew.'
+  - where: 'thread'
+    claim: 'The psalm opens with a man speaking to his own soul'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/104?lang=eng'
-    quote: 'Bless thou the Lord, O my soul. Praise ye the Lord.'
-  - where: 'setting'
-    claim: 'Verse 8 repeats what the LORD proclaimed at Sinai'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
+    quote: 'Bless the Lord, O my soul: and all that is within me, bless his holy name.'
+  - where: 'thread'
+    claim: 'The benefits of verses 3–5 are addressed to his own soul'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
+    quote: 'Who forgiveth all thine iniquities; who healeth all thy diseases;'
+  - where: 'thread'
+    claim: 'Verse 8 gives the LORD’s character'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
+    quote: 'The Lord is merciful and gracious, slow to anger, and plenteous in mercy.'
+  - where: 'thread'
+    claim: 'Verse 8 repeats what the LORD proclaimed to Moses at Sinai'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/34?lang=eng'
     quote: 'And the Lord passed by before him, and proclaimed, The Lord, The Lord God, merciful and gracious, longsuffering, and abundant in goodness and truth,'
-  - where: 'setting'
-    claim: 'The Lord says the words of verse 8 of Himself in Doctrine and Covenants 76'
+  - where: 'thread'
+    claim: 'From verse 10 the singer speaks for a people (“us”)'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
-    quote: 'For thus saith the Lord—I, the Lord, am merciful and gracious unto those who fear me'
-  - where: 'setting'
-    claim: 'The Lectures on Faith quote verses 6–8 and 17–18'
-    key: lectures-on-faith-3
-    url: 'https://rsc.byu.edu/lectures-faith-historical-perspective/lecture-3'
-    quote: 'The Lord is merciful and gracious, slow to anger, and plenteous in mercy” (Ps 103:6–8).'
-
-  - where: 'setting'
-    claim: 'Doctrine and Covenants 76 was given to Joseph Smith and Sidney Rigdon'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
+    quote: 'He hath not dealt with us after our sins; nor rewarded us according to our iniquities.'
+  - where: 'thread'
+    claim: 'The reason for God’s pity: He knows our frame and remembers we are dust'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
-    quote: 'A vision given to Joseph Smith the Prophet and Sidney Rigdon, at Hiram, Ohio, February 16, 1832.'
-
-  # ---- thread ----
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
+    quote: 'For he knoweth our frame; he remembereth that we are dust.'
   - where: 'thread'
     claim: 'In Psalm 102 the afflicted speaker says he is withered like grass'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/102?lang=eng'
     quote: 'My days are like a shadow that declineth; and I am withered like grass.'
+  - where: 'thread'
+    claim: 'Verse 17 answers the grass with “But”: mercy from everlasting to everlasting'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
+    quote: 'But the mercy of the Lord is from everlasting to everlasting upon them that fear him'
+  - where: 'thread'
+    claim: 'The close commands the angels to bless the LORD'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
+    quote: 'Bless the Lord, ye his angels, that excel in strength'
+  - where: 'thread'
+    claim: 'The close commands all His works, then returns to “O my soul”'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/103?lang=eng'
+    quote: 'Bless the Lord, all his works in all places of his dominion: bless the Lord, O my soul.'
+
+
+  # ---- thread ----
 
   # ---- sections ----
   - where: 'section 1 plain'

@@ -1,5 +1,10 @@
 chapter: 138
 claims:
+  - where: 'setting'
+    claim: 'Toi king of Hamath, hearing of David’s victory over Hadadezer, sent his son with greetings and vessels of silver, gold and brass'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/8?lang=eng'
+    quote: 'Then Toi sent Joram his son unto king David, to salute him, and to bless him'
   # ---- when ----
   - where: 'when'
     claim: 'The title ascribes the psalm to David and gives no occasion'
@@ -8,57 +13,12 @@ claims:
     quote: 'A Psalm of David.'
 
   # ---- setting ----
-  - where: 'setting'
-    claim: 'Psalm 139 carries David’s name in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/139?lang=eng'
-    quote: 'To the chief Musician, A Psalm of David.'
-  - where: 'setting'
-    claim: 'Psalm 140 carries David’s name in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/140?lang=eng'
-    quote: 'To the chief Musician, A Psalm of David.'
-  - where: 'setting'
-    claim: 'Psalm 141 carries David’s name in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/141?lang=eng'
-    quote: 'A Psalm of David.'
-  - where: 'setting'
-    claim: 'Psalm 142 carries David’s name in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/142?lang=eng'
-    quote: 'Maschil of David; A Prayer when he was in the cave.'
-  - where: 'setting'
-    claim: 'Psalm 143 carries David’s name in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/143?lang=eng'
-    quote: 'A Psalm of David.'
-  - where: 'setting'
-    claim: 'Psalm 144 carries David’s name in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/144?lang=eng'
-    quote: 'A Psalm of David.'
-  - where: 'setting'
-    claim: 'Psalm 145 carries David’s name in its title, the eighth in the run'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/145?lang=eng'
-    quote: 'David’s Psalm of praise.'
-  - where: 'setting'
-    claim: 'Psalm 137 is the psalm of the captives in Babylon, who ask how they can sing the LORD’s song there'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/137?lang=eng'
-    quote: 'How shall we sing the Lord’s song in a strange land?'
-  - where: 'setting'
-    claim: 'One older reading contrasts the silenced praise of Psalm 137 with the kings’ song of Psalm 138'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/138.htm'
-    quote: 'the praise of Jahve, which according to Psalm 137:3 was obliged to be dumb in the presence of the heathen, will, according to Psalm 138:5, be sung by the kings of the heathen themselves'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'A modern translation renders “I will praise thee” as giving thanks'
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%20138&version=NRSVUE'
     quote: 'I give you thanks, O Lord, with my whole heart;'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'Psalm 138 is listed among the songs of thanksgiving, sung after deliverance from a trial'
     key: hopkin-psalms-sung
     url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
@@ -68,13 +28,6 @@ claims:
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%20138&version=NRSVUE'
     quote: 'For though the Lord is high, he regards the lowly,'
-  - where: 'setting'
-    claim: 'One older reading takes the psalm as an echo of the promise of 2 Samuel 7'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/138.htm'
-    quote: 'an echo of 2 Samuel 7 (1 Chronicles 17). The superabundant promise which made the throne of David and of his seed an eternal throne is here gratefully glorified.'
-
-  # ---- sections ----
   - where: 'section 1 plain'
     claim: '“Worship” in verse 2 is bowing down, and “praise” is giving thanks'
     key: nrsvue

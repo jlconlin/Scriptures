@@ -9,42 +9,27 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
+    claim: 'The law required two or three witnesses to establish a matter'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/19?lang=eng'
+    quote: 'at the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established.'
+  - where: 'setting'
+    claim: 'The judges were to make diligent inquiry of a witness'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/19?lang=eng'
+    quote: 'And the judges shall make diligent inquisition'
+  - where: 'setting'
     claim: 'One older reading sets the psalm in Saul’s persecution of David and calls it the expansion of 1 Samuel 24:15'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/35.htm'
     quote: 'this whole Psalm is, as it were, the lyrical expansion of that which David expresses before Saul in 1 Samuel 24:15'
-  - where: 'setting'
-    claim: 'The psalm makes its plea in three parts'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/35.htm'
-    quote: 'The divisions cannot therefore be mistaken, viz., Psalm 35:1, Psalm 35:11, Psalm 35:19.'
-  - where: 'setting'
-    claim: 'Psalm 40:16 (Hebrew 40:17) has the words of verse 27, “say continually, the LORD be magnified” (tamid yigdal YHWH)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'יִגְדַּ֣ל'
-  - where: 'setting'
-    claim: 'Psalm 40:14–16 has the wish of 35:4, the “Aha, aha” of 35:21 and the blessing of 35:27'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/40?lang=eng'
-    quote: 'Let them be ashamed and confounded together that seek after my soul to destroy it'
-  - where: 'setting'
-    claim: 'Jesus says the line is written in their law and fulfilled'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/john/15?lang=eng'
-    quote: 'that the word might be fulfilled that is written in their law, They hated me without a cause.'
 
   # ---- thread ----
   - where: 'thread'
-    claim: 'Each of the three parts opens with a cry and closes with a vow of thanksgiving'
+    claim: 'The psalm makes its plea three times; each part opens with a cry and closes with a vow of thanksgiving'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/35.htm'
     quote: 'Each of the three parts opens with a cry for deliverance; and closes, in the certain assumption that it will take place, with a vow of thanksgiving.'
-  - where: 'thread'
-    claim: 'The second part, on the enemies’ ingratitude, is calmer than the first'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/35.htm'
-    quote: 'it is not until the second part, where the poet describes the base ingratitude of his enemies, that the language becomes more clam and transparent'
   - where: 'thread'
     claim: 'The noun of verse 23, “my cause,” is from the root of verse 1’s “plead” (Strong’s 7379, 7378)'
     key: oshb-wlc

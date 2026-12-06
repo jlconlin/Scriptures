@@ -7,62 +7,37 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/120?lang=eng'
     quote: 'A Song of degrees.'
   - where: setting
-    claim: 'The fifteen psalms 120–134 are the songs of degrees'
-    key: bd-degrees-songs-of
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
-    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
-  - where: setting
-    claim: 'Psalm 122 is ascribed to David in its title (so are 124, 131 and 133, each page read)'
+    claim: 'After the return the people of the land troubled Judah in building and hired counsellors against them through Cyrus’s reign'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/122?lang=eng'
-    quote: 'A Song of degrees of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/4?lang=eng'
+    quote: 'Then the people of the land weakened the hands of the people of Judah, and troubled them in building,'
   - where: setting
-    claim: 'Psalm 124 is ascribed to David in its title'
+    claim: 'They hired counsellors against them all the days of Cyrus'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/124?lang=eng'
-    quote: 'A Song of degrees of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/4?lang=eng'
+    quote: 'And hired counsellors against them, to frustrate their purpose, all the days of Cyrus king of Persia'
   - where: setting
-    claim: 'Psalm 131 is ascribed to David in its title'
+    claim: 'In the reign of Ahasuerus they wrote an accusation against Judah and Jerusalem'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/131?lang=eng'
-    quote: 'A Song of degrees of David.'
-  - where: setting
-    claim: 'Psalm 133 is ascribed to David in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/133?lang=eng'
-    quote: 'A Song of degrees of David.'
-  - where: setting
-    claim: 'Psalm 127 is “for Solomon” in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/127?lang=eng'
-    quote: 'A Song of degrees for Solomon.'
-  - where: setting
-    claim: 'Delitzsch: the period of the writer is uncertain, and so whether his enemies were foreigners or fellow-countrymen'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/120.htm'
-    quote: 'The period at which he lived is uncertain, and it is consequently also uncertain whether he had to endure such endless malignant attacks from foreign barbarians or from his own worldly-minded fellow-countrymen.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/4?lang=eng'
+    quote: 'And in the reign of Ahasuerus, in the beginning of his reign, wrote they unto him an accusation against the inhabitants of Judah and Jerusalem.'
   - where: setting
     claim: 'Delitzsch reports a proposal (Tilling) that sets these songs just after the return from exile, when neighbouring peoples opposed the colony'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/120.htm'
     quote: 'from the time immediately succeeding the Return from the Exile, when the secret and open hostility of the Samaritans and other neighbouring peoples … sought to keep down the rise of the young colony.'
   - where: setting
-    claim: 'Psalm 121 opens by lifting the eyes to the hills'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/121?lang=eng'
-    quote: 'I will lift up mine eyes unto the hills, from whence cometh my help.'
-  - where: setting
-    claim: 'Psalm 122 stands in the gates of Jerusalem'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/122?lang=eng'
-    quote: 'Our feet shall stand within thy gates, O Jerusalem.'
-  - where: setting
-    claim: 'Psalm 134, the last of the fifteen, addresses those who stand by night in the house of the Lord'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/134?lang=eng'
-    quote: 'all ye servants of the Lord, which by night stand in the house of the Lord.'
+    claim: 'Delitzsch: the period of the writer is uncertain, and so whether his enemies were foreigners or fellow-countrymen'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/120.htm'
+    quote: 'The period at which he lived is uncertain, and it is consequently also uncertain whether he had to endure such endless malignant attacks from foreign barbarians or from his own worldly-minded fellow-countrymen.'
 
   # ---------- thread ----------
+  - where: thread
+    claim: 'The fifteen psalms 120–134 were probably sung by pilgrims going up to Jerusalem'
+    key: bd-degrees-songs-of
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
+    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
   - where: thread
     claim: 'Delitzsch: the psalm closes on the dissonance of peace and war, with the opening cry for help still over it'
     key: delitzsch-psalms

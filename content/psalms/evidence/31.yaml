@@ -9,6 +9,31 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
+    claim: 'Jeremiah broke the bottle in the sight of the men with him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/19?lang=eng'
+    quote: 'Then shalt thou break the bottle in the sight of the men that go with thee,'
+  - where: 'setting'
+    claim: 'A broken potter’s vessel cannot be made whole again'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/19?lang=eng'
+    quote: 'as one breaketh a potter’s vessel, that cannot be made whole again'
+  - where: 'setting'
+    claim: 'Lamentations: the sons of Zion esteemed as earthen pitchers'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lam/4?lang=eng'
+    quote: 'how are they esteemed as earthen pitchers, the work of the hands of the potter!'
+  - where: 'setting'
+    claim: 'The speaker’s neighbours flee from him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/31?lang=eng'
+    quote: 'they that did see me without fled from me.'
+  - where: 'setting'
+    claim: 'The speaker is forgotten like the dead, like a broken vessel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/31?lang=eng'
+    quote: 'I am forgotten as a dead man out of mind: I am like a broken vessel.'
+  - where: 'setting'
     claim: 'One older reading keeps the title and places the psalm in the time of Saul, with some hesitation'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/31.htm'
@@ -18,61 +43,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/31.htm'
     quote: 'of the time of Saul'
-  - where: 'setting'
-    claim: 'The parts of a lament: invocation, complaint, confession of trust, petition, vow of praise'
-    key: sc-knowhy-438
-    url: 'https://scripturecentral.org/knowhy/why-do-biblical-psalms-of-lament-show-up-in-the-book-of-mormon'
-    quote: 'These psalms share a basic common form that generally has the following elements, although the order can be rearranged: (1) invocation, (2) complaint, (3) confession of trust, (4) petition, and (5) vow of praise.'
-  - where: 'setting'
-    claim: 'Psalm 31 has been described as moving quickly from complaint to rejoicing'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'In Psalm 31 the Psalmist moves quickly “from complaint to rejoicing,” as Nephi does in 2 Nephi 4:28.'
-  - where: 'setting'
-    claim: 'The opening of Psalm 31 is repeated in Psalm 71'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/31.htm'
-    quote: 'The opening, Psalm 31:2, is repeated in the centonic Psalm 71'
-  - where: 'setting'
-    claim: 'Psalm 71:1 has the Hebrew words of Psalm 31:1 (“in thee, LORD, I have taken refuge”)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'חָסִ֑יתִי'
-  - where: 'setting'
-    claim: 'Psalm 71:3 ends with the words of Psalm 31:3'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/71?lang=eng'
-    quote: 'for thou art my rock and my fortress.'
-  - where: 'setting'
-    claim: 'Jeremiah 20:10 has the phrase of verse 13 (magor missabib)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml'
-    quote: 'מָג֣וֹר'
-  - where: 'setting'
-    claim: 'Jonah 2:4 (Hebrew 2:5) has a verb one letter from that of verse 22, in the same sentence'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml'
-    quote: 'נִגְרַ֖שְׁתִּי'
-  - where: 'setting'
-    claim: 'Jonah 2:8 (Hebrew 2:9) has the phrase of verse 6'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jonah.xml'
-    quote: 'הַבְלֵי'
-  - where: 'setting'
-    claim: 'The chapter heading in the Church’s edition has David speaking as the Messiah in verse 5'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/31?lang=eng'
-    quote: 'Speaking as the Messiah he says, Into Thine hand I commit my spirit'
-  - where: 'setting'
-    claim: 'Psalms 25–31 have been compared with the psalm of Nephi'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'The purpose of this essay is to suggest that Psalms 25–31 may have had a particular influence upon Nephi as he wrote his psalm.'
-  - where: 'setting'
-    claim: 'The psalm of Nephi is 2 Nephi 4:16–35'
-    key: alford-baker-psalm-nephi
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/parallels-between-psalms-25-31-psalm-nephi'
-    quote: 'Nephi’s soul-searching introspection found in 2 Nephi 4:16–35'
 
   # ---- thread ----
   - where: 'thread'

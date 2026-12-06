@@ -7,52 +7,27 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/92?lang=eng'
     quote: 'A psalm or song for the Sabbath day'
   - where: setting
-    claim: 'The word Sabbath occurs once in the Hebrew text of Psalms, in this title (hebrew.mjs psalms --word 7676: 1 occurrence)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'הַ/שַּׁבָּֽת'
-  - where: setting
-    claim: 'Psalms 90–106 are a section that begins with the prayer of Moses, and many of its psalms describe a day of rest under the Messiah’s reign'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'Psalms 90–106: This section begins with Moses’s prayer for the Lord to have mercy on straying Israel. Many of these psalms describe the millennial day when Israel will find rest under the Messiah’s reign.'
-  - where: setting
-    claim: 'Psalm 90 is headed as a prayer of Moses'
+    claim: 'The sabbath law: no work in it by household, servants, cattle or stranger'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/90?lang=eng'
-    quote: 'A prayer of Moses, the man of God'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20?lang=eng'
+    quote: 'But the seventh day is the sabbath of the Lord thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, thy manservant, nor thy maidservant, nor thy cattle, nor thy stranger that is within thy gates'
   - where: setting
-    claim: 'Psalm 92 is counted among the songs of thanksgiving, sung after deliverance and usually with a sacrifice at the temple'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms reflect the gratitude of an individual or community after they have been delivered from a trial by God: 18, 30, 34, 40, 66, 92, 116, 118, and 138. This gratitude typically would have been demonstrated with a sacrifice at the temple'
-  - where: setting
-    claim: 'The Church’s edition joins verse 1 to D&C 59:7'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/92?lang=eng'
-    quote: 'D&C 59:7'
-  - where: setting
-    claim: 'Latter-day revelation gives the Sabbath law in D&C 59'
+    claim: 'The Sabbath commemorated God’s rest at creation and the redemption from Egypt'
     key: bd-sabbath
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/sabbath?lang=eng'
-    quote: 'Latter-day revelation confirms the significance of the Sabbath (or Lord’s day) in D&C 59.'
+    quote: 'Instituted to commemorate God’s seventh day of rest at the Creation (Ex. 20:10–11), and also the redemption from Egyptian bondage (Deut. 5:15).'
+  - where: setting
+    claim: 'The sabbath offering: two lambs with flour, oil and a drink offering, beside the continual burnt offering'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/28?lang=eng'
+    quote: 'And on the sabbath day two lambs of the first year without spot, and two tenth deals of flour for a meat offering, mingled with oil, and the drink offering thereof'
+  - where: setting
+    claim: 'Num. 28:10: the burnt offering of every sabbath, beside the continual burnt offering'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/28?lang=eng'
+    quote: 'This is the burnt offering of every sabbath, beside the continual burnt offering, and his drink offering.'
 
   # ---------- thread ----------
-  - where: thread
-    claim: 'Verse 3 has the Hebrew words for “ten” and the psaltery that Psalm 33:2 has'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'עָ֭שׂוֹר'
-  - where: thread
-    claim: '“Solemn sound” in verse 3 is the word Higgaion, which stands in Psalm 9:16'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'הִגָּי֣וֹן'
-  - where: thread
-    claim: '“Lovingkindness” in verse 2 is hesed'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'חַסְֽדֶּ֑/ךָ'
   - where: thread
     claim: 'Verse 8 has four Hebrew words, the fewest of any verse in the psalm'
     key: oshb-wlc
@@ -63,6 +38,11 @@ claims:
     key: bdb
     url: 'https://biblehub.com/hebrew/6524.htm'
     quote: 'of righteous Psalm 72:7; Psalm 92:13; Proverbs 11:28; of wicked'
+  - where: thread
+    claim: '“To shew” in verse 15 is the verb of “To shew forth” in verse 2 (H5046)'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
+    quote: 'לְ/הַגִּ֣יד'
 
   # ---------- sections ----------
   - where: 'section 1 plain'

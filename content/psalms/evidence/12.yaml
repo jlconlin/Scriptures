@@ -7,37 +7,15 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/12?lang=eng'
     quote: 'To the chief Musician upon Sheminith, A Psalm of David.'
   - where: setting
-    claim: 'The title names David and Sheminith, and no occasion'
+    claim: 'The gate of a city was a place for public business'
+    key: bd-gate
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/gate?lang=eng'
+    quote: 'The gate of a city was often a place for public business'
+  - where: setting
+    claim: 'Absalom stood by the gate and met those who came to the king for judgment'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/12?lang=eng'
-    quote: 'To the chief Musician upon Sheminith, A Psalm of David.'
-  - where: setting
-    claim: 'Psalm 12 is a lament, a cry for help against the verbal attacks of the wicked'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 12 is a lament, a cry for help from the righteous against the (verbal) attacks of the wicked.'
-  - where: setting
-    claim: 'Joseph Smith’s work on the Psalms is dated to about January and February 1833'
-    key: lefevre-jst-psalms
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/give-me-right-word-o-lord-jst-changes-psalms'
-    quote: 'an approximate date for the translation of Psalms of January and February 1833'
-
-  # ---------- thread ----------
-  - where: thread
-    claim: 'The verb “speak” (H1696) is the second word of verse 2'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'יְֽדַבְּרוּ֮'
-  - where: thread
-    claim: 'The verb “speak” (H1696) is the last word of verse 2'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'יְדַבֵּֽרוּ'
-  - where: thread
-    claim: 'The verb “speak” (H1696) comes a third time in verse 3 (“that speaketh”)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'מְדַבֶּ֥רֶת'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/15?lang=eng'
+    quote: 'And Absalom rose up early, and stood beside the way of the gate: and it was so, that when any man that had a controversy came to the king for judgment'
   - where: thread
     claim: '“Have said” in verse 4 is the verb H559'
     key: oshb-wlc
@@ -63,6 +41,8 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/12.htm'
     quote: 'Thus even at last the depressing view of the present prevails in the midst of the confession of a more consolatory hope. The present is gloomy.'
+
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 1 plain

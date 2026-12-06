@@ -7,20 +7,30 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/129?lang=eng'
     quote: 'A Song of degrees.'
   - where: setting
-    claim: 'Delitzsch finds in Psalm 129 the situation of a deliverance already experienced, and compares Psalm 124'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/129.htm'
-    quote: 'has not only the call "let Israel say," but also the situation of a deliverance that has been experienced'
-  - where: setting
-    claim: 'Delitzsch says the psalm looks back gratefully and forward confidently from that deliverance'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/129.htm'
-    quote: 'from which point it looks gratefully back and confidently forward into the future'
-  - where: setting
-    claim: 'Psalm 128 closes with a blessing out of Zion'
+    claim: 'Elisha was ploughing with twelve yoke of oxen'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/128?lang=eng'
-    quote: 'The Lord shall bless thee out of Zion: and thou shalt see the good of Jerusalem all the days of thy life.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng'
+    quote: 'found Elisha the son of Shaphat, who was plowing with twelve yoke of oxen before him, and he with the twelfth'
+  - where: setting
+    claim: 'The law forbade ploughing with an ox and an ass together'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/22?lang=eng'
+    quote: 'Thou shalt not plow with an ox and an ass together.'
+  - where: setting
+    claim: 'Ploughing fell in the cold season'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/prov/20?lang=eng'
+    quote: 'The sluggard will not plow by reason of the cold; therefore shall he beg in harvest, and have nothing.'
+  - where: setting
+    claim: 'In Saul’s day the Philistines allowed no smith in Israel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/13?lang=eng'
+    quote: 'Now there was no smith found throughout all the land of Israel: for the Philistines said, Lest the Hebrews make them swords or spears'
+  - where: setting
+    claim: 'Israelites went down to the Philistines to sharpen their ploughshares'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/13?lang=eng'
+    quote: 'But all the Israelites went down to the Philistines, to sharpen every man his share, and his coulter, and his axe, and his mattock.'
 
   # ---------- thread ----------
   - where: thread
@@ -28,6 +38,26 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/129?lang=eng'
     quote: 'The Lord is righteous—Let those be confounded who hate Zion.'
+  - where: thread
+    claim: 'Delitzsch reads “The LORD is righteous” as a universal truth verified in the present deliverance'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/129.htm'
+    quote: 'this is an universal truth, which has been verified in the present circumstances'
+  - where: thread
+    claim: 'Delitzsch finds in Psalm 129 the situation of a deliverance already experienced'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/129.htm'
+    quote: 'has not only the call "let Israel say," but also the situation of a deliverance that has been experienced'
+  - where: thread
+    claim: 'Delitzsch says the psalm looks back gratefully and forward confidently from that deliverance'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/129.htm'
+    quote: 'from which point it looks gratefully back and confidently forward into the future'
+  - where: thread
+    claim: 'Delitzsch reads the picture as the oppressors treating the people’s back as arable land'
+    key: delitzsch-psalms
+    url: 'https://biblehub.com/commentaries/kad/psalms/129.htm'
+    quote: 'they ill-treated the stretched-forth back of the people who were held in subjection, as though it were arable land'
 
   # ---------- sections ----------
   - where: section 1 plain

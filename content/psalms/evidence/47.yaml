@@ -1,31 +1,15 @@
 chapter: 47
 claims:
-  # ---------- when / setting ----------
-  - where: when
-    claim: 'The title gives the psalm to the sons of Korah and names no occasion'
+  - where: setting
+    claim: 'Jehu was anointed king over Israel by a prophet'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/47?lang=eng'
-    quote: 'To the chief Musician, A Psalm for the sons of Korah.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/9?lang=eng'
+    quote: 'A prophet anoints Jehu king over Israel'
   - where: setting
-    claim: 'The title gives the psalm to the sons of Korah and names no occasion'
+    claim: 'His fellow captains spread their garments under him on the stairs and proclaimed him with trumpets'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/47?lang=eng'
-    quote: 'To the chief Musician, A Psalm for the sons of Korah.'
-  - where: setting
-    claim: 'Psalm 47 is listed among the psalms of praise, which open with a call to gather and praise the Lord'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms often begin with a command or call to Israel to gather as a community (most importantly, at the temple) and praise the Lord: 8, 19, 29, 33, 47'
-  - where: setting
-    claim: 'After the call such psalms give the reasons, often the Lord’s reign as king'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'After the call to praise, the hymns describe the power and the mercy of the Lord, often describing what he has done for Israel in the past and emphasizing his role as the creator and his divine reign as king of Israel'
-  - where: setting
-    claim: 'These psalms are now thought to belong to national festival gatherings (a reconstruction: “now thought”)'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms, once thought of as synagogue hymns, are now thought to mark times of national festival gatherings'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/9?lang=eng'
+    quote: 'Then they hasted, and took every man his garment, and put it under him on the top of the stairs, and blew with trumpets, saying, Jehu is king.'
   - where: setting
     claim: 'One older reading finds the occasion in Jehoshaphat’s victory, a victory without a conflict'
     key: delitzsch-psalms
@@ -41,13 +25,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/20?lang=eng'
     quote: 'And they came to Jerusalem with psalteries and harps and trumpets unto the house of the Lord.'
-  - where: setting
-    claim: 'On that reading Psalm 47 shares with Psalm 46 both the thought of the Lord’s kingly exaltation over the peoples and its occasion'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/47.htm'
-    quote: 'has, in common with Psalm 46:1-11, not only the thought of the kingly exaltation of Jahve over the peoples of the earth, but also its historical occasion'
-
-  # ---------- thread ----------
   - where: thread
     claim: 'The “people” of verse 1 is plural in Hebrew (peoples)'
     key: oshb-wlc
@@ -68,6 +45,14 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/47.htm'
     quote: 'He is gone up in triumph, and is in consequence thereof highly exalted'
+  # ---------- when / setting ----------
+  - where: when
+    claim: 'The title gives the psalm to the sons of Korah and names no occasion'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/47?lang=eng'
+    quote: 'To the chief Musician, A Psalm for the sons of Korah.'
+
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 1 plain

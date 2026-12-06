@@ -8,20 +8,30 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/21?lang=eng'
     quote: 'To the chief Musician, A Psalm of David.'
   - where: setting
-    claim: 'Psalms 20 and 21 are a pair: the people pray for the king in the one and give thanks in the other'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/21.htm'
-    quote: 'In both Psalms the people come before God with matters that concern the welfare of their king; in the former, with their wishes and prayers, in the latter, their thanksgivings and hopes'
+    claim: 'David smote the Philistines and subdued them'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/8?lang=eng'
+    quote: 'David smote the Philistines, and subdued them'
+  - where: setting
+    claim: 'Moab became David’s servants and brought gifts'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/8?lang=eng'
+    quote: 'And so the Moabites became David’s servants, and brought gifts.'
+  - where: setting
+    claim: 'The Syrians of Damascus became David’s servants; the LORD preserved David wherever he went'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/8?lang=eng'
+    quote: 'Then David put garrisons in Syria of Damascus: and the Syrians became servants to David, and brought gifts. And the Lord preserved David whithersoever he went.'
+  - where: setting
+    claim: 'David put garrisons throughout Edom'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/8?lang=eng'
+    quote: 'throughout all Edom put he garrisons, and all they of Edom became David’s servants'
   - where: setting
     claim: 'The Bible Dictionary places Psalms 20, 21, 60 and 110 in the period of David’s foreign wars'
     key: bd-david
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
     quote: 'Ps. 20, 21, 60, 110 belong to the period of David’s foreign wars'
-  - where: setting
-    claim: 'Psalm 21 is listed among the royal psalms, which celebrated events in the lives of royalty'
-    key: hopkin-psalms-sung
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/psalms-sung-power-music-sacred-worship'
-    quote: 'These psalms celebrated important events in the lives of royalty, which for Christian readers often reflected the royal life and reign of the Messiah: 2, 18, 20, 21, 45, 72, 89, 101, 110, 132, and 144.'
 
   # ---------- thread ----------
   - where: thread
@@ -29,11 +39,6 @@ claims:
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%2021&version=NRSVUE'
     quote: 'For you meet him with rich blessings'
-  - where: thread
-    claim: 'The same Hebrew phrase, “in thy strength,” stands in verse 1 and verse 13'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'בְּ/עָזְּ/ךָ֥'
 
   # ---------- sections ----------
   - where: section 2 plain

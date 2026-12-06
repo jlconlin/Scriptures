@@ -7,26 +7,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/61?lang=eng'
     quote: 'To the chief Musician upon Neginah, A Psalm of David.'
   - where: setting
-    claim: 'The title ascribes the psalm to David and names no occasion'
+    claim: 'At Saul’s choosing the people shouted, God save the king'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/61?lang=eng'
-    quote: 'To the chief Musician upon Neginah, A Psalm of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/10?lang=eng'
+    quote: 'And all the people shouted, and said, God save the king.'
   - where: setting
-    claim: 'One older reading hears David in Gilead during Absalom’s revolt'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/61.htm'
-    quote: 'It is a Psalm of the time of Absalom, composed in Mahanaim or elsewhere in Gilead, when the army of the king had smitten the rebels in the wood of Ephraim.'
+    claim: 'David waxed faint fighting the Philistines'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/21?lang=eng'
+    quote: 'and fought against the Philistines: and David waxed faint.'
   - where: setting
-    claim: 'The psalm falls into two equal parts'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/61.htm'
-    quote: 'It consists of two parts of eight lines.'
-  - where: setting
-    claim: 'The psalm addresses “God” (Elohim) in verses 1, 5 and 7, and the divine name does not occur in it'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֱ֭לֹהִים'
-  # ---------- thread ----------
+    claim: 'Abishai saved him, and David’s men swore he would not go to battle again, lest he quench the light of Israel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/21?lang=eng'
+    quote: 'But Abishai the son of Zeruiah succoured him, and smote the Philistine, and killed him. Then the men of David sware unto him, saying, Thou shalt go no more out with us to battle, that thou quench not the light of Israel.'
   - where: thread
     claim: 'The verb of “Hear” in verse 1 is the verb of “hast heard” in verse 5 (Strong’s 8085 in both)'
     key: oshb-wlc
@@ -42,6 +36,7 @@ claims:
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%2061&version=NRSVUE'
     quote: 'may his years endure to all generations!'
+  # ---------- thread ----------
 
   # ---------- sections ----------
   - where: section 1 plain

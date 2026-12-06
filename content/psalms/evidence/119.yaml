@@ -9,30 +9,25 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalm 119 is the longest chapter in the Bible'
-    key: fun-hebrew-poetry
-    url: 'https://www.churchofjesuschrist.org/inspiration/fun-with-hebrew-poetry?lang=eng'
-    quote: 'It’s the longest chapter in the Bible!'
-  - where: 'setting'
-    claim: 'It has 176 verses in 22 stanzas of eight, each named for a Hebrew letter'
-    key: fun-hebrew-poetry
-    url: 'https://www.churchofjesuschrist.org/inspiration/fun-with-hebrew-poetry?lang=eng'
-    quote: 'It’s 176 verses long, divided into 22 stanzas of eight verses each. Each stanza is named after a Hebrew letter'
-  - where: 'setting'
-    claim: 'The psalm is an acrostic in which every verse of a stanza begins with the stanza’s letter'
-    key: scripture-helps-ps-102
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/34-psalms-102-103-110-116-119-127-128-135-139-146-150?lang=eng'
-    quote: 'Psalm 119 is an acrostic poem. The psalm is divided into 22 stanzas, one for each letter of the Hebrew alphabet. Each of the 22 stanzas has eight verses.'
-  - where: 'setting'
-    claim: 'The Hallel is Psalms 113–118, recited at the great feasts'
-    key: bd-hallel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/hallel?lang=eng'
-    quote: 'A name given to the group of Psalms (113–18) recited by Jews at the great feasts'
-  - where: 'setting'
-    claim: 'Psalm 19:7–9 praises the law under six names (law, testimony, statutes, commandment, fear, judgments)'
+    claim: 'Moses commanded the law read before all Israel every seventh year at the feast of tabernacles'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/19?lang=eng'
-    quote: 'The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/31?lang=eng'
+    quote: 'thou shalt read this law before all Israel in their hearing.'
+  - where: 'setting'
+    claim: 'Men, women, children and the stranger were gathered to hear and learn'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/31?lang=eng'
+    quote: 'Gather the people together, men, and women, and children, and thy stranger that is within thy gates, that they may hear, and that they may learn'
+  - where: 'setting'
+    claim: 'Ezra read the law from morning until midday from a pulpit of wood'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/8?lang=eng'
+    quote: 'And Ezra the scribe stood upon a pulpit of wood, which they had made for the purpose'
+  - where: 'setting'
+    claim: 'The Levites gave the sense of the reading'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/8?lang=eng'
+    quote: 'So they read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading.'
 
   # ---- thread ----
   - where: 'thread'

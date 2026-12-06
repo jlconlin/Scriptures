@@ -9,10 +9,25 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
-    claim: 'Psalms 73–89 are one of the five books of the Psalter'
-    key: scripture-helps-ps-1
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/32-psalms-1-2-3-19-33-40-46?lang=eng'
-    quote: 'Psalms 73–89: These psalms include a variety of themes.'
+    claim: 'Scripture names the beginning of the watches of the night'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lam/2?lang=eng'
+    quote: 'Arise, cry out in the night: in the beginning of the watches pour out thine heart like water before the face of the Lord'
+  - where: 'setting'
+    claim: 'Scripture names the middle watch'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/judg/7?lang=eng'
+    quote: 'came unto the outside of the camp in the beginning of the middle watch; and they had but newly set the watch'
+  - where: 'setting'
+    claim: 'In the morning watch the LORD looked on the Egyptians at the sea'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/14?lang=eng'
+    quote: 'in the morning watch the Lord looked unto the host of the Egyptians through the pillar of fire and of the cloud'
+  - where: 'setting'
+    claim: 'Neither title nor psalm names an occasion'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/77?lang=eng'
+    quote: 'To the chief Musician, to Jeduthun, A Psalm of Asaph.'
   - where: 'setting'
     claim: 'The trouble has been read as one the psalmist shares with his whole people'
     key: delitzsch-psalms
@@ -23,26 +38,6 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/77.htm'
     quote: 'it remains obscure what kind of national affliction it is'
-  - where: 'setting'
-    claim: 'A lament usually has a petition and a vow of praise'
-    key: sc-knowhy-438
-    url: 'https://scripturecentral.org/knowhy/why-do-biblical-psalms-of-lament-show-up-in-the-book-of-mormon'
-    quote: '(1) invocation, (2) complaint, (3) confession of trust, (4) petition, and (5) vow of praise'
-  - where: 'setting'
-    claim: 'The chapter heading gives the psalm as a cry and a remembering'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/77?lang=eng'
-    quote: 'The righteous cry unto the Lord—They remember the wonders of old'
-  - where: 'setting'
-    claim: 'The song at the sea has the words the hymn uses'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=eng'
-    quote: 'who is like thee, glorious in holiness, fearful in praises, doing wonders?'
-  - where: 'setting'
-    claim: 'Habakkuk 3 has the same storm at the sea'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hab/3?lang=eng'
-    quote: 'Thou didst walk through the sea with thine horses, through the heap of great waters.'
 
   # ---- thread ----
   - where: 'thread'

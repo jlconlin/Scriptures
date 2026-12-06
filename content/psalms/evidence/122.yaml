@@ -1,39 +1,38 @@
 chapter: 122
 claims:
+  # ---- setting ----
+  - where: 'setting'
+    claim: 'David, holding the stronghold, built round about from Millo inward'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/5?lang=eng'
+    quote: 'And David built round about from Millo and inward.'
+  - where: 'setting'
+    claim: 'Solomon raised a levy to build the temple, his house, Millo and the wall of Jerusalem'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=eng'
+    quote: 'for to build the house of the Lord, and his own house, and Millo, and the wall of Jerusalem'
+  - where: 'setting'
+    claim: 'The songs of degrees were probably sung by pilgrims on their way up to Jerusalem'
+    key: bd-degrees-songs-of
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
+    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
+  # ---- thread ----
+  - where: 'thread'
+    claim: 'The psalm ends with the house of the LORD as the reason to seek the city’s good, as it began with going to the house of the LORD'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/122?lang=eng'
+    quote: 'Because of the house of the Lord our God I will seek thy good.'
+  - where: 'thread'
+    claim: 'The tribes go up as decreed for Israel'
+    key: nrsvue
+    url: 'https://www.biblegateway.com/passage/?search=Psalm%20122&version=NRSVUE'
+    quote: 'as was decreed for Israel'
   # ---- when ----
   - where: 'when'
     claim: 'The title ascribes the psalm to David and gives no occasion'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/122?lang=eng'
     quote: 'A Song of degrees of David.'
-
-  # ---- setting ----
-  - where: 'setting'
-    claim: 'The songs of degrees are fifteen psalms, 120–134, probably sung by pilgrims going up to Jerusalem'
-    key: bd-degrees-songs-of
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/degrees-songs-of?lang=eng'
-    quote: 'Fifteen Psalms (120–34), probably so called because they were sung by Jewish pilgrims on their way up to Jerusalem.'
-  - where: 'setting'
-    claim: 'Psalm 120, the first song of degrees, is sung by one who sojourns among strangers (verse 5) and has dwelt with a hater of peace'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/120?lang=eng'
-    quote: 'My soul hath long dwelt with him that hateth peace.'
-  - where: 'setting'
-    claim: 'Psalm 121 looks up to the hills'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/121?lang=eng'
-    quote: 'I will lift up mine eyes unto the hills, from whence cometh my help.'
-  - where: 'setting'
-    claim: 'The psalm is read as one of the pilgrimage psalms'
-    key: skinner-seeing-god
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/seeing-god-his-temple-significant-theme-israels-psalms'
-    quote: 'Each of the pilgrimages culminated in the experience of the temple, a feeling captured by one of the pilgrimage psalms:'
-  - where: 'setting'
-    claim: 'Israel was commanded to appear before the LORD at the feasts'
-    key: bd-feasts
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/feasts?lang=eng'
-    quote: 'The law commanded that three times a year all the males of the covenant people were to appear before the Lord in the place that He should choose'
-
   # ---- sections ----
   - where: 'section 1 plain'
     claim: 'Verse 2 rendered “are standing,” not the King James future'

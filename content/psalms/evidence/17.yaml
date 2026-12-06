@@ -7,51 +7,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/17?lang=eng'
     quote: 'A Prayer of David.'
   - where: setting
-    claim: 'The title ascribes the prayer to David and names no occasion'
+    claim: 'David and his men were in the wilderness of Maon, south of Jeshimon'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/17?lang=eng'
-    quote: 'A Prayer of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=eng'
+    quote: 'but David and his men were in the wilderness of Maon, in the plain on the south of Jeshimon'
   - where: setting
-    claim: 'The psalm is a righteous individual’s prayer for protection'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'Psalm 17 reflects a righteous individual’s prayer for protection.'
+    claim: 'Saul surrounded David at Maon until news of a Philistine invasion turned him back'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=eng'
+    quote: 'Wherefore Saul returned from pursuing after David, and went against the Philistines'
   - where: setting
     claim: 'One older commentary matches the psalm to David in the wilderness of Maon, with Saul close behind (1 Samuel 23:25 and following)'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/17.htm'
     quote: 'All this corresponds, line for line, with the situation of David in the wilderness of Maon'
-  - where: setting
-    claim: 'The same commentary describes the speaker as persecuted with others, by foes among whom one leader stands out'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/17.htm'
-    quote: 'The author of the Psalm is persecuted, and others with him; foes, among whom one, their leader, stands prominently forward, plot against his life'
-  - where: setting
-    claim: 'Psalm 17 follows Psalm 16 because both close with the hope of a vision of God'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/17.htm'
-    quote: 'it closes with the hope of a blessed and satisfying vision of God'
-  - where: setting
-    claim: 'Psalms 16 and 17 share the petition “keep me” (16:1; 17:8) and a look back on the night (16:7; 17:3)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/17.htm'
-    quote: 'the retrospect on nightly fellowship with God, Psalm 16:7; Psalm 17:3'
-  - where: setting
-    claim: 'Joseph Smith revised the Psalms by early 1833'
-    key: lefevre-jst-psalms
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/give-me-right-word-o-lord-jst-changes-psalms'
-    quote: 'Even before he completed the translation of the psalms in early 1833'
-
-  - where: setting
-    claim: 'The two psalms differ greatly in tone'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/17.htm'
-    quote: 'notwithstanding a great dissimilarity in their tone'
-  - where: setting
-    claim: 'Both psalms ask to be kept (16:1; 17:8)'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/17.htm'
-    quote: 'Psalm 16:1; Psalm 17:8'
 
   # ---------- thread ----------
   - where: thread
@@ -64,21 +33,6 @@ claims:
     key: ot-minute-psalms-1-20
     url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
     quote: 'he will ultimately behold the Lord’s face and see His likeness'
-  - where: thread
-    claim: '“Lovingkindness” in verse 7 is hesed (Strong’s 2617), in the plural'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'חֲ֭סָדֶי/ךָ'
-  - where: thread
-    claim: '“Those that rise up” in verse 7 is a form of the verb qum (Strong’s 6965)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'מִ֝/מִּתְקוֹמְמִ֗ים'
-  - where: thread
-    claim: '“Arise” in verse 13 is the same verb qum (Strong’s 6965)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'קוּמָ֤/ה'
   - where: thread
     claim: '“The right” in verse 1 is tsedeq (Strong’s 6664)'
     key: oshb-wlc

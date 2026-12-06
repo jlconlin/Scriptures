@@ -2,15 +2,20 @@ chapter: 62
 claims:
   # ---------- setting ----------
   - where: setting
-    claim: 'The psalm’s last verse addresses God by the title (adonai), not the divine name; no verse of the psalm has the divine name (hebrew.mjs psalms 62:0-12 lists every word)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אֲדֹנָ֥/י'
-  - where: setting
-    claim: 'The title ascribes the psalm to David, names Jeduthun, and gives no occasion'
+    claim: 'The law forbade robbing a neighbour'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/62?lang=eng'
-    quote: 'To the chief Musician, to Jeduthun, A Psalm of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/19?lang=eng'
+    quote: 'Thou shalt not defraud thy neighbour, neither rob him'
+  - where: setting
+    claim: 'A thing taken by violence was a trespass against the LORD as well as a wrong to a neighbour'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/6?lang=eng'
+    quote: 'If a soul sin, and commit a trespass against the Lord, and lie unto his neighbour in that which was delivered him to keep, or in fellowship, or in a thing taken away by violence'
+  - where: setting
+    claim: 'What was taken was restored with a fifth added, on the day of the trespass offering'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/6?lang=eng'
+    quote: 'he shall even restore it in the principal, and shall add the fifth part more thereto, and give it unto him to whom it appertaineth, in the day of his trespass offering.'
   - where: setting
     claim: 'One older reading places the psalm in the time of Absalom’s revolt'
     key: delitzsch-psalms
@@ -21,53 +26,8 @@ claims:
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/62.htm'
     quote: 'at thrusting down from his high position, that is to say from the throne'
-  - where: setting
-    claim: 'A modern translation heads the psalm “Song of Trust in God Alone”'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2062&version=NRSVUE'
-    quote: 'Song of Trust in God Alone'
-  - where: setting
-    claim: 'Psalm 39 also carries Jeduthun’s name in its title'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/39?lang=eng'
-    quote: 'To the chief Musician, even to Jeduthun, A Psalm of David.'
-  - where: setting
-    claim: 'Psalm 39 uses the same particle (ak) in verses 5, 6 and 11 (hebrew.mjs psalms --word 389)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'אַ֥ךְ'
-  - where: setting
-    claim: 'Psalm 39 calls every man vanity'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/39?lang=eng'
-    quote: 'verily every man at his best state is altogether vanity'
-  - where: setting
-    claim: 'A modern translation’s cross-references tie verse 9 to Psalm 39:5 and 11'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2062&version=NRSVUE'
-    quote: '62.9 : Ps 39.5, 11; Isa 40.15, 17; Rom 3.4'
-  - where: setting
-    claim: 'Proverbs 24:12 has the words of the psalm’s last line'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/prov/24?lang=eng'
-    quote: 'shall not he render to every man according to his works?'
-  - where: setting
-    claim: 'Paul has the line in Romans 2:6'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/2?lang=eng'
-    quote: 'Who will render to every man according to his deeds:'
-  - where: setting
-    claim: 'A modern translation’s cross-references tie verse 12 to Matthew 16:27'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Psalm%2062&version=NRSVUE'
-    quote: '62.12 : Job 34.11; Mt 16.27; Col 3.25'
 
   # ---------- thread ----------
-  - where: thread
-    claim: '“Rock” in verses 2 and 6 is tsur, the word explained at Psalm 18:2'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
-    quote: 'צ֭וּרִ/י'
   - where: thread
     claim: 'On one reading of verse 3 the attackers see the man as a wall already leaning'
     key: delitzsch-psalms

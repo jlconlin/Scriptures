@@ -7,87 +7,67 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/13?lang=eng'
     quote: 'To the chief Musician, A Psalm of David.'
   - where: 'setting'
-    claim: 'The title ascribes the psalm to David and names no occasion'
+    claim: 'David said in his heart that he would perish one day by the hand of Saul'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/13?lang=eng'
-    quote: 'To the chief Musician, A Psalm of David.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/27?lang=eng'
+    quote: 'And David said in his heart, I shall now perish one day by the hand of Saul'
   - where: 'setting'
-    claim: 'The psalm is a lament in the face of perils from enemies'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'This psalm, like many others, presents the psalmist’s lament to God in the face of perils at the hands of wicked enemies.'
-  - where: 'setting'
+    claim: 'He meant to escape so that Saul would despair of seeking him in Israel'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/27?lang=eng'
+    quote: 'and Saul shall despair of me, to seek me any more in any coast of Israel'
+  - where: setting
     claim: 'An older commentary relays the suggestion that the psalm belongs to the time of Saul’s pursuit of David'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/13.htm'
     quote: 'Hitzig assigns Psalm 13:1-6 to the time when Saul posted watchers to hunt David from place to place'
-  - where: 'setting'
+  - where: setting
     claim: 'The commentary gives that suggestion only a “perhaps”'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/13.htm'
     quote: 'Perhaps this view is correct.'
-  - where: 'setting'
-    claim: 'The psalm has affinities with Joseph Smith’s prayer in Liberty Jail'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'its affinities with Joseph Smith’s prayerful lament in Liberty Jail recorded in Doctrine and Covenants 121'
-  - where: 'setting'
-    claim: 'The psalm has affinities with Nephi’s psalm in 2 Nephi 4'
-    key: ot-minute-psalms-1-20
-    url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
-    quote: 'its affinities with Nephi’s Psalm, found in 2 Nephi 4'
-
-  # ---- thread ----
-  - where: 'thread'
-    claim: 'The psalm falls into three groups of decreasing size'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/13.htm'
-    quote: 'The Psalm consists of three strophes, or if it be preferred, three groups of decreasing magnitude.'
-  - where: 'thread'
-    claim: 'The image of ever smaller waves until the sea is still'
-    key: delitzsch-psalms
-    url: 'https://biblehub.com/commentaries/kad/psalms/13.htm'
-    quote: 'This song as it were casts up constantly lessening waves, until it becomes still as the sea when smooth as a mirror'
-  - where: 'thread'
+  - where: thread
     claim: 'Verse 3 has three imperatives; the first is a causative imperative (“look”)'
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'הַבִּ֣יטָֽ/ה'
-  - where: 'thread'
+  - where: thread
     claim: 'A modern translation has “answer me”'
     key: nrsvue
     url: 'https://www.biblegateway.com/passage/?search=Psalm%2013&version=NRSVUE'
     quote: 'Consider and answer me, O Lord my God!'
-  - where: 'thread'
+  - where: thread
     claim: 'The psalm records no answer from the Lord'
     key: ot-minute-psalms-1-20
     url: 'https://scripturecentral.org/archive/books/book-chapter/psalm-1-20'
     quote: 'Whereas Psalm 13 does not record an answer from the Lord'
-  - where: 'thread'
+  - where: thread
     claim: 'The enemies’ rejoicing in verse 4 is the same Hebrew verb as the heart’s rejoicing in verse 5 (verse 4 form)'
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'יָ֝גִ֗ילוּ'
-  - where: 'thread'
+  - where: thread
     claim: 'The enemies’ rejoicing in verse 4 is the same Hebrew verb as the heart’s rejoicing in verse 5 (verse 5 form)'
     key: oshb-wlc
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Ps.xml'
     quote: 'יָ֤גֵ֥ל'
-  - where: 'thread'
+  - where: thread
     claim: 'The first request is matched to the complaint that God has forgotten'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/13.htm'
     quote: 'In contrast to God''s seeming to have forgotten him and to wish neither to see nor know anything of his need, he prays'
-  - where: 'thread'
+  - where: thread
     claim: 'The second request is matched to his perplexity'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/13.htm'
     quote: 'In contrast to his being in perplexity what course to take and unable to help himself, he prays'
-  - where: 'thread'
+  - where: thread
     claim: 'The third request is matched to the enemy’s triumph'
     key: delitzsch-psalms
     url: 'https://biblehub.com/commentaries/kad/psalms/13.htm'
     quote: 'In contrast to the triumphing of his foe'
+
+  # ---- thread ----
 
   # ---- sections ----
   - where: 'section 1 plain'
