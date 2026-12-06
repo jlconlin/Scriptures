@@ -2,12 +2,22 @@ chapter: 19
 claims:
   # ---- when, setting, thread
   - where: setting
-    claim: 'Luke’s final trek runs from 9:51 until Jesus reaches the outskirts of Jerusalem at 19:28'
-    key: olson-final-trek
-    url: 'https://rsc.byu.edu/vol-13-no-3-2012/saviors-teachings-discipleship-during-his-final-trek-jerusalem'
-    quote: 'Luke illustrates this in his account of the Savior’s final trek to Jerusalem, which begins in Luke 9:51 and continues until Jesus arrives at the outskirts of Jerusalem in Luke 19:28.'
+    claim: 'Jericho lay in the Jordan valley, 800 feet below the Mediterranean'
+    key: bd-jericho
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jericho?lang=eng'
+    quote: 'A walled city in the valley of the Jordan, 800 feet below the Mediterranean'
   - where: setting
-    claim: 'Jericho, under fifteen miles northeast of Jerusalem and below sea level, was an important city with a customs office for its balsam and spices; hence “ascending up to Jerusalem”'
+    claim: 'Jerusalem stood 2,540 feet above sea level; the road from Jericho was a steep climb'
+    key: griffin-jerusalem-nt
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city'
+    quote: 'required a steep climb from Jericho (nearly 900 feet below sea level) through a dry and desolate wilderness, before arriving in Jerusalem (2,540 feet above sea level).'
+  - where: setting
+    claim: 'Bethany and Bethphage lay just over the Mount of Olives east of Jerusalem'
+    key: griffin-jerusalem-nt
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city'
+    quote: 'began in the region of Bethany and Bethphage, just over the Mount of Olives to the east of Jerusalem'
+  - where: setting
+    claim: 'Jericho was an important town with a customs office for its balsam and spices'
     key: talmage-jesus-christ-29
     url: 'https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-29?lang=eng'
     quote: 'In the time of Christ, Jericho was an important city; and the abundance of its commercial products, particularly balsam and spices, led to the maintenance of a customs office there, over which Zaccheus seems to have presided.'
@@ -16,11 +26,6 @@ claims:
     key: talmage-jesus-christ-29
     url: 'https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-29?lang=eng'
     quote: 'probably made up largely of travelers on their way to Jerusalem to attend the Passover festival, the time for which was about a week ahead'
-  - where: setting
-    claim: 'Only Luke adds the lament over Jerusalem to the entry, a note of sadness in a joyful episode'
-    key: huntsman-palm-sunday
-    url: 'https://rsc.byu.edu/greater-love-hath-no-man/palm-sunday'
-    quote: 'Luke differs from the other Synoptics in that he adds a lament over Jerusalem by Jesus even as he approaches the city, adding a note of sadness or passion to an otherwise joyful episode.'
   - where: thread
     claim: 'The chapter turns on respect for the master: Zacchaeus and the colt’s owners receive Him; the parable’s servant and citizens and Jerusalem do not'
     key: brown-testimony-luke
@@ -370,16 +375,6 @@ claims:
     key: talmage-jesus-christ-29
     url: 'https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-29?lang=eng'
     quote: 'probably made up largely of travelers on their way to Jerusalem to attend the Passover festival, the time for which was about a week ahead'
-  - where: setting
-    claim: 'Mark has Jesus go out to Bethany after the entry and return on the morrow, when He clears the temple'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/mark/11?lang=eng'
-    quote: 'And on the morrow, when they were come from Bethany, he was hungry'
-  - where: setting
-    claim: 'In Matthew and Luke the clearing of the temple comes right after the entry'
-    key: huntsman-monday
-    url: 'https://rsc.byu.edu/greater-love-hath-no-man/monday'
-    quote: 'The traditional name for this episode, the “cleansing of the temple,” works well in Matthew and Luke: coming right after the triumphal entry'
   - where: explore
     claim: 'Huntsman’s chapter reads the entry beside David'
     key: huntsman-palm-sunday
