@@ -1,6 +1,21 @@
 chapter: 1
 claims:
   - where: setting
+    claim: 'David united the tribes and secured the country'
+    key: bd-david
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
+    quote: 'David’s reign was the most brilliant of Israelite history, for (1) he united the tribes into one nation, (2) he secured undisputed possession of the country'
+  - where: setting
+    claim: 'Misfortunes marred David''s last twenty years'
+    key: bd-david
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng'
+    quote: 'His sin with Bathsheba was followed by a series of misfortunes that marred the last 20 years of his life. The nation as a whole was prosperous, but David himself suffered from the consequences of his own misdeeds.'
+  - where: setting
+    claim: 'David was old'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/1?lang=eng'
+    quote: 'Now king David was old and stricken in years'
+  - where: setting
     claim: 'The Jews counted Kings as one book; the Greek divided Samuel and Kings into two parts each, and the English follows'
     key: bd-kings-books-of
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/kings-books-of?lang=eng'
@@ -15,21 +30,6 @@ claims:
     key: bd-kings-books-of
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/kings-books-of?lang=eng'
     quote: 'The books were compiled by some unknown writer from a variety of written documents, including the state chronicles.'
-  - where: setting
-    claim: 'More than four hundred years, from David''s death to Jehoiachin'
-    key: ot-seminary-1-kings-intro
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-teacher-manual/introduction-to-the-book-of-1-kings?lang=eng'
-    quote: 'The books of 1 and 2 Kings cover more than 400 years of Israelite history, starting with the death of King David (approximately 1015 B.C.) and concluding with the death of King Jehoiachin'
-  - where: setting
-    claim: 'When and where Kings was written is unknown'
-    key: ot-seminary-1-kings-intro
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-teacher-manual/introduction-to-the-book-of-1-kings?lang=eng'
-    quote: 'It is unclear when and where the books of 1 and 2 Kings were written.'
-  - where: setting
-    claim: 'The chronicles of the kings of Israel were records kept under the kings'' direction, not the books of Chronicles'
-    key: ot-seminary-1-kings-intro
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-teacher-manual/introduction-to-the-book-of-1-kings?lang=eng'
-    quote: 'The state chronicles were not the books of 1 and 2 Chronicles but rather a collection of records maintained under the direction of the kings of Israel.'
   - where: setting
     claim: 'The writer names the book of the acts of Solomon'
     key: lds-scriptures
@@ -50,11 +50,6 @@ claims:
     key: sc-knowhy-410
     url: 'https://scripturecentral.org/knowhy/what-parts-of-the-old-testament-were-on-the-plates-of-brass'
     quote: 'The “record of the Jews” was likely Joshua, Judges, 1–2 Samuel, and 1–2 Kings.'
-  - where: setting
-    claim: 'Nathan''s sentence on David''s house'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=eng'
-    quote: 'Now therefore the sword shall never depart from thine house'
   - where: thread
     claim: 'Adonijah''s claim rested on primogeniture and public acclaim, with officials and brothers'
     key: hudson-irregular-kings
