@@ -7,60 +7,45 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=eng'
     quote: 'In the third month, when the children of Israel were gone forth out of the land of Egypt, the same day came they into the wilderness of Sinai.'
   - where: 'setting'
-    claim: 'After the Ten Commandments the people stand far off and the LORD speaks to Moses'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20?lang=eng'
-    quote: 'And the people stood afar off, and Moses drew near unto the thick darkness where God was.'
+    claim: 'Hammurabi made great the name of Babylon'
+    key: hammurabi-king
+    url: 'https://avalon.law.yale.edu/ancient/hamcode.asp'
+    quote: 'who conquered the four quarters of the world, made great the name of Babylon, rejoiced the heart of Marduk'
   - where: 'setting'
-    claim: 'Moses tells the people the judgments, writes them, and reads the book of the covenant'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/24?lang=eng'
-    quote: 'And he took the book of the covenant, and read in the audience of the people: and they said, All that the Lord hath said will we do, and be obedient.'
+    claim: 'Hammurabi gave his laws so that the strong should not harm the weak'
+    key: hammurabi-king
+    url: 'https://avalon.law.yale.edu/ancient/hamcode.asp'
+    quote: 'then Anu and Bel called by name me, Hammurabi, the exalted prince, who feared God, to bring about the rule of righteousness in the land, to destroy the wicked and the evil-doers; so that the strong should not harm the weak'
   - where: 'setting'
-    claim: 'Many scholars identify the book of the covenant of 24:7 with these chapters'
-    key: bowen-law-codes
-    url: 'https://rsc.byu.edu/creation-sinai/i-will-give-judgment-unto-him-writing'
-    quote: 'This has led many scholars to suggest that the foregoing legislation constitutes the book of the covenant mentioned in Exodus 24:7'
-  - where: 'setting'
-    claim: 'The collection is Exodus 20:22–23:33, called the Covenant Code, with the Ten Commandments as its prologue'
-    key: bowen-law-codes
-    url: 'https://rsc.byu.edu/creation-sinai/i-will-give-judgment-unto-him-writing'
-    quote: 'The first major law code in the Pentateuch, immediately after the giving of the Decalogue, is the Covenant Code (Exodus 20:22–23:33), for which the Decalogue serves as a kind of prologue.'
-  - where: 'setting'
-    claim: 'The collection is compared with Hammurabi’s laws; dependence is unclear; Exodus frames it as revelation'
+    claim: 'The collection is compared with Hammurabi’s laws; dependence is unclear'
     key: bowen-law-codes
     url: 'https://rsc.byu.edu/creation-sinai/i-will-give-judgment-unto-him-writing'
     quote: 'Biblical scholars have frequently compared the Covenant Code to other law codes in the ancient Near East, especially the Code of Hammurabi. Although they possess similar content, direct textual dependency remains unclear at best.'
   - where: 'setting'
+    claim: 'After the Ten Commandments the people stand far off and the LORD speaks to Moses'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20?lang=eng'
+    quote: 'And the people stood afar off, and Moses drew near unto the thick darkness where God was.'
+  - where: 'thread'
     claim: 'Exodus frames the code as direct revelation to which the people bind themselves by covenant'
     key: bowen-law-codes
     url: 'https://rsc.byu.edu/creation-sinai/i-will-give-judgment-unto-him-writing'
     quote: 'In any case, the content of the Covenant Code is framed as a direct revelation from God to which the people would bind themselves by covenant'
-  - where: 'setting'
-    claim: 'Hammurabi’s laws have a term of service that ends in release'
-    key: hammurabi-king
-    url: 'https://avalon.law.yale.edu/ancient/hamcode.asp'
-    quote: 'they shall work for three years in the house of the man who bought them, or the proprietor, and in the fourth year they shall be set free.'
-  - where: 'setting'
-    claim: 'Hammurabi’s laws have the eye put out'
-    key: hammurabi-king
-    url: 'https://avalon.law.yale.edu/ancient/hamcode.asp'
-    quote: '196. If a man put out the eye of another man, his eye shall be put out.'
-  - where: 'setting'
-    claim: 'Hammurabi’s laws have the ox known to gore'
-    key: hammurabi-king
-    url: 'https://avalon.law.yale.edu/ancient/hamcode.asp'
-    quote: '251. If an ox be a goring ox, and it shown that he is a gorer, and he do not bind his horns, or fasten the ox up'
-  - where: 'setting'
-    claim: 'The law of Moses was inferior to the fulness of the gospel and held provisions of high ethical value'
-    key: bd-law-of-moses
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/law-of-moses?lang=eng'
-    quote: 'Although inferior to the fulness of the gospel, there were many provisions in the law of Moses of high ethical and moral value that were equal to the divine laws of any dispensation.'
   - where: 'thread'
-    claim: 'On one view (an author the manual quotes) the case laws illustrate the principles of the Ten Commandments'
-    key: ot-manual-ex-21-24
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/exodus-21-24-31-35-the-mosaic-law-a-preparatory-gospel?lang=eng'
-    quote: 'the major portion of the law is case law, i.e., the illustration of the basic principle in terms of specific cases. These specific cases are often illustrations of the extent of the application of the law'
+    claim: 'Many scholars identify the book of the covenant of 24:7 with these chapters'
+    key: bowen-law-codes
+    url: 'https://rsc.byu.edu/creation-sinai/i-will-give-judgment-unto-him-writing'
+    quote: 'This has led many scholars to suggest that the foregoing legislation constitutes the book of the covenant mentioned in Exodus 24:7'
+  - where: 'thread'
+    claim: 'The collection is Exodus 20:22–23:33'
+    key: bowen-law-codes
+    url: 'https://rsc.byu.edu/creation-sinai/i-will-give-judgment-unto-him-writing'
+    quote: 'The first major law code in the Pentateuch, immediately after the giving of the Decalogue, is the Covenant Code (Exodus 20:22–23:33), for which the Decalogue serves as a kind of prologue.'
+  - where: 'thread'
+    claim: 'Moses reads the book of the covenant and the people answer that they will obey'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/24?lang=eng'
+    quote: 'And he took the book of the covenant, and read in the audience of the people: and they said, All that the Lord hath said will we do, and be obedient.'
   - where: 'thread'
     claim: 'Verses 12–32 govern personal injuries and taught Israel to value life'
     key: bowen-law-codes
@@ -86,7 +71,6 @@ claims:
     key: cambridge-exodus
     url: 'https://biblehub.com/commentaries/cambridge/exodus/21.htm'
     quote: 'The penalties prescribed shew that less was thought of the life of a slave than of that of a free man,—in v. 21 he is called simply his master’s ‘money’; at the same time he has rights, and cannot be treated with entire impunity.'
-
   # ---------- sections ----------
   - where: 'section 1 plain'
     claim: '“Free for nothing” is without paying compensation'

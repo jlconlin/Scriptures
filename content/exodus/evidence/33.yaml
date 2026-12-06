@@ -12,45 +12,30 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/34?lang=eng'
     quote: 'and Moses rose up early in the morning, and went up unto mount Sinai'
   - where: 'setting'
-    claim: 'Moses broke the tables'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/32?lang=eng'
-    quote: 'and he cast the tables out of his hands, and brake them beneath the mount.'
-  - where: 'setting'
     claim: 'About three thousand men died'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/32?lang=eng'
     quote: 'and there fell of the people that day about three thousand men.'
   - where: 'setting'
+    claim: 'The LORD plagued the people for the calf'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/32?lang=eng'
+    quote: 'And the Lord plagued the people, because they made the calf, which Aaron made.'
+  - where: 'setting'
+    claim: 'Moses broke the tables'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/32?lang=eng'
+    quote: 'and he cast the tables out of his hands, and brake them beneath the mount.'
+  - where: 'setting'
     claim: 'Chapter 32 ends with an angel promised and the sin still to be visited'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/32?lang=eng'
     quote: 'behold, mine Angel shall go before thee: nevertheless in the day when I visit I will visit their sin upon them.'
-  - where: 'setting'
-    claim: 'Exodus 32–34 tell of the renewal of the covenant after the golden calf'
-    key: hardison-theophany
-    url: 'https://rsc.byu.edu/ascending-mountain-lord/theophany-sinai'
-    quote: 'the renewal of the covenant after the rebellion of the golden calf (Exodus 32–34)'
-  - where: 'setting'
-    claim: 'The promise is kept when the LORD passes by and proclaims His name'
+  - where: 'thread'
+    claim: 'The LORD says He will not go up in the midst of the people'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/34?lang=eng'
-    quote: 'And the Lord passed by before him, and proclaimed, The Lord, The Lord God, merciful and gracious, longsuffering, and abundant in goodness and truth,'
-  - where: 'setting'
-    claim: 'Paul quotes verse 19'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/9?lang=eng'
-    quote: 'For he saith to Moses, I will have mercy on whom I will have mercy, and I will have compassion on whom I will have compassion.'
-  - where: 'setting'
-    claim: 'Elijah is at Horeb when the LORD passes by'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng'
-    quote: 'Go forth, and stand upon the mount before the Lord. And, behold, the Lord passed by'
-  - where: 'setting'
-    claim: 'A revelation to Joseph Smith recalls the angel sent without the presence'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/103?lang=eng'
-    quote: 'I say not unto you as I said unto your fathers: Mine angel shall go up before you, but not my presence.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/33?lang=eng'
+    quote: 'for I will not go up in the midst of thee; for thou art a stiffnecked people: lest I consume thee in the way.'
   - where: 'thread'
     claim: '“My presence” in verse 14 is literally “my face”'
     key: belnap-skinner-sinai
@@ -82,12 +67,7 @@ claims:
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Exod.xml'
     quote: 'וּ/פָנַ֖/י'
   - where: 'thread'
-    claim: 'The chapter falls into three parts: the command to leave (1–6), the tent outside the camp (7–11), Moses’s intercession (12–23)'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Exodus%2033&version=NRSVUE'
-    quote: 'The Tent outside the Camp'
-  - where: 'thread'
-    claim: 'The withdrawal of verses 2–3 (an angel in place of the presence) is not the last word: the LORD relents (the source says so at verses 17–19)'
+    claim: 'The LORD relents from sending an angel in place of His presence'
     key: ot-minute-ex-24
     url: 'https://scripturecentral.org/archive/books/book-chapter/exodus-24-28-31-34'
     quote: 'The Lord relented from what He had told Moses previously (that He would replace His presence with an angel along the way to the promised land [see verse 2]).'

@@ -5,41 +5,16 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/7?lang=eng'
     quote: 'And Moses was fourscore years old, and Aaron fourscore and three years old, when they spake unto Pharaoh.'
-  - where: 'setting'
-    claim: 'Stephen says Moses was forty when he first went out to his brethren'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=eng'
-    quote: 'And when he was full forty years old, it came into his heart to visit his brethren the children of Israel.'
-  - where: 'setting'
-    claim: 'Stephen says forty more years passed before the burning bush'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=eng'
-    quote: 'And when forty years were expired, there appeared to him in the wilderness of mount Sina an angel of the Lord in a flame of fire in a bush.'
-  - where: 'setting'
-    claim: 'Moses died at one hundred and twenty'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=eng'
-    quote: 'And Moses was an hundred and twenty years old when he died: his eye was not dim, nor his natural force abated.'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'The Joseph Smith Translation of verse 3 says Pharaoh will harden his own heart'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/7?lang=eng'
     quote: 'JST Ex. 7:3 And Pharaoh will harden his heart, as I said unto thee; and thou shalt multiply my signs …'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'The Joseph Smith Translation of verse 13 says Pharaoh hardened his heart'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/7?lang=eng'
     quote: 'JST Ex. 7:13 And Pharaoh hardened his heart …'
-  - where: 'setting'
-    claim: 'The “river” of this chapter is the Nile'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/7?lang=eng'
-    quote: 'OR Nile (so also in vv. 18, 20–21, 24–25).'
-  - where: 'setting'
-    claim: 'The sign of the rod is followed by ten plagues'
-    key: ot-minute-ex-7
-    url: 'https://scripturecentral.org/archive/books/book-chapter/exodus-7-13'
-    quote: 'The sign of the staff would be followed by ten plagues.'
   - where: 'thread'
     claim: 'The sign of the rod begins the contest between Jehovah and Pharaoh, and the snake was a symbol of Pharaoh and his power'
     key: muhlestein-pharaoh
@@ -56,6 +31,11 @@ claims:
     url: 'https://rsc.byu.edu/creation-sinai/what-i-will-do-pharaoh'
     quote: 'Thus, the proper lens through which we should view the conflict acted out in the plagues pericope is that of Jehovah’s triumph over Pharaoh.'
 
+  - where: 'setting'
+    claim: 'Israel was enslaved in Egypt at the height of its power, in the New Kingdom'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'we can be sure that the Israelites were enslaved in Egypt during the height of Egypt’s power during the New Kingdom.'
   - where: 'note 7:1 “A god to Pharaoh”'
     claim: 'The Joseph Smith Translation reads “prophet” where the King James has “god,” and the footnote points to Exodus 4:16'
     key: lds-scriptures

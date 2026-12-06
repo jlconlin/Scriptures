@@ -21,21 +21,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/37?lang=eng'
     quote: 'And Bezaleel made the ark of shittim wood … And he made the table of shittim wood … And he made the candlestick of pure gold … And he made the incense altar of shittim wood'
-  - where: 'setting'
-    claim: 'The altar and the court are commanded in chapter 27'
+  - where: 'thread'
+    claim: 'The altar is commanded in chapter 27 with the same measurements'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/27?lang=eng'
     quote: 'And thou shalt make an altar of shittim wood, five cubits long, and five cubits broad; the altar shall be foursquare: and the height thereof shall be three cubits.'
-  - where: 'setting'
-    claim: 'The laver is commanded in chapter 30'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/30?lang=eng'
-    quote: 'Thou shalt also make a laver of brass, and his foot also of brass, to wash withal'
-  - where: 'setting'
-    claim: 'The priests’ garments are made in chapter 39'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/39?lang=eng'
-    quote: 'And of the blue, and purple, and scarlet, they made cloths of service, to do service in the holy place, and made the holy garments for Aaron; as the LORD commanded Moses.'
   - where: 'thread'
     claim: 'The command for the laver named its metal and its place, not where the metal came from'
     key: lds-scriptures
@@ -53,6 +43,11 @@ claims:
     quote: 'And thou shalt make forty sockets of silver under the twenty boards'
 
   # ---------- sections ----------
+  - where: 'setting'
+    claim: 'The tabernacle went in the midst of the camp, with the Levites, as the camp was pitched'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/2?lang=eng'
+    quote: 'Then the tabernacle of the congregation shall set forward with the camp of the Levites in the midst of the camp: as they encamp, so shall they set forward'
   - where: 'section 1 plain'
     claim: 'Shittim is acacia; “of the same” is of one piece; brass is bronze; “the compass” is the rim (Church footnotes 1c, 2a, 2b, 4a)'
     key: lds-scriptures
