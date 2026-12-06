@@ -2,11 +2,6 @@ chapter: 21
 claims:
   # setting
   - where: setting
-    claim: 'Chapters 15–21 are the second round of speeches'
-    key: ot-minute-job-4
-    url: 'https://scripturecentral.org/archive/books/book-chapter/job-4-25'
-    quote: 'Job 15–21 represents the second round of speeches between Job and his three friends.'
-  - where: setting
     claim: 'Zophar asserts the standard line that the triumphing of the wicked is short'
     key: tanner-considered-job
     url: 'https://rsc.byu.edu/sperry-symposium-classics-old-testament/hast-thou-considered-my-servant-job'
@@ -16,28 +11,13 @@ claims:
     key: ot-minute-job-4
     url: 'https://scripturecentral.org/archive/books/book-chapter/job-4-25'
     quote: 'Zophar believes that the wicked always end up eventually getting what is coming to them. … he is using this to imply that Job finally has gotten what has been coming to him'
-  - where: setting
-    claim: 'Bildad described the fate of the wicked as a light put out'
-    key: ot-minute-job-4
-    url: 'https://scripturecentral.org/archive/books/book-chapter/job-4-25'
-    quote: 'Bildad outlines the eventual fate of the wicked as a light that will be put out and a spark that will not shine (verse 5).'
-  - where: setting
-    claim: 'Job tells Zophar his complaint is with God, and still argues against Zophar''s claim that the wicked get their due'
-    key: ot-minute-job-4
-    url: 'https://scripturecentral.org/archive/books/book-chapter/job-4-25'
-    quote: 'Job reminds Zophar that his problem is between him and God: “As for me, is my complaint to man?” (Job 21:4). But he still argues against Zophar’s assertion that the wicked get their just rewards.'
-  - where: setting
-    claim: 'Job concludes the second cycle, arguing that retribution does not hold in this world, and refutes Zophar almost point by point'
-    key: stirling-job
-    url: 'https://interpreterfoundation.org/journal/job-an-lds-reading-2'
-    quote: 'Job concludes the second cycle by imploring his friends to see, as he has, that retribution does not hold in this world (see Job 21). He refutes Zophar’s last argument almost point by point'
-  - where: setting
-    claim: 'The chapter heading: Job admits the wicked sometimes prosper and testifies of judgment hereafter'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/job/21?lang=eng'
-    quote: 'Job admits that the wicked sometimes prosper in this life—Then he testifies that their judgment will be hereafter in the day of wrath and destruction.'
 
   # thread
+  - where: thread
+    claim: 'Job argues that retribution does not hold in this world'
+    key: stirling-job
+    url: 'https://interpreterfoundation.org/journal/job-an-lds-reading-2'
+    quote: 'Job concludes the second cycle by imploring his friends to see, as he has, that retribution does not hold in this world (see Job 21).'
   - where: thread
     claim: 'Verses 7–16 describe the pleasant, unbothered lives of the wicked'
     key: ot-minute-job-4
@@ -58,6 +38,11 @@ claims:
     key: delitzsch-job
     url: 'https://biblehub.com/commentaries/kad/job/21.htm'
     quote: 'How seldom does what the friends preach to him come to pass'
+  - where: thread
+    claim: 'Job rejects the idea that God stores up iniquity for the sons: God should repay each for his own deeds'
+    key: stirling-job
+    url: 'https://interpreterfoundation.org/journal/job-an-lds-reading-2'
+    quote: 'suggesting, instead, that God should properly recompense each person for his or her own deeds.'
   - where: thread
     claim: 'Prosperous and suffering share the lot of death; ask the travellers, who know sinners carried in honour to the grave'
     key: delitzsch-job

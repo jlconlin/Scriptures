@@ -2,31 +2,36 @@ chapter: 24
 claims:
   # setting
   - where: setting
+    claim: 'Deut. 11:14: corn, wine and oil'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/11?lang=eng'
+    quote: 'That I will give you the rain of your land in his due season, the first rain and the latter rain, that thou mayest gather in thy corn, and thy wine, and thine oil.'
+  - where: setting
+    claim: 'Corn, wine and oil are grain, grapes and olives'
+    key: ogden-1980-testing-ground
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1980/09/the-testing-ground-for-the-covenant-people?lang=eng'
+    quote: 'that thou mayest gather in thy corn [grains], and thy wine [grapes], and thine oil [olives]'
+  - where: setting
+    claim: 'The olive harvest comes with the early (autumn) rains'
+    key: skinner-autumn-olives
+    url: 'https://rsc.byu.edu/vol-1-no-1-2000/autumn-olives-atonement'
+    quote: 'With the early rains also comes the season of the olive harvest.'
+  - where: setting
     claim: 'In chapter 23 Job wants an audience with God, to argue his case before His seat'
     key: ot-minute-job-4
     url: 'https://scripturecentral.org/archive/books/book-chapter/job-4-25'
     quote: 'In this reply, Job seems to tire of addressing his friends directly and reiterates what he really wants: an audience with God.'
-  - where: setting
-    claim: 'Chapter 23 treats Job''s own suffering, chapter 24 the reverse: the evil-doers'' prosperity and freedom from punishment'
-    key: delitzsch-job
-    url: 'https://biblehub.com/commentaries/kad/job/24.htm'
-    quote: 'In the first part of the speech (Job 23) he occupies himself with the mystery of his own suffering lot, and in the second part (Job 24) with the reverse of this mystery, the evil-doers'' prosperity and immunity from punishment.'
-  - where: setting
-    claim: 'Bildad''s third reply is short and Zophar gives no third speech'
-    key: ot-minute-job-4
-    url: 'https://scripturecentral.org/archive/books/book-chapter/job-4-25'
-    quote: 'Not only is Bildad’s reply uncharacteristically short, Zophar is not given a third speech'
   # thread
+  - where: thread
+    claim: 'Verse 1 asks why times of judgment are not kept by the Almighty'
+    key: nrsvue
+    url: 'https://www.biblegateway.com/passage/?search=Job%2024&version=NRSVUE'
+    quote: 'Why are times not kept by the Almighty,'
   - where: thread
     claim: 'Job lists unpunished wickedness, then in 17–24 seems to argue differently; commentators wrestle with the change'
     key: ot-minute-job-4
     url: 'https://scripturecentral.org/archive/books/book-chapter/job-4-25'
     quote: 'In Job 24:17–24, Job seems to make a very different argument. … Commentators still wrestle with explaining the change from the first half of the chapter to the second half.'
-  - where: thread
-    claim: 'The chapter''s divisions at 13 and 18 (paragraph breaks of a modern translation)'
-    key: nrsvue
-    url: 'https://www.biblegateway.com/passage/?search=Job%2024&version=NRSVUE'
-    quote: '13 “There are those who rebel against the light,'
   # section plains (departures from the KJV)
   - where: section 1 plain
     claim: 'Verse 1 asks why times of judgment are not kept by the Almighty'

@@ -1,16 +1,31 @@
 chapter: 27
 claims:
-  # setting / thread
-  - where: setting
-    claim: 'Job takes an oath in 27:1–6 to hold fast his integrity; 27:13 quotes Zophar''s 20:29'
+  - where: thread
+    claim: 'Job swears by God that he will not lie, will hold fast his integrity, and will not falsely admit sin as the friends have proposed'
     key: stirling-job
     url: 'https://interpreterfoundation.org/journal/job-an-lds-reading-2'
-    quote: 'Job takes an oath in the name of God that he will not lie and that he will continue to hold fast to his integrity and righteousness … even quoting Zophar (Job speaking in Job 27:13, Zophar speaking in Job 20:29).'
+    quote: 'Job takes an oath in the name of God that he will not lie and that he will continue to hold fast to his integrity and righteousness, in effect binding himself to God in covenant fidelity. He will not falsely admit (major) sin in order to avail himself of grace, as the friends have proposed'
+  - where: thread
+    claim: 'Verses 13–23 give the friends’ own description of the fate of the wicked, quoting Zophar (20:29)'
+    key: stirling-job
+    url: 'https://interpreterfoundation.org/journal/job-an-lds-reading-2'
+    quote: 'Job closes chapter 27 (see Job 27:13-23) with an apparent caricature of the friends’ (especially Zophar’s) description of the fate of the wicked, even quoting Zophar'
+  # setting / thread
   - where: setting
-    claim: '"Integrity" in 27:5 is the same Hebrew noun as in 2:3'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Job.xml'
-    quote: 'תֻּמָּתִ֣/י'
+    claim: 'The east wind comes up from the wilderness and dries springs (Hos. 13:15)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/13?lang=eng'
+    quote: 'an east wind shall come, the wind of the Lord shall come up from the wilderness, and his spring shall become dry'
+  - where: setting
+    claim: 'Grain blasted with the east wind (Gen. 41:6)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'seven thin ears and blasted with the east wind'
+  - where: setting
+    claim: 'The book names no king or date: it opens on a man in Uz'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/job/1?lang=eng'
+    quote: 'There was a man in the land of Uz, whose name was Job'
   - where: thread
     claim: 'Job begins with an asseveration of truthfulness by the life of God'
     key: delitzsch-job
