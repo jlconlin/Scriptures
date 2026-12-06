@@ -16,31 +16,22 @@ claims:
     key: hopkin-covenant
     url: 'https://rsc.byu.edu/creation-sinai/covenant-among-covenants'
     quote: 'In Genesis 12:1–3, God promises a covenantal relationship with Abraham after he leaves Ur and travels to the land of Canaan. He formally initiates that relationship in Genesis 15'
+
   - where: 'setting'
-    claim: 'The covenant is expanded in Gen. 17 and confirmed in Gen. 22'
-    key: hopkin-covenant
-    url: 'https://rsc.byu.edu/creation-sinai/covenant-among-covenants'
-    quote: 'In Genesis 17, he expands on a second promise provided in Genesis 12, a promise that Abraham’s royal seed would bless all nations of the earth. That promise is formally confirmed in Genesis 22.'
-  - where: 'setting'
-    claim: 'Some scholars take the covenant chapters as separate traditions of one event'
-    key: hopkin-covenant
-    url: 'https://rsc.byu.edu/creation-sinai/covenant-among-covenants'
-    quote: 'Some biblical scholars believe that the separate records of the Abrahamic covenant in these chapters point to different traditions of the same event'
-  - where: 'setting'
-    claim: 'Others read them as God renewing and advancing the covenant after Abraham’s tests'
-    key: hopkin-covenant
-    url: 'https://rsc.byu.edu/creation-sinai/covenant-among-covenants'
-    quote: 'Others read the repetitive accounts as God’s efforts to reinforce, renew, and progress his covenant relationship with Abraham following important testing events in Abraham’s life.'
-  - where: 'setting'
-    claim: 'Latter-day Saints have the promises gathered into one passage, Abraham 2:6–11'
-    key: hopkin-covenant
-    url: 'https://rsc.byu.edu/creation-sinai/covenant-among-covenants'
-    quote: 'find the promises interwoven in one text in the Pearl of Great Price: Abraham 2:6–12'
-  - where: 'setting'
-    claim: 'Stephen: he gave him the covenant of circumcision'
+    claim: 'Abram dwelt in the plain of Mamre, in Hebron'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=eng'
-    quote: 'And he gave him the covenant of circumcision'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=eng'
+    quote: 'and came and dwelt in the plain of Mamre, which is in Hebron'
+  - where: 'setting'
+    claim: 'Hebron had a fortification wall in the period'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'In addition to a fortification wall, which has survived with a height of more than two meters faced with a stone rampart, excavations have also exposed a tower adjoined to the city wall.'
+  - where: 'setting'
+    claim: 'Hebron names are Amorite and Hurrian; Abraham lived among a mixed population as a nonnative'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'Personal names in an administrative document from Hebron reflect a mixture of Amorite and Hurrian names, suggesting that Abraham would have interacted with a mixed population while he dwelt near Hebron and may have been integrated into a diverse community as a nonnative inhabitant of Canaan.'
 
   # ---------- thread ----------
   - where: 'thread'
@@ -58,11 +49,6 @@ claims:
     key: biblehub-interlinear
     url: 'https://biblehub.com/interlinear/genesis/17-20.htm'
     quote: 'And as for Ishmael'
-  - where: 'thread'
-    claim: 'Berit, “covenant” (lemma 1285), occurs thirteen times in the chapter (vv. 2, 4, 7 twice, 9, 10, 11, 13 twice, 14, 19 twice, 21); ‘olam (5769) in vv. 7, 8, 13, 19 (counted from the WLC morphology)'
-    key: oshb-wlc
-    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml'
-    quote: 'בְרִיתִ֖/י'
   - where: 'thread'
     claim: '“A father of many nations have I made thee” is a perfect (past) tense verb'
     key: biblehub-interlinear

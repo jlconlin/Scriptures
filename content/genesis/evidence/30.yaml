@@ -12,11 +12,6 @@ claims:
     url: 'https://biblehub.com/commentaries/kad/genesis/30.htm'
     quote: 'Joseph was born at the end of the 14 years of service that had been agreed upon'
   - where: 'setting'
-    claim: 'At Beth-el the Lord promised to be with Jacob and keep him in all places'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
-    quote: 'behold, I am with thee, and will keep thee in all places whither thou goest, and will bring thee again into this land'
-  - where: 'setting'
     claim: 'Jacob served seven years for Rachel and then seven more; Rachel was loved more than Leah'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng'
@@ -26,26 +21,22 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng'
     quote: 'when the Lord saw that Leah was hated, he opened her womb: but Rachel was barren'
+
   - where: 'setting'
-    claim: 'Leah’s fourth son was Judah (the end of chapter 29)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=eng'
-    quote: 'Now will I praise the Lord: therefore she called his name Judah; and left bearing'
+    claim: 'The matriarchs lived in multigenerational households and clans of an agrarian, pastoral society; the home was the hub; Nuzi and Middle Assyrian texts report similar conditions'
+    key: olson-matriarchs
+    url: 'https://rsc.byu.edu/creation-sinai/matriarchs'
+    quote: 'such as those from Nuzi and Middle Assyrian literature, report similar social and legal conditions that existed among the patriarchal communities'
   - where: 'setting'
-    claim: 'Benjamin is born later, as Rachel dies'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng'
-    quote: 'as her soul was in departing, (for she died) that she called his name Ben-oni: but his father called him Benjamin'
+    claim: 'Women’s contributions were as essential as men’s; the home, not a commercial center, was the hub of pastoral clans'
+    key: olson-matriarchs
+    url: 'https://rsc.byu.edu/creation-sinai/matriarchs'
+    quote: 'where women’s contributions were as essential to societal survival as were those made by men.[6] The home, rather than a commercial center, was the hub of these ancient pastoral clans.'
   - where: 'setting'
-    claim: 'Genesis counts the sons of Zilpah and of Bilhah among the sons of Jacob'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
-    quote: 'These are the sons of Zilpah, whom Laban gave to Leah his daughter, and these she bare unto Jacob'
-  - where: 'setting'
-    claim: 'Genesis counts the sons of Bilhah among the sons of Jacob'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
-    quote: 'These are the sons of Bilhah, which Laban gave unto Rachel his daughter, and she bare these unto Jacob'
+    claim: 'Families resided in multigenerational households and multifamily clans'
+    key: olson-matriarchs
+    url: 'https://rsc.byu.edu/creation-sinai/matriarchs'
+    quote: 'people continued to reside in multigenerational households and multifamily clans.'
 
   # ---------- thread ----------
   - where: 'thread'
@@ -63,11 +54,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=eng'
     quote: 'Thus God hath taken away the cattle of your father, and given them to me.'
-  - where: 'thread'
-    claim: 'Rachel’s speeches in the chapter use Elohim; Leah named her first four sons with the LORD (chapter 29) but speaks of God here'
-    key: keil-genesis
-    url: 'https://biblehub.com/commentaries/kad/genesis/30.htm'
-    quote: 'It is to be noticed, that Rachel speaks of Elohim only, whereas Leah regarded her first four sons as the gift of Jehovah.'
 
   # ---------- section plain departures ----------
   - where: 'section 2 plain'

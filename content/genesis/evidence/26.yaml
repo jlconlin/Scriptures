@@ -14,40 +14,20 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'Isaac’s life gathers around his birth, Moriah, his marriage, and his dealings with his sons'
-    key: bd-isaac
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/isaac?lang=eng'
-    quote: 'The main interest of his life gathers around his birth, the sacrifice on Mount Moriah (Gen. 22), his marriage (24; 25), and his dealings with his sons (27; 28).'
-  - where: 'setting'
-    claim: 'The incidents of this chapter resemble events in Abraham’s life'
-    key: keil-genesis
-    url: 'https://biblehub.com/commentaries/kad/genesis/26.htm'
-    quote: 'The incidents of Isaac''s life which are collected together in this chapter, from the time of his sojourn in the south country, resemble in many respects certain events in the life of Abraham'
-  - where: 'setting'
-    claim: 'The incidents also have their own distinctive features'
-    key: keil-genesis
-    url: 'https://biblehub.com/commentaries/kad/genesis/26.htm'
-    quote: 'but the distinctive peculiarities are such as to form a true picture of the dealings of God'
-  - where: 'setting'
     claim: 'Famine drove Abraham to Egypt'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
     quote: 'And there was a famine in the land: and Abram went down into Egypt to sojourn there'
   - where: 'setting'
-    claim: 'Abraham’s quarrel over a well with Abimelech’s servants'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
-    quote: 'And Abraham reproved Abimelech because of a well of water, which Abimelech’s servants had violently taken away.'
-  - where: 'setting'
-    claim: 'Abimelech and Phichol made an oath with Abraham, and the place was called Beer-sheba'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
-    quote: 'Abimelech and Phichol the chief captain of his host spake unto Abraham'
-  - where: 'setting'
-    claim: 'Isaac lived in the region of Gerar and Beersheba, in the Negev'
+    claim: 'The Tale of Sinuhe is an Egyptian tale of the period'
     key: pierce-ancestors
     url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
-    quote: 'allowed settlements to flourish in marginal areas like the biblical Negev and the location of Beersheba and Gerar'
+    quote: 'The Tale of Sinuhe is a Middle Egyptian tale'
+  - where: 'setting'
+    claim: 'Wells were seized and defended in the Tale of Sinuhe, as in the lives of Abraham and Isaac in the Negev'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'The seizure and defense of wells mentioned in the Tale of Sinuhe also finds parallels in the lives of Abraham and Isaac in the Negev'
 
   # ---------- thread ----------
   - where: 'thread'
@@ -75,11 +55,6 @@ claims:
     key: hopkin-covenant
     url: 'https://rsc.byu.edu/creation-sinai/covenant-among-covenants'
     quote: 'they do offer sacrifice or provide some type of unique witness that they will obey God’s command when God reinitiates the Abrahamic covenant with them'
-  - where: 'thread'
-    claim: 'Esau’s marriages were outside the covenant'
-    key: scripture-helps-gen-24-33
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/09-genesis-24-33?lang=eng'
-    quote: 'Additional examples of Esau’s disregard for his birthright are his marriages to Canaanite women outside of the covenant.'
 
   # ---------- note 26:1 ----------
   - where: 'note 26:1 “Abimelech, the Philistines, and Gerar”'

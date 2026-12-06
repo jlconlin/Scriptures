@@ -12,7 +12,17 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
     quote: 'And Abraham was an hundred years old, when his son Isaac was born unto him.'
   - where: 'setting'
-    claim: 'Abraham was seventy-five when he left Haran for Canaan, so he had lived there more than sixty years by age 137'
+    claim: 'In Canaan Abraham lived in a tent as a pastoral nomad'
+    key: gee-wanderings
+    url: 'https://rsc.byu.edu/creation-sinai/wanderings-abraham'
+    quote: 'The second half of Abraham’s life, the time he spent in Canaan, was spent dwelling in a tent (Genesis 12:8; 13:3, 5, 12, 18; 18:1–2, 6, 9–10; 24:67), living the life of a pastoral nomad'
+  - where: 'setting'
+    claim: 'Hebron and Mamre were places Abraham frequented; Hebron had a fortification wall surviving more than two meters high'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'Hebron and the plain of Mamre are recorded as places frequented by Abraham and Jacob … In addition to a fortification wall, which has survived with a height of more than two meters faced with a stone rampart'
+  - where: 'setting'
+    claim: 'Abraham was seventy-five when he left Haran for Canaan'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
     quote: 'Abram was seventy and five years old when he departed out of Haran.'
@@ -26,17 +36,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=eng'
     quote: 'they rose up and went together to Beer-sheba; and Abraham dwelt at Beer-sheba.'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'The cave became the family tomb: Abraham, Sarah, Isaac, Rebekah, and Leah were buried there; Jacob asked to be'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/49?lang=eng'
     quote: 'There they buried Abraham and Sarah his wife; there they buried Isaac and Rebekah his wife; and there I buried Leah.'
-  - where: 'setting'
-    claim: 'Jacob’s sons carried him from Egypt and buried him in the cave of Machpelah'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/50?lang=eng'
-    quote: 'For his sons carried him into the land of Canaan, and buried him in the cave of the field of Machpelah'
-
   # ---------- thread ----------
   - where: 'thread'
     claim: 'Genesis 17:8 promises the land as an everlasting possession, la’achuzzat ‘olam, in the land where Abraham is a sojourner'
@@ -88,11 +92,6 @@ claims:
     key: bdb
     url: 'https://biblehub.com/hebrew/6965.htm'
     quote: 'from bending over ( עַל ) dead Genesis 23:3 (P)'
-  - where: 'setting'
-    claim: 'Hebrews reads the patriarchs’ life in tents as faith in a promise not received in life, desiring a better country'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/11?lang=eng'
-    quote: 'But now they desire a better country, that is, an heavenly: wherefore God is not ashamed to be called their God: for he hath prepared for them a city.'
 
   # ---------- section plain ----------
   - where: 'section 2 plain'

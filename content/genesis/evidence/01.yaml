@@ -7,55 +7,15 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/02-genesis-1-2-moses-2-3-abraham-4-5?lang=eng'
     quote: 'the scriptures do not provide details about how or when the earth was created.'
   - where: setting
-    claim: 'Bible Dictionary: Moses wrote the Pentateuch, using documentary sources for Genesis besides revelation'
-    key: bd-pentateuch
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pentateuch?lang=eng'
-    quote: 'The Pentateuch was written by Moses, although it is evident that he used several documentary sources from which he compiled the book of Genesis, besides a divine revelation to him.'
+    claim: 'The ancient Near East associated the sea with the unorganized matter before creation'
+    key: belnap-beginning
+    url: 'https://rsc.byu.edu/creation-sinai/beginning'
+    quote: 'reflecting the common ancient Near Eastern association of the sea or ocean with the unorganized material of this precreative state'
   - where: setting
-    claim: 'The Bible does not name the author of the Pentateuch; many scholars see several writers and editors'
-    key: scripture-helps-gen-1-2
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/02-genesis-1-2-moses-2-3-abraham-4-5?lang=eng'
-    quote: 'The Bible itself does not identify who wrote the Pentateuch. Many scholars believe that there were multiple writers, editors, and others involved in producing the text we have today'
-  - where: setting
-    claim: 'Restoration scripture confirms Moses’s central involvement'
-    key: scripture-helps-gen-1-2
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/02-genesis-1-2-moses-2-3-abraham-4-5?lang=eng'
-    quote: 'Restoration scripture confirms Moses’s central involvement in these works'
-  - where: setting
-    claim: 'Scribes and copyists left traces on the Pentateuch'
-    key: bd-pentateuch
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pentateuch?lang=eng'
-    quote: 'It is also evident that scribes and copyists have left their traces upon the Pentateuch as we have it today'
-  - where: setting
-    claim: 'Moses 1 records visions that prepared Moses to write Genesis and is an introduction to Genesis'
-    key: bd-genesis
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/genesis?lang=eng'
-    quote: 'Of exceptional worth is Moses 1, giving an account of some visions and experiences of Moses previous to and in preparation for writing Genesis. This chapter is an introduction to Genesis'
-  - where: setting
-    claim: 'Genesis is built on genealogies, each section beginning “These are the generations”'
-    key: bd-genesis
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/genesis?lang=eng'
-    quote: 'The structure of the book of Genesis rests on several genealogies. Each new section begins “These are the generations,”'
-  - where: setting
-    claim: 'Genesis 1–3: the creation and early history of the world, all mankind as yet one family'
-    key: bd-genesis
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/genesis?lang=eng'
-    quote: 'Adam (Gen. 1–3). The creation and early history of the world; all mankind as yet one family.'
-  - where: setting
-    claim: 'The first Creation account is Genesis 1:1–2:3; the second begins at 2:4'
-    key: shannon-genesis-creation
-    url: 'https://byustudies.byu.edu/article/the-genesis-creation-account-in-its-ancient-context'
-    quote: 'The first Creation account runs from Genesis 1:1 through 2:3. The second begins at 2:4.'
-  - where: setting
-    claim: 'The book of Moses is a portion of the JST and the best available account of the early chapters'
-    key: bd-genesis
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/genesis?lang=eng'
-    quote: 'The Joseph Smith Translation especially, a portion of which is presented in the book of Moses, offers the best available account of the early chapters.'
-  - where: setting
-    claim: 'Abraham 4 is the Gods’ plan of the Creation (chapter heading)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/4?lang=eng'
-    quote: 'The Gods plan the creation of the earth and all life thereon'
+    claim: 'In the ancient Near East creation was told as a warrior god’s battle with a chaos monster equated with the ocean'
+    key: sc-knowhy-400
+    url: 'https://scripturecentral.org/knowhy/why-do-we-have-three-different-accounts-of-the-creation'
+    quote: 'Throughout the ancient Near East, the Creation was described in terms of a battle between the warrior god and the chaos monster, which was often equated with the ocean.'
 
   # ---------- thread ----------
   - where: thread
@@ -712,16 +672,6 @@ claims:
     quote: 'HEB fill; see same word in v. 22.'
 
   # ---------- added in reconciliation ----------
-  - where: setting
-    claim: 'The books of Moses make no claim about their authorship'
-    key: shannon-genesis-creation
-    url: 'https://byustudies.byu.edu/article/the-genesis-creation-account-in-its-ancient-context'
-    quote: 'they make no claims about authorship at all and are all written in the third person'
-  - where: setting
-    claim: 'The first “These are the generations” is at Gen. 2:4'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/2?lang=eng'
-    quote: 'These are the generations of the heavens and of the earth when they were created'
   - where: thread
     claim: 'BDB lists Isa. 45:18 (“created it not in vain”) under tohu, formlessness of the primeval earth'
     key: bdb

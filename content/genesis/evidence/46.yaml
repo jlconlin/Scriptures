@@ -19,15 +19,30 @@ claims:
 
   # ---------- setting / thread ----------
   - where: 'setting'
-    claim: 'Exodus opens by repeating the names of those who came into Egypt, and gives seventy souls'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/1?lang=eng'
-    quote: 'Now these are the names of the children of Israel, which came into Egypt'
+    claim: 'Avaris was a largely Semitic city on the northeastern edge of the Nile delta'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'the building up of a largely Semitic city on the northeastern edge of the Nile Delta'
   - where: 'setting'
-    claim: 'Stephen counts seventy-five souls'
+    claim: 'Goshen likely lay near Avaris, an area with many Semitic place-names'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'Avaris/Raameses, an area that preserves many linguistic remnants of Semitic place-names, including a likely name and location for biblical Goshen'
+  - where: 'setting'
+    claim: 'Joseph told his father to come down and be nourished in Goshen'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=eng'
-    quote: 'and all his kindred, threescore and fifteen souls'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng'
+    quote: 'And thou shalt dwell in the land of Goshen'
+  - where: 'setting'
+    claim: 'Joseph sent wagons for his father'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng'
+    quote: 'take you wagons out of the land of Egypt for your little ones, and for your wives, and bring your father, and come'
+  - where: 'setting'
+    claim: 'Jacob’s spirit revived when he saw the wagons'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng'
+    quote: 'when he saw the wagons which Joseph had sent to carry him, the spirit of Jacob their father revived'
   - where: 'thread'
     claim: 'In Hebrew Jacob is to go down (mered, from yarad) and the Lord says He will go down (erēd) and bring up (aʿalkha)'
     key: biblehub-interlinear
@@ -43,6 +58,11 @@ claims:
     key: biblehub-interlinear
     url: 'https://biblehub.com/interlinear/exodus/3-8.htm'
     quote: 'and to bring them up from'
+  - where: 'thread'
+    claim: 'Jacob says he can die now that he has seen Joseph’s face'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
+    quote: 'Now let me die, since I have seen thy face'
 
   # ---------- note 46:1 ----------
   - where: 'note 46:1 “Why Jacob stops at Beer-sheba”'

@@ -11,30 +11,50 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/genesis-37-50-joseph-the-power-of-preparation?lang=eng'
     quote: 'It had been twenty-two years since the sons of Jacob had last seen Joseph'
   - where: 'setting'
+    claim: 'The famine was sore in all lands, and all countries came to Egypt to buy grain'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'And all countries came into Egypt to Joseph for to buy corn; because that the famine was so sore in all lands.'
+  - where: 'setting'
+    claim: 'Joseph laid up the food of the seven years in the cities'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'he gathered up all the food of the seven years, which were in the land of Egypt, and laid up the food in the cities'
+  - where: 'setting'
+    claim: 'Jacob sent his sons to Egypt for grain that they might live'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/42?lang=eng'
+    quote: 'get you down thither, and buy for us from thence; that we may live, and not die.'
+  - where: 'setting'
     claim: 'Joseph was seventeen when his brothers sold him'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
     quote: 'Joseph, being seventeen years old, was feeding the flock with his brethren'
   - where: 'setting'
-    claim: 'Joseph was thirty when he stood before Pharaoh'
+    claim: 'The brothers sold Joseph'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
-    quote: 'And Joseph was thirty years old when he stood before Pharaoh king of Egypt.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'sold Joseph to the Ishmeelites for twenty pieces of silver'
   - where: 'setting'
-    claim: 'The famine is to last seven years'
+    claim: 'Joseph was the governor who sold grain, and his brothers bowed to him without knowing him'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
-    quote: 'shall be seven years of famine'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/42?lang=eng'
+    quote: 'And Joseph was the governor over the land, and he it was that sold to all the people of the land'
   - where: 'setting'
-    claim: 'The brothers came to Egypt a second time for food'
+    claim: 'The brothers did not know Joseph'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/42?lang=eng'
+    quote: 'And Joseph knew his brethren, but they knew not him.'
+  - where: 'setting'
+    claim: 'On the second journey they bowed to him again'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/43?lang=eng'
-    quote: 'Go again, buy us a little food.'
+    quote: 'bowed themselves to him to the earth'
   - where: 'setting'
-    claim: 'The Church’s manual reads the visits as tests centered on Benjamin, the favored son'
-    key: scripture-helps-gen-42-50
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/11-genesis-42-50?lang=eng'
-    quote: 'Most of these tests focused on young Benjamin, who had become Jacob’s favored son after Joseph was sold into slavery.'
+    claim: 'The cup was found in Benjamin’s sack'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/44?lang=eng'
+    quote: 'and the cup was found in Benjamin’s sack'
   - where: 'setting'
     claim: 'Judah had proposed selling Joseph'
     key: lds-scriptures
@@ -46,30 +66,10 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/44?lang=eng'
     quote: 'let thy servant abide instead of the lad a bondman to my lord'
   - where: 'setting'
-    claim: 'Chapter 45 opens as Judah stops speaking (chapter 44 closes with Judah’s plea)'
+    claim: 'Judah would not see the evil come on his father'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/44?lang=eng'
     quote: 'lest peradventure I see the evil that shall come on my father'
-  - where: 'setting'
-    claim: 'Stephen retells the story to the council'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=eng'
-    quote: 'And the patriarchs, moved with envy, sold Joseph into Egypt'
-  - where: 'setting'
-    claim: 'Psalm 105 recalls the story'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
-    quote: 'He sent a man before them, even Joseph, who was sold for a servant'
-  - where: 'setting'
-    claim: 'Lehi finds Joseph’s line on the brass plates'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5?lang=eng'
-    quote: 'also found upon the plates of brass a genealogy of his fathers'
-  - where: 'setting'
-    claim: 'Chapter 46 takes Jacob down to Egypt'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=eng'
-    quote: 'And Jacob rose up from Beer-sheba'
   - where: 'thread'
     claim: 'The brothers “sold” Joseph: Hebrew makhar, “you sold”'
     key: biblehub-interlinear
@@ -116,10 +116,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
     quote: 'they hated him, and could not speak peaceably unto him'
   - where: 'thread'
-    claim: 'More than twenty years had passed since Joseph was sold: thirteen of slavery and prison, seven of plenty, two of famine'
-    key: ot-manual-gen-37-50
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/genesis-37-50-joseph-the-power-of-preparation?lang=eng'
-    quote: 'thirteen years of slavery and prison for Joseph, seven years of plenty, and two years of famine'
+    claim: 'More than twenty years had passed since Joseph was sold: he was seventeen then'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'Joseph, being seventeen years old, was feeding the flock with his brethren'
+  - where: 'thread'
+    claim: 'Joseph was thirty when he stood before Pharaoh, before the seven years of plenty'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'And Joseph was thirty years old when he stood before Pharaoh king of Egypt.'
+  - where: 'thread'
+    claim: 'Two years of famine had passed after the seven of plenty'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=eng'
+    quote: 'For these two years hath the famine been in the land'
   - where: 'section 1 plain'
     claim: '“Troubled at his presence”: the verb is “be disturbed, dismayed, terrified”'
     key: bdb

@@ -1,6 +1,16 @@
 chapter: 43
 claims:
   - where: 'setting'
+    claim: 'Joseph was raised to power by the king, presumably as vizier'
+    key: muhlestein-israel-egypt
+    url: 'https://rsc.byu.edu/creation-sinai/israel-egypt-canaan'
+    quote: 'Once he was raised to power by the Egyptian king (presumably to the office known as vizier)'
+  - where: 'setting'
+    claim: 'Joseph opened the storehouses and sold grain'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=eng'
+    quote: 'And Joseph opened all the storehouses, and sold unto the Egyptians'
+  - where: 'setting'
     claim: 'Ten of Jacob’s sons went down to Egypt on the first journey (Benjamin stayed home)'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/42?lang=eng'
@@ -30,21 +40,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/42?lang=eng'
     quote: 'My son shall not go down with you'
-  - where: 'setting'
-    claim: 'Chapter 43 and chapter 44 form one continuous story'
-    key: ryle-genesis
-    url: 'https://biblehub.com/commentaries/cambridge/genesis/43.htm'
-    quote: 'This and the following chapter form a continuous story'
-  - where: 'setting'
-    claim: 'Stephen calls the second visit the time Joseph was made known to his brethren'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=eng'
-    quote: 'And at the second time Joseph was made known to his brethren'
-  - where: 'setting'
-    claim: 'In chapters 42–45 Joseph tested his brothers several times before revealing his identity'
-    key: scripture-helps-gen-42-50
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/11-genesis-42-50?lang=eng'
-    quote: 'In Genesis 42–45, Joseph tested his brothers several times before revealing his identity.'
   - where: 'when'
     claim: 'The seven years of famine began after the seven plentiful years'
     key: lds-scriptures
@@ -91,11 +86,6 @@ claims:
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml'
     quote: 'וַ/יִּשְׁאַ֤ל לָ/הֶם֙ לְ/שָׁל֔וֹם וַ/יֹּ֗אמֶר הֲ/שָׁל֛וֹם אֲבִי/כֶ֥ם הַ/זָּקֵ֖ן'
   - where: 'thread'
-    claim: 'In chapter 37 Judah proposed selling Joseph'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
-    quote: 'let us sell him to the Ishmeelites'
-  - where: 'thread'
     claim: 'God is named in verse 14 by Jacob'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/43?lang=eng'
@@ -116,20 +106,30 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/43?lang=eng'
     quote: 'bowed themselves to him to the earth'
   - where: 'thread'
-    claim: 'Judah, who suggested that Joseph be sold, is the one who becomes surety for Benjamin'
-    key: ot-manual-gen-37-50
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/genesis-37-50-joseph-the-power-of-preparation?lang=eng'
-    quote: 'It is significant that Judah, who suggested that Joseph be sold (see Genesis 37:26–27), became the one who was willing to become “the surety” for Benjamin.'
-  - where: 'thread'
-    claim: 'When the brothers bow in 43:28 the dreams are fulfilled'
-    key: ot-manual-gen-37-50
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/genesis-37-50-joseph-the-power-of-preparation?lang=eng'
-    quote: 'It had taken over two decades, but the Lord’s revelations were now fulfilled.'
-  - where: 'thread'
     claim: 'In Genesis 40–50 God is referred to almost always by the characters, not by the narrator'
     key: keil-genesis
     url: 'https://biblehub.com/commentaries/kad/genesis/37.htm'
     quote: 'In every other instance in which God is referred to in Genesis 40-50, it is always by the persons concerned'
+  - where: 'thread'
+    claim: 'In chapter 37 Judah proposed selling Joseph'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'let us sell him to the Ishmeelites'
+  - where: 'thread'
+    claim: 'Judah becomes surety for Benjamin'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/43?lang=eng'
+    quote: 'I will be surety for him; of my hand shalt thou require him'
+  - where: 'thread'
+    claim: 'Joseph’s dream had eleven stars making obeisance to him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=eng'
+    quote: 'the sun and the moon and the eleven stars made obeisance to me'
+  - where: 'thread'
+    claim: 'The brothers bow again in verse 28'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/43?lang=eng'
+    quote: 'And they bowed down their heads, and made obeisance.'
   - where: 'note 43:3 “Why Judah speaks”'
     claim: 'Reuben offered his two sons as a pledge'
     key: lds-scriptures

@@ -6,6 +6,26 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=eng'
     quote: 'Thus have I been twenty years in thy house'
   - where: 'setting'
+    claim: 'East of Jordan a tableland crossed by valleys'
+    key: bd-palestine
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/palestine?lang=eng'
+    quote: 'Thence going south the ground falls to an average height of about 2000 feet, this tableland being crossed by numerous valleys'
+  - where: 'setting'
+    claim: 'Gilead a highland east of Jordan, wooded, with deep glens toward Jordan'
+    key: bd-gilead
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/gilead?lang=eng'
+    quote: 'A highland district east of the Jordan, south of Bashan, rising in parts to an elevation of 4000 feet above the sea. It is well wooded and crossed by deep glens that descend toward Jordan.'
+  - where: 'setting'
+    claim: 'Mount Seir ran south from the Dead Sea through Edom'
+    key: bd-seir
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/seir?lang=eng'
+    quote: 'the mountain ridge that ran south from the Dead Sea through the land of Edom'
+  - where: 'setting'
+    claim: 'Laban went home'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=eng'
+    quote: 'and Laban departed, and returned unto his place.'
+  - where: 'setting'
     claim: 'Esau had said he would kill Jacob (the reason Jacob left)'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
@@ -15,26 +35,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=eng'
     quote: 'Return unto the land of thy fathers, and to thy kindred; and I will be with thee'
-  - where: 'setting'
-    claim: 'The name Israel was given to Jacob at Penuel and at Bethel, and applies to his descendants'
-    key: bd-israel
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/israel?lang=eng'
-    quote: 'This name was given to Jacob at Penuel (Gen. 32:28) and at Bethel (Gen. 35:10). It also applies to his descendants and to their kingdom'
-  - where: 'setting'
-    claim: 'The name Israel is given again at Bethel'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=eng'
-    quote: 'but Israel shall be thy name'
-  - where: 'setting'
-    claim: 'Hosea looks back on the wrestle and says Jacob wept and made supplication'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/12?lang=eng'
-    quote: 'he had power over the angel, and prevailed: he wept, and made supplication unto him'
-  - where: 'setting'
-    claim: 'Enos begins his record with “the wrestle which I had before God”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/enos/1?lang=eng'
-    quote: 'And I will tell you of the wrestle which I had before God, before I received a remission of my sins.'
   - where: 'thread'
     claim: 'Verse 20 has four occurrences of panim: “I will cover … his face” (kapar with panav as object)'
     key: biblehub-interlinear
@@ -65,11 +65,6 @@ claims:
     key: biblehub-interlinear
     url: 'https://biblehub.com/interlinear/genesis/32-30.htm'
     quote: 'פָּנִ֣ים face N‑mp 413 [e] … אֶל־ to Prep 6440 [e] … פָּנִ֔ים face'
-  - where: 'thread'
-    claim: 'Scripture Helps: the wrestle confirmed the promises and helped prepare Jacob to meet Esau'
-    key: scripture-helps-gen-24-33
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/09-genesis-24-33?lang=eng'
-    quote: 'The experience confirmed for Jacob the Lord’s promises and helped prepare him to meet his brother.'
   - where: 'thread'
     claim: 'The name Jacob means “Supplanter”'
     key: bd-jacob

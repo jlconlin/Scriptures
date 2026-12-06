@@ -14,30 +14,20 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'Each new section of Genesis begins “These are the generations”'
-    key: bd-genesis
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/genesis?lang=eng'
-    quote: 'The structure of the book of Genesis rests on several genealogies. Each new section begins “These are the generations,”'
-  - where: 'setting'
-    claim: 'The Bible Dictionary’s outline takes chapters 10–11 as the peopling of the earth and the diffusion of tongues, after which the line of Shem only is followed to Terah and Abram'
-    key: bd-genesis
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/genesis?lang=eng'
-    quote: 'The peopling of the whole earth by the descendants of Noah’s sons and the diffusion of tongues at the tower of Babel (11:1–9). The history of two of these is then dropped and (b) the line of Shem only pursued (11:10–32) as far as Terah and Abram'
-  - where: 'setting'
     claim: 'The chapter is a table of the peoples Israel knew, set out as a family'
     key: ryle-genesis
     url: 'https://biblehub.com/commentaries/cambridge/genesis/10.htm'
     quote: 'they represent not a formal genealogy, but a table of the principal races and peoples known to the Israelites. They are arranged, as if they were members of families intimately related to one another.'
   - where: 'setting'
-    claim: 'Chapter 10 gives the result; the tower of Babel in chapter 11 gives the cause of the division into peoples with their own languages'
-    key: keil-genesis
-    url: 'https://biblehub.com/commentaries/kad/genesis/10.htm'
-    quote: 'The genealogy traces the origin of the tribes which were scattered over the earth; the confusion of tongues shows the cause of the division of the one human race into many different tribes with peculiar languages.'
+    claim: 'Mizraim, among the peoples named, is Egypt'
+    key: ryle-genesis
+    url: 'https://biblehub.com/commentaries/cambridge/genesis/10.htm'
+    quote: 'Mizraim] The regular Hebrew name for Egypt.'
   - where: 'setting'
-    claim: 'Chronicles repeats the table in shortened form at the head of its genealogies'
+    claim: 'Nineveh is among the places the chapter names'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/1?lang=eng'
-    quote: 'The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/10?lang=eng'
+    quote: 'Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah,'
 
   # ---------- thread ----------
   - where: 'thread'
@@ -56,15 +46,10 @@ claims:
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Gen.xml'
     quote: 'וּ/מֵ/אֵ֜לֶּה נִפְרְד֧וּ[6504] הַ/גּוֹיִ֛ם'
   - where: 'thread'
-    claim: 'Nimrod’s is the first kingdom in Genesis'
+    claim: 'Nimrod’s kingdom begins at Babel in Shinar'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/10?lang=eng'
     quote: 'And the beginning of his kingdom was Babel, and Erech, and Accad, and Calneh, in the land of Shinar.'
-  - where: 'thread'
-    claim: 'Nimrod was the first great monarch'
-    key: ryle-genesis
-    url: 'https://biblehub.com/commentaries/cambridge/genesis/10.htm'
-    quote: '“He was the first great monarch.”'
   - where: 'thread'
     claim: 'Canaan’s border is drawn with reference to the land later promised to Abraham'
     key: keil-genesis
@@ -80,13 +65,6 @@ claims:
     key: ryle-genesis
     url: 'https://biblehub.com/commentaries/cambridge/genesis/10.htm'
     quote: 'The genealogy of Eber’s elder son, Peleg, is here omitted, evidently because the compiler is giving the descendants of Peleg in Genesis 11:18'
-  - where: 'setting'
-    claim: 'The two chapters belong together: the list traces the scattered tribes; Babel shows the cause (setting wording “it comes before the tower in the book, but the two belong together”)'
-    key: keil-genesis
-    url: 'https://biblehub.com/commentaries/kad/genesis/10.htm'
-    quote: 'two events that were closely related to one another'
-
-  # ---------- note 10:1 ----------
   - where: 'note 10:1 “Peoples drawn as a family”'
     claim: 'Mizraim is the regular Hebrew name for Egypt'
     key: ryle-genesis

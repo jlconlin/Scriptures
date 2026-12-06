@@ -24,52 +24,42 @@ claims:
 
   # ---------- setting ----------
   - where: 'setting'
-    claim: 'Three wife-sister stories: Genesis 12, 20, and 26'
-    key: strathearn-wife-sister
-    url: 'https://rsc.byu.edu/sperry-symposium-classics-old-testament/wife-sister-experience'
-    quote: 'The book of Genesis contains a trilogy of incidents in which the wife/ sister motif was used by either Abraham or Isaac.'
+    claim: 'Gerar’s Middle Bronze Age fortifications enclose forty acres, one of the largest sites in southern Canaan'
+    key: pierce-ancestors
+    url: 'https://rsc.byu.edu/creation-sinai/ancestors-israel-environment-canaan-early-second-millennium-bc'
+    quote: 'The fortifications at biblical Gerar in the western Negev date to the Middle Bronze Age and enclose an area of forty acres, making the site one of the largest in southern Canaan.'
   - where: 'setting'
-    claim: 'Isaac in Gerar calls Rebekah his sister'
+    claim: 'Abraham had been at Mamre when the LORD appeared to him'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/26?lang=eng'
-    quote: 'And the men of the place asked him of his wife; and he said, She is my sister'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/18?lang=eng'
+    quote: 'And the Lord appeared unto him in the plains of Mamre'
   - where: 'setting'
     claim: 'The promise repeated at Mamre: at the time appointed Sarah shall have a son'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/18?lang=eng'
     quote: 'At the time appointed I will return unto thee, according to the time of life, and Sarah shall have a son.'
   - where: 'setting'
-    claim: 'Isaac’s birth follows in chapter 21'
+    claim: 'In Egypt Abram had asked Sarai to say she was his sister'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
-    quote: 'For Sarah conceived, and bare Abraham a son in his old age, at the set time of which God had spoken to him.'
-  - where: 'setting'
-    claim: 'Abimelech returns to make a covenant with Abraham at Beer-sheba'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=eng'
+    quote: 'Say, I pray thee, thou art my sister'
+
+  # ---------- thread ----------
+  - where: 'thread'
+    claim: 'Psalm 105 speaks of the covenant made with Abraham'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=eng'
-    quote: 'Thus they made a covenant at Beer-sheba'
-  - where: 'setting'
-    claim: 'Psalm 105:14–15 comments on this passage'
-    key: ryle-genesis
-    url: 'https://biblehub.com/commentaries/cambridge/genesis/20.htm'
-    quote: 'A comment on this passage is supplied by Psalm 105:14-15'
-  - where: 'setting'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'Which covenant he made with Abraham, and his oath unto Isaac'
+  - where: 'thread'
     claim: 'Psalm 105: touch not mine anointed, and do my prophets no harm'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
     quote: 'Saying, Touch not mine anointed, and do my prophets no harm.'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'Psalm 105: he reproved kings for their sakes'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
     quote: 'He suffered no man to do them wrong: yea, he reproved kings for their sakes;'
-  - where: 'setting'
-    claim: 'The Church’s chapter heading: Sarah preserved by the Lord; Abraham prays for Abimelech'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/20?lang=eng'
-    quote: 'Abimelech desires Sarah, who is preserved by the Lord—Abraham prays for Abimelech, and the Lord blesses him and his household.'
-
-  # ---------- thread ----------
   - where: 'thread'
     claim: '“Sore afraid” in verse 8 is the verb yare’, “fear”'
     key: biblehub-interlinear
@@ -91,10 +81,10 @@ claims:
     url: 'https://biblehub.com/hebrew/3374.htm'
     quote: '3 fear of God, reverence, piety יִרְאַת אֱלֹהִים Genesis 20:11'
   - where: 'thread'
-    claim: 'God shows He can maintain His covenant and promise against all opposition'
-    key: keil-genesis
-    url: 'https://biblehub.com/commentaries/kad/genesis/20.htm'
-    quote: 'that He can maintain His covenant and secure the realization of His promise against all opposition from the sinful desires of earthly potentates'
+    claim: 'The LORD remembers His covenant for ever'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=eng'
+    quote: 'He hath remembered his covenant for ever'
   - where: 'thread'
     claim: 'The LORD visited Sarah as He had said'
     key: lds-scriptures

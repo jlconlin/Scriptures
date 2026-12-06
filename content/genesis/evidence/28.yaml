@@ -7,10 +7,40 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
     quote: "The days of mourning for my father are at hand; then will I slay my brother Jacob."
   - where: 'setting'
-    claim: 'Isaac was living at Beer-sheba when Jacob left'
+    claim: 'Beer-sheba was home to Abraham, Isaac and Jacob, later the southern limit of Israel'
+    key: bd-beersheba
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng'
+    quote: "The home of Abraham (Gen. 21:31), Isaac (26:23), and Jacob (28:10)"
+  - where: 'setting'
+    claim: 'Beer-sheba later the southern limit of Israel'
+    key: bd-beersheba
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng'
+    quote: "was regarded as the southern limit of Israel"
+  - where: 'setting'
+    claim: 'Beer-sheba’s district had rich pasture land'
+    key: bd-beersheba
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng'
+    quote: "The district contained much rich pasture land."
+  - where: 'setting'
+    claim: 'Haran was a city in northern Mesopotamia'
+    key: bdb
+    url: 'https://biblehub.com/hebrew/2771.htm'
+    quote: 'city in northern Mesopotamia'
+  - where: 'setting'
+    claim: 'Rebekah sent Jacob to Laban until Esau’s anger passed'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/26?lang=eng'
-    quote: "And he went up from thence to Beer-sheba."
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
+    quote: "And tarry with him a few days, until thy brother’s fury turn away;"
+  - where: 'thread'
+    claim: 'Isaac calls Jacob and blesses him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
+    quote: "And Isaac called Jacob, and blessed him, and charged him"
+  - where: 'thread'
+    claim: 'Jacob alone on the road for the night'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=eng'
+    quote: "And he lighted upon a certain place, and tarried there all night, because the sun was set"
   - where: 'setting'
     claim: 'Esau swore to kill Jacob after the blessing of chapter 27'
     key: lds-scriptures
@@ -21,38 +51,12 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=eng'
     quote: "arise, flee thou to Laban my brother to Haran;"
-  - where: 'setting'
-    claim: 'Isaac’s second blessing is given knowingly; the Church’s manual reads it as proof that Jacob received the blessing meant for him'
-    key: ot-manual-gen-24-36
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/genesis-24-36-the-covenant-line-continues-with-isaac-and-jacob?lang=eng'
-    quote: "Isaac clearly gave him the blessing of Abraham (see Genesis 28:3–4), an additional proof that Jacob received the blessing meant for him and that Isaac confirmed it upon him."
-  - where: 'setting'
-    claim: 'The Bible Dictionary lists three renewals of the covenant with Jacob: Gen. 28; 35:9–13; 48:3–4'
-    key: bd-abraham-covenant
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/abraham-covenant-of?lang=eng'
-    quote: "It was renewed with Isaac (Gen. 26:1–4, 24) and again with Jacob (Gen. 28; 35:9–13; 48:3–4)."
-  - where: 'setting'
+  - where: 'thread'
     claim: 'The covenant of Abraham continued through Jacob (Gen. 28)'
     key: bd-jacob
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jacob?lang=eng'
     quote: "It was through Jacob that the covenant of Abraham continued (Gen. 28:1–4, 12–22)"
-  - where: 'setting'
-    claim: 'John 1:51 alludes to Genesis 28:12'
-    key: frederick-use-of-ot
-    url: 'https://rsc.byu.edu/prophets-prophecies-old-testament/use-old-testament-new-testament-gospels'
-    quote: "The noteworthy phrase here is “the angels of God ascending and descending upon the Son of man,” an allusion to Genesis 28:12"
-
   # ---------- thread ----------
-  - where: 'thread'
-    claim: 'The promise came to Jacob from Isaac, knowingly, and Jacob was alone when God gave it'
-    key: keil-genesis
-    url: 'https://biblehub.com/commentaries/kad/genesis/28.htm'
-    quote: "just where Jacob was lying in solitude, poor, helpless, and forsaken by men."
-  - where: 'thread'
-    claim: 'Isaac’s second blessing is given knowingly (the Church’s reading)'
-    key: ot-manual-gen-24-36
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/genesis-24-36-the-covenant-line-continues-with-isaac-and-jacob?lang=eng'
-    quote: "Isaac clearly gave him the blessing of Abraham (see Genesis 28:3–4), an additional proof that Jacob received the blessing meant for him"
   - where: 'thread'
     claim: 'Chapter 32 as the culmination of a process begun at Bethel'
     key: skinner-keeper-covenants
