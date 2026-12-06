@@ -47,7 +47,7 @@ The Bible Dictionary (“Leviticus”) gives the outline, and `book.yaml` follow
 | 16 | The Day of Atonement (`levatonement`) |
 | 17–27 | Ye Shall Be Holy (`levholiness`) |
 
-Welch's *Old Testament Minute* reads a larger shape, after Mary Douglas: the book follows the high priest's path through the tabernacle, from the court of the altar (1–17) through the entrance (18 and 20 as its two pillars) and the holy place (21–24) to the Holy of Holies, where the Lord's voice is heard (26). That is his and Douglas's reading, and it may frame chapter 1's or chapter 17's `setting` in a sentence, as theirs; no chapter is built on it.
+Welch's *Old Testament Minute* reads a larger shape, after Mary Douglas: the book follows the high priest's path through the tabernacle, from the court of the altar (1–17) through the entrance (18 and 20 as its two pillars) and the holy place (21–24) to the Holy of Holies, where the Lord's voice is heard (26). That is his and Douglas's reading; since the setting rule of 2026-12-05 it frames no setting, and it waits for a note that gives it as theirs; no chapter is built on it.
 
 ## Explained once: where
 
@@ -55,10 +55,10 @@ Each batch is written without sight of the others, so the same explanation retur
 
 | What | Explained in full at | Elsewhere |
 |---|---|---|
-| Who wrote Leviticus, and when | chapter 1 `setting`, two sentences (below) | nothing |
+| Who wrote Leviticus, and when | no chapter since the setting rule of 2026-12-05; it waits for a note (below) | nothing |
 | “The tabernacle of the congregation” (the tent of meeting); the tabernacle and its furnishings | `[[Ex. 25:8]]` and the Exodus verse for each furnishing (the Exodus brief's table) | point; 1:1 says in a clause that the voice now speaks from the tent just finished (`[[Ex. 40:34–35]]`) |
 | The word “atonement” (*kipper*) and the mercy seat | `[[Ex. 25:17]]` | `[[Lev. 1:4]]` says what the word does in an offering, in a sentence; `[[Lev. 16:30]]` and `[[Lev. 17:11]]` say their own |
-| **The law of sacrifice from Adam; that sacrifice pointed to Christ; that it ended with Him and the sacrament took its place** (Moses 5:5–8; Alma 34:13–14; 3 Ne. 9:19–20; Ballard) | chapter 1 `setting` and its `christ` section, once. The volume guide's section on sacrifice has the overview: link it | other chapters' `christ` sections say what is their own offering's, without retelling the whole |
+| **The law of sacrifice from Adam; that sacrifice pointed to Christ; that it ended with Him and the sacrament took its place** (Moses 5:5–8; Alma 34:13–14; 3 Ne. 9:19–20; Ballard) | chapter 1 `christ` section, once. The volume guide's section on sacrifice has the overview: link it | other chapters' `christ` sections say what is their own offering's, without retelling the whole |
 | “Without blemish”; “of his own voluntary will” | `[[Lev. 1:3]]` | `[[Lev. 22:19–25]]` says what is its own (the list of blemishes) |
 | The laying on of the hand | `[[Lev. 1:4]]` | `[[Lev. 16:21]]` (both hands, with confession) says what is its own |
 | “A sweet savour unto the LORD” | `[[Lev. 1:9]]` (`[[Gen. 8:21]]` on the site: read and agree) | point |
@@ -71,11 +71,11 @@ Each batch is written without sight of the others, so the same explanation retur
 | The trespass (guilt) offering and the added fifth; restitution | `[[Lev. 5:15–16]]` and `[[Lev. 6:2–5]]` | point |
 | The heave offering and the wave offering; the priests' portion | `[[Lev. 7:30–34]]` | `[[Lev. 8:27]]`, `[[Lev. 23:11]]` point |
 | The fire from before the Lord and the fire on the altar | `[[Lev. 9:24]]`; the perpetual fire at `[[Lev. 6:13]]` | `[[Lev. 10:1–2]]` builds on both |
-| Aaron and his sons; the Aaronic and Levitical priesthood; the Levites | `[[Ex. 28:1]]` | chapter 8 `setting` says in a clause that Lev. 8 carries out Ex. 29, and points |
+| Aaron and his sons; the Aaronic and Levitical priesthood; the Levites | `[[Ex. 28:1]]` | chapter 8 `setting` gives in a clause the command of Ex. 29 and Ex. 40:9–15, and points |
 | The washing, robing and anointing of the priests | `[[Ex. 29:4]]` and the verses after; each garment at its Exodus verse | `[[Lev. 8:6–13]]` points; the note on 8 is on what is new here (the blood on ear, thumb and toe, 8:23–24; the seven days, 8:33) |
 | **What the restored Aaronic Priesthood has to do with Aaron's** (D&C 13; 84:18, 26–27, 30–31; 107:13–20) | `[[Lev. 8:12]]` or the chapter 8 `christ` section, once, where it answers a reader's question; Malachi 3:3 on the site has “the sons of Levi” and D&C 13: read and agree | nothing |
 | Nadab and Abihu, “strange fire” | `[[Lev. 10:1]]` | `[[Lev. 16:1]]` points |
-| Clean and unclean as a whole: ritual, not moral; what it barred a person from; why | chapter 11 `setting` and `thread`; the volume guide's section has the overview: link | chapters 12–15 say in a clause and point |
+| Clean and unclean as a whole: ritual, not moral; what it barred a person from; why | chapter 11 `thread`; its `setting` links the volume guide's section, which has the overview | chapters 12–15 say in a clause and point |
 | Clean and unclean animals | chapter 11 | `[[Lev. 20:25]]` points |
 | The unclean “until the even”; washing; the eighth day | `[[Lev. 11:24–25]]` (the even), `[[Lev. 14:10]]` (the eighth day) | point |
 | Childbirth and purification | chapter 12 | nothing |
@@ -85,7 +85,7 @@ Each batch is written without sight of the others, so the same explanation retur
 | **The Day of Atonement** and its parts; the two goats; Azazel; “afflict your souls” | chapter 16 | `[[Lev. 23:27]]` and `[[Lev. 25:9]]` say their own in a sentence and point |
 | The high priest entering the veil once a year; Hebrews 9–10 | `[[Lev. 16:2]]` (the veil itself at `[[Ex. 26:31]]`) | point |
 | Blood and life: “the life of the flesh is in the blood” | `[[Lev. 17:11]]` | point. Exodus's theme page *Four Rites of Blood* was deleted on 2026-11-18; the blood rites are in Exodus's notes (12:13; 24:8; 29:20; 30:10) |
-| “The Holiness Code” (the scholars' name for 17–26) | chapter 17 `setting` | point |
+| “The Holiness Code” (the scholars' name for 17–26) | chapter 17 `thread` | point |
 | “Be holy, for I am holy” | `[[Lev. 19:2]]`, the full note; `[[Lev. 11:44]]` has it first and says what is its own (holiness and the animals) | `[[Lev. 20:7]]`, `[[Lev. 20:26]]`, `[[Lev. 21:8]]` point |
 | “I am the LORD” as the refrain of the law | chapter 19 `thread` (the footnote at 19:14 says it is “a seal of authority”) | point |
 | Forbidden unions | chapter 18 | chapter 20 says what is its own (the penalties) and points |
@@ -94,7 +94,7 @@ Each batch is written without sight of the others, so the same explanation retur
 | The stranger (*ger*) | `[[Lev. 19:33–34]]` | point |
 | Gleaning | `[[Lev. 19:9–10]]` | `[[Lev. 23:22]]` points |
 | Priests who may not serve (21:16–23) | `[[Lev. 21:17]]` | `[[Lev. 22:20]]` points for the animals |
-| The feasts as a calendar | chapter 23 `setting`, pointing to the volume guide's table and `[[Ex. 23:14]]` | point |
+| The feasts as a calendar | chapter 23 `thread` (the holy days measured by the sabbath and the harvest); its `setting` links the volume guide's table and `[[Ex. 23:14]]` | point |
 | Each feast: sabbath 23:3 · Passover and unleavened bread 23:5 · firstfruits 23:10 · weeks (Pentecost) 23:15–16 · trumpets 23:24 · atonement 23:27 · tabernacles 23:34, 42 | the verse given (Passover itself is Ex. 12: point) | point |
 | The lamp and the shewbread | `[[Ex. 27:20]]` and `[[Ex. 25:30]]` | `[[Lev. 24:2–9]]` says what is its own (the twelve loaves each sabbath) |
 | An eye for an eye | `[[Ex. 21:24]]` | `[[Lev. 24:20]]` points |
@@ -113,7 +113,7 @@ Each batch is written without sight of the others, so the same explanation retur
 **What in this brief is a lead and not a fact.** Words in quotation marks below were copied from the page named. The rest (what a Hebrew word can mean, which later scripture takes up which line) is the coordinator's direction of where to look, some of it from memory. None of it goes into a chapter until the writer has read it on a page and given it a ledger row (`STANDARDS.md` §4).
 
 - **`when`.** Leviticus is given at Sinai, from the tent just raised: Exodus 40:17 sets up the tabernacle on “the first month in the second year,” and Numbers 1:1 opens on “the first day of the second month, in the second year.” The book itself says only “in mount Sinai” (7:38; 25:1; 26:46; 27:34). **Proposed:** every chapter's `when` is “At Sinai, in the second year after the Exodus” or the like, from the text; no B.C. year (Exodus 1:11 on the site treats the date of the Exodus: point there if a reader needs it).
-- **Who wrote Leviticus.** Said once, in chapter 1's `setting`, in two sentences: the book gives its words as the Lord's to Moses (1:1; 27:34), and latter-day revelation names Moses as the writer of the five books (`[[1 Ne. 5:11]]`); Genesis 1 and Exodus 1 on the site have the fuller statement: link. Welch: the material “developed from the theophany at Sinai and should be closely associated with Moses,” though “its present form may not come directly or completely from his personal handwriting.” Scholars assign 1–16 to a priestly source and 17–26 to a related “Holiness” source and date them later (Shannon; Pierce, footnote 6); that is said once, as scholars' view, in chapter 17's `setting` where the name “Holiness Code” is explained, and no chapter argues it.
+- **Who wrote Leviticus.** No chapter carries it since the setting rule of 2026-12-05 cut it from chapter 1's `setting`; it waits for a note, in two sentences: the book gives its words as the Lord's to Moses (1:1; 27:34), and latter-day revelation names Moses as the writer of the five books (`[[1 Ne. 5:11]]`); Genesis 1 and Exodus 1 on the site have the fuller statement: link. Welch: the material “developed from the theophany at Sinai and should be closely associated with Moses,” though “its present form may not come directly or completely from his personal handwriting.” Scholars assign 1–16 to a priestly source and 17–26 to a related “Holiness” source and date them later (Shannon; Pierce, footnote 6); chapter 17's `thread` names the Holiness Code, and the scholars' dating waits for a note, as their view; no chapter argues it.
 - **Names of God.** Copy any phrase with LORD, Lord or GOD from `data/kjv/leviticus.json`; 24:11 and 24:16 were corrected to “LORD.” The footnote at 19:14 reads “HEB Jehovah.” The LORD of the Old Testament is the premortal Christ: said where it answers a question, in a clause, pointing to `[[Ex. 3:14]]`; not re-argued.
 - **The Hebrew numbering differs in chapters 5–6 only.** Hebrew 5:20–26 is King James 6:1–7, and Hebrew 6:1–23 is King James 6:8–30; `hebrew.mjs` takes the King James number and prints both. A commentary may follow the Hebrew; cite the King James verse.
 - **Hebrew only where it answers a reader's question** (`STANDARDS.md` §3). Leviticus has many words a reader stops at: “meat offering,” “scapegoat,” “leprosy,” “devils” (17:7), “jubile,” “afflict your souls.” Those pay. The names of the offerings (*ʿolah*, *minḥah*, *shelamim*, *ḥaṭṭaʾt*, *ʾasham*) are given once each, at the chapter that owns the offering, and only if the Hebrew answers a question the English raises (the burnt offering is the one that “goes up”; the sin offering's name is disputed: below). No more than about a quarter of a chapter's notes are Language notes.
