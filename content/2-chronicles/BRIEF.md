@@ -67,7 +67,7 @@ No key collides with another book's (`grep key: content/*/book.yaml`, 2026-11-13
 | **“If my people … humble themselves” (7:14)** | `[[2 Chr. 7:14]]` (only here; the book's measure, above) | 12:6–12; 30:9; 32:26; 33:12; 34:27; 36:12 point |
 | The temple's condition | `[[1 Kgs. 9:6]]` on the site: agree, link | 7:19–22 in a clause |
 | The queen of Sheba; Solomon's wealth | `[[1 Kgs. 10:1]]`, `[[1 Kgs. 4:26]]` on the site: agree, link | 9:25 (the figure) in a clause |
-| **What Chronicles leaves out of Solomon** | chapter 9 `setting` (1 Chronicles' brief, “Contested,” the omissions); `[[1 Kgs. 11:3]]` on the site | nothing |
+| **What Chronicles leaves out of Solomon** | chapter 9 `thread` (since 2026-12-05; 1 Chronicles' brief, “Contested,” the omissions); `[[1 Kgs. 11:3]]` on the site | nothing |
 | Rehoboam and the division | 1 Kings 12's notes on the site: agree, link | 10 in a clause |
 | **Northerners who came to Judah** | `[[2 Chr. 11:13]]`–17 and `[[2 Chr. 15:9]]` (*Scripture Helps* 28 [11]; KnoWhy #708); `[[1 Kgs. 12:17]]` (“Israelites who stayed with Judah”) on the site: agree, link | 30:11, 18 point |
 | Shishak | `[[1 Kgs. 14:25]]` on the site: agree, link; `[[2 Chr. 12:8]]` for what Chronicles adds | nothing |
