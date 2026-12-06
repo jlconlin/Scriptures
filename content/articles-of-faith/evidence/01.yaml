@@ -14,32 +14,27 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
+    claim: 'By 1844 Nauvoo had some twelve thousand residents, rivaling Chicago'
+    key: boyd-black-nauvoo-beautiful
+    url: 'https://rsc.byu.edu/psalms-nauvoo/nauvoo-beautiful'
+    quote: 'By 1844 Nauvoo had some twelve thousand residents,[252] which rivaled the estimated population of Chicago.'
+  - where: 'setting'
+    claim: 'Nauvoo, in Hancock County, numbered six to eight thousand in the letter'
+    key: jsp-church-history-1842
+    url: 'https://www.josephsmithpapers.org/paper-summary/church-history-1-march-1842/4'
+    quote: 'We have commenced to build a city called “Nauvoo” in Hancock co., we number from six to eight thousand here'
+  - where: 'setting'
     claim: 'Wentworth asked for the sketch to give to Barstow, who was writing a history of New Hampshire; Joseph asked that it be published entire'
     key: jsp-church-history-1842
     url: 'https://www.josephsmithpapers.org/paper-summary/church-history-1-march-1842/1'
     quote: 'At the request of Mr. John Wentworth, Editor, and Proprietor of the “Chicago Democrat,” I have written the following sketch of the rise, progress, persecution, and faith of the Latter-Day Saints … who is writing the history of New Hampshire … ungarnished, and without misrepresentation.'
-  - where: 'setting'
-    claim: 'The letter gave his experiences, the Book of Mormon, a history of the Church, and closed with thirteen unnumbered statements'
-    key: benson-articles-faith
-    url: 'https://rsc.byu.edu/joseph-smith-doctrinal-restoration/articles-faith'
-    quote: 'Joseph Smith gave a brief overview of his own religious experiences, the contents of the Book of Mormon, and a general history of the Church … The document, called by Latter-day Saints the Wentworth Letter, concluded with a list of thirteen unnumbered statements'
-  - where: 'setting'
+
+  # ---- thread ----
+  - where: 'thread'
     claim: 'Written for a nonmember audience familiar with the Bible'
     key: underwood-same-organization
     url: 'https://rsc.byu.edu/go-ye-all-world/same-organization-existed-primitive-church'
     quote: 'these statements were written for a nonmember audience, one familiar with the Bible and exposed to the primitivist sentiment of the day.'
-  - where: 'setting'
-    claim: 'Richards included them in the 1851 Pearl of Great Price; accepted as standard works in October 1880; sustained alone in October 1890 before the Manifesto'
-    key: gardner-articles-faith
-    url: 'https://rsc.byu.edu/foundations-restoration/articles-faith'
-    quote: 'In the October 1880 general conference of the Church, a revised form of Richards’s document was accepted by the membership of the Church as part of the standard works … Orson F. Whitney again presented the Articles of Faith by themselves for a sustaining vote just prior to reading a revelation'
-  - where: 'setting'
-    claim: 'Talmage’s study was commissioned and reviewed by the First Presidency'
-    key: gardner-articles-faith
-    url: 'https://rsc.byu.edu/foundations-restoration/articles-faith'
-    quote: 'in 1899, Elder James E. Talmage of the Quorum of Twelve Apostles published a series of lectures commissioned and reviewed by the First Presidency of the Church and other General Authorities'
-
-  # ---- thread ----
   - where: 'thread'
     claim: 'The Articles are declarative and make no effort to justify their principles'
     key: welch-whittaker-1979
@@ -478,16 +473,6 @@ claims:
     quote: 'Wherefore, ye must press forward with a steadfastness in Christ, having a perfect brightness of hope, and a love of God and of all men.'
 
   # ---- added rows ----
-  - where: 'setting'
-    claim: 'Talmage’s study went through more than fifty English editions'
-    key: gardner-articles-faith
-    url: 'https://rsc.byu.edu/foundations-restoration/articles-faith'
-    quote: 'This work, titled A Study of the Articles of Faith, has been translated into thirteen different languages and been through more than fifty English editions.'
-  - where: 'setting'
-    claim: 'First edition April 1899; Talmage an apostle by the 1924 edition'
-    key: talmage-articles-faith
-    url: 'https://archive.org/download/studyofarticleso0000jame/studyofarticleso0000jame_djvu.txt'
-    quote: 'N April, 1899, the first edition of the author’s work, The Articles of Faith, appeared.'
   - where: 'note 1:1 “Earlier lists, and a plainer one”'
     claim: 'Hyde wrote in Frankfurt, Germany, in 1842'
     key: sc-knowhy-828
