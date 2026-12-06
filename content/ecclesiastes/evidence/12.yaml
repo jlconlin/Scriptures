@@ -2,25 +2,42 @@ chapter: 12
 claims:
   # setting
   - where: setting
+    claim: 'The maidservant behind the mill in Egypt'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/11?lang=eng'
+    quote: 'even unto the firstborn of the maidservant that is behind the mill'
+  - where: setting
+    claim: 'Two women grinding at the mill'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=eng'
+    quote: 'Two women shall be grinding at the mill; the one shall be taken, and the other left.'
+  - where: setting
+    claim: 'The law forbade taking the nether or upper millstone in pledge'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/24?lang=eng'
+    quote: 'No man shall take the nether or the upper millstone to pledge: for he taketh a man’s life to pledge.'
+  - where: setting
+    claim: 'Jeremiah: the Lord would take away the sound of the millstones and the light of the candle'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/25?lang=eng'
+    quote: 'the sound of the millstones, and the light of the candle.'
+
+  # thread
+  - where: thread
     claim: '12:1–7 are the Teacher’s closing words, on old age and the grave, after the encouragement to enjoy youth in 11:9–10'
     key: pike-spirit-eccl
     url: 'https://rsc.byu.edu/let-us-reason-together/spirit-returns-god-ecclesiastes-127'
     quote: 'including the encouragement to enjoy life, especially in one’s youth (11:9–10), the closing words from the Teacher, in Ecclesiastes 12:1–7, emphasize the long, dark days of misery encountered in old age and the inevitability of the grave.'
-  - where: setting
-    claim: 'What follows in 12:8–14 is not presented as the Teacher’s words'
+  - where: thread
+    claim: 'The epilogue, in a voice that speaks of the Preacher, is not presented as the Teacher’s words'
     key: pike-spirit-eccl
     url: 'https://rsc.byu.edu/let-us-reason-together/spirit-returns-god-ecclesiastes-127'
     quote: 'What follows in 12:8–14 is not presented as the Teacher’s words.'
-  - where: setting
-    claim: 'The Bible Dictionary: chapters 11–12 are the most spiritual part of the book; obedience is of lasting value since all will be judged'
+  - where: thread
+    claim: 'The Bible Dictionary: the only activity of lasting value is obedience, since all will be examined in God’s judgment'
     key: bd-ecclesiastes
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ecclesiastes?lang=eng'
     quote: 'The most spiritual part of the book appears in chapters 11 and 12, where it is concluded that the only activity of lasting and permanent value comes from obedience to God’s commandments, since all things will be examined in the judgment that God will render on man.'
-  - where: setting
-    claim: 'Scripture Helps on chapters 11–12: obedience is of lasting importance because we will die and God will judge'
-    key: scripture-helps-proverbs
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/35-proverbs-1-4-15-16-22-31-ecclesiastes-1-3-11-12?lang=eng'
-    quote: 'He concludes that obedience to God’s commandments is of lasting importance because one day we will die and God will judge us according to the way we lived.'
 
   # section plains
   - where: section 2 plain
