@@ -93,7 +93,7 @@ Where this brief elsewhere sends a writer to `hebrew.mjs` and a lexicon page (th
 | Nephi's psalm and Psalms 25–31 | `[[Ps. 25:17]]` | point |
 | When and how Joseph Smith revised the Psalms | Psalm 11 (`[[Ps. 11:1]]`) | point |
 | The sea monster and creation | Psalm 74 | point |
-| The five books and their closing lines; the book's Hebrew name | `[[Ps. 150:6]]` | Book Four's range waits for a note at Psalm 90; no setting gives a book's range (rule of 2026-12-05) |
+| The five books and their closing lines; the book's Hebrew name | `[[Ps. 150:6]]` | The book page's divisions give each book's range, and the note at 150:6 all five; no setting gives a book's range (rule of 2026-12-05) |
 | Psalms that are pairs or one poem (9–10; 20–21; 42–43) | the first of the pair | the second says what is its own |
 
 **Three habits of wording, the same in every psalm:** a rendering that is not the King James is introduced as “a modern translation” (one psalm, 32, names the New Revised Standard Version; the rest do not); a point that is the older commentary's alone is “one older reading”; an `explore` bullet points to scripture, and to a study only when it is especially good on this psalm.
