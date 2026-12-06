@@ -11,11 +11,6 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/3?lang=eng'
     quote: 'And all Israel from Dan even to Beer-sheba knew that Samuel was established to be a prophet of the Lord.'
   - where: setting
-    claim: 'The footnote to verse 9 points to Judg. 13:1'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/4?lang=eng'
-    quote: '9c “servants”: Judg. 13:1.'
-  - where: setting
     claim: 'The LORD delivered Israel into the hand of the Philistines forty years'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/judg/13?lang=eng'
@@ -35,21 +30,31 @@ claims:
     key: bd-ebenezer
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ebenezer?lang=eng'
     quote: 'The place had previously been the scene of two defeats (1 Sam. 4:1; 5:1); and in the account of these defeats it is called by the name it received later on.'
-  - where: setting
+  - where: thread
     claim: 'The ark stayed twenty years at Kirjath-jearim'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=eng'
     quote: 'while the ark abode in Kirjath-jearim, that the time was long; for it was twenty years'
   - where: thread
-    claim: 'The elders were right that the LORD was not with them; they sent for the ark to save them'
-    key: scripture-helps-ruth-samuel
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=eng'
-    quote: 'Because the Lord was not with them, the Israelites were defeated'
+    claim: 'The elders’ question is followed at once by sending for the ark, that it may save them'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/4?lang=eng'
+    quote: 'Wherefore hath the Lord smitten us to day before the Philistines? Let us fetch the ark of the covenant of the Lord out of Shiloh unto us'
   - where: thread
-    claim: 'Scripture Helps points from chapter 4 to 7:2–3'
-    key: scripture-helps-ruth-samuel
-    url: 'https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=eng'
-    quote: 'See 1 Samuel 7:2–3.'
+    claim: 'The psalm remembers the LORD forsaking Shiloh and giving his glory into the enemy’s hand'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/78?lang=eng'
+    quote: 'So that he forsook the tabernacle of Shiloh, the tent which he placed among men; And delivered his strength into captivity, and his glory into the enemy’s hand.'
+  - where: thread
+    claim: 'Samuel calls Israel to return to the LORD, who will deliver them from the Philistines'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=eng'
+    quote: 'If ye do return unto the Lord with all your hearts'
+  - where: setting
+    claim: 'Shiloh received the tabernacle'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/josh/18?lang=eng'
+    quote: 'set up the tabernacle of the congregation there'
   - where: section 2 plain
     claim: 'The elders were the leaders of the people, not necessarily the priesthood office'
     key: ot-seminary-lesson-83
