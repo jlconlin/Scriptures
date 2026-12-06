@@ -5,11 +5,6 @@ claims:
     key: bd-jeremiah
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng'
     quote: 'Prophecies under Jehoiakim (608–597), Jer. 7–20'
-  - where: 'setting'
-    claim: 'Verse 1 continues the threat of chapter 7: no place left to bury, corpses for birds and beasts'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/7?lang=eng'
-    quote: 'they shall bury in Tophet, till there be no place. And the carcases of this people shall be meat for the fowls of the heaven'
   - where: 'note 8:1 “Bones brought out of the graves”'
     claim: 'The enemies dragged the bones of kings, princes, priests, prophets out of graves and exposed them in the open air, the highest expression of hatred and contempt'
     key: ot-manual-23
@@ -251,7 +246,52 @@ claims:
     url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml'
     quote: '[7725]שׁ֚וּבוּ [1121 a]בָּנִ֣ים [7726]שׁוֹבָבִ֔ים [7495]אֶרְפָּ֖ה'
   - where: 'setting'
-    claim: 'D&C 45:2 takes up the words of verse 20 as a warning'
+    claim: 'Jehoiakim taxed the land to pay Pharaoh silver and gold'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=eng'
-    quote: 'in an hour when ye think not the summer shall be past, and the harvest ended, and your souls not saved.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=eng'
+    quote: 'And Jehoiakim gave the silver and the gold to Pharaoh; but he taxed the land to give the money according to the commandment of Pharaoh: he exacted the silver and the gold of the people of the land, of every one according to his taxation'
+  - where: 'setting'
+    claim: 'Judah under Egyptian domination for four years until Carchemish in 605'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'During the next four years (609–605 BC), Judah was under Egyptian domination until the Babylonian victory at Carchemish in 605.'
+  - where: 'setting'
+    claim: 'Chapter 7 ends with no place left to bury and corpses for birds and beasts'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/7?lang=eng'
+    quote: 'they shall bury in Tophet, till there be no place. And the carcases of this people shall be meat for the fowls of the heaven'
+  - where: 'thread'
+    claim: 'Hebrew shuv recurs in verses 4–6'
+    key: oshb-wlc
+    url: 'https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Jer.xml'
+    quote: 'אִם־[7725]יָשׁ֖וּב ... [7725]שׁוֹבְבָ֜ה ... [4878]מְשֻׁבָ֣ה ... [l/7725]לָ/שֽׁוּב׃ ... [7725]שָׁ֚ב'
+  - where: 'thread'
+    claim: 'BDB: shuv means turn back, return; used absolutely, repent'
+    key: bdb
+    url: 'https://biblehub.com/hebrew/7725.htm'
+    quote: 'שׁוּב1056 verb turn back, return … d. absolute repent'
+  - where: 'thread'
+    claim: 'They refuse to return (verse 5)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/8?lang=eng'
+    quote: 'they hold fast deceit, they refuse to return.'
+  - where: 'thread'
+    claim: 'No man repented, saying What have I done (verse 6)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/8?lang=eng'
+    quote: 'no man repented him of his wickedness, saying, What have I done?'
+  - where: 'thread'
+    claim: 'They healed the hurt slightly (verse 11)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/8?lang=eng'
+    quote: 'For they have healed the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace.'
+  - where: 'thread'
+    claim: 'The birds keep their seasons; my people know not the judgment of the Lord (verse 7)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/8?lang=eng'
+    quote: 'the turtle and the crane and the swallow observe the time of their coming; but my people know not the judgment of the Lord.'
+  - where: 'thread'
+    claim: 'Balm and physician in Gilead, yet no healing (verse 22)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/8?lang=eng'
+    quote: 'Is there no balm in Gilead; is there no physician there? why then is not the health of the daughter of my people recovered?'

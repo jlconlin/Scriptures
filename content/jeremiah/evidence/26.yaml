@@ -10,16 +10,21 @@ claims:
     key: bd-jeremiah
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng'
     quote: 'under Jehoiakim (608–597), Jer. 7–20'
-  - where: 'setting'
-    claim: 'The book is not in time order: chapter 25 is the fourth year of Jehoiakim, chapter 26:1–9 his first year'
-    key: ot-manual-24
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-24?lang=eng'
-    quote: 'The book of Jeremiah is not arranged chronologically. For example, Jeremiah 25 discusses the fourth year of the reign of Jehoiakim. Then, Jeremiah 26:1–9 discusses the first year of his reign.'
-  - where: 'setting'
-    claim: 'Chapter 26 records events before chapter 25 and helps explain why the judgment there is so certain; Urijah killed for a similar prophecy'
-    key: ot-seminary-guide-jer-25
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-student-study-guide-obs/the-book-of-jeremiah/jeremiah-25-26-rejecting-prophets-leads-to-captivity?lang=eng'
-    quote: 'We also read of a prophet named Urijah who was killed for delivering a similar prophecy. This fact helps explain why the judgment was so certain in chapter 25.'
+  - where: setting
+    claim: 'Josiah killed by Necho at Megiddo; Judah under Egypt for four years'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'Josiah was killed by Pharaoh Necho II at Meggido in 609 BC.'
+  - where: setting
+    claim: 'Judah under Egyptian domination 609–605'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'During the next four years (609–605 BC), Judah was under Egyptian domination until the Babylonian victory at Carchemish in 605.'
+  - where: setting
+    claim: 'Egypt set Jehoiakim on the throne'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'After Jehoahaz’s18 short three-month reign in 609, he was imprisoned in Necho’s headquarters in Riblah. Egypt then set Jehoiakim,19 brother of Jehoahaz, upon the throne'
   - where: 'note 26:1 “Early in Jehoiakim’s reign”'
     claim: '“The beginning” means only the earlier part of the reign, with no exact year'
     key: keil-jeremiah

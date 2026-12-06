@@ -1,15 +1,30 @@
 chapter: 25
 claims:
-  - where: setting
-    claim: Chapter heading of Jeremiah 25
+  - where: thread
+    claim: The chapter heading reads the end of the chapter as the latter days
     key: lds-scriptures
     url: https://www.churchofjesuschrist.org/study/scriptures/ot/jer/25?lang=eng
     quote: Captive Judah will serve Babylon for seventy years—Various nations will be overthrown—In the last days, all the inhabitants of the earth will be at war.
   - where: setting
-    claim: Chapter 25 discusses the fourth year of Jehoiakim; chapter 26 goes back in time (book not chronological)
-    key: ot-manual-24
-    url: https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-24?lang=eng
-    quote: The book of Jeremiah is not arranged chronologically. For example, Jeremiah 25discusses the fourth year of the reign of Jehoiakim. Then, Jeremiah 26:1–9discusses the first year of his reign.
+    claim: 'Nebuchadnezzar succeeded his father in 605 and invaded Palestine that year; Judah became part of Babylon''s domain about 604/603'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'Nebuchadnezzar (605–562) succeeded his father (Nabopolassar) shortly thereafter (605), and in that year Nebuchadnezzar and the Babylonians invaded the area of Palestine. Judah then became a part of their domain sometime around 604/603.'
+  - where: setting
+    claim: 'Judah had been an Egyptian vassal until Carchemish; Egypt set Jehoiakim on the throne'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'During his reign the Babylonians defeated the Egyptians at Carchemish (605 BC), up until which time Judah had been an Egyptian vassal.'
+  - where: setting
+    claim: 'Egypt set Jehoiakim on the throne'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'Egypt then set Jehoiakim,19 brother of Jehoahaz, upon the throne'
+  - where: thread
+    claim: 'The Lord sent His prophets rising early (verse 4)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/25?lang=eng'
+    quote: 'And the Lord hath sent unto you all his servants the prophets, rising early and sending them'
   - where: when
     claim: Babylon defeated the Egyptians at Carchemish in 605 B.C.; Judah became a vassal
     key: ot-manual-kings-g

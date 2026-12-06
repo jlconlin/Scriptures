@@ -1,20 +1,10 @@
 chapter: 34
 claims:
-  - where: 'setting'
-    claim: 'The Church chapter heading: Jeremiah prophesies the captivity of Zedekiah'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/34?lang=eng'
-    quote: 'Jeremiah prophesies the captivity of Zedekiah—The people of Judah will be removed into all the kingdoms of the earth.'
   - where: 'when'
     claim: 'Zedekiah reigned 597–586 B.C.; chapters 34–38 are narratives of the last times of the siege'
     key: bd-jeremiah
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng'
     quote: 'Prophecies under Zedekiah (597–586), Jer. 21–38'
-  - where: 'setting'
-    claim: 'Chapters 34–38 are narratives of the prophet and events in the last times of the siege'
-    key: bd-jeremiah
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng'
-    quote: '(d) Jer. 34–38, narratives of the treatment of the prophet and other events during the last times of the siege.'
   - where: 'note 34:1 “A siege with a pause in it”'
     claim: 'The siege began in Zedekiah’s ninth year, tenth month (the KJV spells the king Nebuchadrezzar here)'
     key: lds-scriptures
@@ -255,11 +245,6 @@ claims:
     key: gs-liberty
     url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/liberty?lang=eng'
     quote: 'Obedience to gospel principles frees a person from the spiritual bondage of sin (John 8:31–36).'
-  - where: 'setting'
-    claim: 'Lehi’s call came in Zedekiah’s first year, with many prophets warning of Jerusalem’s destruction'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/1?lang=eng'
-    quote: 'in the commencement of the first year of the reign of Zedekiah, king of Judah'
   - where: 'note 34:21 “Zedekiah’s sons”'
     claim: 'Nephi the son of Helaman: the sons of Zedekiah were slain except Mulek'
     key: lds-scriptures
@@ -310,8 +295,13 @@ claims:
     key: keil-jeremiah
     url: 'https://biblehub.com/commentaries/kad/jeremiah/34.htm'
     quote: 'Thus are explained the phrases used to signify the making of a covenant. כּרת בּרית, to cut a covenant'
-  - where: 'setting'
-    claim: 'Jeremiah gave Zedekiah the message of the city’s fall more than once (21:10)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/21?lang=eng'
-    quote: 'it shall be given into the hand of the king of Babylon, and he shall burn it with fire.'
+  - where: thread
+    claim: The Hebrew word for liberty in 34:8, 15, 17 is deror
+    key: bdb
+    url: 'https://biblehub.com/hebrew/1865.htm'
+    quote: 'Jeremiah 34:8,15,17 all reference to liberty of Sabbatical year; Jeremiah 34:17 (iron.) lo ! I proclaim to you liberty unto the sword'
+  - where: 'note 34:1 “A siege with a pause in it”'
+    claim: 'Chapters 34–38 are narratives of events in the last times of the siege'
+    key: bd-jeremiah
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng'
+    quote: '(d) Jer. 34–38, narratives of the treatment of the prophet and other events during the last times of the siege.'

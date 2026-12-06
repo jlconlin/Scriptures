@@ -5,21 +5,6 @@ claims:
     key: ot-manual-24
     url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-24?lang=eng'
     quote: 'He wrote down his oracles for the first and second scrolls in 605/4 B.C.'
-  - where: 'setting'
-    claim: 'The Church heading summarizes the chapter as a promise that Baruch’s life will be preserved'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/45?lang=eng'
-    quote: 'Jeremiah promises Baruch that his life will be preserved.'
-  - where: 'setting'
-    claim: 'The chapter is a kind of appendix that belongs with chapter 36'
-    key: ot-manual-24
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-kings-malachi/chapter-24?lang=eng'
-    quote: 'The passage is a kind of appendix that belongs with ch. 36, and is valuable for insight it gives into Baruch’s own life.'
-  - where: 'thread'
-    claim: 'Church seminary materials read the chapter as the Lord’s encouragement to a discouraged Baruch'
-    key: ot-seminary-teacher-137
-    url: 'https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-teacher-manual/introduction-to-the-book-of-jeremiah/lesson-137-jeremiah-42-52?lang=eng'
-    quote: 'Jeremiah’s scribe, Baruch, felt discouraged, and the Lord sent him a message of encouragement through Jeremiah.'
   - where: 'note 45:1 “Baruch, Jeremiah’s scribe”'
     claim: 'Baruch means “Blessed”; he was Jeremiah’s scribe and was taken to Egypt'
     key: bd-baruch
@@ -140,11 +125,6 @@ claims:
     key: bd-jeremiah
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng'
     quote: 'Jer. 46–51 , prophecies against foreign nations.'
-  - where: 'setting'
-    claim: 'Chapters 39–44 tell the prophet’s history after the fall of the city; 46–51 are against foreign nations'
-    key: bd-jeremiah
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng'
-    quote: 'Jer. 39–44 , the prophet’s history and other events after the fall of the city. Jer. 46–51 , prophecies against foreign nations.'
   - where: 'note 45:4 “The words of Jeremiah’s call”'
     claim: 'Jer. 45:4 uses banah, “I have built” (Strong’s 1129)'
     key: biblehub-interlinear
@@ -165,13 +145,48 @@ claims:
     key: biblehub-interlinear
     url: 'https://biblehub.com/interlinear/jeremiah/1-10.htm'
     quote: 'וְלִנְטֽוֹעַ'
-  - where: 'setting'
-    claim: 'The chapter stands as an appendix to the prophecies concerning Judah and Israel'
-    key: keil-jeremiah
-    url: 'https://biblehub.com/commentaries/kad/jeremiah/45.htm'
-    quote: 'the position occupied by this chapter in the collection shows that this message of comfort to Baruch was added as an appendix to those predictions of Jeremiah which concern Judah and Israel.'
   - where: 'note 45:5 “Great things in a falling world”'
     claim: '“All flesh” is the whole of humanity, as in Jer. 25:31; the sentence is the one announced in Jer. 25'
     key: keil-jeremiah
     url: 'https://biblehub.com/commentaries/kad/jeremiah/45.htm'
     quote: '"upon all flesh," Jeremiah 45:5, i.e., the whole of humanity, as in Jeremiah 25:31. The sentence is passed on all the earth, in accordance with the announcement made in Jeremiah 25:15.'
+  - where: 'setting'
+    claim: 'Egypt set Jehoiakim on the throne'
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'Egypt then set Jehoiakim,19 brother of Jehoahaz, upon the throne'
+  - where: 'setting'
+    claim: 'Judah had been Egypt''s vassal''
+    key: schade-kingdom-judah
+    url: 'https://scripturecentral.org/archive/books/book-chapter/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period'
+    quote: 'up until which time Judah had been an Egyptian vassal.20 Nebuchadnezzar (605–562) succeeded his father (Nabopolassar) shortly thereafter (605), and in that year Nebuchadnezzar and the Babylonians invaded the area of Palestine.'
+  - where: 'setting'
+    claim: 'Baruch wrote in a scroll all the words spoken against Israel, Judah and the nations since Josiah'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/36?lang=eng'
+    quote: 'write therein all the words that I have spoken unto thee against Israel, and against Judah, and against all the nations, from the day I spake unto thee, from the days of Josiah, even unto this day.'
+  - where: 'thread'
+    claim: 'The Lord speaks in the first person of breaking down what He built and plucking up what He planted'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/45?lang=eng'
+    quote: 'Behold, that which I have built will I break down, and that which I have planted I will pluck up, even this whole land.'
+  - where: 'thread'
+    claim: 'The Church edition links 45:4 to Jeremiah''s call in Jer. 1:10'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/45?lang=eng'
+    quote: 'Jer. 1:10 . Jer. 31:28'
+  - where: 'thread'
+    claim: 'When judgment comes on all, Baruch must not make great demands but be content with his life'
+    key: keil-jeremiah
+    url: 'https://biblehub.com/commentaries/kad/jeremiah/45.htm'
+    quote: 'When the whole world is visited with judgment, an individual man must not make great demands, but be content with saving his life.'
+  - where: 'thread'
+    claim: 'Life for a prey means the life shall be spared'
+    key: bdb
+    url: 'https://biblehub.com/hebrew/7998.htm'
+    quote: 'i.e. life shall be spared, Jeremiah 21:9 ; Jeremiah 38:2 ; Jeremiah 39:18 , compare Jeremiah 45:5'
+  - where: 'setting'
+    claim: 'In Jehoiakim''s fourth year Nebuchadrezzar smote Pharaoh-necho''s army at Carchemish'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=eng'
+    quote: 'Against Egypt, against the army of Pharaoh-necho king of Egypt, which was by the river Euphrates in Carchemish, which Nebuchadrezzar king of Babylon smote in the fourth year of Jehoiakim'
