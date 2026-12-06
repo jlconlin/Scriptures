@@ -19,6 +19,31 @@ claims:
 
   # ---- setting ----
   - where: 'setting'
+    claim: 'Judea a province from AD 6 under prefects appointed by the emperor'
+    key: trotter-judea-province
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66'
+    quote: 'By the time Judea was made a province in AD 6, governors, known as prefects (Lat. praefectus), were appointed by the emperor'
+  - where: 'setting'
+    claim: 'Pilate’s headquarters at Caesarea; generally in Jerusalem at feast time'
+    key: bd-pilate
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pilate?lang=eng'
+    quote: 'Roman prefect in Judea, A.D. 26–36 (Luke 3:1). His headquarters were at Caesarea, but he was generally present in Jerusalem at feast time.'
+  - where: 'setting'
+    claim: 'The temple was still being built all through the Lord’s life'
+    key: bd-temple-of-herod
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/temple-of-herod?lang=eng'
+    quote: 'The work was proceeding all through our Lord’s earthly life, and the design was not complete till the year A.D. 64, only six years before the temple’s final destruction.'
+  - where: 'setting'
+    claim: 'Josephus: the temple looked like a snow-clad mountain'
+    key: seely-temple-herod
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/temple-herod'
+    quote: 'To approaching strangers it appeared from a distance like a snow-clad mountain; for all that was not over laid with gold was of purest white'
+  - where: 'setting'
+    claim: 'The Mount of Olives lies east of Jerusalem across the Kidron'
+    key: bd-olives-mount-of
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/olives-mount-of?lang=eng'
+    quote: 'A limestone hill east of Jerusalem, with the Kidron valley lying between.'
+  - where: 'setting'
     claim: 'Last week of His ministry; Olivet Discourse; D&C 45 is in large part a fourth narration; the next day, 8 March 1831, the New Testament was begun'
     key: jackson-sign-thy-coming
     url: 'https://rsc.byu.edu/understanding-joseph-smiths-translation-bible/what-sign-thy-coming'
@@ -33,22 +58,12 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=eng'
     quote: 'Revelation given through Joseph Smith the Prophet to the Church, at Kirtland, Ohio, March 7, 1831.'
-  - where: 'setting'
-    claim: 'Herod’s temple was begun in 20 B.C.'
-    key: ogden-prophecies-jsm
-    url: 'https://rsc.byu.edu/vol-3-no-1-2002/prophecies-promises-joseph-smith-matthew'
-    quote: 'The Temple of Herod was constructed beginning in 20 B.C. with the help of ten thousand workmen.'
-  - where: 'setting'
-    claim: 'Date of the revision: between mid-April and mid-June 1831'
-    key: jackson-jst-new-testament
-    url: 'https://rsc.byu.edu/new-testament-history-culture-society/joseph-smiths-translation-new-testament'
-    quote: 'Sometime between mid-April and mid-June 1831, the Prophet and his scribe Sidney Rigdon revised the chapter'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'Joseph Smith heavily revised Matthew 24, adding phrases and rearranging verses'
     key: church-history-topics-jst
     url: 'https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-translation-of-the-bible?lang=eng'
     quote: 'Joseph heavily revised some passages, such as Matthew 24, adding phrases, rearranging verses, and making other significant changes.'
-  - where: 'setting'
+  - where: 'thread'
     claim: 'The revision has a third more material than Matthew 24'
     key: ogden-prophecies-jsm
     url: 'https://rsc.byu.edu/vol-3-no-1-2002/prophecies-promises-joseph-smith-matthew'
@@ -63,11 +78,6 @@ claims:
     key: jackson-jst-new-testament
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/joseph-smiths-translation-new-testament'
     quote: 'When he compiled his mission booklet that year, The Pearl of Great Price, he included it among the other selections. In 1880, when a newly revised edition was canonized, Joseph Smith’s translation of Matthew 24 was accepted'
-  - where: 'setting'
-    claim: 'Titled Joseph Smith—Matthew in 1981'
-    key: jackson-sign-thy-coming
-    url: 'https://rsc.byu.edu/understanding-joseph-smiths-translation-bible/what-sign-thy-coming'
-    quote: 'In the 1981 edition of the Pearl of Great Price it was given the title “Joseph Smith—Matthew.”'
 
   - where: 'setting'
     claim: 'Sometime in the following weeks he arrived at Matthew 24'
