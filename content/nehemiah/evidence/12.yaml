@@ -10,31 +10,16 @@ claims:
     key: bible-chron-ot
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng'
     quote: '341 | Jaddua, high priest.'
-  - where: 'setting'
-    claim: 'The lists of chapter 12 are connected with Nehemiah''s register of 7:5, made partly earlier and partly later, and come before the dedication of the wall'
-    key: keil-nehemiah
-    url: 'https://biblehub.com/commentaries/kad/nehemiah/12.htm'
-    quote: 'These different lists are, in point of fact, all connected with the genealogical register of the Israelite population of the whole province, taken by Nehemiah (Nehemiah 7:5) … though the lists of the orders of priests and Levites in the present chapter were made partly at an earlier, and partly at a subsequent period.'
-  - where: 'setting'
-    claim: 'Verses 1–9 list the priests and Levites who came with Zerubbabel'
-    key: ludlow-nehemiah-minute
-    url: 'https://scripturecentral.org/archive/books/book-chapter/nehemiah-1-13'
-    quote: 'An initial list of priests and Levites who came up with Zerubbabel covers the first nine verses.'
-  - where: 'setting'
-    claim: 'The high priests of verses 10–11 continue the list of 1 Chronicles 6:3–15'
-    key: ludlow-nehemiah-minute
-    url: 'https://scripturecentral.org/archive/books/book-chapter/nehemiah-1-13'
-    quote: 'This list of high priests is a continuation of the list in 1 Chronicles 6:3–15, extending it down to this later time period.'
-  - where: 'setting'
+  - where: 'when'
     claim: 'The decree of Cyrus for the return is dated 537 B.C.'
     key: bible-chron-ot
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng'
     quote: '537 | Decree of Cyrus for the return of the Jews.'
   - where: 'setting'
-    claim: 'Eliashib is dated 453 B.C.'
-    key: bible-chron-ot
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng'
-    quote: '453 | Eliashib, high priest.'
+    claim: 'Judea was a subject province of Persia until 334 B.C., when it passed to Alexander the Great'
+    key: bd-persia
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng'
+    quote: 'Judea was a subject province to the Persian Empire from 530 until 334 B.C., when it passed, along with the other provinces of that empire, into the hands of Alexander the Great.'
   - where: 'setting'
     claim: 'Jaddua is dated 341 B.C.'
     key: bible-chron-ot
@@ -45,21 +30,11 @@ claims:
     key: bible-chron-ot
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng'
     quote: 'Darius Ⅲ (Neh. 12:22).'
-  - where: 'setting'
-    claim: 'Eliashib the high priest built the sheep gate'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/neh/3?lang=eng'
-    quote: 'Then Eliashib the high priest rose up with his brethren the priests, and they builded the sheep gate'
-  - where: 'setting'
-    claim: 'Verse 27 picks up the story from 7:5'
-    key: ludlow-nehemiah-minute
-    url: 'https://scripturecentral.org/archive/books/book-chapter/nehemiah-1-13'
-    quote: 'This section picks up the story from Nehemiah 7:5 with the dedication of the Jerusalem wall.'
-  - where: 'setting'
-    claim: 'Nehemiah uses the first person in verses 31, 38 and 40 only of what he appointed or of his own place'
-    key: keil-nehemiah
-    url: 'https://biblehub.com/commentaries/kad/nehemiah/12.htm'
-    quote: 'only using the first (Nehemiah 12:31, Nehemiah 12:38, Nehemiah 12:40) person when speaking of what was appointed by himself, or of his own position.'
+  - where: 'thread'
+    claim: 'The priestly houses served the temple by courses, each a week at a time'
+    key: bd-priests
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/priests?lang=eng'
+    quote: 'David divided the priestly families into twenty-four courses. Four only returned from the captivity, and these were again subdivided into twenty-four. Each course officiated for a week at a time'
   - where: 'thread'
     claim: 'The joy of the day was the joy God had given by the success of building the wall'
     key: keil-nehemiah
