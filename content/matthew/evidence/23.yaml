@@ -6,15 +6,25 @@ claims:
     url: 'https://rsc.byu.edu/greater-love-hath-no-man/tuesday'
     quote: 'The first part of the day was spent again in the temple courts, where the Jerusalem authorities engaged in debates with Jesus … After denouncing their hypocrisy and contrasting them unfavorably with a poor widow, Jesus lamented over the fate of Jerusalem before leaving the temple'
   - where: setting
-    claim: 'The chapter follows the questions put to Jesus in the temple; after the lament He leaves for the Mount of Olives and the prophecy of the city’s destruction'
-    key: huntsman-tuesday
-    url: 'https://rsc.byu.edu/greater-love-hath-no-man/tuesday'
-    quote: 'Jesus lamented over the fate of Jerusalem before leaving the temple and the city for the Mount of Olives, where he delivered a prophecy of its coming destruction and the future end of the world to his closest disciples.'
+    claim: 'Josephus: the Sadducees persuade only the rich; the Pharisees have the multitude on their side'
+    key: josephus-antiquities
+    url: 'https://penelope.uchicago.edu/josephus/ant-13.html'
+    quote: 'While the Sadducees are able to persuade none but the rich; and have not the populace obsequious to them: but the Pharisees have the multitude on their side.'
   - where: setting
-    claim: 'Mark and Luke have a brief condemnation of the scribes; Matthew expands it, extends it to the Pharisees and adds the woes'
+    claim: 'Scribes were as a rule Pharisees'
+    key: bd-scribe
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/scribe?lang=eng'
+    quote: 'As a rule they were Pharisees (Mark 2:16; Acts 23:9), though there were also Sadducean scribes.'
+  - where: setting
+    claim: 'The council of 71 was drawn from chief priests, scribes and elders'
+    key: bd-sanhedrin
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/sanhedrin?lang=eng'
+    quote: 'It consisted of 71 members and had an aristocratic character, being drawn from the three classes of chief priests, scribes, and elders.'
+  - where: setting
+    claim: 'The chapter comes at the end of the day of debates with the Jerusalem authorities in the temple courts'
     key: huntsman-tuesday
     url: 'https://rsc.byu.edu/greater-love-hath-no-man/tuesday'
-    quote: 'he proceeded to roundly condemn the aggrandizement of the experts at the law (Mark 12:38–40; parallel Luke 20:45‒47). Matthew’s account not only expands the indictment but also extends it to the Pharisees and adds seven damning “woes”'
+    quote: 'The first part of the day was spent again in the temple courts, where the Jerusalem authorities engaged in debates with Jesus'
   - where: setting
     claim: 'Matthew is harsher toward the Jewish leaders than any other Gospel, yet his Jesus never speaks against the law of Moses'
     key: griffin-matthew-portrayal
@@ -25,21 +35,6 @@ claims:
     key: strathearn-matthew-editor
     url: 'https://rsc.byu.edu/how-new-testament-came-be/matthew-editor-life-teachings-jesus'
     quote: 'In Matthew’s editorial passages the synagogue is always referred to as “their” synagogue (Matthew 4:23; 9:35; 12:9; 13:54) or “your” synagogue (Matthew 23:34).[10] Thus the synagogue stood in some tension with the church.'
-  - where: setting
-    claim: 'Luke records similar sayings at a Pharisee’s table earlier'
-    key: lane-hostility
-    url: 'https://rsc.byu.edu/celebrating-easter/hostility-toward-jesus-prelude-passion'
-    quote: 'A similar incident is recorded in Luke 11 in which the questioning of Jesus’s practice is then turned around and He calls the Pharisees’ vision of holiness into question.'
-  - where: setting
-    claim: 'Luke records the lament over Jerusalem on an earlier occasion'
-    key: ellicott-matthew
-    url: 'https://biblehub.com/commentaries/ellicott/matthew/23.htm'
-    quote: 'The lamentation had been uttered once before (Luke 13:34-35)'
-  - where: setting
-    claim: 'Jesus spoke primarily to the disciples, in the hearing of the multitude, then turned to the rulers'
-    key: talmage-jesus-christ-31
-    url: 'https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-31?lang=eng'
-    quote: 'Addressing Himself primarily to the disciples, yet speaking in the hearing of the multitude, He directed the attention of all to the scribes and Pharisees'
   - where: thread
     claim: 'The Pharisees sought to bring the temple’s holiness into every home'
     key: lane-hostility
@@ -300,11 +295,6 @@ claims:
     key: faust-weightier-matters
     url: 'https://www.churchofjesuschrist.org/study/ensign/1997/11/the-weightier-matters-of-the-law-judgment-mercy-and-faith?lang=eng'
     quote: 'The Savior taught that judgment, mercy, and faith are the “weightier matters of the law.”'
-  - where: setting
-    claim: 'Joseph Smith’s revision of the Mount of Olives discourse begins with Matthew 23:39'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/pgp/js-m/1?lang=eng'
-    quote: 'For I say unto you, that ye shall not see me henceforth and know that I am he of whom it is written by the prophets, until ye shall say: Blessed is he who cometh in the name of the Lord, in the clouds of heaven'
   - where: 'note 23:38 “The house left, until He comes again”'
     claim: 'The Joseph Smith Translation lengthens the verse into a prophecy of the coming in glory, as the opening of Joseph Smith—Matthew'
     key: lds-scriptures
