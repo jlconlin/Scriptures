@@ -1,6 +1,6 @@
 # The map of guide 5, Babylon and the Exile (scripts/map.mjs; DEVELOPMENT.md, “Maps”).
 title: Judah between Egypt and Babylon, about 650–539 BC
-box: [30.6, 29.4, 49.6, 37.6]   # west, south, east, north
+box: [30.6, 28.6, 49.6, 37.6]   # west, south, east, north
 width: 600
 riverRank: 9
 places:
@@ -19,6 +19,7 @@ places:
   - { name: Hamath, find: Hamath 1, dx: 6, dy: -3 }
   - { name: Anathoth, bd: none, dx: 6, dy: -8, small: true }
   - { name: Tahpanhes, bd: none, dx: 7, dy: 4 }
+  - { name: Teman, bd: none, dx: 6, dy: 2, small: true }
 labels:
   - { text: Great Sea, at: [32.6, 34.2], class: m-sea-label }
   - { text: EGYPT, at: [31.6, 29.8], class: m-empire , ancient: Egypt, bd: egypt }
@@ -27,10 +28,12 @@ labels:
   - { text: MEDIA, at: [47.8, 35.6], class: m-empire , ancient: Media }
   - { text: ELAM, at: [48.3, 32.9], class: m-region , ancient: Elam }
   - { text: JUDAH, at: [35.1, 30.75], class: m-region }
-  - { text: EDOM, at: [35.7, 30.3], class: m-region , ancient: Edom }
+  - { text: EDOM, at: [35.8, 29.85], class: m-region , ancient: Edom }
   - { text: AMMON, at: [38.3, 32.0], class: m-region , ancient: Ammon }
   - { text: MOAB, at: [36.6, 31.1], class: m-region, ancient: [Moab 1, Moab 2], name: Moab }
   - { text: LEBANON, at: [36.2, 34.0], class: m-region, ancient: Lebanon, name: Lebanon }
   - { text: Euphrates, at: [40.4, 35.15], class: m-river-label }
   - { text: Tigris, at: [44.4, 34.6], class: m-river-label }
+  - { text: Wilderness of Paran, at: [33.9, 29.5], class: m-small, ancient: [Mount Paran], name: Paran, bd: paran }
+  - { text: MIDIAN, at: [35.7, 28.95], class: m-region, ancient: [Midian, Cushan], name: Midian }
   - { text: Syrian Desert, at: [39.6, 32.6], class: m-small }
