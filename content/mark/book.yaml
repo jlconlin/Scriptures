@@ -6,6 +6,9 @@ slug: mark
 order: 21
 abbr: mark               # [[Mark 1:1]] links here
 gospelLibrary: nt/mark
+# The chapters' period: the guide their Context link opens (content/volumes/new-testament/periods.yaml)
+periods:
+  - { chapters: 1-16, period: gospels }
 eyebrow: The New Testament
 heroQuote:
   text: '“Truly this man was the Son of God.”'

@@ -1,0 +1,5 @@
+# The New Testament's periods, for the Context link on a chapter, as the Old Testament's are (content/volumes/old-testament/periods.yaml).
+# A book names its chapters' period in its book.yaml (`periods:`). The Gospels' Context link opens The Land of the Gospels,
+# whose map then shows the places the chapter names (author, 2026-12-08: “the gospels definitely need a context link”).
+# These are not listed as a group of period guides on the Guides page, as the Old Testament's are; only the link uses them.
+gospels: { title: The Land of the Gospels, guide: /new-testament/guides/the-land/ }

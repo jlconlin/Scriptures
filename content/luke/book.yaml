@@ -6,6 +6,9 @@ slug: luke
 order: 22
 abbr: luke               # [[Luke 1:1]] links here
 gospelLibrary: nt/luke
+# The chapters' period: the guide their Context link opens (content/volumes/new-testament/periods.yaml)
+periods:
+  - { chapters: 1-24, period: gospels }
 eyebrow: The New Testament
 heroQuote:
   text: '“For the Son of man is come to seek and to save that which was lost.”'

@@ -6,6 +6,9 @@ slug: matthew
 order: 20
 abbr: matt               # [[Matt. 1:23]] links here
 gospelLibrary: nt/matt
+# The chapters' period: the guide their Context link opens (content/volumes/new-testament/periods.yaml)
+periods:
+  - { chapters: 1-28, period: gospels }
 eyebrow: The New Testament
 heroQuote:
   text: '“Thou art the Christ, the Son of the living God.”'

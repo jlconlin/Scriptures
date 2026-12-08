@@ -197,8 +197,11 @@ export async function build({ quiet = false } = {}) {
   const rand = random();
 
   const sources = await readYaml(r('content/sources.yaml'));
-  // The Old Testament's periods, which a chapter's Context link opens (content/volumes/old-testament/CONTEXT.md).
+  // The Old Testament's periods, which a chapter's Context link opens (content/volumes/old-testament/CONTEXT.md), and
+  // the New Testament's, which only the link uses (the Gospels open The Land of the Gospels); `periods` alone orders the
+  // Old Testament's period guides on its Guides page.
   const periods = await readYaml(r('content/volumes/old-testament/periods.yaml'));
+  const allPeriods = { ...periods, ...(await readYaml(r('content/volumes/new-testament/periods.yaml'))) };
   const books = (await discoverBooks(ROOT)).filter((b) => (b.status ?? 'live') === 'live' || PREVIEW);
   siteBooks = books;
   if (!books.length) throw new Error('No books: expected content/<slug>/book.yaml and content/<slug>/chapters/');
@@ -272,17 +275,17 @@ export async function build({ quiet = false } = {}) {
     book.place = placeOf(book.abbr);
     // A chapter's period, from the ranges in book.yaml's `periods:`: the guide its Context link opens. A range may name
     // a guide of its own (`guide:`); otherwise the period's guide, or until that is written the timeline at its era.
-    for (const p of book.periods ?? []) if (!periods[p.period]) book.warn(`periods: unknown period “${p.period}” (content/volumes/old-testament/periods.yaml)`);
-    // An Old Testament chapter with no period, and no `noPeriod:` range saying why, is warned about, so a new book
+    for (const p of book.periods ?? []) if (!allPeriods[p.period]) book.warn(`periods: unknown period “${p.period}” (content/volumes/<volume>/periods.yaml)`);
+    // An Old or New Testament chapter with no period, and no `noPeriod:` range saying why, is warned about, so a new book
     // is not left without its Context link (DEVELOPMENT.md, “Adding a new book”).
     const inRange = (list, n) => (list ?? []).find((x) => { const [a, b = a] = String(x.chapters).split(/[-–]/).map(Number); return n >= a && n <= b; });
-    if (book.place.vol === 'ot') {
+    if (book.place.vol === 'ot' || book.place.vol === 'nt') {
       const missing = book.chapters.map((c) => c.chapter ?? c).filter((n) => typeof n === 'number' && !inRange(book.periods, n) && !inRange(book.noPeriod, n));
       if (missing.length) book.warn(`chapters with no period for their Context link (give \`periods:\` or \`noPeriod:\` in book.yaml): ${missing.length > 6 ? `${missing.slice(0, 6).join(', ')}…` : missing.join(', ')}`);
     }
     book.periodOf = (n) => {
       const p = (book.periods ?? []).find((x) => { const [a, b = a] = String(x.chapters).split(/[-–]/).map(Number); return n >= a && n <= b; });
-      const era = p && periods[p.period];
+      const era = p && allPeriods[p.period];
       return era ? { title: era.title, href: p.guide ?? era.guide ?? `/old-testament/guides/israels-story/#${era.timeline}` } : null;
     };
     if (!book.place) throw new Error(`content/${book.slug}/book.yaml: abbr “${book.abbr}” is not a book of the standard works (see src/lib/refs.mjs)`);

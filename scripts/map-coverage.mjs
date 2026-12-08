@@ -3,7 +3,7 @@
 //
 //   node scripts/map-coverage.mjs [map name …]     (default: every period map; a map's name is its guide's slug)
 //
-// Reads content/volumes/old-testament/periods.yaml, each book's `periods:`, the maps' <name>.places.json (from
+// Reads content/volumes/old-testament/periods.yaml and new-testament/periods.yaml, each book's `periods:`, the maps' <name>.places.json (from
 // scripts/map.mjs), and OpenBible's ancient places (.cache/geo/openbible-ancient.jsonl), which lists the verses that
 // mean each place. A place OpenBible gives no location for is listed as “no location”.
 import { readFile, readdir } from 'node:fs/promises';
@@ -13,9 +13,12 @@ import YAML from 'yaml';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const r = (...p) => path.join(ROOT, ...p);
-const OSIS = { genesis: 'Gen', exodus: 'Exod', leviticus: 'Lev', numbers: 'Num', deuteronomy: 'Deut', joshua: 'Josh', judges: 'Judg', ruth: 'Ruth', '1-samuel': '1Sam', '2-samuel': '2Sam', '1-kings': '1Kgs', '2-kings': '2Kgs', ezra: 'Ezra', nehemiah: 'Neh', esther: 'Esth', isaiah: 'Isa', jeremiah: 'Jer', lamentations: 'Lam', ezekiel: 'Ezek', daniel: 'Dan', hosea: 'Hos', joel: 'Joel', amos: 'Amos', obadiah: 'Obad', jonah: 'Jonah', micah: 'Mic', nahum: 'Nah', habakkuk: 'Hab', zephaniah: 'Zeph', haggai: 'Hag', zechariah: 'Zech', malachi: 'Mal' };
+const OSIS = { genesis: 'Gen', exodus: 'Exod', leviticus: 'Lev', numbers: 'Num', deuteronomy: 'Deut', joshua: 'Josh', judges: 'Judg', ruth: 'Ruth', '1-samuel': '1Sam', '2-samuel': '2Sam', '1-kings': '1Kgs', '2-kings': '2Kgs', ezra: 'Ezra', nehemiah: 'Neh', esther: 'Esth', isaiah: 'Isa', jeremiah: 'Jer', lamentations: 'Lam', ezekiel: 'Ezek', daniel: 'Dan', hosea: 'Hos', joel: 'Joel', amos: 'Amos', obadiah: 'Obad', jonah: 'Jonah', micah: 'Mic', nahum: 'Nah', habakkuk: 'Hab', zephaniah: 'Zeph', haggai: 'Hag', zechariah: 'Zech', malachi: 'Mal', matthew: 'Matt', mark: 'Mark', luke: 'Luke', john: 'John' };
 
-const periods = YAML.parse(await readFile(r('content/volumes/old-testament/periods.yaml'), 'utf8'));
+const periods = {};
+for (const vol of ['old-testament', 'new-testament']) {
+  for (const [k, p] of Object.entries(YAML.parse(await readFile(r('content/volumes', vol, 'periods.yaml'), 'utf8')))) periods[k] = { ...p, vol };
+}
 const mapOf = Object.fromEntries(Object.entries(periods).filter(([, p]) => p.guide).map(([k, p]) => [k, p.guide.split('/').filter(Boolean).pop()]));
 const wanted = process.argv.slice(2);
 const ancient = (await readFile(r('.cache/geo/openbible-ancient.jsonl'), 'utf8')).trim().split('\n').map((l) => JSON.parse(l));
@@ -30,8 +33,9 @@ const located = new Set(ancient.filter((a) => (a.identifications ?? []).length).
 
 for (const [period, map] of Object.entries(mapOf)) {
   if (wanted.length && !wanted.includes(map)) continue;
-  const file = r('content/volumes/old-testament/maps', `${map}.places.json`);
-  if (!existsSync(file)) { console.log(`${map}: no places data (run scripts/map.mjs old-testament ${map})`); continue; }
+  const vol = periods[period].vol;
+  const file = r('content/volumes', vol, 'maps', `${map}.places.json`);
+  if (!existsSync(file)) { console.log(`${map}: no places data (run scripts/map.mjs ${vol} ${map})`); continue; }
   const places = JSON.parse(await readFile(file, 'utf8'));
   const counts = { chapters: 0, lit: 0, missed: 0 };
   const unmapped = new Map(); // place id -> chapters

@@ -6,6 +6,9 @@ slug: john
 order: 23
 abbr: john               # [[John 1:1]] links here
 gospelLibrary: nt/john
+# The chapters' period: the guide their Context link opens (content/volumes/new-testament/periods.yaml)
+periods:
+  - { chapters: 1-21, period: gospels }
 eyebrow: The New Testament
 heroQuote:
   text: '“I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live.”'
