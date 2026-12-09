@@ -62,7 +62,7 @@ const NOT_READABLE = ['oswalt', 'blenkinsopp', 'childs', 'paul-40-66', 'westerma
 
 // The Church's teaching manuals are finders, never sources (author, 2026-11-17: “all those manuals are finders
 // not primary source material”). A source is one when its pub in sources.yaml names one of these.
-const FINDER_PUB = /Come, Follow Me|Scripture Helps|Seminary|Institute|Student Manual|Gospel Doctrine|Study Guide/i;
+const FINDER_PUB = /Come, Follow Me|Scripture Helps|Seminary|Institute Teacher Manual|Student Manual|Gospel Doctrine|Study Guide/i;
 const CHURCH_HOSTS = ['churchofjesuschrist.org', 'josephsmithpapers.org', 'speeches.byu.edu'];
 
 // Notes that point to another note: “the note on [[Gen. 11:3]]”, “notes at [[Jer. 25:15]]”, “the note on verse 5” (this chapter).
