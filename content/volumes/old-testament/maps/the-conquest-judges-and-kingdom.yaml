@@ -6,7 +6,7 @@ box: [34.15, 31.05, 36.6, 33.35]   # west, south, east, north
 width: 600
 riverRank: 9
 places:
-  - { name: Jerusalem, home: true, ancient: [Jerusalem, Zion, Mount Zion], dx: 8, dy: 18 }
+  - { name: Jerusalem, home: true, ancient: [Jerusalem, Zion, Mount Zion, City of David], dx: 8, dy: 18, near: [Mount of Olives, Gethsemane, Golgotha, Siloam, Kidron, Valley of Hinnom, Topheth, Ophel, Millo, En-rogel, Gihon 2, Valley of Rephaim, Valley of Jehoshaphat, Bethesda, Solomon’s Portico, Gabbatha, Akeldama, House of the Forest of Lebanon, Upper Pool, Lower Pool, Old Pool, Tower of Hananel, Tower of the Hundred, Tower of the Ovens, Beautiful Gate, Benjamin Gate, Corner Gate, Dung Gate, East Gate, Ephraim Gate, Fish Gate, Fountain Gate, Gate of the Foundation, Gate of the Guard, Gate of Yeshanah, Horse Gate, Middle Gate, Muster Gate, New Gate, North Gate, Potsherd Gate, Sheep Gate, Valley Gate, Water Gate] }
   - { name: Jericho, find: Jericho 1, dx: 8, dy: -4 }
   - { name: Gilgal, find: Gilgal 1, dx: 8, dy: 11, small: true }
   - { name: Ai, bd: none, find: Ai 1, dx: 8, dy: 7, small: true }
@@ -33,8 +33,16 @@ places:
   - { name: Tyre, dx: -6, dy: 4 }
   - { name: Mahanaim, bd: none, dx: 7, dy: 4, small: true }
   - { name: Jabesh-gilead, bd: jabesh, dx: 7, dy: 4, small: true }
+  - { name: Mount Carmel, at: [35.03, 32.73], ancient: Mount Carmel, bd: carmel, dx: -6, dy: 4, small: true }
+  - { name: Jezreel, find: Jezreel 2, dx: 7, dy: 4, small: true }
+  - { name: Beth-shan, bd: beth-shan, dx: 7, dy: 0, small: true }
+  - { name: Gezer, bd: none, dx: -6, dy: 4, small: true }
+  - { name: Lachish, dx: 7, dy: 4, small: true }
+  - { name: Debir, bd: none, find: Debir 1, dx: 7, dy: 4, small: true }
+  - { name: Heshbon, bd: none, dx: 7, dy: 4, small: true }
+  - { name: Rabbah, bd: none, find: Rabbah 1, dx: 7, dy: 4, small: true }
 labels:
-  - { text: Great Sea, at: [34.45, 32.45], class: m-sea-label }
+  - { text: Great Sea, at: [34.45, 32.45], class: m-sea-label, ancient: Great Sea, bd: none }
   - { text: PHILISTIA, ancient: Philistia, bd: philistines, at: [34.45, 31.6], class: m-region }
   - { text: GILEAD, ancient: Gilead 1, at: [36.05, 32.25], class: m-region }
   - { text: AMMON, ancient: Ammon, at: [36.25, 31.85], class: m-region }

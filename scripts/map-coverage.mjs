@@ -50,14 +50,16 @@ for (const [period, map] of Object.entries(mapOf)) {
       for (let c = a; c <= b; c++) {
         counts.chapters++;
         const prefix = `${OSIS[dir]}.${c}.`;
-        const lit = Object.values(places).some((p) => p.verses.some((v) => v.startsWith(prefix)));
         const names = [...(named.get(`${OSIS[dir]}.${c}`) ?? [])];
+        // A place in or beside one the map shows (its `near:`, the Mount of Olives by Jerusalem) lights that place too.
+        const near = new Set(Object.values(places).flatMap((p) => p.near ?? []));
+        const lit = Object.values(places).some((p) => p.verses.some((v) => v.startsWith(prefix))) || names.some((id) => near.has(id));
         if (lit) counts.lit++;
         else if (names.length) { counts.missed++; misses.push(`${dir} ${c}`); }
         const onMap = new Set(Object.values(places).flatMap((p) => p.verses.filter((v) => v.startsWith(prefix))));
         for (const id of names) {
           const a2 = ancient.find((x) => x.friendly_id === id);
-          const here = (a2.verses ?? []).some((v) => v.osis.startsWith(prefix) && onMap.has(v.osis));
+          const here = near.has(id) || (a2.verses ?? []).some((v) => v.osis.startsWith(prefix) && onMap.has(v.osis));
           if (!here) unmapped.set(id, (unmapped.get(id) ?? 0) + 1);
         }
       }

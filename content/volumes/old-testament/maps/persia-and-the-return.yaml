@@ -5,7 +5,7 @@ box: [30.6, 28.6, 54.4, 38.6]   # west, south, east, north
 width: 600
 riverRank: 9
 places:
-  - { name: Jerusalem, ancient: [Jerusalem, Zion, Mount Zion], home: true, dx: 8, dy: 6 }
+  - { name: Jerusalem, ancient: [Jerusalem, Zion, Mount Zion, City of David], home: true, dx: 8, dy: 6, near: [Mount of Olives, Gethsemane, Golgotha, Siloam, Kidron, Valley of Hinnom, Topheth, Ophel, Millo, En-rogel, Gihon 2, Valley of Rephaim, Valley of Jehoshaphat, Bethesda, Solomon’s Portico, Gabbatha, Akeldama, House of the Forest of Lebanon, Upper Pool, Lower Pool, Old Pool, Tower of Hananel, Tower of the Hundred, Tower of the Ovens, Beautiful Gate, Benjamin Gate, Corner Gate, Dung Gate, East Gate, Ephraim Gate, Fish Gate, Fountain Gate, Gate of the Foundation, Gate of the Guard, Gate of Yeshanah, Horse Gate, Middle Gate, Muster Gate, New Gate, North Gate, Potsherd Gate, Sheep Gate, Valley Gate, Water Gate] }
   - { name: Samaria, find: Samaria 1, dx: -6, dy: 2, small: true }
   - { name: Babylon, find: Babylon 1, dx: -6 }
   - { name: Susa, ancient: Susa, bd: shushan, label: Susa (Shushan) }
@@ -15,7 +15,7 @@ places:
   - { name: Tyre, dx: -5, dy: -2, small: true }
   - { name: Gaza, dx: -5, dy: 2, small: true }
 labels:
-  - { text: Great Sea, at: [32.8, 34.6], class: m-sea-label }
+  - { text: Great Sea, at: [32.8, 34.6], class: m-sea-label, ancient: Great Sea, bd: none }
   - { text: Persian Gulf, at: [49.7, 29.15], class: m-sea-label }
   - { text: Caspian Sea, at: [51.4, 38.1], class: m-sea-label }
   - { text: EGYPT, ancient: Egypt, at: [32.3, 29.0], class: m-empire }

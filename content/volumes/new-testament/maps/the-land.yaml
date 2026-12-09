@@ -7,9 +7,9 @@ box: [34.55, 31.2, 36.3, 33.7]   # west, south, east, north
 width: 600
 riverRank: 9
 places:
-  - { name: Jerusalem, home: true, dx: -9, dy: 4 }
+  - { name: Jerusalem, home: true, dx: -9, dy: 4, ancient: [Jerusalem, Zion, Mount Zion], near: [Mount of Olives, Gethsemane, Golgotha, Siloam, Kidron, Valley of Hinnom, Topheth, Ophel, Millo, En-rogel, Gihon 2, Valley of Rephaim, Valley of Jehoshaphat, Bethesda, Solomon’s Portico, Gabbatha, Akeldama, House of the Forest of Lebanon, Upper Pool, Lower Pool, Old Pool, Tower of Hananel, Tower of the Hundred, Tower of the Ovens, Beautiful Gate, Benjamin Gate, Corner Gate, Dung Gate, East Gate, Ephraim Gate, Fish Gate, Fountain Gate, Gate of the Foundation, Gate of the Guard, Gate of Yeshanah, Horse Gate, Middle Gate, Muster Gate, New Gate, North Gate, Potsherd Gate, Sheep Gate, Valley Gate, Water Gate] }
   - { name: Bethlehem, find: Bethlehem 1, dx: -7, dy: 10, small: true }
-  - { name: Bethany, find: Bethany 1, dx: 7, dy: 10, small: true }
+  - { name: Bethany, find: Bethany 1, dx: 7, dy: 10, small: true, near: [Bethphage] }
   - { name: Emmaus, bdMatch: Kulonieh, dx: -7, dy: -3, small: true }
   - { name: Jericho, find: Jericho 2, dx: -7, dy: -3 }
   - { name: Bethabara, label: Bethabara (by tradition), at: [35.55, 31.84], ancient: Bethany 2, bd: bethabara, dx: 7, dy: 9, small: true }
@@ -20,7 +20,7 @@ places:
   - { name: Nazareth, dx: -7, dy: 4 }
   - { name: Cana, bd: cana-of-galilee, dx: -7, dy: 0, small: true }
   - { name: Tiberias, dx: -7, dy: 6, small: true }
-  - { name: Magdala, bd: magdalene, dx: -7, dy: 2, small: true }
+  - { name: Magdala, bd: magdalene, dx: -7, dy: 2, small: true, near: [Gennesaret] }
   - { name: Capernaum, dx: -7, dy: -2 }
   - { name: Chorazin, dx: -7, dy: -6, small: true }
   - { name: Bethsaida, find: Bethsaida 1, ancient: [Bethsaida 1, Bethsaida 2], dx: 7, dy: -4, small: true }
@@ -31,7 +31,7 @@ places:
   - { name: Sidon, dx: 7, dy: 4 }
   - { name: Machaerus, ancient: [], at: [35.624, 31.567], dx: 7, dy: 4, small: true }
 labels:
-  - { text: Great Sea, at: [34.72, 32.75], class: m-sea-label }
+  - { text: Great Sea, at: [34.72, 32.75], class: m-sea-label, ancient: Great Sea, bd: none }
   - { text: GALILEE, ancient: [Galilee 1, Galilee 2], at: [35.3, 32.95], class: m-region }
   - { text: SAMARIA, ancient: Samaria 2, at: [35.2, 32.3], class: m-region }
   - { text: JUDAEA, name: Judea, ancient: [Judea 1, Judea 2], at: [34.98, 31.5], class: m-region }
@@ -41,4 +41,4 @@ labels:
   - { text: ITURAEA, ancient: Ituraea, bd: none, at: [35.95, 33.2], class: m-region }
   - { text: Jordan, ancient: Jordan, bd: jordan-river, at: [35.66, 32.15], class: m-river-label }
   - { text: Sea of Galilee, ancient: Sea of Galilee, bd: galilee-sea-of, at: [35.86, 32.72], class: m-sea-label }
-  - { text: Dead Sea, at: [35.48, 31.45], class: m-sea-label }
+  - { text: Dead Sea, ancient: Salt Sea, bd: dead-sea, at: [35.48, 31.45], class: m-sea-label }

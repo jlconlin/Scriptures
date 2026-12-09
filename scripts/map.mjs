@@ -19,6 +19,9 @@
 // `find`/`name` (a place given by `at`), and `bd:` when its entry's address differs from its name in lower case;
 // `bd: none` for none. `scan: [abraham]` and a place's `also: [Luz]` are for books OpenBible doesn't cover (below); a name search
 // can find a person of the same name, so `skip: [Abraham.2.1]` leaves out a verse that means someone else.
+// A place's `near: [Mount of Olives, Gethsemane]` names OpenBible places in or beside it that the map's scale draws as
+// the one dot: a chapter that names one lights the place, and the note under the map says “Mount of Olives, by
+// Jerusalem” (build.mjs, unshownPlaces).
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -212,7 +215,10 @@ for (const p of [...(spec.places ?? []), ...(spec.labels ?? []).filter(isRegion)
     if (sentence) bd = { url, text: sentence.trim() };
     else console.warn(`  ${p.name}: no Bible Dictionary entry at ${url} (give \`bd:\`, or \`bd: none\`)`);
   }
-  placesData[keyOf(p)] = { name: p.name, ...(p.label ? { label: p.label } : {}), ...(bd ? { bd } : {}), verses };
+  // `ids`: the OpenBible entries the place stands for, so the build can tell which places a chapter names that the map
+  // doesn't show (data/places-named.json; scripts/places-named.mjs).
+  for (const id of p.near ?? []) if (!ancient.has(id)) console.warn(`  ${p.name}: no OpenBible ancient place “${id}” in \`near:\``);
+  placesData[keyOf(p)] = { name: p.name, ...(p.label ? { label: p.label } : {}), ...(bd ? { bd } : {}), ids: ids.filter((id) => ancient.has(id)), ...(p.near ? { near: p.near.filter((id) => ancient.has(id)) } : {}), verses };
 }
 await writeFile(path.join(dir, `${name}.places.json`), JSON.stringify(placesData, null, 1) + '\n');
 console.log(`${name}.svg: ${width}×${height}, ${(svg.length / 1024).toFixed(1)} KB (${land.length} land, ${lakes.length} lakes, ${rivers.length} rivers, ${deserts.length} deserts, ${mountains.length} ranges, ${(spec.places ?? []).length} places)`);

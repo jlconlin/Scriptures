@@ -1096,15 +1096,29 @@
       g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(g.dataset.place, g); } });
     });
     if (!slug) return;
-    const hits = Object.entries(places).map(([key, p]) => [key, p, p.chapters.find((c) => c.s === slug && String(c.c) === chap)]).filter(([, , c]) => c).sort((x, y) => x[2].v[0] - y[2].v[0]); // in the order the chapter names them
-    const bookName = Object.values(places).flatMap((p) => p.chapters).find((c) => c.s === slug)?.b ?? slug.replace(/^./, (x) => x.toUpperCase());
+    const bookName = Object.values(places).flatMap((p) => p.chapters).find((c) => c.s === slug)?.b ?? slug.replace(/-/g, ' ').replace(/(^|\s)[a-z]/g, (x) => x.toUpperCase());
+    // The places the chapter names that the map doesn't show (build.mjs, unshownPlaces), so the note never says a chapter
+    // names no place when it names one this map leaves out (author, 2026-12-08). One in or beside a place the map shows
+    // (`at`: the Mount of Olives by Jerusalem) lights that place and is listed with what the map shows.
+    const unshownData = $('script.map-unshown', fig);
+    const others = (unshownData ? JSON.parse(unshownData.textContent) : {})[from] ?? [];
+    const verses = (vs) => vs.map((v) => `<a href="/${slug}/${chap}/#v${v}">${chap}:${v}</a>`).join(', ');
+    // [place key to light, text, first verse], in the order the chapter names them
+    const hits = [
+      ...Object.entries(places).map(([key, p]) => [key, p, p.chapters.find((c) => c.s === slug && String(c.c) === chap)]).filter(([, , c]) => c).map(([key, p, c]) => [key, `${esc(p.name)} (${verses(c.v)})`, c.v[0]]),
+      ...others.filter((u) => u.at && places[u.at]).map((u) => [u.at, `${esc(u.n)}, by ${esc(places[u.at].name)} (${verses(u.v)})`, u.v[0]]),
+    ].sort((x, y) => x[2] - y[2]);
+    const unshown = others.filter((u) => !(u.at && places[u.at]));
+    const notShown = unshown.map((u) => `${u.o ? 'a different ' : ''}${esc(u.n)} (${verses(u.v)})`).join(', ');
     const named = document.createElement('p');
     named.className = 'map-named';
     if (hits.length) {
       svg.classList.add('focused');
       hits.forEach(([key]) => $(`.pl[data-place="${key}"]`, svg)?.classList.add('hit'));
-      named.innerHTML = `<b>Named in ${esc(bookName)} ${esc(chap)}:</b> ` + hits.map(([, p, c]) => `${esc(p.name)} (${c.v.map((v) => `<a href="/${slug}/${chap}/#v${v}">${chap}:${v}</a>`).join(', ')})`).join(', ') + '.';
-    } else named.innerHTML = `<b>${esc(bookName)} ${esc(chap)}</b> names no place on this map.`;
+      named.innerHTML = `<b>Named in ${esc(bookName)} ${esc(chap)}:</b> ` + hits.map(([, text]) => text).join(', ') + '.'
+        + (unshown.length ? ` <span class="map-unshown-line">Also named, not on this map: ${notShown}.</span>` : '');
+    } else if (unshown.length) named.innerHTML = `<b>${esc(bookName)} ${esc(chap)}</b> names ${notShown}; ${unshown.length === 1 ? 'it is not' : 'none of them is'} on this map.`;
+    else named.innerHTML = `<b>${esc(bookName)} ${esc(chap)}</b> names no place on this map.`;
     fig.after(named);
     // Open at the map: now, and each time the panel shows this page (a page loaded in the background, while the panel
     // was hidden, can't scroll then).

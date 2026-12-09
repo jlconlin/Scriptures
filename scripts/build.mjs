@@ -121,7 +121,33 @@ async function embedMaps(body, where) {
 // page's script uses them to show the places the reader's chapter names (site.js, “chapter map”).
 const OSIS = { Gen: 'Genesis', Exod: 'Exodus', Lev: 'Leviticus', Num: 'Numbers', Deut: 'Deuteronomy', Josh: 'Joshua', Judg: 'Judges', Ruth: 'Ruth', '1Sam': '1 Samuel', '2Sam': '2 Samuel', '1Kgs': '1 Kings', '2Kgs': '2 Kings', '1Chr': '1 Chronicles', '2Chr': '2 Chronicles', Ezra: 'Ezra', Neh: 'Nehemiah', Esth: 'Esther', Job: 'Job', Ps: 'Psalms', Prov: 'Proverbs', Eccl: 'Ecclesiastes', Song: 'Song of Solomon', Isa: 'Isaiah', Jer: 'Jeremiah', Lam: 'Lamentations', Ezek: 'Ezekiel', Dan: 'Daniel', Hos: 'Hosea', Joel: 'Joel', Amos: 'Amos', Obad: 'Obadiah', Jonah: 'Jonah', Mic: 'Micah', Nah: 'Nahum', Hab: 'Habakkuk', Zeph: 'Zephaniah', Hag: 'Haggai', Zech: 'Zechariah', Mal: 'Malachi', Matt: 'Matthew', Mark: 'Mark', Luke: 'Luke', John: 'John', Acts: 'Acts', Rom: 'Romans', '1Cor': '1 Corinthians', '2Cor': '2 Corinthians', Gal: 'Galatians', Eph: 'Ephesians', Phil: 'Philippians', Col: 'Colossians', '1Thess': '1 Thessalonians', '2Thess': '2 Thessalonians', '1Tim': '1 Timothy', '2Tim': '2 Timothy', Titus: 'Titus', Phlm: 'Philemon', Heb: 'Hebrews', Jas: 'James', '1Pet': '1 Peter', '2Pet': '2 Peter', '1John': '1 John', '2John': '2 John', '3John': '3 John', Jude: 'Jude', Rev: 'Revelation' };
 let siteBooks = []; // set by build(): the books on the site, for linking a place's chapters
-async function mapPlaces(html) {
+const OSIS_OF = Object.fromEntries(Object.entries(OSIS).map(([code, b]) => [b, code]));
+let placesNamed = null; // data/places-named.json (scripts/places-named.mjs): the places each chapter names
+// For each chapter on the site whose Context link opens the page at `href`, the places it names that the map doesn't
+// show, as { n: name, v: [verses] } in the order the chapter names them (objects, not pairs: “[[” would be read as a
+// reference); OpenBible's number for one of several places of a name (“Ramah 1”) is dropped. A place in or beside one
+// the map shows (its `near:`, scripts/map.mjs) gives `at`, that place's key, and the page lights it; a place of the same
+// name as one the map shows, but another place (Ramah in Benjamin beside Samuel's Ramah), gives `o: 1`.
+async function unshownPlaces(places, href) {
+  placesNamed ??= JSON.parse(await readFile(r('data/places-named.json'), 'utf8'));
+  const shown = new Set(Object.values(places).flatMap((p) => p.ids ?? []));
+  const nearOf = new Map(Object.entries(places).flatMap(([key, p]) => (p.near ?? []).map((id) => [id, key])));
+  const plain = (id) => id.replace(/ \d+$/, '');
+  const names = new Set(Object.values(places).flatMap((p) => [p.name, ...(p.ids ?? []).map(plain)]));
+  const out = {};
+  for (const book of siteBooks) {
+    const code = OSIS_OF[book.name];
+    if (!code || !book.periodOf) continue;
+    for (const ch of book.chapters) {
+      if (ch.draft || book.periodOf(ch.chapter)?.href.split('#')[0] !== href) continue;
+      const list = Object.entries(placesNamed[`${code}.${ch.chapter}`] ?? {}).filter(([id]) => !shown.has(id)).sort((x, y) => x[1][0] - y[1][0])
+        .map(([id, vs]) => ({ n: plain(id), v: vs, ...(nearOf.has(id) ? { at: nearOf.get(id) } : names.has(plain(id)) ? { o: 1 } : {}) }));
+      if (list.length) out[`${book.slug}/${ch.chapter}`] = list;
+    }
+  }
+  return out;
+}
+async function mapPlaces(html, href) {
   const out = [];
   let last = 0;
   for (const m of html.matchAll(/<template class="map-places" data-map="([a-z0-9-]+)\/([a-z0-9-]+)"><\/template>/g)) {
@@ -140,7 +166,10 @@ async function mapPlaces(html) {
       p.chapters = [...chapters.values()];
       delete p.verses;
     }
+    const unshown = href ? await unshownPlaces(places, href) : {};
+    for (const p of Object.values(places)) { delete p.ids; delete p.near; }
     out.push(`<script type="application/json" class="map-places">${JSON.stringify(places).replace(/</g, '\\u003c')}</script>`);
+    if (Object.keys(unshown).length) out.push(`<script type="application/json" class="map-unshown">${JSON.stringify(unshown).replace(/</g, '\\u003c')}</script>`);
     last = m.index + m[0].length;
   }
   return out.join('') + html.slice(last);
@@ -343,7 +372,7 @@ export async function build({ quiet = false } = {}) {
       g.slug = f.replace(/^\d+-/, '').replace(/\.md$/, '');
       g.body = await embedMaps(g.body, `${owner.slug}/${collection.path}/${f}`);
       const cited = applyCitations(g.body, sources, (m) => warn(`${owner.slug}/${collection.path}/${f}: ${m}`));
-      g.html = await mapPlaces(md(cited.body));
+      g.html = await mapPlaces(md(cited.body), `/${owner.slug}/${collection.path}/${g.slug}/`);
       g.refs = cited.refs;
       pages.push(g);
       entries.push({ t: 'guide', b: owner.slug, r: searchLabel, h: g.title, u: `/${owner.slug}/${collection.path}/${g.slug}/`, x: plain(stripCitations(g.body)).slice(0, 3000) });

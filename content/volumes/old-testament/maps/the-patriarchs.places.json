@@ -6,6 +6,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ur?lang=eng",
    "text": "Light. Ur of the Chaldees was the original home of Abram (Gen. 11:28, 31; 15:7; Neh. 9:7)."
   },
+  "ids": [
+   "Ur 1"
+  ],
   "verses": [
    "Gen.11.28",
    "Gen.11.31",
@@ -24,6 +27,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/haran?lang=eng",
    "text": "The place of Abraham’s (Abram’s) first settlement on leaving Ur of the Chaldees."
   },
+  "ids": [
+   "Haran"
+  ],
   "verses": [
    "Gen.11.31",
    "Gen.11.32",
@@ -51,6 +57,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/damascus?lang=eng",
    "text": "An ancient city of Syria, standing on a rich plain on the edge of the desert, well watered by the river Barada, of which the Abana and Pharpar (2 Kgs. 5:12) are tributaries."
   },
+  "ids": [
+   "Damascus"
+  ],
   "verses": [
    "Gen.14.15",
    "Gen.15.2",
@@ -116,6 +125,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shechem?lang=eng",
    "text": "Shoulder. The most ancient of the sacred towns of the children of Israel, situated in a beautiful plain among the mountains of Ephraim, close to the two hills Ebal and Gerizim."
   },
+  "ids": [
+   "Shechem"
+  ],
   "verses": [
    "Gen.12.6",
    "Gen.33.18",
@@ -165,6 +177,10 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethel?lang=eng",
    "text": "House of God. Formerly called Luz (Gen. 28:19), on the border between Benjamin and Ephraim, and one of the most sacred spots in Israel."
   },
+  "ids": [
+   "Bethel 1",
+   "Luz 1"
+  ],
   "verses": [
    "Gen.12.8",
    "Gen.13.3",
@@ -234,6 +250,11 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hebron?lang=eng",
    "text": "An ancient city of Judah, 3040 feet above the Mediterranean, 20 miles south of Jerusalem."
   },
+  "ids": [
+   "Hebron",
+   "Mamre",
+   "Machpelah"
+  ],
   "verses": [
    "Gen.13.18",
    "Gen.23.2",
@@ -305,6 +326,10 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng",
    "text": "Well of the oath. The home of Abraham (Gen. 21:31), Isaac (26:23), and Jacob (28:10)."
   },
+  "ids": [
+   "Beersheba 1",
+   "Beersheba 2"
+  ],
   "verses": [
    "Josh.15.28",
    "Josh.19.2",
@@ -347,6 +372,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gerar?lang=eng",
    "text": "A place in southwestern Palestine, near Gaza (Gen. 10:19)."
   },
+  "ids": [
+   "Gerar"
+  ],
   "verses": [
    "Gen.10.19",
    "Gen.20.1",
@@ -359,8 +387,47 @@
    "2Chr.14.14"
   ]
  },
+ "kadesh-barnea": {
+  "name": "Kadesh-barnea",
+  "bd": {
+   "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/kadesh?lang=eng",
+   "text": "Also called En-mishpat (Gen. 14:7) and “the water of Meribah” (Num. 20:13), a city in the southwest corner of Palestine, a well-watered and fruitful spot in the wilderness of Zin."
+  },
+  "ids": [
+   "Kadesh-barnea"
+  ],
+  "verses": [
+   "Gen.14.7",
+   "Gen.16.14",
+   "Gen.20.1",
+   "Num.13.26",
+   "Num.20.1",
+   "Num.20.14",
+   "Num.20.16",
+   "Num.20.22",
+   "Num.27.14",
+   "Num.32.8",
+   "Num.33.36",
+   "Num.33.37",
+   "Num.34.4",
+   "Deut.1.2",
+   "Deut.1.19",
+   "Deut.1.46",
+   "Deut.2.14",
+   "Deut.9.23",
+   "Josh.10.41",
+   "Josh.14.6",
+   "Josh.14.7",
+   "Josh.15.3",
+   "Judg.11.16",
+   "Judg.11.17"
+  ]
+ },
  "beer-lahai-roi": {
   "name": "Beer-lahai-roi",
+  "ids": [
+   "Beer-lahai-roi"
+  ],
   "verses": [
    "Gen.16.14",
    "Gen.24.62",
@@ -373,6 +440,10 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethlehem?lang=eng",
    "text": "House of bread. Bethlehem-Judah, also called Ephrath (Gen. 35:19; 48:7), five miles south of Jerusalem (Judg. 17:7–10; 19:1–2, 18)."
   },
+  "ids": [
+   "Bethlehem 1",
+   "Ephrath"
+  ],
   "verses": [
    "Gen.35.19",
    "Gen.48.7",
@@ -431,6 +502,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/goshen?lang=eng",
    "text": "The part of Egypt in which the Israelites dwelt."
   },
+  "ids": [
+   "Goshen 1"
+  ],
   "verses": [
    "Gen.45.10",
    "Gen.46.28",
@@ -445,12 +519,24 @@
    "Exod.9.26"
   ]
  },
+ "great-sea": {
+  "name": "Great Sea",
+  "ids": [
+   "Great Sea"
+  ],
+  "verses": [
+   "Exod.23.31"
+  ]
+ },
  "egypt": {
   "name": "Egypt",
   "bd": {
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/egypt?lang=eng",
    "text": "This country was known to the Hebrews as Mizraim."
   },
+  "ids": [
+   "Egypt"
+  ],
   "verses": [
    "Gen.12.10",
    "Gen.12.11",
@@ -1057,6 +1143,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/canaan?lang=eng",
    "text": "The name of the fourth son of Ham (Gen. 9:22; 10:6)."
   },
+  "ids": [
+   "Canaan"
+  ],
   "verses": [
    "Gen.10.19",
    "Gen.11.31",
@@ -1154,6 +1243,11 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/aram?lang=eng",
    "text": "The Arameans were not a single nation but a widespread branch of the Semitic race."
   },
+  "ids": [
+   "Aram",
+   "Aram-naharaim",
+   "Mesopotamia"
+  ],
   "verses": [
    "Num.23.7",
    "2Sam.8.6",
@@ -1172,6 +1266,9 @@
  },
  "padan-aram": {
   "name": "Padan-aram",
+  "ids": [
+   "Paddan-aram"
+  ],
   "verses": [
    "Gen.25.20",
    "Gen.28.2",
@@ -1192,6 +1289,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/chaldea?lang=eng",
    "text": "The portion of Babylonia that lay south and east of Babylon, though the name was sometimes used after the days of Jeremiah to denote the whole district lying between and adjoining the rivers Tigris and Euphrates."
   },
+  "ids": [
+   "Chaldea"
+  ],
   "verses": [
    "Gen.11.28",
    "Gen.11.31",
@@ -1290,6 +1390,10 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng",
    "text": "Red. Name of Esau (Gen. 25:30); of his descendants (Gen. 36; 1 Chr. 1:35–42)."
   },
+  "ids": [
+   "Edom",
+   "Mount Seir 1"
+  ],
   "verses": [
    "Gen.32.3",
    "Gen.36.9",
@@ -1428,10 +1532,16 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/negev?lang=eng",
    "text": "Dry or parched land, also called “south country”."
   },
+  "ids": [
+   "Negeb"
+  ],
   "verses": []
  },
  "shur": {
   "name": "Shur",
+  "ids": [
+   "Shur"
+  ],
   "verses": [
    "Gen.16.7",
    "Gen.20.1",
@@ -1447,6 +1557,9 @@
    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilead?lang=eng",
    "text": "A highland district east of the Jordan, south of Bashan, rising in parts to an elevation of 4000 feet above the sea."
   },
+  "ids": [
+   "Gilead 1"
+  ],
   "verses": [
    "Gen.31.21",
    "Gen.31.23",
@@ -1533,6 +1646,49 @@
    "Obad.1.19",
    "Mic.7.14",
    "Zech.10.10"
+  ]
+ },
+ "euphrates": {
+  "name": "Euphrates",
+  "bd": {
+   "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/euphrates?lang=eng",
+   "text": "An important river that rises in the mountains of Armenia and falls into the Persian Gulf, frequently called in scripture “the River.” It provided a route of communication between east and west."
+  },
+  "ids": [
+   "Euphrates"
+  ],
+  "verses": [
+   "Gen.2.14",
+   "Gen.15.18",
+   "Deut.1.7",
+   "Deut.11.24",
+   "Josh.1.4",
+   "2Sam.8.3",
+   "2Kgs.23.29",
+   "2Kgs.24.7",
+   "1Chr.5.9",
+   "1Chr.18.3",
+   "2Chr.35.20",
+   "Jer.13.4",
+   "Jer.13.5",
+   "Jer.13.6",
+   "Jer.13.7",
+   "Jer.46.2",
+   "Jer.46.6",
+   "Jer.46.10",
+   "Jer.51.63",
+   "Rev.9.14",
+   "Rev.16.12"
+  ]
+ },
+ "tigris": {
+  "name": "Tigris",
+  "ids": [
+   "Tigris"
+  ],
+  "verses": [
+   "Gen.2.14",
+   "Dan.10.4"
   ]
  }
 }
