@@ -2,7 +2,7 @@
 // that concern this chapter (the build writes about every chapter of every book), and exits 1 if any fails (author, 2026-10-04: a
 // step an agent repeats mechanically is a script). In order:
 //   fix-yaml      scripts/fix-yaml.mjs on the chapter's file (quotes values with “: ”); fails if the file does not parse after it
-//   build         PREVIEW=1 BUILD_OUT=.cache/batch/<book>/dist-NN node scripts/build.mjs, so a book in preview is built and no other agent's
+//   build         PREVIEW=1 BUILD_OUT=.cache/batch/<book>/dist-NN node scripts/build.mjs (the folder is deleted once the build's warnings are read), so a book in preview is built and no other agent's
 //                 output is touched; fails on a warning that names this chapter or its [[references]] (“unknown source key” for a key in
 //                 the proposed file is expected and only listed)
 //   check-quotes  scripture quotations against the scripture (scripts/check-quotes.mjs)
@@ -14,7 +14,7 @@
 // Usage: node scripts/check-chapter.mjs <book> <chapter> [--skip ledger,quotes,...] [--fresh]
 //   --skip names checks to leave out (fix-yaml, build, quotes, content, ledger, commentary); --fresh passes --fresh to check-ledger.
 import { readFile } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, rmSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -62,6 +62,7 @@ if (want('fix-yaml')) {
 if (want('build')) {
   const dir = `.cache/batch/${slug}/dist-${nn}`;
   const r = run(['scripts/build.mjs'], { PREVIEW: '1', BUILD_OUT: dir });
+  rmSync(path.join(ROOT, dir), { recursive: true, force: true }); // only the build's output is read; a full site per chapter filled the disk
   const text = await readFile(path.join(ROOT, file), 'utf8');
   let proposed = {};
   try { proposed = await readProposed(slug, n); } catch {}

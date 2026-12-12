@@ -1,6 +1,6 @@
 // Runs every check on one guide or theme page that an agent would otherwise run one at a time, prints a one-line result for each
 // and, under it, only the lines that concern this page, and exits 1 if any fails. It is check-chapter.mjs for a page. In order:
-//   build         PREVIEW=1 BUILD_OUT=.cache/batch/<owner>/dist-<page> node scripts/build.mjs, so a page or a book in preview is built
+//   build         PREVIEW=1 BUILD_OUT=.cache/batch/<owner>/dist-<page> node scripts/build.mjs (the folder is deleted once the build's warnings are read), so a page or a book in preview is built
 //                 and no other agent's output is touched; fails on a warning that names this page or one of its [[references]]
 //                 (“unknown source key” for a key in the page's proposed file is expected and only listed)
 //   check-quotes  the page's scripture quotations against the scripture (scripts/check-quotes.mjs)
@@ -13,7 +13,7 @@
 // or without .md (01-women-and-marriage).
 // Usage: node scripts/check-page.mjs <owner> <page file name> [--skip ledger,quotes,build,content,sources] [--fresh]
 import { readFile } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, rmSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 import { findOwner, ownerPath } from '../src/lib/books.mjs';
@@ -56,7 +56,9 @@ console.log(`${owner.name} ${sub === 'themes' ? 'theme' : 'guide'} ${name} (${fi
 
 // ---------- build ----------
 if (want('build')) {
-  const r = run(['scripts/build.mjs'], { PREVIEW: '1', BUILD_OUT: `.cache/batch/${slug}/dist-${name}` });
+  const dir = `.cache/batch/${slug}/dist-${name}`;
+  const r = run(['scripts/build.mjs'], { PREVIEW: '1', BUILD_OUT: dir });
+  rmSync(path.join(ROOT, dir), { recursive: true, force: true }); // only the build's output is read
   let proposed = {};
   try { proposed = await readProposed(slug, name); } catch {}
   const mine = [], expected = [];
