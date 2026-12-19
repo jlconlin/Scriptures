@@ -361,7 +361,7 @@ export async function handleMcp(request, { load, origin }) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
   if (request.method !== 'POST') {
     // No server-to-client stream is offered, so a GET is refused, as the transport says; a person who opens the address is told what it is.
-    return new Response(`This is the MCP server of Line upon Line (${origin}): a read-only way for an AI assistant to look up the site's commentary and its sources. Add ${origin}/mcp to an MCP client as a remote (Streamable HTTP) server.\n`, { status: 405, headers: { allow: 'POST, OPTIONS', 'content-type': 'text/plain; charset=utf-8', ...CORS } });
+    return new Response(`This is the MCP server of Line upon Line (${origin}): a read-only way for an AI assistant to look up the site's commentary and its sources. Add ${origin}/mcp to an MCP client as a remote (Streamable HTTP) server; ${origin}/connect/ explains how.\n`, { status: 405, headers: { allow: 'POST, OPTIONS', 'content-type': 'text/plain; charset=utf-8', ...CORS } });
   }
   let body;
   try { body = await request.json(); } catch { return json(rpcError(null, -32700, 'Parse error: the body is not JSON.'), 400); }

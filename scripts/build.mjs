@@ -473,6 +473,9 @@ export async function build({ quiet = false } = {}) {
   search.push(...volumeSearch);
   const about = await readMd(r('content/about.md'));
   await write('about/index.html', renderPage({ title: about.title, blurb: about.blurb, html: md(about.body).replace('<!-- chapter-guide -->', chapterGuide()).replace('<!-- offline -->', offlinePanel()), path: '/about/', updated: await lastRevised(r('content/about.md')) }));
+  // How to connect an AI assistant to the MCP server (content/connect.md), linked from About and the footer.
+  const connect = await readMd(r('content/connect.md'));
+  await write('connect/index.html', renderPage({ title: connect.title, blurb: connect.blurb, html: md(connect.body), path: '/connect/', updated: await lastRevised(r('content/connect.md')) }));
   await write('search/index.html', renderSearch());
   await write('404.html', render404());
   await write('search.json', JSON.stringify(search));
@@ -484,6 +487,7 @@ export async function build({ quiet = false } = {}) {
     ...VOLUMES.map((v) => `/${v.slug}/`),
     ...volumeGuides.flatMap(({ volume, guides }) => [`/${volume.slug}/guides/`, ...guides.map((g) => `/${volume.slug}/guides/${g.slug}/`)]),
     '/about/',
+    '/connect/',
     ...built.flatMap(({ book, guides, themes }) => [
       ...guides.map((g) => `/${book.slug}/guides/${g.slug}/`),
       ...(themes.length ? [`/${book.slug}/themes/`, ...themes.map((t) => `/${book.slug}/themes/${t.slug}/`)] : []),

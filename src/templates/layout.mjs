@@ -80,11 +80,12 @@ ${scripturePreviews ? `<script type="application/json" id="scripture-preview-dat
       <a class="brand brand-small" href="/">${logo}<span>${esc(SITE.name)}</span></a>
       <p class="footer-verse">“For he will give unto the faithful line upon line, precept upon precept.” <a href="https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/98?lang=eng&amp;id=p12#p12" target="_blank" rel="noopener">D&amp;C 98:12</a></p>
     </div>
-    <!-- One statement and three links (author, 2026-10-16: the footer “is too long”); the About page carries how the
+    <!-- One statement and four links (author, 2026-10-16: the footer “is too long”; the fourth, MCP, added 2026-12-19: “a very short MCP link in the footer”); the About page carries how the
          site was made, the scripture texts and the licence in full. -->
     <p class="footer-statement">An independent study companion directed by the author, and written with AI. Not an official publication of <a href="https://churchofjesuschrist.org" target="_blank" rel="noopener">The Church of Jesus Christ of Latter-day Saints</a>.</p>
     <ul class="footer-links">
       <li><a href="/about/">About this site</a></li>
+      <li><a href="/connect/" title="Connect an AI assistant to this site">MCP</a></li>
       <li><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
       <li><a href="${SITE.repo}" target="_blank" rel="noopener">Source</a></li>
     </ul>

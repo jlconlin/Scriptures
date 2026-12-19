@@ -45,6 +45,8 @@ None of these checks can do what the Holy Ghost does. Elder David A. Bednar taug
 
 Even so, this commentary is a study aid, not an authority. Use it the way you would use a thoughtful friend’s notes: as a starting point for your own study, prayer, and pondering. If you find an error, please [open an issue on GitHub](https://github.com/jlconlin/Scriptures/issues).
 
+An AI assistant of your own can also look things up here while it answers your questions: [Connect an AI Assistant](/connect/) explains how.
+
 ## A note of humility
 
 This is an independent project by a member of The Church of Jesus Christ of Latter-day Saints. It is **not** an official publication of the Church, and nothing here should be taken as the Church’s official interpretation of any passage.
