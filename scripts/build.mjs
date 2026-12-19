@@ -15,6 +15,7 @@ import { renderChapter, range, chapterLabel, chapterPath, singleChapter } from '
 const noteRef = (book, chapter, ref) => (String(ref) === '0' ? `${chapterLabel(book, chapter)}, title` : `${chapterLabel(book, chapter)}:${ref}`);
 import { renderFacsimile, facsimileUrl } from '../src/templates/facsimile.mjs';
 import { discoverBooks, discoverVolumes } from '../src/lib/books.mjs';
+import { writeCorpus, CORPUS_DIR } from '../src/lib/corpus.mjs';
 import { VOLUMES, placeOf } from '../src/lib/canon.mjs';
 import { SITE, LIBRARY, VOLUMES_WITH_GUIDES } from '../src/site.mjs';
 import { renderHome, renderVolume, renderBookIndex, renderGuidesIndex, renderGuide, renderPage, renderSearch, render404, chapterGuide, offlinePanel, teaserText, COLLECTIONS } from '../src/templates/pages.mjs';
@@ -71,7 +72,7 @@ async function writeOfflineList() {
   let bytes = 0;
   for (const f of (await walk(OUT)).sort()) {
     const rel = path.relative(OUT, f).split(path.sep).join('/');
-    if (OFFLINE_SKIP.test(rel)) continue;
+    if (OFFLINE_SKIP.test(rel) || rel.startsWith(`${CORPUS_DIR}/`)) continue; // the MCP server's data is not a reader's
     let body = await readFile(f);
     bytes += body.length;
     if (rel.endsWith('.html')) body = body.toString('utf8').replaceAll(`?v=${SITE.version}`, '');
@@ -370,6 +371,8 @@ export async function build({ quiet = false } = {}) {
     for (const { f, file, page: g } of await pageFiles(path.join(owner.dir, collection.path))) {
       g.updated = await lastRevised(file);
       g.slug = f.replace(/^\d+-/, '').replace(/\.md$/, '');
+      g.file = f;
+      g.source = g.body; // the Markdown as written, for the MCP server's copy (src/lib/corpus.mjs)
       g.body = await embedMaps(g.body, `${owner.slug}/${collection.path}/${f}`);
       const cited = applyCitations(g.body, sources, (m) => warn(`${owner.slug}/${collection.path}/${f}: ${m}`));
       g.html = await mapPlaces(md(cited.body), `/${owner.slug}/${collection.path}/${g.slug}/`);
@@ -473,6 +476,8 @@ export async function build({ quiet = false } = {}) {
   await write('search/index.html', renderSearch());
   await write('404.html', render404());
   await write('search.json', JSON.stringify(search));
+  // The same content as data, for the MCP server at /mcp (DEVELOPMENT.md, “The MCP server”).
+  await writeCorpus({ root: ROOT, books, built, volumeGuides, sources, write, warn });
   const urls = [
     '/',
     ...built.flatMap(({ book }) => [`/${book.slug}/`, ...(book.guidesPage ? [`/${book.slug}/guides/`] : [])]),
@@ -490,7 +495,7 @@ export async function build({ quiet = false } = {}) {
     'sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>https://scriptures.conlin.io${u}</loc></url>`).join('\n')}\n</urlset>\n`,
   );
-  await write('robots.txt', SITE.noindex ? 'User-agent: *\nDisallow: /\n' : 'User-agent: *\nAllow: /\nSitemap: https://scriptures.conlin.io/sitemap.xml\n');
+  await write('robots.txt', SITE.noindex ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nDisallow: /${CORPUS_DIR}/\nSitemap: https://scriptures.conlin.io/sitemap.xml\n`);
   await writeOfflineList();
 
   for (const u of unknownRefs) warn(`unrecognized scripture reference: [[${u}]]`);

@@ -34,6 +34,19 @@ for (const dir of ['content', 'src', 'data', 'public']) {
 http
   .createServer(async (req, res) => {
     let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    // The MCP server (src/mcp/server.mjs), as the Worker runs it on the site, reading the build in dist/.
+    if (p === '/mcp') {
+      const chunks = [];
+      for await (const c of req) chunks.push(c);
+      const origin = `http://${req.headers.host}`;
+      const { handleMcp } = await import(`../src/mcp/server.mjs?${Date.now()}`); // afresh, so an edit shows without a restart
+      const out = await handleMcp(new Request(origin + req.url, { method: req.method, headers: req.headers, body: ['GET', 'HEAD', 'OPTIONS'].includes(req.method) ? undefined : Buffer.concat(chunks) }), {
+        origin,
+        load: (f) => readFile(path.join(DIST, f), 'utf8').then(JSON.parse, () => null),
+      });
+      res.writeHead(out.status, Object.fromEntries(out.headers));
+      return res.end(Buffer.from(await out.arrayBuffer()));
+    }
     let file = path.join(DIST, p);
     if (!file.startsWith(DIST)) return res.writeHead(403).end();
     try {

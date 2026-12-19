@@ -6,16 +6,15 @@ Not planned work; nothing here should be started without the author.
 
 (Author, 2026-10-26: “At some point in the future, we should do a book or volume check to ensure we are not getting to afar off.”) Read a book or volume as a whole to check that the commentary still serves the site's purpose and stays aligned with scripture, Latter-day Saint doctrine, and the author's standards. This is broader than the note-by-note prose review: individually sound notes may still accumulate into an unbalanced or distracting treatment. The scope, timing, and method remain to be agreed when the author takes it up; no check or recurring schedule is authorized yet.
 
-## An MCP server for the content corpus
-
-So readers can load the commentary into their own AI conversations. Suggested plan:
-
-1. Have `build.mjs` also emit a machine-readable `corpus.json` (KJV text, sections, notes, sources for every chapter) and an `llms.txt`, which works on any static host.
-2. Add a small MCP server over that corpus with tools such as `get_chapter`, `get_verse_commentary`, `search_notes`, and `list_sources`. It can run locally as an npm package over stdio, or remotely as a serverless function (for example a Cloudflare Worker at mcp.scriptures.conlin.io), depending on the host chosen.
-
 ## A question box on the site
 
-(Author, 2026-10-03.) While reading, the author wants to ask a question about a verse, have the answer found, and have it added to the site. Today that is done in a session or a comment on the preview (`AUTHORING.md`, “The author's study questions become commentary”). A question box on the live site itself would need a server behind it, which the static site doesn't have.
+(Author, 2026-10-03.) While reading, the author wants to ask a question about a verse, have the answer found, and have it added to the site. Today that is done in a session or a comment on the preview (`AUTHORING.md`, “The author's study questions become commentary”).
+
+Since 2026-12-19 the site has a read-only MCP server (`DEVELOPMENT.md`, “The MCP server”), so the question can be asked in the Claude or Codex app, which answers from the site and, beyond it, from sources it reads itself under `content/answering-guide.md`. What is left is the way back (author, 2026-12-19: “It would be *really* great if we could then add”):
+
+- A `submit_question` tool, locked to the author, that files the verse, the question, the draft answer and its quote-and-address rows into an inbox. It does not write to the site: every claim on the site is checked against its page and read by Codex first (`STANDARDS.md` §4–5).
+- A session in this repository works the inbox under “The author's study questions become commentary”: checks the quotations with `check-ledger`, writes the note and its ledger rows, and publishes.
+- To settle first: how the tool is locked (the Claude app expects a sign-in flow for a private connector; check its current documentation), and where the inbox is kept (GitHub issues or Cloudflare storage).
 
 ## A theme page: the sacrifices and offerings beside today's ordinances
 

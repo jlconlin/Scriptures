@@ -8,7 +8,7 @@ Each chapter page shows the King James text with notes on selected phrases (word
 
 - `content/` — the writing: one directory per book (`<book>/chapters/*.yaml`, `guides/`, `themes/`, `evidence/`, and the book's project notes), the About page, and the shared bibliography (`sources.yaml`).
 - `data/` — scripture text: `kjv/<book>.json` for every book on the site, and the Book of Mormon verses that differ from Isaiah's.
-- `src/` — templates, styles, and scripts for the site.
+- `src/` — templates, styles, and scripts for the site, and its MCP server (`src/mcp/`, `src/worker.mjs`), which lets an AI assistant look up the commentary and its sources at `/mcp`.
 - `scripts/` — the build, a local preview server, the checks, and the research tools the writing agents use (`DEVELOPMENT.md`).
 - `dist/` — the generated site (not committed).
 
