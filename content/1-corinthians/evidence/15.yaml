@@ -1,0 +1,757 @@
+chapter: 15
+claims:
+  - where: 'when'
+    claim: 'Written from Ephesus, about A.D. 55–56'
+    key: bd-pauline-epistles
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
+    quote: 'These epistles were written between A.D. 55 and 56; 1 Cor. toward the end of Paul’s three years’ stay at Ephesus'
+  - where: 'setting'
+    claim: 'Epicureans taught that the soul ended at death'
+    key: gessell-greco-roman-philosophy
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/greco-roman-philosophy-new-testament'
+    quote: 'For Epicureans, the dispersal of the soul’s atoms is the end of life'
+  - where: 'setting'
+    claim: 'Body and matter thought undesirable or evil'
+    key: bowen-our-hands-have-handled
+    url: 'https://interpreterfoundation.org/journal/our-hands-have-handled-ensuring-the-reassuring-doctrine-of-the-resurrection-in-the-lucan-and-johannine-writings'
+    quote: 'reconciling a belief in an embodied, resurrected Jesus in a world which believed that the body and matter were undesirable, even evil'
+  - where: 'setting'
+    claim: 'The spiritual realm prized above the physical'
+    key: huntsman-wisdom-of-men
+    url: 'https://rsc.byu.edu/shedding-light-new-testament/wisdom-men-greek-philosophy-corinthian-behavior-teachings-paul'
+    quote: 'The idea that the spiritual realm was far more important than the physical realm was a tenet of Platonism in this period'
+  - where: 'setting'
+    claim: 'Paul went from Athens to Corinth'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng'
+    quote: 'After these things Paul departed from Athens, and came to Corinth'
+  - where: 'setting'
+    claim: 'Paul does not say who they were or why'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'Just who these Saints were Paul does not say nor does he explain why they came to this conclusion.'
+  - where: 'setting'
+    claim: 'They seem to have accepted Christ’s own Resurrection'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'It seems that most of the Saints did accept the Resurrection of the Savior.'
+  - where: 'thread'
+    claim: '“Vain” stands for the Greek kenos in verses 10, 14 and 58'
+    key: thayer
+    url: 'https://biblehub.com/greek/2756.htm'
+    quote: 'metaphorically, of endeavors, labors, acts, which result in nothing, vain, fruitless, without effect'
+  - where: 'thread'
+    claim: 'The course of Paul’s argument in verses 12–19'
+    key: smith-resurrection
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/resurrection'
+    quote: 'Here Paul does not equivocate but explains that if there is no resurrection'
+  - where: 'section 1 plain'
+    claim: '“Keep in memory” means hold fast'
+    key: thayer
+    url: 'https://biblehub.com/greek/2722.htm'
+    quote: 'to hold fast, keep secure, keep from possession of'
+  - where: 'section 1 plain'
+    claim: '“First of all” is of importance'
+    key: smith-resurrection
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/resurrection'
+    quote: 'In this context “first of all” signals the importance (not necessarily the chronology) of this message'
+  - where: 'section 1 plain'
+    claim: '“Brethren” in verse 6 can include women'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'can also include females'
+  - where: 'section 4 plain'
+    claim: 'Paul swears by his pride in them that he faces death daily'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'I face death every day, as surely as my pride in you, brethren, which I have in Christ Jesus our Lord'
+  - where: 'section 4 plain'
+    claim: '“Communications” means company'
+    key: thayer
+    url: 'https://biblehub.com/greek/3657.htm'
+    quote: 'companionship, contact, communion: 1 Corinthians 15:33'
+  - where: 'section 2 plain'
+    claim: '“Most miserable” means most to be pitied'
+    key: thayer
+    url: 'https://biblehub.com/greek/1652.htm'
+    quote: 'to be pitied, miserable'
+  - where: 'section 5 plain'
+    claim: '“Earthy” means made of earth'
+    key: thayer
+    url: 'https://biblehub.com/greek/5517.htm'
+    quote: 'made of earth, earthy: 1 Corinthians 15:47-49'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: 'Paul repeats an early statement of belief; his letters are probably older than the Gospels'
+    key: judd-epistles-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/epistles-apostle-paul'
+    quote: 'Since these epistles were likely written before the canonical Gospels were composed, Paul’s letters probably contain the earliest references to these events.'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: 'An early creedal statement'
+    key: judd-epistles-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/epistles-apostle-paul'
+    quote: 'Paul repeated one of the earliest formulaic or creedal statements of Christian belief'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: '“Delivered” means passed on by telling'
+    key: thayer
+    url: 'https://biblehub.com/greek/3860.htm'
+    quote: 'to deliver by narrating, to report, i. e. to perpetuate the knowledge of events by narrating them'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: '“First of all” is of importance; the scriptures in general or particular passages'
+    key: smith-resurrection
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/resurrection'
+    quote: 'here he may have specific passages in mind, or he may be alluding to a more universal sense in which the scriptures anticipate the Resurrection'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: 'The scriptures were the Old Testament; no passages named'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'the “scriptures” referred only to the Old Testament, since most of the writings that comprise the New Testament had not yet been written'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: 'Paul had the gospel by revelation'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=eng'
+    quote: 'For I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ.'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: 'Joseph Smith on the fundamental principles'
+    key: oaks-resurrection-2000
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2000/04/resurrection?lang=eng'
+    quote: 'that He died, was buried, and rose again the third day, and ascended into heaven; and all other things which pertain to our religion are only appendages to it'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: '“Received” is receiving something handed on'
+    key: thayer
+    url: 'https://biblehub.com/greek/3880.htm'
+    quote: 'to receive something transmitted'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: 'Paul learned that Christ had risen from the vision near Damascus'
+    key: anderson-paul-witness-gospels
+    url: 'https://rsc.byu.edu/sperry-symposium-classics-new-testament/pauls-witness-historical-integrity-gospels'
+    quote: 'he first learned of the resurrected Christ through the vision on the road to Damascus'
+  - where: 'note 15:3 “The message Paul was handing on”'
+    claim: 'The earlier appearances he learned from Peter and others at Jerusalem'
+    key: anderson-paul-witness-gospels
+    url: 'https://rsc.byu.edu/sperry-symposium-classics-new-testament/pauls-witness-historical-integrity-gospels'
+    quote: 'they taught Paul about the Last Supper (see 1 Corinthians 11:23) and about Christ’s first appearances as a resurrected being (see 1 Corinthians 15:3)'
+  - where: 'note 15:6 “Witnesses who could still be asked”'
+    claim: 'An invitation to ask the living witnesses'
+    key: smith-resurrection
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/resurrection'
+    quote: 'constitutes a de facto invitation for Paul’s audience to ask them about their witness of the resurrected Jesus'
+  - where: 'note 15:6 “Witnesses who could still be asked”'
+    claim: 'The five hundred and James are mentioned only here'
+    key: judd-epistles-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/epistles-apostle-paul'
+    quote: 'post-Resurrection appearances of the Savior not recorded elsewhere in the New Testament, including to a group of five hundred people and to the Lord’s brother James'
+  - where: 'note 15:6 “Witnesses who could still be asked”'
+    claim: '“Brethren” can include women, and probably does'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'it seems unlikely that he would have appeared to only men'
+  - where: 'note 15:6 “Witnesses who could still be asked”'
+    claim: 'The Nephite multitude included women and children'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/17?lang=eng'
+    quote: 'they did consist of men, women, and children'
+  - where: 'note 15:6 “Witnesses who could still be asked”'
+    claim: 'Why the women are not in the list is not known'
+    key: smith-resurrection
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/resurrection'
+    quote: 'Paul (or his source of information) ignores the appearances to women since women’s testimony was largely disregarded in the ancient world'
+  - where: 'note 15:6 “Witnesses who could still be asked”'
+    claim: 'Or Paul did not know'
+    key: smith-resurrection
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/resurrection'
+    quote: 'One possibility for reconciling these texts is that Paul was simply unaware of these other resurrection appearances.'
+  - where: 'note 15:6 “Witnesses who could still be asked”'
+    claim: 'Christ appeared first to Mary Magdalene'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/mark/16?lang=eng'
+    quote: 'he appeared first to Mary Magdalene'
+  - where: 'note 15:8 “What Paul calls himself”'
+    claim: 'The word means an untimely birth or miscarriage, and verse 9 explains it'
+    key: thayer
+    url: 'https://biblehub.com/greek/1626.htm'
+    quote: 'as inferior to the rest of the apostles as an immature birth comes short of a mature one'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: 'The reasons for the denial are unknown'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'It is unlikely that Paul mentions all the concerns and objections of the antiresurrection party and, thus, just what they were is unknown.'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: 'Resurrection taken as conversion'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'Some may have accounted for the Resurrection as an event that took place at conversion'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: 'Some were teaching that bodily resurrection was not real or was allegorical'
+    key: bowen-our-hands-have-handled
+    url: 'https://interpreterfoundation.org/journal/our-hands-have-handled-ensuring-the-reassuring-doctrine-of-the-resurrection-in-the-lucan-and-johannine-writings'
+    quote: 'already in Corinth some church members were teaching that bodily resurrection was not real or was allegorical'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: 'The body thought not to matter; chapter 6 answers from the Resurrection'
+    key: huntsman-wisdom-of-men
+    url: 'https://rsc.byu.edu/shedding-light-new-testament/wisdom-men-greek-philosophy-corinthian-behavior-teachings-paul'
+    quote: 'behavior in the physical body did not matter'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: 'Jacob on what would follow if the flesh rose no more'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/9?lang=eng'
+    quote: 'if the flesh should rise no more our spirits must become subject to that angel who fell'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: '“Miserable” means to be pitied'
+    key: thayer
+    url: 'https://biblehub.com/greek/1652.htm'
+    quote: 'to be pitied, miserable'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: 'Pitied because the promise is so great'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'It is because the promises and expectations are so high that their lack of realization places the Christians in this position.'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: 'Some may have doubted Christ’s own Resurrection too'
+    key: larsen-baptism-nt
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/baptism-new-testament'
+    quote: 'either doubting, or even possibly teaching against, the reality of the resurrection (both Christ’s and the coming one of all humanity)'
+  - where: 'note 15:12 “How could Saints say this, and why does it matter so much?”'
+    claim: 'Most of the Saints accepted Christ’s Resurrection'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'It seems that most of the Saints did accept the Resurrection of the Savior.'
+  - where: 'note 15:20 “Why the first sheaf is a promise”'
+    claim: 'Firstfruits belonged to God; a sheaf of barley waved at Passover'
+    key: bd-firstfruits
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/firstfruits?lang=eng'
+    quote: 'the waving before the Lord of a sheaf of barley on the morrow of the Passover Sabbath'
+  - where: 'note 15:20 “Why the first sheaf is a promise”'
+    claim: 'No new grain eaten before the offering'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/lev/23?lang=eng'
+    quote: 'And ye shall eat neither bread, nor parched corn, nor green ears, until the selfsame day that ye have brought an offering unto your God'
+  - where: 'note 15:20 “Why the first sheaf is a promise”'
+    claim: 'Christ the first recalled to life'
+    key: thayer
+    url: 'https://biblehub.com/greek/536.htm'
+    quote: 'as the first one recalled to life of them that have fallen asleep'
+  - where: 'note 15:20 “Why the first sheaf is a promise”'
+    claim: 'Others were restored to mortality; resurrection is immortal'
+    key: bd-resurrection
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/resurrection?lang=eng'
+    quote: 'Others had been brought back from death but were restored to mortality'
+  - where: 'note 15:20 “Why the first sheaf is a promise”'
+    claim: 'Firstfruits imply later fruits'
+    key: hansen-paul-resurrection
+    url: 'https://rsc.byu.edu/go-ye-all-world/paul-apostle-champion-doctrine-resurrection'
+    quote: 'If there are firstfruits of the Resurrection, there must be subsequent fruits.'
+  - where: 'note 15:20 “Why the first sheaf is a promise”'
+    claim: 'Lehi calls Christ the firstfruits'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2?lang=eng'
+    quote: 'that he may bring to pass the resurrection of the dead, being the first that should rise'
+  - where: 'note 15:22 “How many will be raised?”'
+    claim: 'Resurrection is for everyone'
+    key: sc-knowhy-511
+    url: 'https://scripturecentral.org/knowhy/what-does-the-book-of-mormon-teach-us-about-the-resurrection'
+    quote: 'The Book of Mormon makes it beautifully clear that resurrection is universal'
+  - where: 'note 15:22 “How many will be raised?”'
+    claim: 'Christ’s Resurrection opens the way for all'
+    key: frederick-judd-revelation-paul
+    url: 'https://rsc.byu.edu/thou-art-christ-son-living-god/revelation-jesus-christ-paul-presenting-deeper-full-christology'
+    quote: 'This is a reference to the resurrection of Christ providing the way for all humankind to be resurrected.'
+  - where: 'note 15:22 “How many will be raised?”'
+    claim: 'The two gifts of the Atonement'
+    key: holland-justice-2015
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2015/04/where-justice-love-and-mercy-meet?lang=eng'
+    quote: 'unconditionally granting resurrection to every person who has been born or ever will be born into this world'
+  - where: 'note 15:22 “How many will be raised?”'
+    claim: 'Forgiveness on conditions'
+    key: holland-justice-2015
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2015/04/where-justice-love-and-mercy-meet?lang=eng'
+    quote: 'conditioned upon repentance and obedience to divine commandments'
+  - where: 'note 15:22 “How many will be raised?”'
+    claim: 'Amulek on the universal restoration'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/11?lang=eng'
+    quote: 'both old and young, both bond and free, both male and female, both the wicked and the righteous'
+  - where: 'note 15:23 “Will everyone rise at the same time?”'
+    claim: '“Order” was a military company; several groups'
+    key: thayer
+    url: 'https://biblehub.com/greek/5001.htm'
+    quote: 'where Paul specifies several distinct bands or classes of those raised from the dead'
+  - where: 'note 15:23 “Will everyone rise at the same time?”'
+    claim: 'The first group called the first fruits'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng'
+    quote: 'They are Christ’s, the first fruits, they who shall descend with him first'
+  - where: 'note 15:23 “Will everyone rise at the same time?”'
+    claim: 'The rest wait until the thousand years end'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng'
+    quote: 'they live not again until the thousand years are ended'
+  - where: 'note 15:28 “Is the Son less than the Father?”'
+    claim: 'Christ reigns as king and delivers the kingdom to His Father'
+    key: frederick-judd-revelation-paul
+    url: 'https://rsc.byu.edu/thou-art-christ-son-living-god/revelation-jesus-christ-paul-presenting-deeper-full-christology'
+    quote: 'who will reign until he has delivered up the kingdom to God his Father'
+  - where: 'note 15:28 “Is the Son less than the Father?”'
+    claim: 'Verse 27 uses Psalm 8:6'
+    key: ludlow-paul-ot
+    url: 'https://rsc.byu.edu/how-new-testament-came-be/pauls-use-old-testament-scripture'
+    quote: 'so He could eventually subdue all His enemies and rule over everything (see 1 Corinthians 15:27; Psalm 8:6)'
+  - where: 'note 15:28 “Is the Son less than the Father?”'
+    claim: 'The culmination of His work, and the authority is the Father’s'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'Paul is not, however, looking at the cessation of the Savior’s work, but at its culmination.'
+  - where: 'note 15:28 “Is the Son less than the Father?”'
+    claim: 'All in all: everything subject to the Father'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'The phrase shows that, after the work of the Son is complete, everything will be subordinate to the Father and subject unto him.'
+  - where: 'note 15:28 “Is the Son less than the Father?”'
+    claim: 'Christ crowned after delivering up the kingdom'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
+    quote: 'Then shall he be crowned with the crown of his glory, to sit on the throne of his power to reign forever and ever.'
+  - where: 'note 15:28 “Is the Son less than the Father?”'
+    claim: 'The Son’s power to subdue came from the Father'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'the Savior’s power to subjugate came directly from and under the Father’s authority'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'An argument for the resurrection from vicarious baptism'
+    key: larsen-baptism-nt
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/baptism-new-testament'
+    quote: 'Why perform vicarious baptisms, as the Corinthians were doing, if there will be no resurrection of the dead?'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'His purpose was not to teach about baptism'
+    key: larsen-baptism-nt
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/baptism-new-testament'
+    quote: 'Paul was defending the reality and validity of bodily resurrection'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: '“For” is in the place of'
+    key: thayer
+    url: 'https://biblehub.com/greek/5228.htm'
+    quote: 'in the place of, instead of'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'Only explicit reference; the plain sense of the words'
+    key: sc-knowhy-687
+    url: 'https://scripturecentral.org/knowhy/why-are-people-baptized-for-the-dead'
+    quote: 'most scholars today conclude that the clearest reading of this verse states that early Christians actually performed vicarious ordinances for the dead'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'No sign of disapproval'
+    key: sc-knowhy-687
+    url: 'https://scripturecentral.org/knowhy/why-are-people-baptized-for-the-dead'
+    quote: 'While some scholars may wish to argue that Paul secretly disapproved of vicarious baptisms, no evidence supports this conclusion within 1 Corinthians'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'The first discourse, at Seymour Brunson’s funeral'
+    key: wjs-1840-08-15
+    url: 'https://rsc.byu.edu/words-joseph-smith/15-august-1840-saturday'
+    quote: 'The Prophet took the occasion of his funeral, on 15 August 1840, to deliver the first discourse on the doctrine of baptism for the dead'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'What a hearer remembered'
+    key: wjs-1840-08-15
+    url: 'https://rsc.byu.edu/words-joseph-smith/15-august-1840-saturday'
+    quote: 'He also said the apostle was talking to a people who understood baptism for the dead, for it was practiced among them.'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'The letter of 1842 quotes the verse'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/128?lang=eng'
+    quote: 'I will give you another quotation of Paul, 1 Corinthians 15:29'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'The letter is of 6 September 1842'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'on 6 September 1842, Joseph specifically quoted the KJV'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'The dead may accept or reject it'
+    key: gt-baptisms-for-the-dead
+    url: 'https://www.churchofjesuschrist.org/study/manual/gospel-topics/baptisms-for-the-dead?lang=eng'
+    quote: 'Individuals can then choose to accept or reject the ordinances that have been performed on their behalf.'
+  - where: 'note 15:29 “Baptism for the dead”'
+    claim: 'He read from this chapter, and spoke of a widow'
+    key: wjs-1840-08-15
+    url: 'https://rsc.byu.edu/words-joseph-smith/15-august-1840-saturday'
+    quote: 'He read the greater part of the 15th chapter of Corinthians'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'JST 15:31'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/15?lang=eng'
+    quote: 'I protest unto you the resurrection of the dead; and this is my rejoicing which I have in Christ Jesus our Lord daily, though I die.'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: '“Protest” is to declare solemnly; “die daily” is to face death'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'to make a solemn declaration or affirmation as to a fact'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'A citizen could not be sentenced to the beasts; probably figurative'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'A Roman citizen could not be sentenced'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'Paul’s list of sufferings does not have it'
+    key: thayer
+    url: 'https://biblehub.com/greek/2341.htm'
+    quote: 'Paul would not have omitted this most terrible of all perils from the catalog in 2 Corinthians 11:23ff'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'Possibly a time in prison at Ephesus'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'it is possible that Paul was imprisoned for some time during his stay at Ephesus'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'The quotation from Isaiah 22:13'
+    key: ludlow-paul-ot
+    url: 'https://rsc.byu.edu/how-new-testament-came-be/pauls-use-old-testament-scripture'
+    quote: 'if there were no resurrection, there would be no need for law or righteous living (see 1 Corinthians 15:32; Isaiah 22:13)'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'Isaiah’s feasters when God called for weeping'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/isa/22?lang=eng'
+    quote: 'let us eat and drink; for to morrow we shall die'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'A proverb found in Menander'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'This is a quote from the Greek playwright Menander'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: '“By your rejoicing” is an oath'
+    key: thayer
+    url: 'https://biblehub.com/greek/3513.htm'
+    quote: 'a particle employed in affirmations and oaths'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'He swears by his pride in them'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'I face death every day, as surely as my pride in you, brethren, which I have in Christ Jesus our Lord'
+  - where: 'note 15:32 “What Paul’s own life says about it”'
+    claim: 'The Saints had been following people who did not understand God'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'their willingness to follow those who did not have a correct understanding of God'
+  - where: 'note 15:35 “The seed and the plant”'
+    claim: 'The question reflects doubt about decomposed bodies'
+    key: smith-resurrection
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/resurrection'
+    quote: 'These questions probably reflect doubt that a physical resurrection can occur after a body has decomposed.'
+  - where: 'note 15:35 “The seed and the plant”'
+    claim: 'Seed and plant linked yet different'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'while the two are inseparably linked, they are clearly different from each other'
+  - where: 'note 15:35 “The seed and the plant”'
+    claim: 'The list recalls the Creation'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'the types of flesh Paul mentions in verse 39 are the four kinds of flesh in the Creation account'
+  - where: 'note 15:35 “The seed and the plant”'
+    claim: 'God determines the nature of the body'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'God, the creator, determines the nature of the body'
+  - where: 'note 15:35 “The seed and the plant”'
+    claim: 'The same body which was a natural body'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng'
+    quote: 'They who are of a celestial spirit shall receive the same body which was a natural body'
+  - where: 'note 15:35 “The seed and the plant”'
+    claim: 'Comfort for the disabled, injured, sick and aged'
+    key: oaks-resurrection-2000
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2000/04/resurrection?lang=eng'
+    quote: 'all who have been disadvantaged in life from birth defects, from mortal injuries, from disease, or from the natural deterioration of old age will be resurrected in “proper and perfect frame.”'
+  - where: 'note 15:35 “The seed and the plant”'
+    claim: 'Seeds, living creatures and lights all recall Genesis 1'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'A glance through Genesis 1–2 reveals how many of its major themes are alluded to in Paul’s present argument.'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'The words mean heavenly and earthly'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: '“celestial” and “terrestrial” provide an accurate translation of the Greek epouranios and epigeios'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'Different kinds of glorious bodies in the Resurrection'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'just as there are different kinds of glorious heavenly bodies in the sky, there are different kinds of glorious human bodies in the Resurrection'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'The vision of 16 February 1832; the JST change came after it'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'The JST of 1 Corinthians 15:40 was created after the Vision occurred'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'Date of the vision'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'On 16 February 1832, while Joseph Smith and Sidney Rigdon were working on the JST'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'The three glories'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
+    quote: 'And again, we saw the glory of the telestial, which glory is that of the lesser, even as the glory of the stars differs from that of the glory of the moon in the firmament.'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'The JST wording'
+    key: jst-1-cor-15
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/jst/jst-1-cor/15?lang=eng'
+    quote: 'Also celestial bodies, and bodies terrestrial, and bodies telestial; but the glory of the celestial, one; and the terrestrial, another; and the telestial, another.'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'Whether it restores Paul’s text cannot be settled'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'we do not believe it possible to definitively conclude whether JST 1 Corinthians 15:40 represents a restoration of original text or a modern revelatory change'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'Joseph Smith believed Paul knew of the three glories'
+    key: parker-jst-1-corinthians-15
+    url: 'https://rsc.byu.edu/vol-19-no-2-2018/analysis-joseph-smith-translation-1-corinthians-1540'
+    quote: 'it does seem clear that Joseph believed Paul knew of the three degrees of glory in the Resurrection'
+  - where: 'note 15:40 “Is Paul describing the three degrees of glory?”'
+    claim: 'Joseph Smith on Paul and the third heaven'
+    key: jsp-history-d1
+    url: 'https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-d-1-1-august-1842-1-july-1843/199'
+    quote: 'he could understand the three principal rounds of Jacob’s Ladder, the Telestial, the Terrestrial and the Celestial glories or Kingdoms'
+  - where: 'note 15:44 “Is a “spiritual body” a real one?”'
+    claim: '“Natural”: the life people share with animals'
+    key: thayer
+    url: 'https://biblehub.com/greek/5591.htm'
+    quote: 'which men have in common with the brutes'
+  - where: 'note 15:44 “Is a “spiritual body” a real one?”'
+    claim: '“Spiritual” of the body: animated and controlled by the spirit'
+    key: thayer
+    url: 'https://biblehub.com/greek/4152.htm'
+    quote: 'the body which is animated and controlled only by the rational soul'
+  - where: 'note 15:44 “Is a “spiritual body” a real one?”'
+    claim: 'The same Greek word in 2:14 and 15:44'
+    key: greek-nt
+    url: 'https://biblehub.com/interlinear/1_corinthians/15-44.htm'
+    quote: 'psychikon'
+  - where: 'note 15:44 “Is a “spiritual body” a real one?”'
+    claim: 'Jesus rose with a physical body'
+    key: bd-resurrection
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/resurrection?lang=eng'
+    quote: 'The New Testament gives ample evidence that Jesus rose with His physical body'
+  - where: 'note 15:44 “Is a “spiritual body” a real one?”'
+    claim: 'Amulek’s use of “spiritual”'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/11?lang=eng'
+    quote: 'thus the whole becoming spiritual and immortal, that they can no more see corruption'
+  - where: 'note 15:44 “Is a “spiritual body” a real one?”'
+    claim: 'Not a body of spirit'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: '“a body of spirit,” that is, one having no corporeal element'
+  - where: 'note 15:44 “Is a “spiritual body” a real one?”'
+    claim: '2:14 and 15:44 make the same contrast'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'Thus a spiritual body is a body that is filled with the Spirit of God, whereas a natural body is one that lacks that communion with the Spirit.'
+  - where: 'note 15:44 “Is a “spiritual body” a real one?”'
+    claim: 'Our bodies made like His'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'Paul understood that God would “change our lowly body to be like [Christ’s] glorious body” (Philip. 3:21'
+  - where: 'note 15:45 “The last Adam”'
+    claim: 'Verse 45 uses Genesis 2:7'
+    key: ludlow-paul-ot
+    url: 'https://rsc.byu.edu/how-new-testament-came-be/pauls-use-old-testament-scripture'
+    quote: '(see 1 Corinthians 15:45; Genesis 2:7)'
+  - where: 'note 15:45 “The last Adam”'
+    claim: '“Quickening” means giving life; same verb in verse 22 and John 5:21'
+    key: thayer
+    url: 'https://biblehub.com/greek/2227.htm'
+    quote: 'of the dead, to reanimate, restore to life: 1 Corinthians 15:45'
+  - where: 'note 15:45 “The last Adam”'
+    claim: 'The same Greek verb in verse 45'
+    key: greek-nt
+    url: 'https://biblehub.com/interlinear/1_corinthians/15-45.htm'
+    quote: 'zōopoioun'
+  - where: 'note 15:45 “The last Adam”'
+    claim: 'The need to receive life and the power to give it'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'but between the need to receive life and the power to give it'
+  - where: 'note 15:45 “The last Adam”'
+    claim: 'Spirit and body are the soul, redeemed by Him who quickens'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng'
+    quote: 'And the redemption of the soul is through him that quickeneth all things'
+  - where: 'note 15:45 “The last Adam”'
+    claim: 'Adam and Christ compared as to mortal and risen bodies'
+    key: frederick-judd-revelation-paul
+    url: 'https://rsc.byu.edu/thou-art-christ-son-living-god/revelation-jesus-christ-paul-presenting-deeper-full-christology'
+    quote: 'Paul discussed the difference between mortal bodies and resurrected bodies'
+  - where: 'note 15:45 “The last Adam”'
+    claim: 'We take after each of the two men'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'as they inherited certain mortal characteristics from Adam, they will inherit immortal ones through Christ'
+  - where: 'note 15:45 “The last Adam”'
+    claim: 'Another “Adam” in the plan'
+    key: holland-justice-2015
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2015/04/where-justice-love-and-mercy-meet?lang=eng'
+    quote: 'provided for a Savior, the very Son of God Himself—another “Adam,” the Apostle Paul would call Him'
+  - where: 'note 15:50 “Does this mean that there are no bodies in heaven?”'
+    claim: 'Flesh and blood is the natural, mortal body'
+    key: thayer
+    url: 'https://biblehub.com/greek/4561.htm'
+    quote: 'equivalent to ψυχικόν σῶμα, 1 Corinthians 15:50'
+  - where: 'note 15:50 “Does this mean that there are no bodies in heaven?”'
+    claim: 'It means the mortal body with its weakness'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'refers to the mortal body with all its frailty and weakness'
+  - where: 'note 15:50 “Does this mean that there are no bodies in heaven?”'
+    claim: 'The Father and the Son have bodies of flesh and bones'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=eng'
+    quote: 'The Father has a body of flesh and bones as tangible as man’s; the Son also'
+  - where: 'note 15:50 “Does this mean that there are no bodies in heaven?”'
+    claim: 'Joseph Smith, in the first report of the sermon'
+    key: wjs-1844-05-12
+    url: 'https://rsc.byu.edu/words-joseph-smith/12-may-1844-sunday-morning-temple-stand'
+    quote: 'when our flesh is quickened by the Spirit, there will be no blood in the tabernacles'
+  - where: 'note 15:50 “Does this mean that there are no bodies in heaven?”'
+    claim: 'Another report of the same sermon'
+    key: wjs-1844-05-12
+    url: 'https://rsc.byu.edu/words-joseph-smith/12-may-1844-sunday-morning-temple-stand'
+    quote: 'the Spirit of god flowing in the vains in Sted of the blood for blood is the part of the body that causes corruption'
+  - where: 'note 15:51 “What happens to those who are alive when He comes?”'
+    claim: '“Mystery”: a purpose of God once hidden'
+    key: thayer
+    url: 'https://biblehub.com/greek/3466.htm'
+    quote: 'used of certain single events decreed by God having reference to his kingdom or the salvation of men, Romans 11:25; 1 Corinthians 15:51'
+  - where: 'note 15:51 “What happens to those who are alive when He comes?”'
+    claim: '“Sleep” is a euphemism for death'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'was used euphemistically to denote death'
+  - where: 'note 15:51 “What happens to those who are alive when He comes?”'
+    claim: 'Paul may have expected to live to see it'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'it appears that Paul believed that the Second Coming, though not imminent, would occur in his lifetime'
+  - where: 'note 15:51 “What happens to those who are alive when He comes?”'
+    claim: 'Or “we” may be the Saints of any time'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'referring to those in the Church during any period of time reaching from Paul’s day into the future'
+  - where: 'note 15:51 “What happens to those who are alive when He comes?”'
+    claim: 'The living Saints quickened at His coming'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng'
+    quote: 'the saints that are upon the earth, who are alive, shall be quickened and be caught up to meet him'
+  - where: 'note 15:51 “What happens to those who are alive when He comes?”'
+    claim: 'Changed in the twinkling of an eye in the Millennium'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/63?lang=eng'
+    quote: 'old men shall die; but they shall not sleep in the dust, but they shall be changed in the twinkling of an eye'
+  - where: 'note 15:55 “Paul speaks to death”'
+    claim: 'Isaiah 25:8 and Hosea 13:14'
+    key: ludlow-paul-ot
+    url: 'https://rsc.byu.edu/how-new-testament-came-be/pauls-use-old-testament-scripture'
+    quote: 'In the end, resurrection will conquer death (see 1 Corinthians 15:54–55; Isaiah 25:8; Hosea 13:14).'
+  - where: 'note 15:55 “Paul speaks to death”'
+    claim: 'Hosea in the Septuagint'
+    key: lxx-rahlfs
+    url: 'https://biblehub.com/sep/hosea/13.htm'
+    quote: 'where is thy penalty, O death? O Hades, where is thy sting?'
+  - where: 'note 15:55 “Paul speaks to death”'
+    claim: 'The sting is a deadly weapon, like a scorpion’s'
+    key: thayer
+    url: 'https://biblehub.com/greek/2759.htm'
+    quote: 'a sting, as that of bees (4 Macc. 14:19), scorpions, locusts'
+  - where: 'note 15:55 “Paul speaks to death”'
+    claim: 'Paul and Abinadi were likely both drawing on the prophets'
+    key: sc-knowhy-533
+    url: 'https://scripturecentral.org/knowhy/why-new-testament-words-and-phrases-are-in-the-book-of-mormon-part-5-how-often-were'
+    quote: 'it is likely that both Paul and Abinadi were borrowing from Old Testament passages such as Isaiah 25:8'
+  - where: 'note 15:55 “Paul speaks to death”'
+    claim: 'Sister Aburto’s brother'
+    key: aburto-grave-no-victory
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2021/04/42aburto?lang=eng'
+    quote: 'When I was nine years old, I lost my older brother during a devastating earthquake.'
+  - where: 'note 15:55 “Paul speaks to death”'
+    claim: 'Her testimony'
+    key: aburto-grave-no-victory
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2021/04/42aburto?lang=eng'
+    quote: 'broken hearts can be healed, anguish can become peace, and distress can become hope'
+  - where: 'note 15:55 “Paul speaks to death”'
+    claim: 'Weeping for the dead commanded'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/42?lang=eng'
+    quote: 'thou shalt weep for the loss of them that die'
+  - where: 'note 15:55 “Paul speaks to death”'
+    claim: 'A taunt to a beaten enemy'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'a taunt such as those addressed to a captured and now powerless enemy'
+  - where: 'note 15:56 “Why bring up sin and the law now?”'
+    claim: 'Death’s real sting is unrepented sin'
+    key: nelson-doors-of-death
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1992/04/doors-of-death?lang=eng'
+    quote: 'If physical death should strike before moral wrongs have been made right, opportunity for repentance will have been forfeited.'
+  - where: 'note 15:56 “Why bring up sin and the law now?”'
+    claim: 'Redeemed from sin on condition of repentance'
+    key: nelson-doors-of-death
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1992/04/doors-of-death?lang=eng'
+    quote: 'He will redeem us from our sins, but only upon condition of our repentance.'
+  - where: 'note 15:56 “Why bring up sin and the law now?”'
+    claim: 'The law’s part; the brevity suggests they knew the teaching'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'The brevity of his statement suggests that he expects the Corinthian Saints to fully understand his reference.'
+  - where: 'note 15:56 “Why bring up sin and the law now?”'
+    claim: 'The law reveals God’s will and so gives sin power'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'It indirectly gives sin power over a person.'
+  - where: 'note 15:56 “Why bring up sin and the law now?”'
+    claim: 'The law makes God’s will known, and a person can rebel against it'
+    key: byu-ntc-1-corinthians
+    url: 'https://byustudies.byu.edu/online-book/pauls-first-epistle-to-the-corinthians/the-doctrine-of-the-resurrection-107'
+    quote: 'the law reveals the will of God and, thereby, puts a person in a position to rebel against it'
+  - where: 'note 15:58 “What the Resurrection has to do with work”'
+    claim: '“Vain” is empty, without effect, in verses 10 and 58'
+    key: thayer
+    url: 'https://biblehub.com/greek/2756.htm'
+    quote: 'which result in nothing, vain, fruitless, without effect: ἡ χάρις, 1 Corinthians 15:10; κόπος; 1 Corinthians 15:58'
+  - where: 'note 15:58 “What the Resurrection has to do with work”'
+    claim: 'The same Greek word in verses 10, 14 and 58'
+    key: greek-nt
+    url: 'https://biblehub.com/interlinear/1_corinthians/15-58.htm'
+    quote: 'kenos'
+  - where: 'note 15:58 “What the Resurrection has to do with work”'
+    claim: 'What steadfast and immovable mean'
+    key: bednar-steadfast-immovable
+    url: 'https://www.churchofjesuschrist.org/study/new-era/2008/01/steadfast-and-immovable-always-abounding-in-good-works?lang=eng'
+    quote: 'It also signifies the quality of being unyielding and incapable of being diverted from one’s purpose'
+  - where: 'note 15:58 “What the Resurrection has to do with work”'
+    claim: 'Benjamin’s promise'
+    key: bednar-steadfast-immovable
+    url: 'https://www.churchofjesuschrist.org/study/new-era/2008/01/steadfast-and-immovable-always-abounding-in-good-works?lang=eng'
+    quote: 'Note how the promised blessings of everlasting salvation and eternal life, made possible through the Atonement of Jesus Christ, are predicated upon being steadfast, immovable, and always abounding in good works'
+  - where: 'christ'
+    claim: 'Mortal deficiencies are temporary'
+    key: oaks-resurrection-2000
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2000/04/resurrection?lang=eng'
+    quote: 'Because of the resurrection, we know that these mortal deficiencies are only temporary!'
+  - where: 'christ'
+    claim: 'Mortal separations are temporary'
+    key: oaks-resurrection-2000
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2000/04/resurrection?lang=eng'
+    quote: 'We should all praise God for the assured resurrection that makes our mortal separations temporary'
+  - where: 'christ'
+    claim: 'Courage to face death'
+    key: oaks-resurrection-2000
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2000/04/resurrection?lang=eng'
+    quote: 'Our sure knowledge of a resurrection to immortality also gives us the courage to face our own death'
+  - where: 'explore'
+    claim: 'President Oaks’s address'
+    key: oaks-resurrection-2000
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2000/04/resurrection?lang=eng'
+    quote: 'This hope changes the whole perspective of mortal life.'
+  - where: 'explore'
+    claim: 'Joseph Smith quotes verses 46–48 in D&C 128'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/128?lang=eng'
+    quote: 'as Paul hath declared, 1 Corinthians 15:46, 47, and 48'
+  - where: 'parallels'
+    claim: 'Book of Mormon and modern parallels'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/16?lang=eng'
+    quote: 'the grave hath no victory, and the sting of death is swallowed up in Christ'
