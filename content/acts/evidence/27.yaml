@@ -30,6 +30,11 @@ claims:
     key: frederick-life-of-paul
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
     quote: 'Paul again relied on his Roman citizenship.'
+  - where: 'setting'
+    claim: 'Nero sent Festus to govern Judæa'
+    key: josephus-antiquities
+    url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
+    quote: 'when Porcius Festus was sent as successor to Felix by Nero'
   - where: 'thread'
     claim: 'The storm took the sun and stars by which the ship was steered'
     key: wright-divine-pattern
@@ -40,6 +45,16 @@ claims:
     key: thayer
     url: 'https://biblehub.com/greek/5364.htm'
     quote: 'φιλανθρώπως, adverb, humanely, kindly: Acts 27:3.'
+  - where: 'section 1 plain'
+    claim: '“Sailed under” is sailing on the sheltered side'
+    key: thayer
+    url: 'https://biblehub.com/greek/5284.htm'
+    quote: 'to sail under, i. e. to sail close by, pass to the leeward of: with the accusative of the place, Acts 27:4, 7.'
+  - where: 'section 1 plain'
+    claim: 'The “band” is a cohort'
+    key: thayer
+    url: 'https://biblehub.com/greek/4686.htm'
+    quote: 'warrants the margin cohort uniformly added in R. V. to the rendering band'
   - where: 'section 2 plain'
     claim: 'The “master” is the pilot'
     key: thayer
@@ -55,6 +70,11 @@ claims:
     key: thayer
     url: 'https://biblehub.com/greek/4632.htm'
     quote: 'seems to be used specifically and collectively of the sails and ropes (R. V. gear) in Acts 27:17'
+  - where: 'section 3 plain'
+    claim: 'The “quicksands” are the Syrtis'
+    key: thayer
+    url: 'https://biblehub.com/greek/4950.htm'
+    quote: 'the name of two places in the African or Libyan Sea between Carthage and Cyrenaica, full of shallows and sandbanks'
   - where: 'section 4 plain'
     claim: '“Gained this harm” means been spared it'
     key: thayer
@@ -75,6 +95,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
     quote: 'GR bay.'
+  - where: 'section 7 plain'
+    claim: 'Which sail is meant is uncertain, so the paraphrase says “a sail”'
+    key: thayer
+    url: 'https://biblehub.com/greek/736.htm'
+    quote: 'top-sail (or foresail?) of a ship: Acts 27:40'
   - where: 'note 27:2 “Two friends sail with Paul”'
     claim: 'He may have been going home'
     key: ellicott-acts
@@ -90,6 +115,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/col/4?lang=eng'
     quote: 'Aristarchus my fellowprisoner saluteth you'
+  - where: 'note 27:2 “Two friends sail with Paul”'
+    claim: 'Luke traveled with Paul from Acts 16:10'
+    key: bd-luke
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/luke?lang=eng'
+    quote: 'we can assume that Luke was Paul’s fellow-traveler'
   - where: 'note 27:3 “The centurion who guarded Paul”'
     claim: '“Courteously” is humanely'
     key: thayer
@@ -150,38 +180,43 @@ claims:
     key: josephus-life
     url: 'https://penelope.uchicago.edu/josephus/autobiog.html'
     quote: '3. [A.D. 63] But when I was in the twenty sixth year of my age, it happened that I took a voiage to Rome'
-  - where: 'note 27:9 “Why the fast made sailing dangerous”'
+  - where: 'note 27:9 “What the fast says about the season”'
     claim: 'The Day of Atonement was the one fast of the law, on the tenth day of the seventh month'
     key: bd-fasts
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/fasts?lang=eng'
     quote: 'The Day of Atonement appears to be the only fast ordered by the law.'
-  - where: 'note 27:9 “Why the fast made sailing dangerous”'
+  - where: 'note 27:9 “What the fast says about the season”'
     claim: 'Its date'
     key: bd-fasts
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/fasts?lang=eng'
     quote: 'The Day of Atonement was the 10th day of the seventh month.'
-  - where: 'note 27:9 “Why the fast made sailing dangerous”'
-    claim: 'The fast fell about September 24 that year, and the Jewish sailing season closed five days later'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
-    quote: 'The sailing season with the Jews was reckoned from the Feast of Pentecost to that of Tabernacles, which fell five days after the Fast.'
-  - where: 'note 27:9 “Why the fast made sailing dangerous”'
-    claim: 'The Roman season ran into November'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
-    quote: 'Roman reckoning gave a somewhat wider range, sc., from the sixth day of the Ides of March to the third of the Ides of November.'
-  - where: 'note 27:9 “Why the fast made sailing dangerous”'
-    claim: 'Paul advised staying at Fair Havens'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
-    quote: 'His advice accordingly was to remain where they were, in comparative safety'
-  - where: 'note 27:9 “Why the fast made sailing dangerous”'
+  - where: 'note 27:9 “What the fast says about the season”'
     claim: 'The footnote sends the reader to Leviticus 23'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
     quote: 'Lev. 23:27'
+  - where: 'note 27:9 “What the fast says about the season”'
+    claim: '“The fast” is the public fast of the Day of Atonement'
+    key: thayer
+    url: 'https://biblehub.com/greek/3521.htm'
+    quote: 'kept yearly on the great day of atonement, the tenth of the month Tisri: Acts 27:9'
+  - where: 'note 27:9 “What the fast says about the season”'
+    claim: 'The month falls in September and October'
+    key: thayer
+    url: 'https://biblehub.com/greek/3521.htm'
+    quote: 'the month Tisri comprises a part of our September and October'
+  - where: 'note 27:9 “What the fast says about the season”'
+    claim: 'The survivors waited three months for a ship that had wintered on the island'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng'
+    quote: 'after three months we departed in a ship of Alexandria, which had wintered in the isle'
+  - where: 'note 27:9 “What the fast says about the season”'
+    claim: 'The winds were likely at their most violent'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
+    quote: 'when the Etesian winds, which are always of the nature of equinoctial gales, would naturally be most violent'
   - where: 'note 27:10 “How did Paul know?”'
-    claim: 'The warning can be read as foresight from observation; Paul had been shipwrecked three times'
+    claim: 'Experience may have had a part in the warning; Paul had been shipwrecked three times'
     key: ellicott-acts
     url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
     quote: 'The tone is clearly that of a man who speaks more from the foresight gained by observation than from a direct supernatural prediction. St. Paul had had, it will be remembered, the experience of three shipwrecks'
@@ -261,7 +296,7 @@ claims:
     url: 'https://biblehub.com/greek/4950.htm'
     quote: 'upon this the ship in which Paul was sailing might easily be cast after leaving Crete'
   - where: 'note 27:14 “What Euroclydon was”'
-    claim: 'The derivation is disputed'
+    claim: 'The King James form may be from a southeast wind and a wave; the reading is disputed'
     key: thayer
     url: 'https://biblehub.com/greek/2148.htm'
     quote: 'a southeast wind raising mighty waves'
@@ -295,11 +330,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
     quote: 'all hope that we should be saved was then taken away'
-  - where: 'note 27:17 “What the sailors did to save the ship”'
-    claim: 'No hope was left in their own abilities'
-    key: wright-divine-pattern
-    url: 'https://speeches.byu.edu/talks/amy-a-wright/the-divine-pattern-of-deliverance/'
-    quote: 'All hope in themselves and their own abilities was now gone.'
   - where: 'note 27:21 “What Paul says to the people who ignored him”'
     claim: 'To “gain” a loss is to be spared it'
     key: thayer
@@ -310,21 +340,36 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
     quote: 'And now I exhort you to be of good cheer: for there shall be no loss of any man’s life among you, but of the ship.'
+  - where: 'note 27:21 “What Paul says to the people who ignored him”'
+    claim: 'The two nouns of verse 21'
+    key: greek-nt
+    url: 'https://biblehub.com/texts/acts/27-21.htm'
+    quote: 'ὕβριν ταύτην καὶ τὴν ζημίαν'
+  - where: 'note 27:21 “What Paul says to the people who ignored him”'
+    claim: 'The same two nouns in verse 10'
+    key: greek-nt
+    url: 'https://biblehub.com/texts/acts/27-10.htm'
+    quote: 'ὕβρεως καὶ πολλῆς ζημίας'
   - where: 'note 27:24 “The lives given to Paul”'
     claim: 'The verb means to keep a person in peril safe for another; Philemon 1:22 has the same verb'
     key: thayer
     url: 'https://biblehub.com/greek/5483.htm'
     quote: 'graciously to restore one to another who desires his safety (e. g. a captive (R. V. grant)), passive, Acts 3:14; Philemon 1:22; or to preserve for one a person in peril, Acts 27:24'
   - where: 'note 27:24 “The lives given to Paul”'
-    claim: 'They were granted as a favor, and Paul had probably prayed for them'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/27.htm'
-    quote: '“hath granted them as a favour”; see on Acts 3:14, no doubt Paul had prayed for this'
-  - where: 'note 27:24 “The lives given to Paul”'
     claim: 'Paul’s hope of release'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/philem/1?lang=eng'
     quote: 'for I trust that through your prayers I shall be given unto you'
+  - where: 'note 27:24 “The lives given to Paul”'
+    claim: 'The verb means to give freely, to do someone a favor'
+    key: thayer
+    url: 'https://biblehub.com/greek/5483.htm'
+    quote: 'to do something pleasant or agreeable (to one), to do a favor to, gratify'
+  - where: 'note 27:24 “The lives given to Paul”'
+    claim: 'The Lord’s earlier promise of Rome'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/23?lang=eng'
+    quote: 'so must thou bear witness also at Rome'
   - where: 'note 27:25 “Paul takes God at His word”'
     claim: 'Paul believed God, not only in God'
     key: wright-divine-pattern
@@ -366,16 +411,6 @@ claims:
     url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
     quote: 'landsmen like the soldiers and the prisoners would be quite unequal to the task of handling a large ship under such critical conditions'
   - where: 'note 27:31 “A promise that still needed the sailors”'
-    claim: 'There is no contradiction with verse 24'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/27.htm'
-    quote: 'although safety had been divinely promised, human means were not excluded'
-  - where: 'note 27:31 “A promise that still needed the sailors”'
-    claim: '“Abide in the ship” applied to following the prophet and building on Christ'
-    key: wright-divine-pattern
-    url: 'https://speeches.byu.edu/talks/amy-a-wright/the-divine-pattern-of-deliverance/'
-    quote: 'My friends, I plead with you to “abide in the ship”!57 Heed the words of a living prophet and build your foundation on Jesus Christ.'
-  - where: 'note 27:31 “A promise that still needed the sailors”'
     claim: 'The soldiers cut the boat loose'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
@@ -395,16 +430,6 @@ claims:
     key: thayer
     url: 'https://biblehub.com/greek/776.htm'
     quote: 'abstinence from food (whether voluntary or enforced): πολλή long, Acts 27:21'
-  - where: 'note 27:33 “Two weeks without food?”'
-    claim: 'Storms prevented cooking and spoiled food; anxiety took away appetite'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/27.htm'
-    quote: 'owing to the impossibility of cooking food, and to the destruction of provisions by leakage'
-  - where: 'note 27:33 “Two weeks without food?”'
-    claim: '“Nothing” is no regular meal'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/27.htm'
-    quote: 'taking no regular meal'
   - where: 'note 27:33 “Two weeks without food?”'
     claim: 'Two weeks with no food at all was not possible'
     key: ellicott-acts
@@ -426,20 +451,35 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
     quote: 'Wherefore I pray you to take some meat: for this is for your health'
   - where: 'note 27:33 “Two weeks without food?”'
-    claim: 'Anxiety may have taken away appetite'
+    claim: 'They had not sat down to a meal'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
+    quote: 'they had not sat down to any regular meal'
+  - where: 'note 27:33 “Two weeks without food?”'
+    claim: 'They had taken only what kept them alive'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
+    quote: 'nothing beyond what was absolutely necessary to keep body and soul together'
+  - where: 'note 27:33 “Two weeks without food?”'
+    claim: 'There was food aboard, and wheat left to throw away'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
+    quote: 'when they had eaten enough, they lightened the ship, and cast out the wheat into the sea'
+  - where: 'note 27:33 “Two weeks without food?”'
+    claim: 'Fear may have taken their appetite'
     key: egt-acts
     url: 'https://biblehub.com/commentaries/egt/acts/27.htm'
     quote: 'disinclination for food may have resulted from their anxiety'
+  - where: 'note 27:33 “Two weeks without food?”'
+    claim: 'The storm may have prevented the preparing of food'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/27.htm'
+    quote: 'But the storm may also have prevented the preparation of food'
   - where: 'note 27:35 “Was this the sacrament?”'
     claim: 'Breaking bread was regular at Jewish meals and does not of itself mean the sacrament; 27:35 is given as an example'
     key: strathearn-communal-meals
     url: 'https://rsc.byu.edu/household-god/communal-settings-meals-new-testament'
     quote: 'since breaking bread was a regular feature of ancient Jewish meals (see Luke 24:30, 35; Acts 20:11; 27:35)'
-  - where: 'note 27:35 “Was this the sacrament?”'
-    claim: 'The words recall the Last Supper and Emmaus'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/27.htm'
-    quote: 'cf. Luke 22:19; Luke 24:30, with intentional solemnity'
   - where: 'note 27:35 “Was this the sacrament?”'
     claim: 'It was a Jewish custom at meals; the few Christians would be reminded of the sacrament'
     key: ellicott-acts
@@ -461,30 +501,35 @@ claims:
     url: 'https://biblehub.com/greek/1337.htm'
     quote: 'lying between two seas, i. e. washed by the sea on both sides'
   - where: 'note 27:41 “How the ship was lost”'
-    claim: 'The steering oars had been tied up and were let down'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
-    quote: 'the two large paddle-like rudders with which ancient ships were furnished, were lifted up out of the water and lashed with ropes to the ship’s side'
-  - where: 'note 27:41 “How the ship was lost”'
-    claim: 'The ship grounded on a bank'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
-    quote: 'in trying to run the ship on the beach they grounded on a mud-bank'
-  - where: 'note 27:41 “How the ship was lost”'
     claim: 'The anchors were cut'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
     quote: 'GR cut off anchors (they left them in the sea).'
+  - where: 'note 27:41 “How the ship was lost”'
+    claim: 'Two explanations of the place: a tongue of land with its end under water, or a reef or bar'
+    key: thayer
+    url: 'https://biblehub.com/greek/1337.htm'
+    quote: 'an isthmus or tongue of land, the extremity of which is covered by the waves, Acts 27:41; others understand here a projecting reef or bar against which the waves dash on both sides'
   - where: 'note 27:42 “Why the soldiers wanted the prisoners dead”'
     claim: 'All escaped'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
     quote: 'And so it came to pass, that they escaped all safe to land.'
   - where: 'note 27:42 “Why the soldiers wanted the prisoners dead”'
-    claim: 'Roman law put to death guards whose prisoners escaped'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/27.htm'
-    quote: 'which inflicted capital punishment on those who were in charge of prisoners and suffered them to escape'
+    claim: 'A guard could be executed for losing his prisoners'
+    key: ellison-slave-girls
+    url: 'https://rsc.byu.edu/household-god/slave-girls-my-sisters'
+    quote: 'physically save his jailer—from suicide and from execution for losing his prisoners'
+  - where: 'note 27:42 “Why the soldiers wanted the prisoners dead”'
+    claim: 'Herod had Peter’s guards put to death'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/12?lang=eng'
+    quote: 'commanded that they should be put to death'
+  - where: 'note 27:42 “Why the soldiers wanted the prisoners dead”'
+    claim: 'The jailer at Philippi'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng'
+    quote: 'he drew out his sword, and would have killed himself, supposing that the prisoners had been fled'
   - where: 'christ'
     claim: 'Uchtdorf applies the voyage to times without answers'
     key: uchtdorf-wind-beneath-wings
@@ -506,10 +551,10 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
     quote: 'written during Paul’s second imprisonment, shortly before his martyrdom'
   - where: 'christ'
-    claim: 'None the Father has given Christ shall be lost'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/50?lang=eng'
-    quote: 'And none of them that my Father hath given me shall be lost.'
+    claim: 'Christ is ready to help, the close of an address on this voyage'
+    key: wright-divine-pattern
+    url: 'https://speeches.byu.edu/talks/amy-a-wright/the-divine-pattern-of-deliverance/'
+    quote: 'Jesus Christ is He who stands ready to assist us in our hour of need.'
   - where: 'explore'
     claim: 'The Jaredites’ voyage'
     key: lds-scriptures
