@@ -12,7 +12,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 - **Set up in preview** on the branch `claude/romans`, which starts from `claude/acts` (Romans uses Acts' sources and its fix to `src/lib/pages.mjs`), in the worktree `.claude/worktrees/acts`. `data/kjv/romans.json` matches the Gospel Library edition (`check-kjv.mjs romans`: 0 verses differ).
 - **All sixteen chapters** were written and reviewed on 2026-12-27, all ready, with the language pass. 13 of their 320 parts rest only on a verse-by-verse commentary (most in 12–14 and 16), few enough to leave. The history of the Church at Rome is told once, in chapter 1's `setting`; a later chapter keeps a sentence and links to [[Rom. 1]].
-- **Waiting for the author:** the picture and the themes (`OPEN-QUESTIONS.md`, R1 and R2), reading the chapters, and the word to merge and go live.
+- **Waiting for the author:** the themes (`OPEN-QUESTIONS.md`, R2), reading the chapters, and the word to merge and go live.
 - **No period guide.** `book.yaml` lists chapters 1–16 under `noPeriod`, as Acts does. The guide on Rome planned with Acts and Paul's letters (`content/volumes/new-testament/GUIDES.md`) waits for the author; until then a chapter explains the Roman matter its own verses raise, in the note where it arises.
 
 ## What a chapter is for here
@@ -155,7 +155,7 @@ None chosen. Writers report candidates; `propose-themes` runs with the last batc
 
 ## The picture
 
-The New Testament does not use the Old Testament's house style (`content/volumes/new-testament/GOSPELS.md`). The art director copies the Gospels' `look:` word for word into `visual.yaml`, as `content/acts/visual.yaml` does, and draws no person. The author is not reviewing pictures or themes for now (2026-12-26: “I can't review images or themes right now”): the candidate and the theme lists are made with the last batch and filed in `OPEN-QUESTIONS.md`.
+The New Testament does not use the Old Testament's house style (`content/volumes/new-testament/GOSPELS.md`). The art director copies the Gospels' `look:` word for word into `visual.yaml`, as `content/acts/visual.yaml` does, and draws no person. The picture is approved (candidate 2, 2026-12-27): Paul's olive tree with a wild branch and one of its own grafted in, beside a pool with steps, at daybreak. The author kept the pool and had only the grafts redrawn, which had looked like plants in pots.
 
 ## Checks while the book is in preview
 

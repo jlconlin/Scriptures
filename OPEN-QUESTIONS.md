@@ -29,9 +29,8 @@ What importing the author's chronology found (`node scripts/chronology.mjs --che
 
 ## Romans
 
-Put off on 2026-12-27 (“I can't review images or themes right now”). Neither holds up another book.
+Put off on 2026-12-27 (“I can't review images or themes right now”). It does not hold up another book.
 
-- **R1. Is this the picture?** An old olive tree at daybreak with two branches grafted into it, one wild and one its own (11:17–24), beside stone steps going down into a pool (6:4), under the last stars (13:12). The author keeps the scene and the pool (“The pool is fine. Just fix the grafts.”), and candidate 2 redraws the grafts as branches growing from the limb. *Recommend* approving it. The candidate is `.cache/book-art/romans/candidate-2.png` in the Acts worktree, which git does not keep; the brief is `content/romans/visual.yaml`.
 - **R2. Theme pages: one, two or none?** Codex recommends none. Fable proposes “Against Israel, for us” (the Spirit and Christ plead for us in chapter 8, Elijah pleads against Israel in chapter 11, and God answers him with the people He has kept) and “Out of Sion” (the stone Israel stumbles over in chapter 9 is the Deliverer who comes to them in chapter 11). *Recommend* considering the first; Codex notes that Christ as both judge and advocate is an old reading, so what is new is Elijah. The full proposals are in `.cache/batch/romans/reports/themes-fable.md` and `themes-codex.md`, to be shown to the author in seven parts before the choice.
 
 ## Answered, awaiting implementation
