@@ -11,7 +11,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 `node scripts/status.mjs 1-corinthians` prints what the repository shows; the history is `git log -- content/1-corinthians`. What a script can't see:
 
 - **Set up in preview** on the branch `claude/1-corinthians`, in the worktree `.claude/worktrees/1-corinthians`. The branch starts from `claude/romans` at `df7b2d32`, because the letter leans on the Acts and Romans chapters and their sources, which are not in `main`. Romans' theme pages are being finished on `claude/romans` at the same time: nothing under `content/romans` or `content/acts` is changed here, and Romans is merged first. `data/kjv/1-corinthians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
-- **Chapters 1–10** were written and reviewed on 2026-12-27, all ready, with the language pass. 37 of their 205 parts rest only on a verse-by-verse commentary, most of them on the BYU New Testament Commentary and 30 of them in chapters 3, 4 and 9.
+- **Chapters 1–10** were written and reviewed on 2026-12-27, all ready, with the language pass. 37 of their 205 parts rest only on a verse-by-verse commentary, most of them on the BYU New Testament Commentary and 30 of them in chapters 3, 4 and 9. The author chose to leave them (2026-12-27): few studies treat those chapters, and in about half of the 37 scripture and the lexicon carry at least as much as the commentary.
 - **No period guide.** `book.yaml` lists chapters 1–16 under `noPeriod`, as Acts and Romans do.
 
 ## What a chapter is for here
