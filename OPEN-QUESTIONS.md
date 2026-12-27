@@ -35,6 +35,13 @@ The author put these off on 2026-12-27 (“I can't review images or themes right
 - **A2. Theme pages: one, two or none?** Codex recommends none. Fable proposes “The prison He did not open” (angels free Peter; the Lord Himself comes to Paul and leaves him bound) and “He had heard it before” (the Lord is told Saul's record twice and calls him anyway). *Recommend* considering the first; the notes already carry most of the second. The full proposals are in `.cache/batch/acts/reports/themes-fable.md` and `themes-codex.md`, to be shown to the author in seven parts before the choice.
 - **A3. Repair the parts that rest only on a verse-by-verse commentary, as was done for John?** 53 of 591 parts: 12 of 234 in chapters 1–12, 41 of 357 in 13–28, where 19, 26 and 27 have the most. *Recommend* the repair.
 
+## Romans
+
+Put off with Acts' (“I can't review images or themes right now”). Neither holds up another book.
+
+- **R1. Is this the picture?** An old olive tree at daybreak with two branches bound into it, one wild and one its own (11:17–24), beside stone steps going down into a pool (6:4), under the last stars (13:12). *Recommend* approving the scene and drawing it once more, because the two grafts look like plants standing in pots and not like branches joined to the tree. The candidate is `.cache/book-art/romans/candidate-1.png` in the Acts worktree, which git does not keep; the brief is `content/romans/visual.yaml`.
+- **R2. Theme pages: one, two or none?** Codex recommends none. Fable proposes “Against Israel, for us” (the Spirit and Christ plead for us in chapter 8, Elijah pleads against Israel in chapter 11, and God answers him with the people He has kept) and “Out of Sion” (the stone Israel stumbles over in chapter 9 is the Deliverer who comes to them in chapter 11). *Recommend* considering the first; Codex notes that Christ as both judge and advocate is an old reading, so what is new is Elijah. The full proposals are in `.cache/batch/romans/reports/themes-fable.md` and `themes-codex.md`, to be shown to the author in seven parts before the choice.
+
 ## Answered, awaiting implementation
 
 Nothing.
