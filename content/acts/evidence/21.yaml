@@ -11,6 +11,11 @@ claims:
     url: 'https://biblehub.com/commentaries/egt/acts/21.htm'
     quote: 'There is no good reason to doubt that they were in time for the Feast; it is a legitimate inference from their tarrying at Cæsarea that they were easily able to reach Jerusalem'
   - where: 'setting'
+    claim: 'Luke as the “we” of Acts'
+    key: bd-luke
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/luke?lang=eng'
+    quote: 'we can assume that Luke was Paul’s fellow-traveler'
+  - where: 'setting'
     claim: 'Felix’s governorship, unrest, anti-Gentile feeling, Pentecost'
     key: frederick-life-of-paul
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
@@ -61,10 +66,15 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=eng'
     quote: 'Save that the Holy Ghost witnesseth in every city, saying that bonds and afflictions abide me.'
   - where: 'note 21:8 “What an evangelist was”'
+    claim: 'Philip is called an evangelist in the popular sense'
+    key: bd-evangelist
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/evangelist?lang=eng'
+    quote: 'In the popular sense, the writers of the four Gospel records are called evangelists, as also are Philip (Acts 21:8) and Timothy'
+  - where: 'note 21:8 “What an evangelist was”'
     claim: 'Popular sense, and patriarch in latter-day revelation; Joseph Smith'
     key: bd-evangelist
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/evangelist?lang=eng'
-    quote: 'in latter-day revelation an evangelist is defined as a patriarch (D&C 107:39–53). … Wherever the Church of Christ is established in the earth, there should be a Patriarch for the benefit of the posterity of the Saints'
+    quote: 'an evangelist is one who proclaims the gospel. … in latter-day revelation an evangelist is defined as a patriarch … Wherever the Church of Christ is established in the earth, there should be a Patriarch for the benefit of the posterity of the Saints'
   - where: 'note 21:8 “What an evangelist was”'
     claim: 'The Greek sense; three occurrences; the passages do not define it'
     key: strathearn-sears-first-century
@@ -81,6 +91,11 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=eng'
     quote: 'The order of this priesthood was confirmed to be handed down from father to son, and rightly belongs to the literal descendants of the chosen seed'
   - where: 'note 21:9 “Women who prophesied”'
+    claim: 'Women receive spiritual gifts as men do'
+    key: oaks-spiritual-gifts
+    url: 'https://www.churchofjesuschrist.org/study/ensign/1986/09/spiritual-gifts?lang=eng'
+    quote: 'The gift of the Holy Ghost is conferred on both men and women. So are spiritual gifts.'
+  - where: 'note 21:9 “Women who prophesied”'
     claim: 'Philip’s daughters had the gift; Anna'
     key: oaks-spiritual-gifts
     url: 'https://www.churchofjesuschrist.org/study/ensign/1986/09/spiritual-gifts?lang=eng'
@@ -95,6 +110,16 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=eng'
     quote: 'your sons and your daughters shall prophesy'
+  - where: 'note 21:11 “A prophecy acted out”'
+    claim: 'Paul’s own summary of his arrest'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng'
+    quote: 'yet was I delivered prisoner from Jerusalem into the hands of the Romans'
+  - where: 'note 21:11 “A prophecy acted out”'
+    claim: 'The Jews were the indirect cause of the Roman arrest; Acts 28:17 compared with 21:11'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/28.htm'
+    quote: 'cf. Acts 21:11. The words ascribe primarily to the Jews a share in the imprisonment of which they appear as only the indirect cause, cf. Acts 21:33'
   - where: 'note 21:11 “A prophecy acted out”'
     claim: 'Isaiah’s acted sign'
     key: parry-symbolic-action
@@ -160,6 +185,11 @@ claims:
     key: judd-jerusalem-conference
     url: 'https://rsc.byu.edu/vol-12-no-1-2011/jerusalem-conference-first-council-christian-church'
     quote: 'While Peter was the overall leader of the early Church, James seems to have been functioning as the local leader of the branch of Jewish Christians in Jerusalem.'
+  - where: 'note 21:21 “The rumor about Paul”'
+    claim: 'No one is justified by the works of the law'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/gal/2?lang=eng'
+    quote: 'for by the works of the law shall no flesh be justified'
   - where: 'note 21:21 “The rumor about Paul”'
     claim: 'The report was untrue; what Paul taught concerned Gentiles'
     key: ellison-paul-james
@@ -244,7 +274,7 @@ claims:
     claim: 'One man became “Greeks”; the charge like Stephen’s'
     key: egt-acts
     url: 'https://biblehub.com/commentaries/egt/acts/21.htm'
-    quote: 'only one man, Trophimus, had been actually seen with Paul, so that we again note the exaggerated'
+    quote: 'the same charge in almost the same words had been brought against St. Stephen, Acts 6:13 … only one man, Trophimus, had been actually seen with Paul, so that we again note the exaggerated'
   - where: 'note 21:28 “Why this charge could get a man killed”'
     claim: 'How the mistake was made; why the gates were shut'
     key: ellicott-acts
@@ -291,20 +321,30 @@ claims:
     url: 'https://biblehub.com/commentaries/egt/acts/21.htm'
     quote: 'his thousand men consisted of 760 infantry and 240 cavalry'
   - where: 'note 21:36 “The cry raised against Jesus”'
-    claim: 'The same cry as against Jesus'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/21.htm'
-    quote: 'it was the same cry which had been raised against another and a greater prisoner Who had been delivered to the Romans as a malefactor, cf. Luke 23:18, John 19:15'
+    claim: 'The verb here, in the cry against Jesus and in 22:22 means to take from among the living by violence'
+    key: thayer
+    url: 'https://biblehub.com/greek/142.htm'
+    quote: 'to take from among the living, either by a natural death … or by violence, Matthew 24:39; Luke 23:18; John 19:15; Acts 21:36; with the addition of ἀπό τῆς γῆς, Acts 22:22'
+  - where: 'note 21:36 “The cry raised against Jesus”'
+    claim: 'Luke wrote both the Gospel and Acts'
+    key: bd-luke
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/luke?lang=eng'
+    quote: 'He was also the writer of the third Gospel and of the Acts.'
   - where: 'note 21:36 “The cry raised against Jesus”'
     claim: 'The crowd wanted Paul dead'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/22?lang=eng'
     quote: 'Away with such a fellow from the earth: for it is not fit that he should live.'
   - where: 'note 21:38 “Whom the commander thought he had caught”'
+    claim: 'Josephus’s two accounts disagree and his numbers are doubtful'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/21.htm'
+    quote: 'he evidently contradicts himself and his numbers are untrustworthy'
+  - where: 'note 21:38 “Whom the commander thought he had caught”'
     claim: 'The Egyptian, his following, Felix’s attack, his escape'
     key: josephus-war
     url: 'https://penelope.uchicago.edu/josephus/war-2.html'
-    quote: 'got together thirty thousand men that were deluded by him: these he led round about from the wilderness to the mount which was called the Mount of Olives'
+    quote: 'an Egyptian false prophet … got together thirty thousand men … from the wilderness to the mount which was called the Mount of Olives … But Felix prevented his attempt … the Egyptian ran away, with a few others'
   - where: 'note 21:38 “Whom the commander thought he had caught”'
     claim: 'The Sicarii at the festivals'
     key: josephus-war
@@ -380,6 +420,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/22?lang=eng'
     quote: 'when they heard that he spake in the Hebrew tongue to them, they kept the more silence'
+  - where: 'christ'
+    claim: 'The friends’ words may be only resignation'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/21.htm'
+    quote: 'They were the natural expressions of resignation to what was seen to be inevitable'
   - where: 'christ'
     claim: 'Paul’s resolve compared with Jesus’s last journey to Jerusalem'
     key: egt-acts
