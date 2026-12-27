@@ -12,7 +12,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 - **Set up in preview** on the branch `claude/romans`, which starts from `claude/acts` (Romans uses Acts' sources and its fix to `src/lib/pages.mjs`), in the worktree `.claude/worktrees/acts`. `data/kjv/romans.json` matches the Gospel Library edition (`check-kjv.mjs romans`: 0 verses differ).
 - **All sixteen chapters** were written and reviewed on 2026-12-27, all ready, with the language pass. 13 of their 320 parts rest only on a verse-by-verse commentary (most in 12–14 and 16), few enough to leave. The history of the Church at Rome is told once, in chapter 1's `setting`; a later chapter keeps a sentence and links to [[Rom. 1]].
-- **Waiting for the author:** the themes (`OPEN-QUESTIONS.md`, R2), reading the chapters, and the word to merge and go live.
+- **Waiting for the author:** reading the theme page and the chapters, and the word to merge and go live.
 - **No period guide.** `book.yaml` lists chapters 1–16 under `noPeriod`, as Acts does. The guide on Rome planned with Acts and Paul's letters (`content/volumes/new-testament/GUIDES.md`) waits for the author; until then a chapter explains the Roman matter its own verses raise, in the note where it arises.
 
 ## What a chapter is for here
@@ -151,7 +151,7 @@ Searched for this brief: `search-lds.mjs` for the letter's words and questions (
 
 ## Theme candidates
 
-None chosen. Writers report candidates; `propose-themes` runs with the last batch. `PAGES.md` decides what earns a page.
+One chosen (author, 2026-12-27), “Against Israel, for us,” is written (`themes/against-israel-for-us.md`; `THEME-CANDIDATES.md`). `PAGES.md` decides what earns a page.
 
 ## The picture
 
