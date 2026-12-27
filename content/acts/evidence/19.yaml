@@ -36,10 +36,10 @@ claims:
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
     quote: 'Paul became so successful at turning people away from their former religious beliefs that resentment began to build among those whose livelihood revolved around the selling of silver statues of Diana.'
   - where: 'section 1 plain'
-    claim: '“When you believed” for “since ye believed”'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'Did ye receive the Holy Ghost when ye believed?'
+    claim: '“When you believed” for “since ye believed”: an aorist participle in the Greek'
+    key: greek-nt
+    url: 'https://biblehub.com/texts/acts/19-2.htm'
+    quote: 'ἐλάβετε πιστεύσαντες'
   - where: 'section 2 plain'
     claim: '“Special” is not common, exceptional'
     key: thayer
@@ -91,11 +91,6 @@ claims:
     url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
     quote: 'it was probably a lecture-room which, as the private property of the owner, was lent or let to the Apostle.'
   - where: 'note 19:9 “From the synagogue to a lecture hall”'
-    claim: 'He gathered disciples and others interested there'
-    key: frederick-life-of-paul
-    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
-    quote: 'where presumably he gathered disciples and those interested in the Christian message and held various discussions (Acts 19:9)'
-  - where: 'note 19:9 “From the synagogue to a lecture hall”'
     claim: 'Until then disciples had still worshipped in the synagogue'
     key: egt-acts
     url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
@@ -110,6 +105,11 @@ claims:
     key: egt-acts
     url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
     quote: 'We cannot tell whether reference is made to the lecture-hall of some heathen sophist hired by Paul or to the Beth Hammidrash kept by a Jew.'
+  - where: 'note 19:9 “From the synagogue to a lecture hall”'
+    claim: 'Disciples and others who were interested presumably came to the hall'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'where presumably he gathered disciples and those interested in the Christian message and held various discussions (Acts 19:9)'
   - where: 'note 19:10 “How a whole province could hear”'
     claim: 'Nearly all communication in western Asia passed through Ephesus'
     key: frederick-life-of-paul
@@ -130,6 +130,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/col/1?lang=eng'
     quote: 'As ye also learned of Epaphras our dear fellowservant, who is for you a faithful minister of Christ;'
+  - where: 'note 19:10 “How a whole province could hear”'
+    claim: 'Ephesus suited to spreading the message widely'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'If Paul was searching for a locale where he could spread his religious message far and wide, Ephesus provided the perfect environment.'
   - where: 'note 19:12 “Healing by a piece of cloth”'
     claim: 'A cloth for wiping sweat'
     key: thayer
@@ -300,6 +305,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/24?lang=eng'
     quote: 'Now after many years I came to bring alms to my nation, and offerings.'
+  - where: 'note 19:21 “Paul’s plan, and how it turned out”'
+    claim: 'Troubles at Corinth also called for Paul’s presence'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
+    quote: 'The slaves or freed-men of Chloe had brought tidings of schisms, and incestuous adulteries, and grave disorders in ritual and discipline. … These things called for the Apostle’s presence.'
   - where: 'note 19:23 “What Paul’s letters add about Ephesus”'
     claim: '1 Corinthians written near the end of the stay'
     key: bd-pauline-epistles
@@ -330,6 +340,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/1?lang=eng'
     quote: 'our trouble which came to us in Asia, that we were pressed out of measure, above strength, insomuch that we despaired even of life'
+  - where: 'note 19:23 “What Paul’s letters add about Ephesus”'
+    claim: '2 Corinthians 1:8 may be the riot of Acts 19'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
+    quote: 'he inclines to identify Acts 19 with 2 Corinthians 1:8'
   - where: 'note 19:24 “Diana of the Ephesians”'
     claim: 'Artemis; source of fruitful powers; many breasts; swathed; shrines probably the goddess in a niche; left in temple or taken home'
     key: bd-diana
@@ -341,15 +356,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/diana?lang=eng'
     quote: 'regarded her as the source of the fruitful and nurturing powers of nature, and so the image in the temple (said to have fallen from heaven) represented her with many breasts.'
   - where: 'note 19:24 “Diana of the Ephesians”'
-    claim: 'An Asian goddess, identified by Greek settlers with Artemis'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'The worship of Diana of the Ephesians was entirely Asian and not Greek, although the Greek colonists attempted to establish an identification with their own Artemis on account of certain analogies between them.'
+    claim: 'Diana is the Roman name of Artemis'
+    key: blumell-martin-kjv-nt
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/king-james-translation-new-testament'
+    quote: '“Diana” is the Roman equivalent'
   - where: 'note 19:24 “Diana of the Ephesians”'
-    claim: 'Ephesians and strangers bought them'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'These miniature temples were bought up by Ephesians and strangers alike'
+    claim: 'Artemis merged with local goddesses'
+    key: adamson-greco-roman-religion
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/greco-roman-religion-new-testament'
+    quote: 'The Greek goddess Artemis (KJV: Diana) could be amalgamated with other local goddesses throughout the Roman Empire'
+  - where: 'note 19:24 “Diana of the Ephesians”'
+    claim: 'Pilgrims bought the shrines'
+    key: peterson-ephesus-riots
+    url: 'https://www.deseret.com/2016/8/11/20593720/paul-and-the-riots-in-ephesus-through-recent-archaeological-discoveries'
+    quote: 'the income of local silversmiths, who sold “silver shrines” of the goddess to the many pilgrims who visited that temple.'
   - where: 'note 19:26 “What Demetrius was afraid of”'
     claim: 'Felt as an attack on religion, identity and livelihood'
     key: adamson-greco-roman-religion
@@ -371,30 +391,20 @@ claims:
     url: 'https://biblehub.com/greek/775.htm'
     quote: 'assembled its most honorable and opulent citizens, in order to select one to preside over the games to be exhibited that year, at his expense, in honor of the gods and the Roman emperor.'
   - where: 'note 19:31 “Paul’s friends in high places”'
-    claim: 'Connected with the worship of Artemis; knew his appearance would inflame the crowd'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'They knew that his appearance would only excite the passions of the crowd, be perilous to himself, and increase the disturbance in the city.'
-  - where: 'note 19:31 “Paul’s friends in high places”'
-    claim: 'Their tie to the worship of Artemis'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'As connected both with the theatre and with the worship of Artemis, they were probably officially informed of the occasion of the tumult.'
-  - where: 'note 19:31 “Paul’s friends in high places”'
-    claim: 'The theater held about 25,000'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'describes it as capable of holding twenty-five thousand people'
-  - where: 'note 19:31 “Paul’s friends in high places”'
-    claim: 'Paul would not leave his companions'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'St. Paul was not the man to leave his comrades in the lurch'
-  - where: 'note 19:31 “Paul’s friends in high places”'
     claim: 'Aristarchus on the voyage'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=eng'
     quote: 'one Aristarchus, a Macedonian of Thessalonica, being with us.'
+  - where: 'note 19:31 “Paul’s friends in high places”'
+    claim: 'Asiarchs; the title in inscriptions at Ephesus'
+    key: peterson-ephesus-riots
+    url: 'https://www.deseret.com/2016/8/11/20593720/paul-and-the-riots-in-ephesus-through-recent-archaeological-discoveries'
+    quote: 'found nowhere else in the New Testament but prominent in inscriptions throughout the ruins of Ephesus.'
+  - where: 'note 19:31 “Paul’s friends in high places”'
+    claim: 'The theater seated 25,000'
+    key: peterson-ephesus-riots
+    url: 'https://www.deseret.com/2016/8/11/20593720/paul-and-the-riots-in-ephesus-through-recent-archaeological-discoveries'
+    quote: 'its magnificent and well-preserved 25,000-seat Greco-Roman theater.'
   - where: 'note 19:33 “Why the Jews put Alexander forward”'
     claim: 'Put forward to separate the Jews from Paul'
     key: egt-acts
@@ -406,100 +416,120 @@ claims:
     url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
     quote: 'their ready assumption that all Jews were alike in abhorring idols'
   - where: 'note 19:33 “Why the Jews put Alexander forward”'
-    claim: 'A common name; identification only conjecture'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'But the name was very common'
-  - where: 'note 19:33 “Why the Jews put Alexander forward”'
     claim: 'Alexander the coppersmith'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/4?lang=eng'
     quote: 'Alexander the coppersmith did me much evil'
+  - where: 'note 19:33 “Why the Jews put Alexander forward”'
+    claim: 'Three men named Alexander, all connected with Ephesus'
+    key: bd-alexander
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/alexander?lang=eng'
+    quote: 'The individuals in the scripture references for numbers 3, 4, and 5 are all connected with Ephesus.'
+  - where: 'note 19:33 “Why the Jews put Alexander forward”'
+    claim: 'Alexander who made shipwreck of faith'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-tim/1?lang=eng'
+    quote: 'Of whom is Hymenæus and Alexander; whom I have delivered unto Satan'
   - where: 'note 19:35 “The image that fell from the sky”'
     claim: '“Fallen from Zeus,” that is, from heaven'
     key: thayer
     url: 'https://biblehub.com/greek/1356.htm'
     quote: 'fallen from Zeus, i. e. from heaven'
   - where: 'note 19:35 “The image that fell from the sky”'
-    claim: 'Said of several old images; perhaps a meteorite, or a way of saying the maker was unknown'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'It may have been merely a legendary way of stating that no one knew what artist had sculptured the image … Possibly, however, the word may have had a more literal meaning as applied to a meteoric stone'
-  - where: 'note 19:35 “The image that fell from the sky”'
     claim: '“Worshipper” is temple-keeper, a title of honor'
     key: thayer
     url: 'https://biblehub.com/greek/3511.htm'
     quote: 'it was an honorary title (temple-keeper or temple-warden'
-  - where: 'note 19:35 “The image that fell from the sky”'
-    claim: 'The clerk was the most influential man in Ephesus'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'he was the most influential person in Ephesus'
-  - where: 'note 19:35 “The image that fell from the sky”'
-    claim: 'Official acceptance more than personal devotion'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'has the ring of an official acceptance of the established cultus rather than of any strong personal devotion.'
   - where: 'note 19:35 “The image that fell from the sky”'
     claim: 'The image was said to have fallen from heaven'
     key: bd-diana
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/diana?lang=eng'
     quote: 'the image in the temple (said to have fallen from heaven)'
   - where: 'note 19:35 “The image that fell from the sky”'
-    claim: 'Diana’s image was reported to be of olive wood'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'is, however, reported to have been made of olive-wood.'
-  - where: 'note 19:37 “How Paul spoke about Diana”'
-    claim: 'Guilty of sacrilege; robbers of temples'
+    claim: 'The image was supposed to have fallen from heaven'
     key: thayer
-    url: 'https://biblehub.com/greek/2417.htm'
-    quote: 'guilty of sacrilege: Acts 19:37 (A. V. robbers of temples'
-  - where: 'note 19:37 “How Paul spoke about Diana”'
-    claim: '“Church” used of pagan temples'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'the word “church” being applied as often in the Elizabethan age to pagan temples.'
-  - where: 'note 19:37 “How Paul spoke about Diana”'
-    claim: 'A crime with the heaviest penalties'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'describing a crime involving the heaviest penalties'
-  - where: 'note 19:37 “How Paul spoke about Diana”'
-    claim: 'They persuaded and did not ridicule'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'They persuaded, but they did not ridicule or revile.'
-  - where: 'note 19:40 “What the town clerk feared”'
-    claim: 'Rome controlled popular assemblies'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'no longer through the jealous desire of Rome to control popular assemblies, abroad as at home'
-  - where: 'note 19:40 “What the town clerk feared”'
-    claim: 'The clerk was closest to the governor'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'he was in closer touch with the court of the proconsul than the other city magistrates'
+    url: 'https://biblehub.com/greek/1356.htm'
+    quote: 'an image of the Ephesian Artemis which was supposed to have fallen from heaven, Acts 19:35'
+  - where: 'note 19:35 “The image that fell from the sky”'
+    claim: 'The town clerk was a public secretary'
+    key: thayer
+    url: 'https://biblehub.com/greek/1122.htm'
+    quote: 'a clerk, scribe, especially a public scribe, secretary, recorder, whose office and influence differed in different states: Acts 19:35'
+  - where: 'note 19:35 “The image that fell from the sky”'
+    claim: 'The silversmiths’ monument uses the same word, neokoros'
+    key: peterson-ephesus-riots
+    url: 'https://www.deseret.com/2016/8/11/20593720/paul-and-the-riots-in-ephesus-through-recent-archaeological-discoveries'
+    quote: 'he uses a Greek term (“neokoros”), almost unique to Ephesus, that also appears in the silversmiths’ monument.'
+  - where: 'note 19:35 “The image that fell from the sky”'
+    claim: 'Date of the monument'
+    key: peterson-ephesus-riots
+    url: 'https://www.deseret.com/2016/8/11/20593720/paul-and-the-riots-in-ephesus-through-recent-archaeological-discoveries'
+    quote: 'Dating to the late second or early third century, the monument was dedicated to one Valerius Festus by the guild of Ephesian silversmiths'
+  - where: 'note 19:37 “The charges the clerk denies”'
+    claim: 'Temple robber'
+    key: blumell-martin-kjv-nt
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/king-james-translation-new-testament'
+    quote: 'literally means “a temple robber.”'
+  - where: 'note 19:37 “The charges the clerk denies”'
+    claim: 'Blaspheme: contemptuous speech about sacred things'
+    key: thayer
+    url: 'https://biblehub.com/greek/987.htm'
+    quote: 'of those who by contemptuous speech intentionally come short of the reverence due to God or to sacred things'
+  - where: 'note 19:37 “The charges the clerk denies”'
+    claim: 'Romans 2:22: the verb means to rob a temple'
+    key: thayer
+    url: 'https://biblehub.com/greek/2416.htm'
+    quote: 'to commit sacrilege, to rob a temple: Romans 2:22'
+  - where: 'note 19:37 “The charges the clerk denies”'
+    claim: 'Romans 2:22'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/2?lang=eng'
+    quote: 'thou that abhorrest idols, dost thou commit sacrilege?'
   - where: 'note 19:40 “What the town clerk feared”'
     claim: '“The law is open”: court days'
     key: thayer
     url: 'https://biblehub.com/greek/60.htm'
     quote: 'judicial days or assemblies (A. V. marginal reading court-days), Acts 19:38'
   - where: 'note 19:40 “What the town clerk feared”'
-    claim: '“Deputies” are proconsuls'
+    claim: 'Self-rule, until public order was threatened'
+    key: welch-roman-law
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/roman-law-relating-new-testament'
+    quote: 'Where significant conflicts arose in matters involving security, the public order, or the economy, however, Roman law and authority normally took strong precedence.'
+  - where: 'note 19:40 “What the town clerk feared”'
+    claim: 'A considerable degree of self-rule'
+    key: welch-roman-law
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/roman-law-relating-new-testament'
+    quote: 'Roman authorities were content to allow local populations a considerable degree of self-rule'
+  - where: 'note 19:40 “What the town clerk feared”'
+    claim: 'Rome ruled each province through a governor'
+    key: welch-roman-law
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/roman-law-relating-new-testament'
+    quote: 'the Roman Empire was divided into provinces, each of which was ruled by a single Roman magistrate.'
+  - where: 'note 19:40 “What the town clerk feared”'
+    claim: '“Uproar” is insurrection'
     key: thayer
-    url: 'https://biblehub.com/greek/446.htm'
-    quote: 'proconsul: Acts 13:7, 8, 12; Acts 18:12 L T Tr WH; Acts 19:38.'
+    url: 'https://biblehub.com/greek/4714.htm'
+    quote: 'an insurrection (cf. German Aufstand): Mark 15:7; Luke 23:19, 25; Acts 19:40'
   - where: 'note 19:40 “What the town clerk feared”'
-    claim: 'The rioters might find themselves defendants'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/19.htm'
-    quote: 'they might find themselves defendants, and not plaintiffs, in a suit.'
+    claim: '“Deputies” are proconsuls'
+    key: bd-deputy
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/deputy?lang=eng'
+    quote: 'In the New Testament, equals proconsul, an official of the Roman government (Acts 13:7–8, 12; 19:38).'
   - where: 'note 19:40 “What the town clerk feared”'
-    claim: '“Deputies” is a general plural; only one proconsul at a time'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/19.htm'
-    quote: 'strictly there would be only one proconsul at a time.'
+    claim: 'The regular assembly'
+    key: thayer
+    url: 'https://biblehub.com/greek/1772.htm'
+    quote: 'lawful, regular: Acts 19:39'
+  - where: 'note 19:40 “What the town clerk feared”'
+    claim: 'An assembly of the people'
+    key: thayer
+    url: 'https://biblehub.com/greek/1577.htm'
+    quote: 'an assembly of the people convened at the public place of council for the purpose of deliberating: Acts 19:39.'
+  - where: 'note 19:40 “What the town clerk feared”'
+    claim: 'Provincial governors heard cases'
+    key: welch-roman-law
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/roman-law-relating-new-testament'
+    quote: 'were provincial rulers who exercised such powers'
   - where: 'christ'
     claim: 'None other name'
     key: lds-scriptures
