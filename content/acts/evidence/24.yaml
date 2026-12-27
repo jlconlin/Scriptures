@@ -5,6 +5,11 @@ claims:
     key: frederick-life-of-paul
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
     quote: 'Before Felix and Festus (ca. AD 58–60)'
+  - where: 'when'
+    claim: 'Paul’s arrest, days before this hearing, falls about A.D. 57'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'Jerusalem and Imprisonment (ca. AD 57)'
   - where: 'setting'
     claim: 'Felix governed from about A.D. 52; the sicarii killed those they thought supported Rome'
     key: trotter-judea-province
@@ -66,10 +71,10 @@ claims:
     url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
     quote: 'he armed his soldiers, and sent them out upon them, and slew many of them, and took more of them alive'
   - where: 'note 24:2 “Was the praise true?”'
-    claim: 'Jews of Cæsarea accused Felix at Rome after his recall'
-    key: josephus-antiquities
-    url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
-    quote: 'when Porcius Festus was sent as successor to Felix by Nero, the principal of the Jewish inhabitants of Cesarea went up to Rome, to accuse Felix.'
+    claim: 'Paul’s opening does not flatter as Tertullus’s does'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
+    quote: 'We note at once the difference between St. Paul’s frank manliness and the servile flattery of the advocate.'
   - where: 'note 24:5 “Charges chosen for a Roman governor”'
     claim: '“Pestilent fellow” is the word for a plague'
     key: thayer
@@ -111,10 +116,25 @@ claims:
     url: 'https://biblehub.com/texts/acts/24-8.htm'
     quote: 'παρ’ οὗ δυνήσῃ αὐτὸς ἀνακρίνας περὶ πάντων τούτων ἐπιγνῶναι ὧν ἡμεῖς κατηγοροῦμεν αὐτοῦ'
   - where: 'note 24:7 “Who was violent, and why some Bibles leave this out”'
-    claim: 'Many manuscripts omit the words; as given, they turn the tables on Lysias'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
-    quote: 'they are an endeavour to turn the tables on Lysias by representing him as the real disturber of the peace'
+    claim: 'Bringing Gentiles into the temple was a capital offense; the crowd dragged Paul out and nearly killed him'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'accusing Paul (falsely) of bringing Gentiles into the temple, a capital offense that would desecrate the temple. Paul was seized by an angry mob, dragged out of the temple, and nearly killed'
+  - where: 'note 24:7 “Who was violent, and why some Bibles leave this out”'
+    claim: 'Lysias rescued Paul'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'intervened and rescued Paul with soldiers garrisoned in the nearby Antonia Fortress'
+  - where: 'note 24:7 “Who was violent, and why some Bibles leave this out”'
+    claim: 'Lysias himself put Paul before the council, to learn what the dispute was'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'Claudius Lysias thereupon ordered Paul to stand before the Sanhedrin.'
+  - where: 'note 24:7 “Who was violent, and why some Bibles leave this out”'
+    claim: 'The SBL, Nestle and Westcott-Hort texts have no verse 7; the Textus Receptus has it'
+    key: greek-nt
+    url: 'https://biblehub.com/texts/acts/24-7.htm'
+    quote: 'παρελθὼν δὲ Λυσίας'
   - where: 'note 24:7 “Who was violent, and why some Bibles leave this out”'
     claim: 'With verse 7 the person to be examined may be Lysias, which agrees with verse 22'
     key: ellicott-acts
@@ -125,6 +145,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=eng'
     quote: 'when they saw the chief captain and the soldiers, they left beating of Paul'
+  - where: 'note 24:7 “Who was violent, and why some Bibles leave this out”'
+    claim: '“Whom” in verse 8 is singular and most naturally means Paul'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
+    quote: 'as the Greek relative is in the singular this cannot possibly be the meaning. Tertullus apparently suggests that the judge should interrogate the prisoner'
   - where: 'note 24:11 “How Paul answers the charges”'
     claim: 'Paul purified himself with four men and entered the temple'
     key: lds-scriptures
@@ -171,15 +196,40 @@ claims:
     url: 'https://biblehub.com/greek/677.htm'
     quote: 'not troubled and distressed by a consciousness of sin, Acts 24:16'
   - where: 'note 24:16 “A clear conscience before God and men”'
-    claim: '“Herein” means in this belief in the resurrection'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
-    quote: 'The “herein” seems equivalent to “in this belief.” Because he held that doctrine of a resurrection as a stern and solemn reality, the one law of his life was to keep his conscience clear from wilful sin.'
+    claim: '“Herein” is “for this cause”'
+    key: thayer
+    url: 'https://biblehub.com/greek/3778.htm'
+    quote: 'ἐν τούτῳ, for this cause, John 16:30; Acts 24:16'
+  - where: 'note 24:16 “A clear conscience before God and men”'
+    claim: 'Conscience judges our own conduct and so anticipates God’s judgment'
+    key: bd-conscience
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/conscience?lang=eng'
+    quote: 'We have a faculty by means of which we can pass judgment on our own conduct, either approving or condemning it, so anticipating the divine judgment on it.'
+  - where: 'note 24:16 “A clear conscience before God and men”'
+    claim: 'Benjamin joins a clear conscience before God to standing to be judged'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2?lang=eng'
+    quote: 'walking with a clear conscience before God, even so I at this time have caused that ye should assemble yourselves together, that I might be found blameless'
   - where: 'note 24:16 “A clear conscience before God and men”'
     claim: 'Joseph said this when he went to Carthage'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/135?lang=eng'
     quote: 'When Joseph went to Carthage to deliver himself up to the pretended requirements of the law'
+  - where: 'note 24:16 “A clear conscience before God and men”'
+    claim: '“Herein” seems to refer to the belief in the resurrection'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
+    quote: 'The “herein” seems equivalent to “in this belief.”'
+  - where: 'note 24:16 “A clear conscience before God and men”'
+    claim: 'King Benjamin, ready to give his accounting, had a conscience void of offense'
+    key: millet-natural-man
+    url: 'https://rsc.byu.edu/book-mormon-mosiah-salvation-only-through-christ/natural-man-enemy-god'
+    quote: 'was prepared to render an accounting of his earthly stewardship to his people and to God'
+  - where: 'note 24:16 “A clear conscience before God and men”'
+    claim: 'The phrase applied to King Benjamin'
+    key: millet-natural-man
+    url: 'https://rsc.byu.edu/book-mormon-mosiah-salvation-only-through-christ/natural-man-enemy-god'
+    quote: 'His garments were clean, and his conscience was void of offense.'
   - where: 'note 24:17 “The gift Paul had brought”'
     claim: 'The alms were the collection for the disciples at Jerusalem, mentioned in Acts only here'
     key: ellicott-acts
@@ -200,6 +250,11 @@ claims:
     key: frederick-life-of-paul
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
     quote: 'he feared that the collection he and his colleagues had worked so hard to gather would be rejected if it came from someone who was viewed as anti-Jewish'
+  - where: 'note 24:17 “The gift Paul had brought”'
+    claim: 'The offerings were the sacrifices for the vow'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
+    quote: 'The “offerings” were the sacrifices which the Apostle was about to offer on the completion of the Nazarite vow with which he had associated himself.'
   - where: 'note 24:19 “The accusers who did not come”'
     claim: 'Festus states the Roman practice'
     key: lds-scriptures
@@ -225,11 +280,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=eng'
     quote: 'came unto Cæsarea: and we entered into the house of Philip the evangelist'
-  - where: 'note 24:22 “What Felix knew”'
-    claim: 'Paul was kept in custody with some liberties'
-    key: frederick-life-of-paul
-    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
-    quote: 'Paul was ordered to remain in custody but to have some liberties, such as the companionship of friends.'
   - where: 'note 24:24 “Drusilla”'
     claim: 'Drusilla’s family, her earlier husband and her youth'
     key: bd-drusilla
@@ -275,21 +325,31 @@ claims:
     key: ellicott-acts
     url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
     quote: 'What has been said of Felix shows how faulty his character was in both these respects.'
-  - where: 'note 24:26 “The bribe Paul did not pay”'
+  - where: 'note 24:25 “Why Felix was afraid”'
+    claim: 'Acts 24:25 is an example of an accusing conscience'
+    key: bd-conscience
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/conscience?lang=eng'
+    quote: 'an accusing, Gen. 3:10; 42:21; 1 Sam. 24:16–22; Prov. 20:27; Matt. 14:2; 27:3; Mark 6:16; Luke 9:7; John 8:9; Acts 24:25; Rom. 2:15'
+  - where: 'note 24:25 “Why Felix was afraid”'
+    claim: 'Felix was not angry'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
+    quote: 'He does not resent his plainness of speech'
+  - where: 'note 24:26 “Felix hoped for a bribe”'
     claim: 'The bribe was the likely cause of delay, and was forbidden by Roman law'
     key: frederick-life-of-paul
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
     quote: 'the act of taking bribes from prisoners was strictly prohibited according to the Roman Lex Julia de pecuniis repetundis'
-  - where: 'note 24:26 “The bribe Paul did not pay”'
-    claim: 'Paul refused to bribe Felix and so stayed in prison'
-    key: trotter-judea-province
-    url: 'https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66'
-    quote: 'because Paul refused to bribe the Roman governor, he remained in prison for the remainder of Felix’s rule'
-  - where: 'note 24:26 “The bribe Paul did not pay”'
+  - where: 'note 24:26 “Felix hoped for a bribe”'
     claim: 'Felix may have taken the idea from the word “alms”'
     key: ellicott-acts
     url: 'https://biblehub.com/commentaries/ellicott/acts/24.htm'
     quote: 'He had caught at the word “alms” in Acts 24:17. St. Paul, then, was not without resources.'
+  - where: 'note 24:26 “Felix hoped for a bribe”'
+    claim: 'No bribe was offered, and Paul was left in prison'
+    key: bd-felix
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/felix?lang=eng'
+    quote: 'none being offered'
   - where: 'note 24:27 “Two years, and still a prisoner”'
     claim: 'Felix was accused at Rome and saved by his brother Pallas'
     key: josephus-antiquities
@@ -325,3 +385,8 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/4?lang=eng'
     quote: 'having received a remission of their sins, and having peace of conscience'
+  - where: 'explore'
+    claim: 'Antipas (Mark 6:16) and Felix (Acts 24:25) are both examples of an accusing conscience'
+    key: bd-conscience
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/conscience?lang=eng'
+    quote: 'Mark 6:16; Luke 9:7; John 8:9; Acts 24:25'
