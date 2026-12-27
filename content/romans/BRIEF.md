@@ -11,6 +11,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 `node scripts/status.mjs romans` prints what the repository shows; the history is `git log -- content/romans`. What a script can't see:
 
 - **Set up in preview** on the branch `claude/romans`, which starts from `claude/acts` (Romans uses Acts' sources and its fix to `src/lib/pages.mjs`), in the worktree `.claude/worktrees/acts`. `data/kjv/romans.json` matches the Gospel Library edition (`check-kjv.mjs romans`: 0 verses differ).
+- **Chapters 1–8** were written and reviewed on 2026-12-27, all ready. 2 of their 157 parts rest only on a verse-by-verse commentary (1:24 and 7:4). The history of the Church at Rome is told once, in chapter 1's `setting`; a later chapter keeps a sentence and links to [[Rom. 1]].
 - **No period guide.** `book.yaml` lists chapters 1–16 under `noPeriod`, as Acts does. The guide on Rome planned with Acts and Paul's letters (`content/volumes/new-testament/GUIDES.md`) waits for the author; until then a chapter explains the Roman matter its own verses raise, in the note where it arises.
 
 ## What a chapter is for here
@@ -123,6 +124,7 @@ Use each where the verse really meets it; don't add one to have one. Beyond thos
 
 Searched for this brief: `search-lds.mjs` for the letter's words and questions (it searches RSC and Interpreter titles and KnoWhys, not the articles' text, so a chapter's own search may find more); `knowhys.mjs romans 1` to `16`; `footnotes.mjs` for every chapter; the Bible Dictionary and Guide to the Scriptures entries for the letter's words; Scripture Central's archive for the olive tree. **Keys marked † are proposed here and not yet in `content/sources.yaml`:** the first writer to use one lists it in the chapter's proposed file under exactly this key, with title, author and pages read from the page.
 
+- **Search `content/sources.yaml` for a work before proposing it.** Chapters 1–8 added most of what the letter needs. A verse-by-verse commentary has one key for the whole book (`egt-romans`, `cambridge-romans`); its address in `sources.yaml` is one chapter's page, and that is not a reason to propose it again: the chapter's own page goes in the ledger row.
 - **Finders, never cited:** *Scripture Helps: New Testament*, `manual/scripture-helps-new-testament/33-romans-1-6` and `34-romans-7-16` (both saved in `.cache/romans/`). They name the talks: Christofferson, “Redemption” (Apr. 2013); Uchtdorf, “The Gift of Grace” (Apr. 2015); Renlund, “Abound with Blessings” (Apr. 2019); Nelson, “Lessons from Eve” (Oct. 1987), on a living sacrifice; Ballard, “Giving Our Spirits Control over Our Bodies” (Oct. 2019; its page did not open with the address tried); Martino, “All Things Work Together for Good” (Apr. 2010); Monson, “The Race of Life” (Apr. 2012).
 - **RSC studies read or outlined, by address after `https://rsc.byu.edu/`:**
   - `new-testament-history-culture-society/epistles-apostle-paul` (`judd-epistles-paul`; Romans at [49]–[61], the best short walk through the letter).
@@ -130,20 +132,20 @@ Searched for this brief: `search-lds.mjs` for the letter's words and questions (
   - `how-new-testament-came-be/pauls-use-old-testament-scripture` (`ludlow-paul-ot`; election [18]–[21], faith [22]–[25], ethics [32], tables of each quotation against the Greek and Hebrew [59]–[101]). Open it for every quotation.
   - `vol-13-no-3-2012/paul-james-faith-works` (`ellison-paul-james`; [44]–[59], [115]–[116]).
   - `witness-restoration/faith-christ` (`strathearn-faith-christ`; Romans [38]–[45]).
-  - `sperry-symposium-classics-new-testament/walking-newness-life` (`millet-newness-of-life`†; [9]–[25], [45]–[48]) and `…/sanctification-justification-are-just-true` (`lund-sanctification`; [8], [34]–[38], [60]–[61]).
-  - `vol-25-no-2-2024/declared-guiltless` (`taeger-declared-guiltless`†, Stephan Taeger) and `vol-25-no-2-2024/relational-grace` (`schmidt-relational-grace`†).
-  - `shedding-light-new-testament/we-have-now-received-atonement` (`richardson-received-atonement`†; 5:11 at [11]) and `…/saved-enabled-grace-jesus-christ` (`olson-saved-enabled`†, Camille Fronk Olson; 8:26 at [40]).
-  - `joseph-smith-translation/jst-new-testament-epistles` (`williams-jst-epistles`†, Clyde J. Williams; [118]–[147], [175]–[176]).
-  - `they-shall-grow-together/language-paul-book-mormon` (`frederick-language-paul`†, Nicholas J. Frederick; 7:24 and 2 Ne. 4:17 at [10]–[16]).
+  - `sperry-symposium-classics-new-testament/walking-newness-life` (`millet-newness-of-life`; [9]–[25], [45]–[48]) and `…/sanctification-justification-are-just-true` (`lund-sanctification`; [8], [34]–[38], [60]–[61]).
+  - `vol-25-no-2-2024/declared-guiltless` (`taeger-declared-guiltless`, Stephan Taeger) and `vol-25-no-2-2024/relational-grace` (`schmidt-relational-grace`).
+  - `shedding-light-new-testament/we-have-now-received-atonement` (`richardson-received-atonement`; 5:11 at [11]) and `…/saved-enabled-grace-jesus-christ` (`olson-saved-enabled`†, Camille Fronk Olson; 8:26 at [40]).
+  - `joseph-smith-translation/jst-new-testament-epistles` (`williams-jst-epistles`, Clyde J. Williams; [118]–[147], [175]–[176]).
+  - `they-shall-grow-together/language-paul-book-mormon` (`frederick-language-paul`, Nicholas J. Frederick; 7:24 and 2 Ne. 4:17 at [10]–[16]).
   - `household-god/recognizing-understanding-slavery-new-testament` (`mickelson-slavery-nt`; 6 at [44], 8:15 at [41], Tertius and Erastus [26]–[27]).
   - `vol-6-no-3-2005/adoption-atonement-becoming-sons-daughters-christ` (`ray-adoption-atonement`†, Brian K. Ray); `new-testament-history-culture-society/family-marriage-celibacy-new-testament` ([23] on 8:14–17; two keys exist, use `ellison-family-marriage`).
   - `new-testament-history-culture-society/women-world-new-testament` (`taylor-women-nt-world`), `…/life-apostle-paul` (`frederick-life-of-paul`), `…/roman-law-relating-new-testament` (`welch-roman-law`).
   - `creation-sinai/isaac-jacob` (`schade-isaac-jacob`; [134] and note 72, on 9:11–13); `ministry-peter-chief-apostle/honor-king-submission-civil-authority` (`marlowe-honor-king`†; on 1 Peter 2, with 13 beside it).
 - **Scripture Central:** KnoWhys 683 (grace) and 684 (faith). Faulconer, “The Olive Tree and the Work of God,” `archive.bookofmormoncentral.org/content/olive-tree-and-work-god-jacob-5-and-romans-11` (`faulconer-olive-tree`†).
 - **Joseph Smith:** `wjs-1841-05-16` (Romans 9; also 8:20), at `rsc.byu.edu/words-joseph-smith/16-may-1841-sunday-morning-meeting-ground`.
-- **The Church's reference works:** `bd-pauline-epistles`, `bd-grace`, `bd-election`, `bd-adoption`, “Faith” (no key yet), `bd-circumcision`, `bd-law-of-moses`, `bd-atonement`; `gs-justification`, `gt-foreordination`; the topic page “Same-Sex Attraction” (`gt-same-sex-attraction`†). There is no Bible Dictionary entry for Phebe or Tertius. Search `content/sources.yaml` for the URL before proposing any key.
+- **The Church's reference works:** `bd-pauline-epistles`, `bd-grace`, `bd-election`, `bd-adoption`, “Faith” (no key yet), `bd-circumcision`, `bd-law-of-moses`, `bd-atonement`; `gs-justification`, `gt-foreordination`; the topic page “Same-Sex Attraction” (`gt-same-sex-attraction`). There is no Bible Dictionary entry for Phebe or Tertius. Search `content/sources.yaml` for the URL before proposing any key.
 - **Greek:** `node scripts/greek.mjs romans <c>:<v>`; Thayer (`thayer`) on the lexicon pages; editions side by side at `biblehub.com/texts/romans/<c>-<v>.htm`. 8:1 is shorter in modern editions, and the closing praise (16:25–27) stands in different places in the manuscripts: a sentence only where the King James reader would ask.
-- **Verse by verse, opened last:** Ellicott, the *Expositor's Greek Testament*, Meyer and the *Cambridge Bible*, all at `biblehub.com/commentaries/<ellicott|egt|meyer|cambridge>/romans/<c>.htm`. One key per work: `cambridge-romans` exists; the others are `ellicott-romans`†, `egt-romans`† and `meyer-romans`†, with the chapter's page in the ledger row's URL.
+- **Verse by verse, opened last:** Ellicott, the *Expositor's Greek Testament*, Meyer and the *Cambridge Bible*, all at `biblehub.com/commentaries/<ellicott|egt|meyer|cambridge>/romans/<c>.htm`. One key per work: `cambridge-romans` exists; the others are `ellicott-romans`, `egt-romans` and `meyer-romans`†, with the chapter's page in the ledger row's URL.
 - **Not readable:** Heward, “Conformed to the Body of His Glory,” and Wayment, “Latter-day Saint Engagement with Paul” (books not released online); Jackson's *Joseph Smith's Translation of the Bible* on Romans (a PDF only, not tried); Faulconer's *Romans 1* and Millet's “The Just Shall Live by Faith” (not found online).
 
 ## Theme candidates
