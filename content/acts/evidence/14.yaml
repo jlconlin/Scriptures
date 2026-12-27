@@ -11,7 +11,7 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/iconium?lang=eng'
     quote: 'A town of Asia Minor, on the high tableland north of the Taurus mountains, on the borders between Phrygia and Lycaonia.'
   - where: 'setting'
-    claim: 'The Lycaonians had its own speech; the people also understood Greek'
+    claim: 'The Lycaonians had their own speech; the people also understood Greek'
     key: bd-lycaonia
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/lycaonia?lang=eng'
     quote: 'The “speech of Lycaonia” (14:11) was a dialect the people used, but they were also able to understand the Greek spoken by Paul and Barnabas.'
@@ -47,9 +47,9 @@ claims:
     quote: 'to proclaim glad tidings; specifically, to instruct (men) concerning the things that pertain to Christian salvation'
   - where: 'section 2 plain'
     claim: 'The temple of Zeus stood outside the city'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
-    quote: 'enshrined in the temple outside the gate as the protecting deity'
+    key: thayer
+    url: 'https://biblehub.com/greek/2203.htm'
+    quote: 'the priest of Zeus whose temple was before the city, Acts 14:13'
   - where: 'note 14:4 “In what sense were Barnabas and Paul apostles?”'
     claim: 'Apostle means one sent forth; the title was given to the Twelve'
     key: bd-apostle
@@ -80,11 +80,21 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=eng'
     quote: 'Paul, an apostle, (not of men, neither by man, but by Jesus Christ'
+  - where: 'note 14:4 “In what sense were Barnabas and Paul apostles?”'
+    claim: 'Romans and 1 Corinthians may show that Paul had by then been called into the Twelve'
+    key: strathearn-sears-first-century
+    url: 'https://rsc.byu.edu/learn-me/church-first-century'
+    quote: 'not yet called as a member of the Twelve (as was the case by the time he wrote Romans and 1 Corinthians)'
   - where: 'note 14:6 “Staying a long time, then leaving in time”'
-    claim: 'The flight follows the Lord’s command in Matthew 10:23'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/14.htm'
-    quote: 'we can scarcely fail to trace a literal obedience to our Lord’s commands. (See Note on Matthew 10:23.)'
+    claim: 'Joseph Smith’s history sets his flight from Kirtland beside the apostles of old and Matthew 10:23'
+    key: jsp-history-b1-780
+    url: 'https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-b-1-1-september-1834-2-november-1838/234'
+    quote: 'obliged to flee from its dealy influence as did the apostles and prophets of old, and as Jesus Said “when they persecute you in one city flee to another:”'
+  - where: 'note 14:6 “Staying a long time, then leaving in time”'
+    claim: 'They left to escape a mob'
+    key: jsp-history-b1-780
+    url: 'https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-b-1-1-september-1834-2-november-1838/234'
+    quote: 'we left Kirtland, on horseback, to escape Mob violence which was about to burst upon us'
   - where: 'note 14:6 “Staying a long time, then leaving in time”'
     claim: '“Therefore” in verse 3 follows from both the believers and the disaffection'
     key: egt-acts
@@ -95,6 +105,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/10?lang=eng'
     quote: 'But when they persecute you in this city, flee ye into another'
+  - where: 'note 14:6 “Staying a long time, then leaving in time”'
+    claim: 'Matthew 10:23 is compared with this flight'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
+    quote: 'We ought not to run into danger, but to flee from it if needful, like these leaders of the Church'
   - where: 'note 14:9 “Faith to be healed, and to be saved”'
     claim: 'The verb is the ordinary one for saving; Thayer puts this verse under the sense of salvation'
     key: thayer
@@ -211,20 +226,45 @@ claims:
     url: 'https://biblehub.com/greek/3152.htm'
     quote: 'devoid of force, truth, success, result (A. V. uniformly vain)'
   - where: 'note 14:15 “A sermon for a crowd that worshipped Zeus”'
-    claim: 'Jeremiah 10 has the same contrast of idols and the God who made the heavens'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
-    quote: 'for the contrast between the gods who are no gods, and the God Who made the heavens'
+    claim: 'The word at Acts 14:15 is the one used in Jeremiah 10:3'
+    key: thayer
+    url: 'https://biblehub.com/greek/3152.htm'
+    quote: 'Jeremiah 2:5; Jeremiah 10:3'
   - where: 'note 14:15 “A sermon for a crowd that worshipped Zeus”'
-    claim: 'Paul’s preaching at Lystra was not limited to these truths of nature'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
-    quote: 'we have abundant proof that Paul had not limited his first preaching in Lystra to truths of natural religion'
+    claim: 'Jeremiah calls the gods of the nations vanity'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/10?lang=eng'
+    quote: 'They are vanity, and the work of errors'
+  - where: 'note 14:15 “A sermon for a crowd that worshipped Zeus”'
+    claim: 'Jeremiah sets against them the God who made the earth'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/10?lang=eng'
+    quote: 'He hath made the earth by his power'
+  - where: 'note 14:15 “A sermon for a crowd that worshipped Zeus”'
+    claim: 'They had been preaching the gospel in the region'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=eng'
+    quote: 'And there they preached the gospel.'
+  - where: 'note 14:15 “A sermon for a crowd that worshipped Zeus”'
+    claim: 'There were disciples at Lystra when Paul was stoned'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=eng'
+    quote: 'as the disciples stood round about him, he rose up'
+  - where: 'note 14:15 “A sermon for a crowd that worshipped Zeus”'
+    claim: 'The members of these churches had believed on the Lord'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=eng'
+    quote: 'they commended them to the Lord, on whom they believed'
   - where: 'note 14:15 “A sermon for a crowd that worshipped Zeus”'
     claim: 'Jeremiah calls the LORD the living God'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/10?lang=eng'
     quote: 'But the Lord is the true God, he is the living God, and an everlasting king'
+  - where: 'note 14:15 “A sermon for a crowd that worshipped Zeus”'
+    claim: 'The speech makes the contrast of Jeremiah 10 between the idols and the Creator'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
+    quote: 'for the contrast between the gods who are no gods, and the God Who made the'
   - where: 'note 14:16 “Had God forgotten the other nations?”'
     claim: '“Suffered” means allowed'
     key: thayer
@@ -235,36 +275,36 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=eng'
     quote: 'And the times of this ignorance God winked at; but now commandeth all men every where to repent'
-  - where: 'note 14:16 “Had God forgotten the other nations?”'
-    claim: 'The Gentiles did not have the law'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/2?lang=eng'
-    quote: 'the Gentiles, which have not the law'
   - where: 'explore'
     claim: 'The Lord grants all nations to teach His word'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/29?lang=eng'
     quote: 'the Lord doth grant unto all nations, of their own nation and tongue, to teach his word'
   - where: 'note 14:17 “Who sends the rain?”'
-    claim: 'Zeus was spoken of as giver of rain and fruit'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
-    quote: 'the Apostle’s appeal becomes more significant when we remember that Zeus was spoken of as ὑέτιος, ἐπικάρπιος'
+    claim: 'The Greeks’ Zeus commanded the rain'
+    key: sc-knowhy-105
+    url: 'https://scripturecentral.org/knowhy/why-did-the-angel-speak-to-alma-with-a-voice-of-thunder'
+    quote: 'Like mighty Zeus of the Greeks, these deities commanded the rain, lightning, and other natural phenomena'
   - where: 'note 14:17 “Who sends the rain?”'
-    claim: 'God’s gift of rain is set against the powerlessness of the heathen gods, as in Jeremiah 14:22'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
-    quote: 'God’s goodness and power in this gift are asserted as against the impotence of the gods of the heathen, see especially Jeremiah 14:22'
+    claim: 'The Greek Old Testament’s idols at Jeremiah 14:22 are listed with the “vanities” of Acts 14:15'
+    key: thayer
+    url: 'https://biblehub.com/greek/3152.htm'
+    quote: 'Deuteronomy 32:21; Jeremiah 14:22): Acts 14:15'
   - where: 'note 14:17 “Who sends the rain?”'
     claim: 'Jeremiah asks whether the vanities of the Gentiles can cause rain'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/jer/14?lang=eng'
     quote: 'Are there any among the vanities of the Gentiles that can cause rain?'
   - where: 'note 14:17 “Who sends the rain?”'
-    claim: 'The witness is God’s goodness in nature, a thought expanded in Romans 1'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/14.htm'
-    quote: 'Here again we have the outline of what is afterwards expanded (Romans 1:19-20).'
+    claim: 'What God has made shows His power (the Church’s footnote to verse 17 points here)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/1?lang=eng'
+    quote: 'being understood by the things that are made, even his eternal power and Godhead'
+  - where: 'note 14:17 “Who sends the rain?”'
+    claim: 'The rain is claimed for God against the gods of the heathen, as in Jeremiah 14:22'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
+    quote: 'God’s goodness and power in this gift are asserted as against the impotence of the gods of the heathen, see especially Jeremiah 14:22'
   - where: 'note 14:19 “From worship to stoning”'
     claim: 'The persuasion may have been that the miracle was the work of evil powers'
     key: egt-acts
@@ -295,6 +335,11 @@ claims:
     key: ellicott-acts
     url: 'https://biblehub.com/commentaries/ellicott/acts/14.htm'
     quote: 'The blinding, stunning blows fell on him as they had fallen on Stephen.'
+  - where: 'note 14:19 “From worship to stoning”'
+    claim: 'Another figure for the distance from Antioch'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/14.htm'
+    quote: 'some one hundred and thirty miles'
   - where: 'note 14:20 “Had Paul died?”'
     claim: 'Luke’s words do not require that Paul was dead, but the recovery shows God’s hand'
     key: egt-acts
