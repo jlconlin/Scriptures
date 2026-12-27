@@ -141,11 +141,6 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/15?lang=eng'
     quote: 'the law in me is fulfilled, for I have come to fulfil the law; therefore it hath an end'
   - where: 'note 15:9 “Peter’s evidence”'
-    claim: 'Peter reminded the council of the Holy Ghost given to Cornelius’s house'
-    key: christofferson-doctrine-of-christ
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2012/04/the-doctrine-of-christ?lang=eng'
-    quote: 'He reminded the council that when the gospel began to be preached to the uncircumcised Gentiles in the house of Cornelius, they received the Holy Ghost just as had the circumcised Jewish converts.'
-  - where: 'note 15:9 “Peter’s evidence”'
     claim: 'Acts 15:9 states what the vision at Joppa had meant'
     key: judd-jerusalem-conference
     url: 'https://rsc.byu.edu/vol-12-no-1-2011/jerusalem-conference-first-council-christian-church'
@@ -155,6 +150,11 @@ claims:
     key: thayer
     url: 'https://biblehub.com/greek/2511.htm'
     quote: 'to free from the defilement of sin and from faults; to purify from wickedness'
+  - where: 'note 15:9 “Peter’s evidence”'
+    claim: 'The same verb stands at 10:15, where it means to pronounce clean'
+    key: thayer
+    url: 'https://biblehub.com/greek/2511.htm'
+    quote: 'τῇ πίστει τάς καρδίας, Acts 15:9 … to pronounce clean in a levitical sense: Acts 10:15; Acts 11:9'
   - where: 'note 15:9 “Peter’s evidence”'
     claim: '“Bare them witness” means testified in their favor'
     key: thayer
@@ -250,11 +250,6 @@ claims:
     key: thayer
     url: 'https://biblehub.com/greek/4826.htm'
     quote: 'Peter the apostle: Acts 15:14'
-  - where: 'note 15:13 “Why James speaks last”'
-    claim: 'It is the Hebrew form of his name'
-    key: thayer
-    url: 'https://biblehub.com/greek/4826.htm'
-    quote: 'Simeon as Peter’s Hebrew Name (Acts 15:14; 2 Peter 1:1)'
   - where: 'note 15:16 “How Amos answers the question”'
     claim: 'James saw David’s fallen tent raised in the birth, death and Resurrection of Christ, David’s heir'
     key: frederick-life-of-paul
@@ -325,16 +320,6 @@ claims:
     key: ludlow-jerusalem-council
     url: 'https://www.churchofjesuschrist.org/study/liahona/2023/07/united-states-and-canada-section/08-the-jerusalem-council?lang=eng'
     quote: 'Now all Christians, from both Jewish and Gentile backgrounds, could eat meals together.'
-  - where: 'note 15:20 “Why these four things?”'
-    claim: 'Paul on meat offered to idols'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/8?lang=eng'
-    quote: 'Wherefore, if meat make my brother to offend, I will eat no flesh while the world standeth'
-  - where: 'note 15:20 “Why these four things?”'
-    claim: 'Paul on fornication'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/6?lang=eng'
-    quote: 'Flee fornication.'
   - where: 'note 15:21 “What the council did not say”'
     claim: 'Verse 21 seems to explain the moderate decision'
     key: matthews-jerusalem-council
@@ -415,16 +400,26 @@ claims:
     key: christofferson-doctrine-of-christ
     url: 'https://www.churchofjesuschrist.org/study/general-conference/2012/04/the-doctrine-of-christ?lang=eng'
     quote: 'These same patterns are followed today in the restored Church of Jesus Christ.'
-  - where: 'note 15:28 “How a council receives revelation”'
-    claim: 'Unanimity required'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=eng'
-    quote: 'every decision made by either of these quorums must be by the unanimous voice of the same'
   - where: 'note 15:34 “Did Silas go home or stay?”'
     claim: 'The verse is absent from the SBL, Nestle and Westcott-Hort texts, whose headings on the page have nothing under them; the quote is the sentence as other editions there print it'
     key: greek-nt
     url: 'https://biblehub.com/texts/acts/15-34.htm'
     quote: 'ἔδοξε δὲ τῷ Σίλᾳ ἐπιμεῖναι αὐτοῦ'
+  - where: 'note 15:34 “Did Silas go home or stay?”'
+    claim: 'The King James New Testament rests on a handful of late Greek manuscripts'
+    key: blumell-greek-text-kjv
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/greek-new-testament-text-king-james-version'
+    quote: 'The textual basis for the King James New Testament is essentially a handful of late Greek manuscripts that range in date from the twelfth to the fifteenth century'
+  - where: 'note 15:34 “Did Silas go home or stay?”'
+    claim: 'Manuscripts more than a thousand years older have been found since'
+    key: blumell-greek-text-kjv
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/greek-new-testament-text-king-james-version'
+    quote: 'a number of Greek manuscripts, as well as fragments of other manuscripts, have been discovered that predate by over one thousand years the “Erasmian” text used by the translators of the King James New Testament'
+  - where: 'note 15:34 “Did Silas go home or stay?”'
+    claim: 'Copyists sometimes changed a passage to make it clearer'
+    key: ellertson-manuscripts
+    url: 'https://rsc.byu.edu/how-new-testament-came-be/new-testament-manuscripts-textual-families-variants'
+    quote: 'Well-meaning scribes made inadvertent errors or believed they were improving the text by clarifying passages that appeared unclear'
   - where: 'note 15:34 “Did Silas go home or stay?”'
     claim: 'Probably added to explain verse 40'
     key: ellicott-acts
@@ -440,11 +435,6 @@ claims:
     key: bd-mark
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/mark?lang=eng'
     quote: 'cousin (or nephew) of Barnabas (Col. 4:10); accompanied Paul and Barnabas from Jerusalem (Acts 12:25) and on their first missionary journey, deserting them at Perga'
-  - where: 'note 15:39 “Why Paul and Barnabas parted”'
-    claim: 'The Greek word, used in the Septuagint for violent anger'
-    key: thayer
-    url: 'https://biblehub.com/greek/3948.htm'
-    quote: 'the Sept. twice for קֶצֶף, violent anger, passion'
   - where: 'note 15:39 “Why Paul and Barnabas parted”'
     claim: 'Paul’s later word on Mark'
     key: lds-scriptures
@@ -550,3 +540,33 @@ claims:
     key: bd-pauline-epistles
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
     quote: 'This epistle was written during Paul’s second imprisonment, shortly before his martyrdom.'
+  - where: 'note 15:2 “Paul’s own account of this journey”'
+    claim: 'Peter’s example could lead Gentiles to think they must live as Jews'
+    key: judd-jerusalem-conference
+    url: 'https://rsc.byu.edu/vol-12-no-1-2011/jerusalem-conference-first-council-christian-church'
+    quote: 'influence Gentiles to think they needed to “live as do the Jews” (Galatians 2:14), probably meaning to submit to the regulations of the Mosaic law'
+  - where: 'note 15:5 “Believers who were Pharisees”'
+    claim: 'Jewish members, especially in Jerusalem, were slow to leave the law'
+    key: bd-circumcision
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/circumcision?lang=eng'
+    quote: 'The Jewish part of the church membership, especially in Jerusalem, appears to have been very reluctant to cease from the rituals and ceremony of the law of Moses'
+  - where: 'note 15:10 “Was the law of Moses a bad thing?”'
+    claim: 'Those who pressed the Galatians kept hold of the old yoke, the law of Moses'
+    key: strathearn-law-liberty-galatians
+    url: 'https://rsc.byu.edu/go-ye-all-world/law-liberty-galatians-5-6'
+    quote: 'The difficulty comes when we refuse to give up our other yokes, as did Paul’s opponents in Galatia. The yoke that they clung to was the law of Moses.'
+  - where: 'note 15:11 “Saved the same way they are”'
+    claim: 'Paul’s words in Galatians 2:16 answered what Peter had done at Antioch'
+    key: judd-jerusalem-conference
+    url: 'https://rsc.byu.edu/vol-12-no-1-2011/jerusalem-conference-first-council-christian-church'
+    quote: 'In response to this issue, Paul boldly testified concerning the true relationship between salvation and keeping the law of Moses'
+  - where: 'note 15:34 “Did Silas go home or stay?”'
+    claim: 'Silas remained at Antioch, as verse 34 says'
+    key: bd-silas
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/silas?lang=eng'
+    quote: 'remained at Antioch (15:34)'
+  - where: 'note 15:16 “How Amos answers the question”'
+    claim: 'The raising of David’s house reaches to the last days'
+    key: bd-amos
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/amos?lang=eng'
+    quote: 'in the last days the kingdom will return to and even surpass its ancient glory'
