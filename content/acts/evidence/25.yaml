@@ -25,11 +25,6 @@ claims:
     key: frederick-life-of-paul
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
     quote: 'Likely due to questionable administrative practices, Felix was removed from office in AD 60'
-  - where: 'setting'
-    claim: 'Festus was trying to please the people he governed'
-    key: frederick-life-of-paul
-    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
-    quote: 'he was trying to please his constituency'
   - where: 'section 1 plain'
     claim: '“Able” means the chief men'
     key: thayer
@@ -111,10 +106,10 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/caesar?lang=eng'
     quote: 'at His trial before Pilate, when the charge was disloyalty to Caesar (John 19:12; see also Acts 17:7)'
   - where: 'note 25:8 “The charge that mattered to Rome”'
-    claim: 'Paul taught the Roman Saints to be subject to rulers'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rom/13?lang=eng'
-    quote: 'Let every soul be subject unto the higher powers.'
+    claim: 'Tertullus tried to show Paul as seditious, a trouble to Rome'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'attempted to portray Paul as a seditious person intent on stirring up trouble for both the Jews and Rome'
   - where: 'note 25:9 “Why the offer was dangerous”'
     claim: 'Festus was trying to please his constituency'
     key: frederick-life-of-paul
@@ -165,6 +160,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=eng'
     quote: 'I am ready not to be bound only, but also to die at Jerusalem for the name of the Lord Jesus.'
+  - where: 'note 25:11 “Paul is not trying to escape justice”'
+    claim: 'The verb means to do someone a favor'
+    key: thayer
+    url: 'https://biblehub.com/greek/5483.htm'
+    quote: 'to do something pleasant or agreeable (to one), to do a favor to, gratify'
   - where: 'note 25:11 “What the appeal did”'
     claim: 'Citizens could appeal to the emperor in person on capital charges'
     key: welch-roman-law
@@ -191,7 +191,7 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/caesar?lang=eng'
     quote: 'Nero, A.D. 54'
   - where: 'note 25:11 “What the appeal did”'
-    claim: 'Roman officials protected the Church until Nero’s persecution of A.D. 64, in which Paul died'
+    claim: 'Roman officials were a protection to the Church in these years'
     key: bd-roman-empire
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/roman-empire?lang=eng'
     quote: 'During the first 36 years after the Ascension, Roman officials were a protection to the Christian Church.'
@@ -246,45 +246,45 @@ claims:
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66'
     quote: 'Although Agrippa II had been deemed too young to inherit Agrippa I’s kingdom at the time of his father’s death'
   - where: 'note 25:13 “Agrippa and his sister”'
-    claim: 'Bernice’s first marriage to her uncle, the rumor, and her marriage to Polemo'
-    key: josephus-antiquities
-    url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
-    quote: 'she lived a widow a long while after the death of Herod [King of Chalcis]: who was both her husband, and her uncle: but when the report went that she had criminal conversation with her brother'
-  - where: 'note 25:13 “Agrippa and his sister”'
-    claim: 'She soon left Polemo'
-    key: josephus-antiquities
-    url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
-    quote: 'Yet did not this matrimony endure long.'
-  - where: 'note 25:13 “Agrippa and his sister”'
-    claim: 'Bernice married Polemo to prove the report false'
-    key: josephus-antiquities
-    url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
-    quote: 'as supposing that by this means she should prove those calumnies upon her to be false'
-  - where: 'note 25:13 “Agrippa and his sister”'
     claim: 'Agrippa could help Festus understand the case'
     key: frederick-life-of-paul
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
     quote: 'Herod Agrippa II would have been able to help Festus understand the complexities of Paul’s circumstances'
+  - where: 'note 25:13 “Agrippa and his sister”'
+    claim: 'Rome gave Agrippa II other lands'
+    key: trotter-judea-province
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66'
+    quote: 'Agrippa II was initially awarded some smaller territories in his father’s former kingdom'
   - where: 'note 25:16 “How Festus tells the story”'
     claim: 'The verb of verse 11 is used again in verse 16'
     key: thayer
     url: 'https://biblehub.com/greek/5483.htm'
     quote: 'with the addition of εἰς ἀπώλειαν, Acts 25:16'
   - where: 'note 25:16 “How Festus tells the story”'
-    claim: 'Festus may have been honestly perplexed, or may have wished to hide his motive'
+    claim: 'Festus was trying to please the people he governed'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'rather he was trying to please his constituency and thus was “willing to do the Jews a pleasure” (Acts 25:9)'
+  - where: 'note 25:16 “How Festus tells the story”'
+    claim: 'New to his post, he likely struggled to describe the case'
+    key: frederick-life-of-paul
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
+    quote: 'Festus, being procurator only a short time, likely struggled with how to describe Paul’s circumstances in a way that looked to be worth the emperor’s time'
+  - where: 'note 25:16 “How Festus tells the story”'
+    claim: '“Doubted” in verse 20 means that he was perplexed about the inquiry'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/25?lang=eng'
+    quote: 'GR was perplexed concerning this inquiry or dispute'
+  - where: 'note 25:16 “How Festus tells the story”'
+    claim: 'The offer may have been an honest attempt to learn more in Jerusalem'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/25.htm'
+    quote: 'was an honest attempt on his part to get more definite information at Jerusalem than he would obtain in Cæsarea'
+  - where: 'note 25:16 “How Festus tells the story”'
+    claim: 'Or Festus may have hidden his real motive'
     key: egt-acts
     url: 'https://biblehub.com/commentaries/egt/acts/25.htm'
     quote: 'On the other hand he may have wished to conceal his real motive'
-  - where: 'note 25:16 “How Festus tells the story”'
-    claim: 'He may truly have been perplexed'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/25.htm'
-    quote: 'Festus might have truly said that he was perplexed, as he still was, concerning Paul'
-  - where: 'note 25:16 “How Festus tells the story”'
-    claim: 'Festus may honestly have wanted more information'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/25.htm'
-    quote: 'an honest attempt on his part to get more definite information at Jerusalem than he would obtain in Cæsarea'
   - where: 'note 25:19 “What Festus meant by superstition”'
     claim: 'The footnote gives “religion”'
     key: lds-scriptures
@@ -305,6 +305,21 @@ claims:
     key: ellicott-acts
     url: 'https://biblehub.com/commentaries/ellicott/acts/25.htm'
     quote: 'The word is of the same import as that used by St. Paul in Acts 17:22'
+  - where: 'note 25:19 “What Festus meant by superstition”'
+    claim: 'Festus would not have used an offensive word to a Jewish king'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/25.htm'
+    quote: 'Festus was speaking to a Jewish king, and would not knowingly have used an offensive term.'
+  - where: 'note 25:19 “What Festus meant by superstition”'
+    claim: 'Festus’s words belong with Gallio’s at Acts 18:15'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/25.htm'
+    quote: 'the similar passage Acts 18:15 are proofs of the candour of St. Luke in quoting testimonies of this kind from men of rank'
+  - where: 'note 25:19 “What Festus meant by superstition”'
+    claim: 'The Church’s footnote at verse 25 points to Lysias’s letter'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/25?lang=eng'
+    quote: 'Acts 23:29'
   - where: 'note 25:19 “What the case was about”'
     claim: '“Affirmed” can mean alleged'
     key: thayer
@@ -331,30 +346,55 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/caesar?lang=eng'
     quote: 'Augustus, 31 B.C.; Tiberius, A.D. 14; Caligula, A.D. 37; Claudius, A.D. 41; Nero, A.D. 54.'
   - where: 'note 25:21 “The emperor’s titles”'
-    claim: 'Augustus’s successors adopted the title'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/25.htm'
-    quote: 'was adopted by his successors'
-  - where: 'note 25:21 “The emperor’s titles”'
-    claim: '“Lord” was declined by Augustus and Tiberius and accepted by Caligula and Nero'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/25.htm'
-    quote: 'though declined by Augustus and Tiberius (Sueton. Octav. c. 53; Tiber. c. 27), had been assumed by Caligula and Nero'
-  - where: 'note 25:21 “The emperor’s titles”'
     claim: 'The Greek word means revered'
     key: thayer
     url: 'https://biblehub.com/greek/4575.htm'
     quote: 'reverend, venerable'
-  - where: 'note 25:23 “Paul brought before a king”'
-    claim: 'The first fulfilment of the promise that Paul would witness before kings'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/25.htm'
-    quote: 'The fact was the first fulfilment of the promise that the Apostle was to bear His witness before “kings” as well as rulers (Acts 9:15).'
+  - where: 'note 25:21 “The emperor’s titles”'
+    claim: 'Luke 2:1 has the name of the first emperor'
+    key: greek-nt
+    url: 'https://biblehub.com/texts/luke/2-1.htm'
+    quote: 'Καίσαρος Αὐγούστου'
+  - where: 'note 25:21 “The emperor’s titles”'
+    claim: 'Acts 25:21 has a different word'
+    key: greek-nt
+    url: 'https://biblehub.com/texts/acts/25-21.htm'
+    quote: 'τοῦ Σεβαστοῦ'
+  - where: 'note 25:21 “The emperor’s titles”'
+    claim: '“Cæsar” was a title of the emperors'
+    key: bd-caesar
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/caesar?lang=eng'
+    quote: 'The title by which a Roman emperor was known.'
   - where: 'note 25:23 “Paul brought before a king”'
     claim: 'The display was made in the city where Agrippa’s father was struck down'
     key: ellicott-acts
     url: 'https://biblehub.com/commentaries/ellicott/acts/25.htm'
     quote: 'this display of the pride of state was exhibited in the very city that had witnessed the terrible chastisement of a like display in his father'
+  - where: 'note 25:23 “Paul brought before a king”'
+    claim: 'The Lord said that Paul would bear His name before kings'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=eng'
+    quote: 'to bear my name before the Gentiles, and kings, and the children of Israel'
+  - where: 'note 25:23 “Paul brought before a king”'
+    claim: 'The Church’s footnote joins Matthew 10:18 to Acts 9:15'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/matt/10?lang=eng'
+    quote: 'Ps. 119:46; Acts 9:15; D&C 1:23'
+  - where: 'note 25:23 “Paul brought before a king”'
+    claim: 'Paul before Agrippa as an example of standing up for Christ when it is not convenient or comfortable'
+    key: schwitzer-clarion-trumpet
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2015/10/let-the-clarion-trumpet-sound?lang=eng'
+    quote: 'Often it is not convenient or comfortable to stand up for Christ. I am sure that was the case with Paul when he was called before King Agrippa'
+  - where: 'note 25:23 “Paul brought before a king”'
+    claim: 'Agrippa was an intimidating king'
+    key: schwitzer-clarion-trumpet
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2015/10/let-the-clarion-trumpet-sound?lang=eng'
+    quote: 'this intimidating king admitted he was “almost” persuaded to be a Christian'
+  - where: 'note 25:23 “Paul brought before a king”'
+    claim: 'This was the first fulfilment of the promise at Acts 9:15'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/25.htm'
+    quote: 'The fact was the first fulfilment of the promise that the Apostle was to bear His witness before “kings” as well as rulers (Acts 9:15).'
   - where: 'note 25:26 “If Paul was innocent, why was he not released?”'
     claim: 'The appeal kept Festus from acquitting Paul'
     key: trotter-judea-province
@@ -380,13 +420,18 @@ claims:
     key: frederick-life-of-paul
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul'
     quote: 'likely struggled with how to describe Paul’s circumstances in a way that looked to be worth the emperor’s time'
+  - where: 'note 25:26 “If Paul was innocent, why was he not released?”'
+    claim: 'Paul was never tried at Cæsarea, because he appealed'
+    key: welch-roman-law
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/roman-law-relating-new-testament'
+    quote: 'Paul was never tried there because he petitioned that his case be removed to Rome to be heard before the emperor'
   - where: 'christ'
     claim: 'If Jesus was resurrected He is divine'
     key: christofferson-resurrection-2014
     url: 'https://www.churchofjesuschrist.org/study/general-conference/2014/04/the-resurrection-of-jesus-christ?lang=eng'
     quote: 'If Jesus was in fact literally resurrected, it necessarily follows that He is a divine being.'
   - where: 'christ'
-    claim: 'What He taught is true, and all will be resurrected and judged'
+    claim: 'All will be resurrected and judged'
     key: christofferson-resurrection-2014
     url: 'https://www.churchofjesuschrist.org/study/general-conference/2014/04/the-resurrection-of-jesus-christ?lang=eng'
     quote: 'Therefore, there is a resurrection and a final judgment for all.'
@@ -400,18 +445,13 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
     quote: 'this is the testimony, last of all, which we give of him: That he lives!'
-  - where: 'explore'
-    claim: 'The Missouri Saints told to importune for redress'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/101?lang=eng'
-    quote: 'Let them importune at the feet of the judge'
+  - where: 'christ'
+    claim: 'Because Jesus was resurrected, what He taught is true'
+    key: christofferson-resurrection-2014
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2014/04/the-resurrection-of-jesus-christ?lang=eng'
+    quote: 'Therefore, what He taught is true; God cannot lie.'
   - where: 'explore'
     claim: 'Paul explains his appeal at Rome'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=eng'
     quote: 'I was constrained to appeal unto Cæsar; not that I had ought to accuse my nation of'
-  - where: 'parallels'
-    claim: 'Pilate finds no fault and sends Jesus to Herod'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/luke/23?lang=eng'
-    quote: 'I find no fault in this man.'
