@@ -486,6 +486,16 @@ const LDS_SPELLINGS = [
 // Spellings that differ between books of the Gospel Library edition, applied after LDS_SPELLINGS
 // (Isaiah has “Rabshakeh” and “Esar-haddon” where 2 Kings has “Rab-shakeh” and “Esarhaddon”).
 const BOOK_SPELLINGS = {
+  romans: [
+    [/Sarah/g, 'Sara'], // 4:19; 9:9
+    [/the rest were blinded\.$/g, 'the rest were blinded'], // 11:7, which runs on into the parenthesis of 11:8
+    [/\bgraffed\b/g, 'grafted'], // 11:17, 19, 23, 24
+    [/\bgraff\b/g, 'graft'], // 11:23
+    [/Judaea/g, 'Judæa'], // 15:31
+    [/\bwell-beloved\b/g, 'wellbeloved'], // 16:5
+    [/Epaenetus/g, 'Epænetus'], // 16:5
+    [/\bfellow-prisoners\b/g, 'fellowprisoners'], // 16:7
+  ],
   acts: [
     [/Judaea/g, 'Judæa'],
     [/Caesar/g, 'Cæsar'], // and Cæsarea

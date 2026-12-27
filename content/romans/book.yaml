@@ -1,0 +1,73 @@
+name: Romans
+slug: romans
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview          # remove when the book should go live
+# After Acts (24); the volume a book is listed under comes from abbr.
+order: 25
+abbr: rom                # [[Rom. 1:16]] links here
+gospelLibrary: nt/rom
+# As for Acts: no guide covers the years after the Resurrection yet (content/volumes/new-testament/GUIDES.md).
+noPeriod:
+  - { chapters: 1-16, why: no guide covers the years after the Resurrection yet }
+eyebrow: The New Testament
+heroQuote:
+  text: '“For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.”'
+  cite: 'Paul to the Saints at Rome, [[Rom. 1:16]]'
+description: A phrase-by-phrase companion to Paul's Epistle to the Romans, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul argues one case from beginning to end, that Jew and Gentile alike are made righteous through Jesus Christ, and then says how people so blessed should live.
+home:
+  blurb: Paul’s letter to Saints he had not yet met, on how Jesus Christ makes Jew and Gentile righteous and gathers them into one people.
+
+# Sources for the intro: Bible Dictionary, “Pauline Epistles” (written from Corinth toward the end of the stay in Acts
+# 20:3; to prepare the Church at Rome to receive him; the analysis of the letter).
+intro: |
+  Paul wrote this letter from Corinth, near the end of the stay told in [[Acts 20:3]], to Saints in a city he had never visited. He was about to carry a gift of money to the poor among the Saints in Jerusalem, and he knew the journey was dangerous. If he came through it, he hoped to see Rome at last and go on to Spain ([[Rom. 15:24–31]]). The letter was meant to prepare the Church there to receive him, and it sets out more fully than any other what he taught about Jesus Christ.
+
+  It is one long argument. No one, Jew or Gentile, is made righteous by the works of the law; God makes people righteous through Jesus Christ, and they receive that righteousness by faith (chapters 1–4). Those who are joined to Christ in baptism have a new life in the Spirit, and nothing can separate them from God’s love (5–8). God has not broken His word to Israel, nor cast Israel away (9–11). And people who have been given so much owe one another love and patience (12–16). Paul often argues by raising an objection and answering it, so it helps to ask at each step who is speaking. This companion goes through all sixteen chapters and tries to anticipate the questions a careful reader asks: *If I am saved by grace, do my works matter? What does it mean to be chosen? Has God finished with Israel?*
+
+  For the parties and leaders among the Jews of Paul’s day, see [The Parties and Leaders](/new-testament/guides/parties-and-leaders/); for Paul’s own story up to this letter, see [Acts](/acts/).
+
+# The Bible Dictionary's analysis of the letter, with its doctrinal part broken at 5:1 and 9:1 (BRIEF.md, “Divisions”).
+# Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: romrighteous
+    range: [1, 4]
+    name: Made Righteous by Faith
+    blurb: The gospel is the power of God to save. Gentile and Jew have both sinned, and both are made righteous by grace, through the redemption that is in Christ Jesus, as Abraham was by faith.
+    color: '#8a5a2b'
+    darkColor: '#d8a672'
+  - key: romlife
+    range: [5, 8]
+    name: Life in Christ and the Spirit
+    blurb: Peace with God, death brought by Adam and undone by Christ, baptism into a new life, the struggle with sin, and the Spirit that makes us children and heirs of God.
+    color: '#2f7a78'
+    darkColor: '#78c4c1'
+  - key: romisrael
+    range: [9, 11]
+    name: God’s Promise to Israel
+    blurb: Has God cast off Israel? Paul grieves for his own people, answers that God has kept His word to them, and warns Gentile Saints that they are branches grafted into Israel’s olive tree.
+    color: '#5d6b2a'
+    darkColor: '#b4c273'
+  - key: romliving
+    range: [12, 16]
+    name: Living as Saints Together
+    blurb: A living sacrifice, love without pretense, patience between the strong and the weak, and greetings to the men and women of the Church at Rome.
+    color: '#6a4a86'
+    darkColor: '#b795d6'
+
+beloved:
+  - { chapter: 1, verse: 16, text: 'For I am not ashamed of the gospel of Christ' }
+  - { chapter: 3, verse: 23, text: 'For all have sinned, and come short of the glory of God' }
+  - { chapter: 5, verse: 8, text: 'while we were yet sinners, Christ died for us' }
+  - { chapter: 6, verse: 4, text: 'even so we also should walk in newness of life' }
+  - { chapter: 6, verse: 23, text: 'the gift of God is eternal life through Jesus Christ our Lord' }
+  - { chapter: 8, verse: 6, text: 'to be spiritually minded is life and peace' }
+  - { chapter: 8, verse: 16, text: 'The Spirit itself beareth witness with our spirit, that we are the children of God' }
+  - { chapter: 8, verse: 28, text: 'all things work together for good to them that love God' }
+  - { chapter: 8, verse: 37, text: 'we are more than conquerors through him that loved us' }
+  - { chapter: 10, verse: 17, text: 'faith cometh by hearing, and hearing by the word of God' }
+  - { chapter: 12, verse: 2, text: 'be ye transformed by the renewing of your mind' }
+  - { chapter: 12, verse: 21, text: 'Be not overcome of evil, but overcome evil with good' }
+
+coreSources: []
