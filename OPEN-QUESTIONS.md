@@ -42,7 +42,7 @@ Put off with Acts' (“I can't review images or themes right now”). Neither ho
 
 ## Answered, awaiting implementation
 
-- **A2. Acts' theme page: “The prison He did not open”** (author, 2026-12-27: “Just the prison page”). The repair of Acts' chapters, which it waited for, is finished (2026-12-27). The choice, with the corrections the outline must make, is in `content/acts/THEME-CANDIDATES.md`.
+Nothing.
 
 ## Work waiting its turn
 

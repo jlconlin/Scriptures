@@ -4,7 +4,9 @@ Proposed on 2026-12-27, after all 28 chapters were written. Fable's list and Cod
 
 ## Chosen by the author (2026-12-27: “Just the prison page”)
 
-**Not started. The repair of the chapters it waited for was finished on 2026-12-27**, and it changed chapters 5, 12, 21, 23, 24 and 28, which this page uses. When the writing starts, check this entry against the repaired notes first.
+**Written on 2026-12-27** (author: “Okay go and write the theme”): `content/acts/themes/the-prison-he-did-not-open.md`, researched, written by Fable, reviewed, read cold and by Codex, and repaired once. The author has not read it.
+
+**What the research changed.** The core is not wholly new: David Guzik's online commentary on Acts 23 says in a sentence that Paul had been delivered from jails before, but this time the Lord met him in the cell. The contrast at Philippi (Peter told to follow, Paul choosing to stay) is Hales Swift's and is credited on the page. The arc across the book was not found, but Weaver's *Plots of Epiphany* could not be read, so the page makes no claim to be new.
 
 ### 1. The prison He did not open
 
