@@ -12,6 +12,8 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 - **Set up in preview** on the branch `claude/1-corinthians`, in the worktree `.claude/worktrees/1-corinthians`. The branch starts from `claude/romans` at `df7b2d32`, because the letter leans on the Acts and Romans chapters and their sources, which are not in `main`. Romans' theme pages are being finished on `claude/romans` at the same time: nothing under `content/romans` or `content/acts` is changed here, and Romans is merged first. `data/kjv/1-corinthians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
 - **Chapters 1–10** were written and reviewed on 2026-12-27, all ready, with the language pass. 37 of their 205 parts rest only on a verse-by-verse commentary, most of them on the BYU New Testament Commentary and 30 of them in chapters 3, 4 and 9. The author chose to leave them (2026-12-27): few studies treat those chapters, and in about half of the 37 scripture and the lexicon carry at least as much as the commentary.
+- **Chapters 11–16** were written and reviewed on 2026-12-27, all ready, with the language pass. 15 of their 138 parts rest only on a verse-by-verse commentary, 10 of them in chapter 16, which is mostly travel plans and greetings. For the whole letter the figure is 52 of 343.
+- **The picture** has one candidate and a proposed `visual.yaml` (the barley sheaf of 15:20, the loaf and cup, the bronze mirror of 13:12), waiting for the author's approval.
 - **No period guide.** `book.yaml` lists chapters 1–16 under `noPeriod`, as Acts and Romans do.
 
 ## What a chapter is for here

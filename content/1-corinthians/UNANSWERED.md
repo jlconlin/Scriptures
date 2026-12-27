@@ -11,3 +11,9 @@ Questions a reader would ask that no source read answered, by chapter: a list fo
 - **7:** 7:15: whether 'not under bondage' leaves the deserted believer free to marry again (the note says it is unclear); 7:26: what the present distress was (the note says it is not known); 7:31: what the JST's 'as not using it' changes about 'abusing' the world.
 - **8:** 8:1: why Paul does not mention the Jerusalem council's decision on idol meat, and whether the Corinthians knew of it (the letter does not say).
 - **9:** 9:3: who at Corinth was questioning Paul's apostleship. The text does not say, and the setting says so.
+- **11:** 11:10: what "because of the angels" means; 11:7: what "the glory of the man" means in itself.
+- **12:** 12:24: how does God give more honor to the part that lacked it? (The writer reports that the one source that asks calls it unclear.).
+- **13:** Is Paul's "tongues of angels" (13:1) the same thing as Nephi's "tongue of angels" (2 Ne. 31:13–14; 32:2–3)? No citable source that answers it was found.
+- **14:** 14:34-35: what occasioned Paul's words to the women; 14:34: which passage 'the law' refers to; the BYU commentary takes it as the Mosaic law but finds nothing in the Pentateuch that says this directly.
+- **15:** 15:6: why Paul does not mention Mary Magdalene and the other women; 15:12: who denied the resurrection, and exactly why; 15:29: who was performing the baptisms for the dead, how, and how widely.
+- **16:** 16:12: Why did Apollos refuse to go to Corinth? The text does not say, and the sources only suggest reasons; 16:10-11: Why might the Corinthians have despised Timothy? Paul does not say; 16:7: How many times did Paul visit Corinth, and in what order? The sources differ.
