@@ -31,7 +31,7 @@ What importing the author's chronology found (`node scripts/chronology.mjs --che
 
 The author put these off on 2026-12-27 (“I can't review images or themes right now”). None of them holds up another book.
 
-- **A1. Is candidate 4 the picture for Acts?** The author turned down the scrolls on the empty road (“way too prominent. They look carefully placed”) and asked for people and for both scenes, one on each side of the road (2026-12-27). Candidate 4 has Pentecost on the left, Saul fallen on the right, and the Mount of Olives under a bright cloud between them. *Recommend* approving it. It is in `.cache/book-art/acts/` in the Acts worktree, which git does not keep.
+- **A1. Is candidate 6 the picture for Acts?** The author turned down the scrolls on the empty road (candidates 1 and 2) and the house with people and flames (candidate 4), and asked for Pentecost without people, no house, an Ascension that can be recognized, and Paul without companions (2026-12-27). Candidate 6 has tongues of fire over Jerusalem, the eleven on the Mount of Olives looking up into the cloud, and Saul alone; candidate 5 is the same with one rushing stream of fire. *Recommend* candidate 6. They are in `.cache/book-art/acts/` in the Acts worktree, which git does not keep.
 
 ## Romans
 
