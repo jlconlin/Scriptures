@@ -1,0 +1,79 @@
+name: 1 Corinthians
+slug: 1-corinthians
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview          # remove when the book should go live
+# After Romans (25); the volume a book is listed under comes from abbr.
+order: 26
+abbr: 1-cor              # [[1 Cor. 1:10]] links here
+gospelLibrary: nt/1-cor
+# As for Acts and Romans: no guide covers the years after the Resurrection yet (content/volumes/new-testament/GUIDES.md).
+noPeriod:
+  - { chapters: 1-16, why: no guide covers the years after the Resurrection yet }
+eyebrow: The New Testament
+heroQuote:
+  text: '“For as in Adam all die, even so in Christ shall all be made alive.”'
+  cite: 'Paul to the Saints at Corinth, [[1 Cor. 15:22]]'
+description: A phrase-by-phrase companion to Paul's First Epistle to the Corinthians, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul answers reports of trouble at Corinth and questions in a letter from the Saints, returning again and again to Jesus Christ, crucified and risen.
+home:
+  blurb: Paul’s letter to a gifted and quarrelling Church, on unity, marriage, worship, charity and the resurrection of the dead.
+
+# Sources for the intro: Bible Dictionary, “Pauline Epistles” (written toward the end of Paul's stay at Ephesus; an earlier
+# letter now lost; the analysis of the letter) and “Corinth.”
+intro: |
+  Paul wrote this letter from Ephesus, across the sea from Corinth, to a Church he had founded himself a few years before ([[Acts 18:1–18]]; [[1 Cor. 16:8]]). He had written to these Saints at least once already, in a letter that is now lost ([[1 Cor. 5:9]]). Since then people from the household of a woman named Chloe had told him that the Church was quarrelling ([[1 Cor. 1:11]]), and the Corinthians had sent him a letter of their own with questions ([[1 Cor. 7:1]]).
+
+  So the letter goes from one matter to the next, first the trouble Paul had heard about and then the questions he had been asked. It ends with the matter on which all the rest depends, that Christ has risen and that the dead will rise too ([[1 Cor. 15:12–20]]).
+
+  We have only Paul’s side of the conversation, and at times he seems to repeat the Corinthians’ own words before answering them, so it helps to ask who is speaking. This companion goes through all sixteen chapters and tries to anticipate the questions a careful reader asks: *Did Paul think it better not to marry? Why does he tell women to cover their heads, and to keep silent? Who was being baptized for the dead?*
+
+  For how the Church at Corinth began, see [[Acts 18]].
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: coronebody
+    range: [1, 4]
+    name: Is Christ Divided?
+    blurb: The Saints are taking sides over their leaders. Paul answers with Christ crucified, whom the world’s wisdom took for foolishness, and with the one foundation that every servant of God builds on.
+    color: '#8a4a3a'
+    darkColor: '#dc9a88'
+  - key: corbought
+    range: [5, 7]
+    name: Bought with a Price
+    blurb: A case of sexual sin the Church has ignored, Saints suing one another, the body as a temple of the Holy Ghost, and the Corinthians’ questions about marriage.
+    color: '#2f6a86'
+    darkColor: '#7fbcd8'
+  - key: coridols
+    range: [8, 10]
+    name: Knowledge and Love
+    blurb: May a Saint eat meat that was offered to an idol? Paul gives up his own rights for the sake of others, and warns from the story of Israel in the wilderness.
+    color: '#6b672a'
+    darkColor: '#c4be72'
+  - key: corworship
+    range: [11, 14]
+    name: When Ye Come Together
+    blurb: Head coverings, the Lord’s supper, the gifts of the Spirit in one body, the charity without which they are nothing, and order when the Church meets.
+    color: '#3a7355'
+    darkColor: '#85c7a3'
+  - key: corrisen
+    range: [15, 16]
+    name: Now Is Christ Risen
+    blurb: Christ has risen, and so will all the dead, in bodies raised in glory. Then the gift for the poor at Jerusalem, Paul’s plans, and his farewell.
+    color: '#6a4a7e'
+    darkColor: '#bb98d2'
+
+beloved:
+  - { chapter: 1, verse: 27, text: 'God hath chosen the foolish things of the world to confound the wise' }
+  - { chapter: 2, verse: 9, text: 'Eye hath not seen, nor ear heard' }
+  - { chapter: 3, verse: 16, text: 'ye are the temple of God' }
+  - { chapter: 6, verse: 20, text: 'For ye are bought with a price' }
+  - { chapter: 10, verse: 13, text: 'God is faithful, who will not suffer you to be tempted above that ye are able' }
+  - { chapter: 11, verse: 11, text: 'neither is the man without the woman, neither the woman without the man, in the Lord' }
+  - { chapter: 12, verse: 27, text: 'Now ye are the body of Christ, and members in particular' }
+  - { chapter: 13, verse: 8, text: 'Charity never faileth' }
+  - { chapter: 13, verse: 12, text: 'For now we see through a glass, darkly; but then face to face' }
+  - { chapter: 15, verse: 20, text: 'now is Christ risen from the dead, and become the firstfruits of them that slept' }
+  - { chapter: 15, verse: 55, text: 'O death, where is thy sting? O grave, where is thy victory?' }
+
+coreSources: []

@@ -486,6 +486,12 @@ const LDS_SPELLINGS = [
 // Spellings that differ between books of the Gospel Library edition, applied after LDS_SPELLINGS
 // (Isaiah has “Rabshakeh” and “Esar-haddon” where 2 Kings has “Rab-shakeh” and “Esarhaddon”).
 const BOOK_SPELLINGS = {
+  '1-corinthians': [
+    [/\bstedfast\b/g, 'steadfast'], // 7:37; 15:58
+    [/saith the LORD\.$/g, 'saith the Lord.'], // 14:21
+    [/our LORD, I die/g, 'our Lord, I die'], // 15:31
+    [/Maranatha/g, 'Maran-atha'], // 16:22
+  ],
   romans: [
     [/Sarah/g, 'Sara'], // 4:19; 9:9
     [/the rest were blinded\.$/g, 'the rest were blinded'], // 11:7, which runs on into the parenthesis of 11:8
