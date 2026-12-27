@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs acts` prints what the repository shows; the history is `git log -- content/acts`. What a script can't see:
 
-- **Set up in preview** on the branch `claude/acts` (the worktree `.claude/worktrees/acts`). `data/kjv/acts.json` matches the Gospel Library edition (`check-kjv.mjs acts`: 0 verses differ). `footnotes.mjs`, `knowhys.mjs` and `greek.mjs` work for the book.
+- **Live** (author, 2026-12-27: “Let's go live with Acts and Romans”). `data/kjv/acts.json` matches the Gospel Library edition (`check-kjv.mjs acts`: 0 verses differ). `footnotes.mjs`, `knowhys.mjs` and `greek.mjs` work for the book.
 - **No period guide.** The New Testament's one period, `gospels`, ends with the Resurrection, so `book.yaml` lists chapters 1–28 under `noPeriod`. A guide on Rome (provinces, citizenship, the appeal to Caesar, travel) is planned with Acts and Paul's letters (`content/volumes/new-testament/GUIDES.md`); it waits for the author. Until then a chapter explains the Roman matter its own verses raise, in the note where it arises.
 
 - **All 28 chapters are written and reviewed** (2026-12-27): 416 notes, and no question for the author. The picture is approved (candidate 8, 2026-12-27): the Ascension and the calling of Saul on either side of one road, with people allowed for this book; the one theme page chosen is written (`THEME-CANDIDATES.md`).
@@ -116,7 +116,7 @@ Searched for this brief: `search-lds.mjs` for some forty terms (RSC full text; B
 
 One chosen (author, 2026-12-27), “The prison He did not open,” is written (`themes/the-prison-he-did-not-open.md`; `THEME-CANDIDATES.md`). Leads seen while drafting, unweighed: the opposition that spreads the word (8:4; 11:19; 28:30–31); doors, prisons and gates; how the Church learns what it had already been told (1:8 to 15). `PAGES.md` decides what earns a page.
 
-## Checks while the book is in preview
+## Checks
 
 - `node scripts/check-kjv.mjs acts`; `PREVIEW=1` build with no warnings; `check-chapter.mjs acts <n>` for each chapter.
 - After each batch: `batch-finish.mjs`, then `sole-commentary.mjs acts <chapters> --quiet` and `check-content.mjs acts --repeats`.

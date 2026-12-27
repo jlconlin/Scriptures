@@ -3,7 +3,6 @@ title: The Prison He Did Not Open
 blurb: In Acts an angel leads Peter out of prison, and Paul stays a prisoner to the last page. Luke gives no reason. He tells of the night Jesus Christ came into Paul’s prison Himself, having been bound and struck in that city before Paul was.
 icon: christ
 sources: [lds-scriptures, swift-prison-guard, cambridge-acts, cht-liberty-jail, holland-liberty-jail]
-status: preview
 review: unread
 ---
 

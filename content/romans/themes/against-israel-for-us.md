@@ -3,7 +3,6 @@ title: Against Israel, For Us
 blurb: Romans says that Jesus Christ, by whom God will judge us, now pleads for us at the Father’s right hand. Three chapters later it says in the same words that Elijah pleaded against Israel. Read together, and beside the Savior’s prayer on the cross, they show what He asks for us and what a disciple who has been wronged can ask of God.
 icon: christ
 sources: [lds-scriptures, benson-savior-redeemer-1983, renlund-choose-2018, thayer, jst-parallel-romans, bd-pauline-epistles]
-status: preview
 review: unread
 ---
 
