@@ -41,10 +41,10 @@ claims:
     url: 'https://rsc.byu.edu/shedding-light-new-testament/wisdom-men-greek-philosophy-corinthian-behavior-teachings-paul'
     quote: 'Because of Corinth’s status as a Roman colony, it was a natural destination for many Roman Jews when they were expelled from the capital by an edict of Claudius in AD 49'
   - where: 'note 18:2 “Refugees from Rome”'
-    claim: 'Suetonius blames riots over “Chrestus,” perhaps a confusion for Christ'
-    key: huntsman-wisdom-of-men
-    url: 'https://rsc.byu.edu/shedding-light-new-testament/wisdom-men-greek-philosophy-corinthian-behavior-teachings-paul'
-    quote: 'See Suetonius, Claudius, 25.3, which attributes the expulsion order to riots over one Chrestus'
+    claim: 'Suetonius’s own words on the expulsion'
+    key: suetonius-claudius
+    url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html'
+    quote: 'Since the Jews constantly made disturbances at the instigation of Chrestus'
   - where: 'note 18:2 “Refugees from Rome”'
     claim: '“Chrestus” may instead be someone unconnected with Christianity'
     key: frederick-life-of-paul
@@ -146,20 +146,20 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/2?lang=eng'
     quote: 'And I was with you in weakness, and in fear, and in much trembling.'
   - where: 'note 18:9 “Was Paul afraid?”'
-    claim: 'The speaker is Jesus'
+    claim: 'Paul had been driven from three Macedonian cities, Corinth was the fourth with major opposition, and he probably needed the vision'
+    key: anderson-types-revelation
+    url: 'https://rsc.byu.edu/literature-belief/types-christian-revelation'
+    quote: 'After Paul arrived at Macedonia, he was persecuted out of three cities, and we can empathize with Paul’s probable need for the next revelation, just after being excluded from the synagogue at Corinth, the fourth city where he encountered major opposition.'
+  - where: 'note 18:9 “Was Paul afraid?”'
+    claim: 'The Lord is Jesus, and the command means to continue speaking; compare Jeremiah 1:6–8'
     key: egt-acts
     url: 'https://biblehub.com/commentaries/egt/acts/18.htm'
-    quote: 'So at other crises in the Apostle’s life, cf. Acts 22:17, Acts 27:23.—ὁ Κ., i.e., Jesus.'
+    quote: 'ὁ Κ., i.e., Jesus. … “continue to speak,” “speak on,” cf. Isaiah 58:1'
   - where: 'note 18:9 “Was Paul afraid?”'
-    claim: 'The command means to continue speaking; compare Jeremiah 1:6–8'
-    key: egt-acts
-    url: 'https://biblehub.com/commentaries/egt/acts/18.htm'
-    quote: '“continue to speak,” “speak on,” cf. Isaiah 58:1'
-  - where: 'note 18:9 “Was Paul afraid?”'
-    claim: 'The temptation was to be silent; the assurance was for the time'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/18.htm'
-    quote: 'though called to a life of suffering, there was for the time an assurance that the wrath of men should be restrained'
+    claim: 'Paul’s visions were not frequent and came in serious circumstances'
+    key: anderson-types-revelation
+    url: 'https://rsc.byu.edu/literature-belief/types-christian-revelation'
+    quote: 'Paul’s calling entitles him to direct manifestations from God, but he receives them in serious and unusual circumstances.'
   - where: 'note 18:9 “Was Paul afraid?”'
     claim: 'Jeremiah was told the same'
     key: lds-scriptures
@@ -216,7 +216,7 @@ claims:
     url: 'https://biblehub.com/commentaries/egt/acts/18.htm'
     quote: 'for as a religio licita the Jewish law was under the protection of the Roman law'
   - where: 'note 18:13 “Whose law?”'
-    claim: 'The charge was that Paul preached a new religion that Rome did not recognize; the names concern whether Jesus is Christ'
+    claim: 'The charge was that Paul preached a new religion that Rome did not recognize'
     key: ellicott-acts
     url: 'https://biblehub.com/commentaries/ellicott/acts/18.htm'
     quote: 'Their charge against the Apostle was that he was preaching a new religion, which was not so recognised.'
@@ -376,16 +376,6 @@ claims:
     url: 'https://biblehub.com/texts/acts/18-26.htm'
     quote: 'ἀκούσαντες δὲ αὐτοῦ Πρίσκιλλα καὶ Ἀκύλας προσελάβοντο αὐτὸν καὶ ἀκριβέστερον αὐτῷ ἐξέθεντο'
   - where: 'note 18:26 “Priscilla and Aquila teach the teacher”'
-    claim: 'Beck on the faithful women of the early Church'
-    key: beck-relief-society-2011
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2011/10/what-i-hope-my-granddaughters-and-grandsons-will-understand-about-relief-society?lang=eng'
-    quote: 'We also learn about faithful women whose discipleship contributed to the growth of the Church.'
-  - where: 'note 18:26 “Priscilla and Aquila teach the teacher”'
-    claim: 'They opened their home for worship and went back to Rome'
-    key: olson-fellowcitizens
-    url: 'https://rsc.byu.edu/household-god/no-more-strangers-foreigners-fellowcitizens'
-    quote: 'They typically provided the Saints access to their home for worship meetings'
-  - where: 'note 18:26 “Priscilla and Aquila teach the teacher”'
     claim: 'The church in their house at Ephesus'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/16?lang=eng'
@@ -405,11 +395,6 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/16?lang=eng'
     quote: 'As touching our brother Apollos, I greatly desired him to come unto you with the brethren'
-  - where: 'note 18:27 “Paul planted, Apollos watered”'
-    claim: 'The footnote to verse 28: “Jesus is the Christ”'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=eng'
-    quote: 'Jesus is the Christ.'
   - where: 'christ'
     claim: 'The Lord’s promise to those He sent'
     key: lds-scriptures
@@ -495,8 +480,28 @@ claims:
     key: ellicott-acts
     url: 'https://biblehub.com/commentaries/ellicott/acts/18.htm'
     quote: 'the gift of the Spirit, and union with Christ through baptism'
-  - where: 'note 18:26 “Priscilla and Aquila teach the teacher”'
-    claim: 'The sentence footnoted to Acts 18:24–26 (footnote 4)'
-    key: beck-relief-society-2011
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2011/10/what-i-hope-my-granddaughters-and-grandsons-will-understand-about-relief-society?lang=eng'
-    quote: 'Paul spoke of female disciples in places such as Ephesus'
+  - where: 'note 18:13 “Whose law?”'
+    claim: 'The question of names may have been whether Jesus is entitled to the name of Christ'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/18.htm'
+    quote: 'Was a teacher whom both parties spoke of as Jesus the Nazarene entitled also to bear the name of Christos?'
+  - where: 'christ'
+    claim: 'The promise to the Church at large is applied to Paul'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/18.htm'
+    quote: 'received a personal application, “I am with thee;”'
+  - where: 'christ'
+    claim: 'Section 68 was given in November 1831 to men called to preach'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/68?lang=eng'
+    quote: 'at Hiram, Ohio, November 1, 1831'
+  - where: 'note 18:17 “Why Sosthenes was beaten”'
+    claim: 'Some suppose that the Jews turned on their own leader'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/18.htm'
+    quote: 'they vented their rage on their own leader'
+  - where: 'note 18:25 “What Apollos did not know”'
+    claim: 'Apollos may have been baptized again'
+    key: ellicott-acts
+    url: 'https://biblehub.com/commentaries/ellicott/acts/18.htm'
+    quote: 'It would seem to follow almost necessarily, as in the case of the twelve disciples in the next chapter'
