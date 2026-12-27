@@ -31,7 +31,7 @@ What importing the author's chronology found (`node scripts/chronology.mjs --che
 
 The author put these off on 2026-12-27 (“I can't review images or themes right now”). None of them holds up another book.
 
-- **A1. Which picture?** Both show the light falling on the Damascus road, Saul's letters in the dust and a ship heading out to sea. *Candidate 2* is painted in the Gospels' look, which the brief (`content/acts/visual.yaml`) now asks for because `GOSPELS.md` says the New Testament leaves the Old Testament's house style. *Candidate 1* is in that house style. Or another scene; Pentecost is the strongest, but hard to show without people. *Recommend* candidate 2. Both are in `.cache/book-art/acts/` in the Acts worktree, which git does not keep.
+- **A1. Is candidate 4 the picture for Acts?** The author turned down the scrolls on the empty road (“way too prominent. They look carefully placed”) and asked for people and for both scenes, one on each side of the road (2026-12-27). Candidate 4 has Pentecost on the left, Saul fallen on the right, and the Mount of Olives under a bright cloud between them. *Recommend* approving it. It is in `.cache/book-art/acts/` in the Acts worktree, which git does not keep.
 
 ## Romans
 
