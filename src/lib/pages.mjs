@@ -41,11 +41,74 @@ const visible = (html) =>
       .replace(/<span class="verse-number">.*?<\/span>/gs, '')
       .replace(/<[^>]+>/g, ' '),
   );
-const glState = (html) => {
+const glStateOld = (html) => {
   const m = html.match(/window\.__INITIAL_STATE__="([A-Za-z0-9+/=]+)"/);
   if (!m) return null;
   try { return JSON.parse(Buffer.from(m[1], 'base64').toString('utf8')); } catch { return null; }
 };
+// Since December 2026 the Gospel Library is a Next.js site, and a page's data comes as pieces of text in
+// `self.__next_f.push([1,"…"])` calls. Joined, they are rows: `id:JSON`, or `id:T<bytes in hex>,text` for a long text (its length is
+// counted in bytes, so the rows are cut from a Buffer). One row holds the page's record: its title, a pointer (“$30”) to the row
+// with the body's HTML, and its footnotes. It is returned in the shape of the older state, so the rest of this file reads both.
+const glStateNext = (html) => {
+  if (!html.includes('self.__next_f') || !html.includes('associatedContent')) return null;
+  const pieces = [];
+  for (const m of html.matchAll(/self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)/g)) { try { pieces.push(JSON.parse(m[1])); } catch { return null; } }
+  const buf = Buffer.from(pieces.join('')), rows = new Map();
+  for (let i = 0; i < buf.length; ) {
+    const colon = buf.indexOf(58, i);
+    if (colon < 0) break;
+    const id = buf.subarray(i, colon).toString().trim();
+    if (buf[colon + 1] === 84) { // T
+      const comma = buf.indexOf(44, colon), n = parseInt(buf.subarray(colon + 2, comma).toString(), 16);
+      if (!Number.isFinite(n)) return null;
+      rows.set(id, { text: buf.subarray(comma + 1, comma + 1 + n).toString() });
+      i = comma + 1 + n;
+    } else {
+      let end = buf.indexOf(10, colon);
+      if (end < 0) end = buf.length;
+      rows.set(id, { json: buf.subarray(colon + 1, end).toString() });
+      i = end + 1;
+    }
+  }
+  // A long text is moved to a row of its own and pointed to (“$3f”); a text that begins with a dollar sign has it doubled.
+  const deref = (v) => {
+    if (typeof v !== 'string' || !v.startsWith('$')) return v;
+    if (v === '$undefined') return undefined;
+    if (v.startsWith('$$')) return v.slice(1);
+    return rows.get(v.slice(1))?.text ?? '';
+  };
+  const recordIn = (v) => {
+    if (!v || typeof v !== 'object') return null;
+    if (typeof v.body === 'string' && v.associatedContent && v.uri) return v;
+    for (const x of Object.values(v)) { const r = recordIn(x); if (r) return r; }
+    return null;
+  };
+  const titleIn = (v) => {
+    if (!v || typeof v !== 'object') return '';
+    if (typeof v.titleText === 'string') return v.titleText;
+    for (const x of Object.values(v)) { const t = titleIn(x); if (t) return t; }
+    return '';
+  };
+  for (const { json } of rows.values()) {
+    if (!json?.includes('associatedContent')) continue;
+    let row; try { row = JSON.parse(json); } catch { continue; }
+    const rec = recordIn(row);
+    if (!rec) continue;
+    // The new pages write a link to another page of the library without the /study its address has.
+    const study = (html) => html.replace(/(\bhref=")\/(?!study\/|\/)/g, '$1/study/');
+    const body = study(deref(rec.body) ?? '');
+    if (!body) return null;
+    const contexts = new Map([...body.matchAll(/<a\b[^>]*\bhref="#([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => [m[1], entities(m[2].replace(/<sup[^>]*>.*?<\/sup>/gs, '').replace(/<[^>]+>/g, '')).trim()]));
+    const footnotes = {};
+    const notes = rec.associatedContent.footnotes;
+    for (const [id, f] of Object.entries(notes && typeof notes === 'object' ? notes : {}))
+      footnotes[id] = { id, marker: f.marker, context: contexts.get(id) ?? '', text: study(deref(f.text) ?? '') };
+    return { reader: { contentStore: { [`/eng${rec.uri}`]: { meta: { title: titleIn(row) }, content: { body, footnotes } } } } };
+  }
+  return null;
+};
+const glState = (html) => glStateOld(html) ?? glStateNext(html);
 // The Gospel Library keeps a chapter's footnotes in a block of data in the page, not in its visible text.
 const embedded = (html) => {
   const state = glState(html);
