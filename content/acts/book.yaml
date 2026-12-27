@@ -1,0 +1,82 @@
+name: Acts
+slug: acts
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview          # remove when the book should go live
+# After John (23); the volume a book is listed under comes from abbr.
+order: 24
+abbr: acts               # [[Acts 1:1]] links here
+gospelLibrary: nt/acts
+# No period guide covers the years after the Resurrection yet: the volume's one period, `gospels`, opens the land of
+# Jesus's ministry, and Acts goes on to Asia Minor, Greece and Rome (content/volumes/new-testament/GUIDES.md).
+noPeriod:
+  - { chapters: 1-28, why: no guide covers the years after the Resurrection yet }
+eyebrow: The New Testament
+heroQuote:
+  text: '“And ye shall be witnesses unto me both in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth.”'
+  cite: 'The risen Lord to His Apostles, [[Acts 1:8]]'
+description: A phrase-by-phrase companion to the Acts of the Apostles, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: The Lord’s last words before He ascends lay out the book, from Jerusalem to Judæa and Samaria and then “unto the uttermost part of the earth.”
+home:
+  blurb: Luke’s second book, in which the risen Lord’s Apostles carry their witness of Him from Jerusalem to Rome.
+
+# Sources for the intro: Bible Dictionary, “Acts of the Apostles” (second of a two-part work to Theophilus; not a
+# comprehensive history; the outline in 1:8; Cornelius the first non-Israelite of record to enter the Church without
+# first being converted to Judaism); “Luke” (the “we” passages).
+intro: |
+  Acts is the second half of a work whose first half is the Gospel of Luke. Both are addressed to Theophilus, and Acts opens by looking back to “all that Jesus began both to do and teach” ([[Acts 1:1]]). It is not a full history of the early Church. It follows Peter first and then Paul, and says little of what the rest of the Twelve did. Where it says “we,” from the voyage to Macedonia on ([[Acts 16:10]]), Luke is taken to be travelling with Paul.
+
+  The Lord’s promise in the first chapter is the book’s outline: witnesses “in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth” ([[Acts 1:8]]). At each step the gospel reaches people who stand further outside Israel: Jews from many nations at Pentecost, Samaritans, an Ethiopian who had come to Jerusalem to worship, and then Cornelius, the first Gentile the record shows entering the Church without first becoming a Jew. This companion goes through all twenty-eight chapters and tries to anticipate the questions a careful reader asks: *How was the Church led once Jesus had ascended? What did the Gentiles have to do to belong? Who were these people, and where were these places? Where is this in my life?*
+
+  For the Sadducees, Pharisees and rulers the Apostles answer to, see [The Parties and Leaders](/new-testament/guides/parties-and-leaders/); for the temple courts where they teach and the synagogues where Paul begins, see [Temple and Synagogue in Jesus's Day](/new-testament/guides/temple-and-synagogue/).
+
+# From Acts 1:8 as the Bible Dictionary divides the book, with its last part split by Paul's journeys (BRIEF.md,
+# “Divisions”). Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: actsjerusalem
+    range: [1, 7]
+    name: Witnesses in Jerusalem
+    blurb: The Lord ascends, the Holy Ghost comes at Pentecost, Peter and John heal and preach in the temple and answer to the council, and Stephen dies seeing Jesus at the right hand of God.
+    color: '#a0682e'
+    darkColor: '#dfa56b'
+  - key: actsscattered
+    range: [8, 12]
+    name: Judæa, Samaria and the First Gentiles
+    blurb: The scattered Saints preach as they go. Samaria receives the word, Saul meets the Lord on the Damascus road, Peter baptizes Cornelius, and an angel brings Peter out of prison.
+    color: '#3f7f5f'
+    darkColor: '#82c7a2'
+  - key: actsfirst
+    range: [13, 15]
+    name: The First Journey and the Council
+    blurb: The Holy Ghost sends Barnabas and Saul to Cyprus and Asia Minor, and the Apostles and elders meet at Jerusalem to settle what is asked of Gentile converts.
+    color: '#3a6a9a'
+    darkColor: '#88b3e0'
+  - key: actsgreece
+    range: [16, 20]
+    name: To Macedonia, Greece and Ephesus
+    blurb: A vision calls Paul into Europe. He preaches at Philippi, Thessalonica, Athens and Corinth, stays long at Ephesus, and takes leave of its elders in tears.
+    color: '#7a5296'
+    darkColor: '#bf9adc'
+  - key: actsrome
+    range: [21, 28]
+    name: Paul the Prisoner, to Rome
+    blurb: Seized in the temple, Paul testifies before a mob, a council, two governors and a king, appeals to Cæsar, is shipwrecked, and preaches in Rome.
+    color: '#8a4a4a'
+    darkColor: '#e09a9a'
+
+beloved:
+  - { chapter: 1, verse: 8, text: 'ye shall be witnesses unto me' }
+  - { chapter: 1, verse: 11, text: 'this same Jesus, which is taken up from you into heaven, shall so come in like manner' }
+  - { chapter: 2, verse: 38, text: 'Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins' }
+  - { chapter: 3, verse: 6, text: 'Silver and gold have I none; but such as I have give I thee' }
+  - { chapter: 3, verse: 21, text: 'Whom the heaven must receive until the times of restitution of all things' }
+  - { chapter: 4, verse: 12, text: 'for there is none other name under heaven given among men, whereby we must be saved' }
+  - { chapter: 5, verse: 29, text: 'We ought to obey God rather than men' }
+  - { chapter: 7, verse: 56, text: 'Behold, I see the heavens opened, and the Son of man standing on the right hand of God' }
+  - { chapter: 9, verse: 6, text: 'Lord, what wilt thou have me to do?' }
+  - { chapter: 10, verse: 34, text: 'Of a truth I perceive that God is no respecter of persons' }
+  - { chapter: 17, verse: 29, text: 'we are the offspring of God' }
+  - { chapter: 20, verse: 35, text: 'It is more blessed to give than to receive' }
+  - { chapter: 26, verse: 19, text: 'I was not disobedient unto the heavenly vision' }
+
+coreSources: []

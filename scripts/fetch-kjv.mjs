@@ -486,6 +486,21 @@ const LDS_SPELLINGS = [
 // Spellings that differ between books of the Gospel Library edition, applied after LDS_SPELLINGS
 // (Isaiah has “Rabshakeh” and “Esar-haddon” where 2 Kings has “Rab-shakeh” and “Esarhaddon”).
 const BOOK_SPELLINGS = {
+  acts: [
+    [/Judaea/g, 'Judæa'],
+    [/Caesar/g, 'Cæsar'], // and Cæsarea
+    [/Galilaean/g, 'Galilæan'], // 5:37
+    [/Aeneas/g, 'Æneas'], // 9:33–34
+    [/Alphaeus/g, 'Alphæus'], // 1:13
+    [/Chaldaeans/g, 'Chaldæans'], // 7:4
+    [/\bstedfastly\b/g, 'steadfastly'], // 1:10; 2:42; 6:15; 7:55; 14:9
+    [/\bhavock\b/g, 'havoc'], // 8:3
+    [/\benquiry\b/g, 'inquiry'], // 10:17
+    [/Barjesus/g, 'Bar-jesus'], // 13:6
+    // The source prints Lord in small capitals at random. The Gospel Library has it once, 2:34 (Ps. 110:1).
+    [/\bLORD\b/g, 'Lord'],
+    [/The Lord said unto my Lord/g, 'The LORD said unto my Lord'], // 2:34
+  ],
   matthew: [
     [/the angel of the LORD appeared unto him in a dream, saying, Joseph/g, 'the angel of the Lord appeared unto him in a dream, saying, Joseph'], // 1:20
     [/Beth-lehem/g, 'Bethlehem'], // 2:1, 5, 6, 8, 16
