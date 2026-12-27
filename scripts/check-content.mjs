@@ -23,8 +23,8 @@
 //   that chapter, when that chapter is written (resolved with the reference table the site uses, src/lib/refs.mjs; a book not
 //   on the site is skipped). An error in a chapter that has a ledger, a warning otherwise.
 // Other rules, warnings only, each under its own heading (STANDARDS.md §3, §1): a source announced in a note, `setting`, `thread`,
-//   `christ`, or `explore`, or in a section of a guide or theme page (“the manual says”, “one commentator notes”); more than a third of a chapter's notes citing a
-//   commentary read on Bible Hub; a `setting` over 175 words (275 in a book of one chapter; the guideline is at most about
+//   `christ`, or `explore`, or in a section of a guide or theme page (“the manual says”, “one commentator notes”);
+//   a `setting` over 175 words (275 in a book of one chapter; the guideline is at most about
 //   150, or 250) or a `thread` over 200 (a ceiling, not a target).
 // Guide and theme pages (PAGES.md), warnings only: a theme page over 4,000 words (the upper limit; a guide is not held to it); a source announced in a guide's text (a theme page, an essay, may name its sources); a `[@key]` cited in a
 //   section whose ledger has no row for that key under that section (`where` “section “Heading”” or “opening”). Information, listed

@@ -53,7 +53,7 @@ A chapter cost about 290k tokens (writer 120k, checker 85k, reviewer 85k).
 
 ## Reducing the reliance on the Student Manual
 
-(Author, 2026-10-06: the many references to the Student Manual are “one thing we wanted to get rid of.”) Chapters written before the limits of `STANDARDS.md` §1 lean on the *Old Testament Student Manual*: `check-content.mjs isaiah` lists the chapters where more than a third of the notes cite it, the notes that rest on it with nothing from beyond the Church's publications, and the places that name it in the text. For this purpose only, the add-only rule above is lifted: **an existing note that cites the manual may be reworded, but no note is removed and its point stays.**
+(Author, 2026-10-06: the many references to the Student Manual are “one thing we wanted to get rid of.”) Chapters written before the rule that a manual is never cited (`STANDARDS.md` §1) lean on the *Old Testament Student Manual*: `check-content.mjs isaiah` lists every teaching manual a chapter cites, and the places that announce a source in the text. For this purpose only, the add-only rule above is lifted: **an existing note that cites the manual may be reworded, but no note is removed and its point stays.**
 
 - Where the manual relays another work (a commentary, a talk, a Bible Dictionary entry), read that work and cite it (`STANDARDS.md` §4 rule 6); the manual's citation then goes, with its ledger rows.
 - Where the manual's own sentence is the note's support, look for the same point in the primary text (the Hebrew, another scripture), a BYU or Scripture Central article, *Isaiah in the Book of Mormon*, or the Church's other sources, and rest the note on that. Prefer these to Delitzsch; use him only where he is the work the manual quotes.
