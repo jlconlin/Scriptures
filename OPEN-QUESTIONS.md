@@ -27,6 +27,14 @@ What importing the author's chronology found (`node scripts/chronology.mjs --che
 
 - **N8. May the full detail of the chronology sit in this public repository?** `content/volumes/new-testament/chronology.yaml` (all 635 events, converted from the private repository) is on disk and ignored by git. *Keep it out:* the site and the writers work from `stories.yaml` alone, and a link between tellings lands on a story's verses. *Commit it:* the links can land on the exact event. *Recommend* keeping it out; nothing needs it yet.
 
+## Acts
+
+The author put these off on 2026-12-27 (“I can't review images or themes right now”). None of them holds up another book.
+
+- **A1. Which picture?** Both show the light falling on the Damascus road, Saul's letters in the dust and a ship heading out to sea. *Candidate 2* is painted in the Gospels' look, which the brief (`content/acts/visual.yaml`) now asks for because `GOSPELS.md` says the New Testament leaves the Old Testament's house style. *Candidate 1* is in that house style. Or another scene; Pentecost is the strongest, but hard to show without people. *Recommend* candidate 2. Both are in `.cache/book-art/acts/` in the Acts worktree, which git does not keep.
+- **A2. Theme pages: one, two or none?** Codex recommends none. Fable proposes “The prison He did not open” (angels free Peter; the Lord Himself comes to Paul and leaves him bound) and “He had heard it before” (the Lord is told Saul's record twice and calls him anyway). *Recommend* considering the first; the notes already carry most of the second. The full proposals are in `.cache/batch/acts/reports/themes-fable.md` and `themes-codex.md`, to be shown to the author in seven parts before the choice.
+- **A3. Repair the parts that rest only on a verse-by-verse commentary, as was done for John?** 53 of 591 parts: 12 of 234 in chapters 1–12, 41 of 357 in 13–28, where 19, 26 and 27 have the most. *Recommend* the repair.
+
 ## Answered, awaiting implementation
 
 Nothing.
