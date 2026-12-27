@@ -30,3 +30,5 @@ Questions a reader would ask that no source read answered, by chapter: a list fo
 - **26:** 26:22: which passages from Moses and the prophets Paul had in mind; Luke gives only the summary, and the note says so.
 - **27:** 27:2: on what terms Luke and Aristarchus were allowed to travel with a prisoner; 27:1: which cohort “Augustus' band” was.
 - **28:** Who first brought the gospel to Rome and Puteoli?; Why does Luke not tell how Paul's case ended?; Did Paul preach on Malta?.
+- **11:** 11:20: why these men of Cyprus and Cyrene preached to Greeks when the others did not. No study was found; the note gives only the Cambridge Bible's suggestion.
+- **12:** Why was James killed and Peter delivered? (12:2, 11: Luke does not say, and the note says so.); Who, if anyone, took James's place among the Twelve? (12:2); Where was the 'another place' to which Peter went? (12:17).
