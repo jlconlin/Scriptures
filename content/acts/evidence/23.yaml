@@ -91,6 +91,16 @@ claims:
     url: 'https://biblehub.com/commentaries/ellicott/acts/23.htm'
     quote: 'had come to be used of the whole course of a man’s social conduct'
   - where: 'note 23:2 “Who Ananias was”'
+    claim: 'This Ananias was well regarded and rich'
+    key: josephus-antiquities
+    url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
+    quote: 'had obtained the favour and esteem of the citizens in a signal manner'
+  - where: 'note 23:2 “Who Ananias was”'
+    claim: 'Other high priests’ servants did the same'
+    key: josephus-antiquities
+    url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
+    quote: 'So the other High Priests acted in the like manner'
+  - where: 'note 23:2 “Who Ananias was”'
     claim: 'Which Ananias this is, and that he was an evil person; the other two of the name'
     key: bd-ananias
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/ananias?lang=eng'
@@ -136,6 +146,11 @@ claims:
     url: 'https://penelope.uchicago.edu/josephus/ant-20.html'
     quote: 'This Ananias was not the son of Nebedeus, as I take it'
   - where: 'note 23:3 “The whitewashed wall”'
+    claim: 'He died in A.D. 66, in the revolt against Rome'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'in A.D. 66, in the days of the last great revolt against the Romans, he was dragged from a sewer in which he had hidden'
+  - where: 'note 23:3 “The whitewashed wall”'
     claim: '“Whited” means whitewashed; the same word in Matt. 23:27'
     key: thayer
     url: 'https://biblehub.com/greek/2867.htm'
@@ -176,30 +191,70 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-34?lang=eng'
     quote: 'Afterward he apologized, saying that he knew not that it was the high priest who had given the command that he be smitten'
   - where: 'note 23:5 “Did Paul really not know?”'
-    claim: 'No distinctive dress except when officiating; Paul’s long absence; irony does not fit the quotation; “brethren” is conciliatory'
+    claim: 'High priests had usually served for life'
+    key: bd-high-priest
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/high-priest?lang=eng'
+    quote: 'The office was usually a lifetime calling'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: 'The high priest’s dress did not mark him outside his service'
     key: egt-acts
     url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
     quote: 'not even the high priest wore a distinctive dress when not engaged in actual service'
-  - where: 'note 23:5 “Did Paul really not know?”'
-    claim: 'He may not have presided, or Paul may not have known who gave the order; literal ignorance is the most probable sense'
-    key: ellicott-acts
-    url: 'https://biblehub.com/commentaries/ellicott/acts/23.htm'
-    quote: 'because the high priest was not sitting as president of the Sanhedrin, literally did not know who it was that had given the order'
-  - where: 'note 23:5 “Did Paul really not know?”'
-    claim: 'Paul quotes Exodus 22:28'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/22?lang=eng'
-    quote: 'Thou shalt not revile the gods, nor curse the ruler of thy people.'
   - where: 'note 23:5 “Did Paul really not know?”'
     claim: '“Wist” means knew'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/23?lang=eng'
     quote: 'OR knew.'
   - where: 'note 23:5 “Did Paul really not know?”'
-    claim: 'Quoting the law shows his respect for it'
+    claim: 'High priests were appointed and deposed at pleasure; twenty-eight men held the office in about a century'
+    key: bd-high-priest
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/high-priest?lang=eng'
+    quote: 'high priests were inappropriately appointed and deposed at pleasure by Herod and the Romans alike. The office was filled by 28 different men between 37 B.C. and A.D. 68.'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: 'Paul had come back to Jerusalem after many years'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/24?lang=eng'
+    quote: 'Now after many years I came to bring alms to my nation, and offerings.'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: 'The high priest wore his vestments for his temple service and plainer clothes at other times'
+    key: josephus-war-5
+    url: 'https://penelope.uchicago.edu/josephus/war-5.html'
+    quote: 'the High-priest did not wear these garments at other times; but a more plain habit. He only did it when he went into the most sacred part of the temple'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: 'After his long absence Paul may not have known the high priest by sight'
     key: egt-acts
     url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
-    quote: 'in this appeal to the law, St. Paul showed not only his acquaintance with it, but his reverence for it'
+    quote: 'the Apostle, owing to his long absence from Jerusalem, did not know the high priest by sight'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: 'Paul may not have known who gave the order'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'in the Greek it is simply “I wist not that it was the high priest (who spoke)”'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: 'The ironical reading, and why the quotation of scripture tells against it'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'is somewhat out of harmony with the Apostle’s quotation of Scripture in his reply'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: '“Brethren” shows him recovering himself'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'the word indicates St. Paul’s quick recovery from his moment of just anger to a conciliatory tone'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: 'Paul quotes Exodus 22:28'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ex/22?lang=eng'
+    quote: 'Thou shalt not revile the gods, nor curse the ruler of thy people.'
+  - where: 'note 23:5 “Did Paul really not know?”'
+    claim: 'The same respect for authority is what Paul teaches in Romans 13'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'Cf. the ruling principle of the Apostle’s conduct Romans 13:1-7'
+  - where: 'note 23:6 “Was this only a clever move?”'
+    claim: 'The resurrection of Jesus is bound up with the Pharisees’ belief in the resurrection'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'that Messiahship was attested by the avowal of the resurrection of Jesus, and the resurrection was a prominent article of the Pharisees’ creed'
   - where: 'note 23:6 “Was this only a clever move?”'
     claim: 'Paul was raised in a devout Pharisaic home'
     key: frederick-life-of-paul
@@ -346,6 +401,11 @@ claims:
     url: 'https://biblehub.com/commentaries/ellicott/acts/23.htm'
     quote: 'It was about forty-two miles from Jerusalem and twenty-six from Cæsarea.'
   - where: 'note 23:24 “Who Felix was”'
+    claim: 'He sent soldiers against the gatherings of would-be prophets'
+    key: trotter-judea-province
+    url: 'https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66'
+    quote: 'Felix regarded such religious groups as insurrectionists and sent Roman soldiers to forcibly disperse their gatherings and execute the so-called prophets.'
+  - where: 'note 23:24 “Who Felix was”'
     claim: 'Dates, Tacitus’s judgment, Drusilla'
     key: trotter-judea-province
     url: 'https://rsc.byu.edu/new-testament-history-culture-society/judea-roman-province-ad-6-66'
@@ -365,6 +425,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/24?lang=eng'
     quote: 'But after two years Porcius Festus came into Felix’ room'
+  - where: 'note 23:27 “What the commander’s letter leaves out”'
+    claim: 'The letter may be a condensed account rather than a misrepresentation'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'defend the chiliarch from a crafty misrepresentation, and compare the condensed explanation of the letter'
   - where: 'note 23:27 “What the commander’s letter leaves out”'
     claim: 'Lysias colors his account'
     key: ellicott-acts
@@ -390,6 +455,16 @@ claims:
     key: griggs-long-road
     url: 'https://www.churchofjesuschrist.org/study/ensign/1975/09/paul-the-long-road-from-damascus?lang=eng'
     quote: 'Neither Felix, nor Festus, nor Agrippa deemed Paul guilty of crime, let alone worthy of death.'
+  - where: 'note 23:34 “Why the governor asked”'
+    claim: 'The hall was Herod’s palace, where the governor lived'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'Herod’s palace at Cæsarea, where the procurator resided'
+  - where: 'note 23:34 “Why the governor asked”'
+    claim: 'Felix may have asked in order to complete the report'
+    key: egt-acts
+    url: 'https://biblehub.com/commentaries/egt/acts/23.htm'
+    quote: 'as the governor desired to complete the report'
   - where: 'note 23:34 “Why the governor asked”'
     claim: 'A natural question; compare Pilate'
     key: ellicott-acts
