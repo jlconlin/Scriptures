@@ -32,7 +32,6 @@ What importing the author's chronology found (`node scripts/chronology.mjs --che
 The author put these off on 2026-12-27 (“I can't review images or themes right now”). None of them holds up another book.
 
 - **A1. Which picture?** Both show the light falling on the Damascus road, Saul's letters in the dust and a ship heading out to sea. *Candidate 2* is painted in the Gospels' look, which the brief (`content/acts/visual.yaml`) now asks for because `GOSPELS.md` says the New Testament leaves the Old Testament's house style. *Candidate 1* is in that house style. Or another scene; Pentecost is the strongest, but hard to show without people. *Recommend* candidate 2. Both are in `.cache/book-art/acts/` in the Acts worktree, which git does not keep.
-- **A3. Repair the parts that rest only on a verse-by-verse commentary, as was done for John?** 53 of 591 parts: 12 of 234 in chapters 1–12, 41 of 357 in 13–28, where 19, 26 and 27 have the most. *Recommend* the repair.
 
 ## Romans
 
@@ -43,7 +42,7 @@ Put off with Acts' (“I can't review images or themes right now”). Neither ho
 
 ## Answered, awaiting implementation
 
-- **A2. Acts' theme page: “The prison He did not open”** (author, 2026-12-27: “Just the prison page”). Writing waits until the repair of Acts' chapters is finished. The choice, with the corrections the outline must make, is in `content/acts/THEME-CANDIDATES.md`.
+- **A2. Acts' theme page: “The prison He did not open”** (author, 2026-12-27: “Just the prison page”). The repair of Acts' chapters, which it waited for, is finished (2026-12-27). The choice, with the corrections the outline must make, is in `content/acts/THEME-CANDIDATES.md`.
 
 ## Work waiting its turn
 

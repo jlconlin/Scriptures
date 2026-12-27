@@ -16,7 +16,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 - **All 28 chapters are written and reviewed** (2026-12-27): 416 notes, and no question for the author. The illustration candidate waits for the author's choice; one theme page is chosen and not started (`THEME-CANDIDATES.md`).
 - **What one chapter explains in full, and later chapters say in a clause and link:** the power and the gift of the Holy Ghost (2:4), the council (4), the Sadducees (4:2), all things common (2:44), Herod Agrippa I and the other Herods (12:1), the Church's name “Christians” (11:26), Paul's vision as narrative (9), “the Way” (9:2), God-fearers and proselytes (10:2), the Nazarite vow (18:18), Claudius's expulsion of the Jews from Rome (18:2), the gift for Jerusalem (20:4; 21:13), Roman citizenship (22:25), what the appeal to Cæsar did (25:26), the likeness to Joseph Smith's vision (26:16), Paul's death (28:30).
 - **Dates settled between chapters:** the famine errand to Jerusalem (11:30; 12:25) is about A.D. 47 on Frederick's dating, others place it early in 44, and the notes say so. Frederick takes that visit as Galatians 2:1–10; the Bible Dictionary puts Galatians 2 at the council, and chapter 15 follows the Bible Dictionary and says in a sentence that readers differ.
-- **How often each source is cited, measured on the finished book** (a measurement, not a target): of 416 notes, scripture and the Church's footnotes in 344, Thayer in 148, Ellicott in 129, the *Expositor's Greek Testament* in 94, Frederick in 79. Ellicott is in 32 of the 168 notes of chapters 1–12 and in 97 of the 248 of 13–28. Parts that rest only on a verse-by-verse commentary: 12 of 234 in chapters 1–12, 41 of 357 in 13–28, 19 of them in chapters 19, 26 and 27.
+- **How often each source is cited, measured after the repair of 2026-12-27** (a measurement, not a target): of 416 notes, scripture and the Church's footnotes in 343, Thayer in 152, Ellicott in 108, the *Expositor's Greek Testament* in 81, Frederick in 82. Ellicott is in 27 of the 168 notes of chapters 1–12 and in 81 of the 248 of 13–28. Parts that rest only on a verse-by-verse commentary: 11 of 595 (53 of 591 before the repair), at 10:4, 12:20, 13:46, 13:48, 14:15, 19:33, 20:25, 24:22, 27:9, 27:31 and 27:33. Each was read and kept: the text, the Greek or the Bible Dictionary carries most of them, and the commentary answers what no study found does.
 
 ## What a chapter is for here
 
@@ -114,7 +114,7 @@ Searched for this brief: `search-lds.mjs` for some forty terms (RSC full text; B
 
 ## Theme candidates
 
-One chosen (author, 2026-12-27), “The prison He did not open,” in `THEME-CANDIDATES.md`; it is written after the repair of the chapters. Leads seen while drafting, unweighed: the opposition that spreads the word (8:4; 11:19; 28:30–31); doors, prisons and gates; how the Church learns what it had already been told (1:8 to 15). `PAGES.md` decides what earns a page.
+One chosen (author, 2026-12-27), “The prison He did not open,” in `THEME-CANDIDATES.md`; the repair of the chapters it waited for is finished. Leads seen while drafting, unweighed: the opposition that spreads the word (8:4; 11:19; 28:30–31); doors, prisons and gates; how the Church learns what it had already been told (1:8 to 15). `PAGES.md` decides what earns a page.
 
 ## Checks while the book is in preview
 

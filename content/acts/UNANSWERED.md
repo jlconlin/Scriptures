@@ -31,8 +31,5 @@ Questions a reader would ask that no source read answered, by chapter: a list fo
 - **27:** 27:2: on what terms Luke and Aristarchus were allowed to travel with a prisoner; 27:1: which cohort “Augustus' band” was.
 - **28:** Who first brought the gospel to Rome and Puteoli?; Why does Luke not tell how Paul's case ended?; Did Paul preach on Malta?.
 - **11:** 11:20: why these men of Cyprus and Cyrene preached to Greeks when the others did not. No study was found; the note gives only the Cambridge Bible's suggestion.
-- **12:** Why was James killed and Peter delivered? (12:2, 11: Luke does not say, and the note says so.); Who, if anyone, took James's place among the Twelve? (12:2); Where was the 'another place' to which Peter went? (12:17).
 - **17:** 17:9: what Jason's bond guaranteed. Luke does not say, and the sources only offer possibilities, which the note gives.
-- **18:** Why Paul made the vow of 18:18; Luke does not say, and the note offers thanks for protection at Corinth only as a guess.
-- **19:** 19:30: what Paul meant to do or say in the theater; 19:31: how Paul came to have friends among the Asiarchs.
-- **23:** 23:16: how Paul's nephew learned of the plot, and whether he was a believer; 23:12: what became of the forty men's oath. Luke does not say; the note gives only what is probable.
+- **19:** 19:30: what Paul meant to do or say in the theater.

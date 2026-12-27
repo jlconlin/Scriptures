@@ -4,7 +4,7 @@ Proposed on 2026-12-27, after all 28 chapters were written. Fable's list and Cod
 
 ## Chosen by the author (2026-12-27: “Just the prison page”)
 
-**Not started. The writing waits until the repair of the chapters is finished:** two of the page's chapters, 23 and 28, are among those being repaired. When it starts, check this entry against the repaired notes first.
+**Not started. The repair of the chapters it waited for was finished on 2026-12-27**, and it changed chapters 5, 12, 21, 23, 24 and 28, which this page uses. When the writing starts, check this entry against the repaired notes first.
 
 ### 1. The prison He did not open
 
