@@ -6,9 +6,8 @@ slug: romans
 order: 25
 abbr: rom                # [[Rom. 1:16]] links here
 gospelLibrary: nt/rom
-# As for Acts: no guide covers the years after the Resurrection yet (content/volumes/new-testament/GUIDES.md).
-noPeriod:
-  - { chapters: 1-16, why: no guide covers the years after the Resurrection yet }
+periods:
+  - { chapters: 1-16, period: roman-world }
 eyebrow: The New Testament
 heroQuote:
   text: '“For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.”'
@@ -25,7 +24,7 @@ intro: |
 
   It is one long argument. No one, Jew or Gentile, is made righteous by the works of the law; God makes people righteous through Jesus Christ, and they receive that righteousness by faith (chapters 1–4). Those who are joined to Christ in baptism have a new life in the Spirit, and nothing can separate them from God’s love (5–8). God has not broken His word to Israel, nor cast Israel away (9–11). And people who have been given so much owe one another love and patience (12–16). Paul often argues by raising an objection and answering it, so it helps to ask at each step who is speaking. This companion goes through all sixteen chapters and tries to anticipate the questions a careful reader asks: *If I am saved by grace, do my works matter? What does it mean to be chosen? Has God finished with Israel?*
 
-  For the parties and leaders among the Jews of Paul’s day, see [The Parties and Leaders](/new-testament/guides/parties-and-leaders/); for Paul’s own story up to this letter, see [Acts](/acts/).
+  For the parties and leaders among the Jews of Paul’s day, see [The Parties and Leaders](/new-testament/guides/parties-and-leaders/); for the city and the empire the letter was sent into, see [The Roman World](/new-testament/guides/the-roman-world/#rome); and for where the letter falls in Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/#letters).
 
 # The Bible Dictionary's analysis of the letter, with its doctrinal part broken at 5:1 and 9:1 (BRIEF.md, “Divisions”).
 # Keys must not repeat another book’s (the colors are global variables).

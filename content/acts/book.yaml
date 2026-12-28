@@ -6,10 +6,11 @@ slug: acts
 order: 24
 abbr: acts               # [[Acts 1:1]] links here
 gospelLibrary: nt/acts
-# No period guide covers the years after the Resurrection yet: the volume's one period, `gospels`, opens the land of
-# Jesus's ministry, and Acts goes on to Asia Minor, Greece and Rome (content/volumes/new-testament/GUIDES.md).
-noPeriod:
-  - { chapters: 1-28, why: no guide covers the years after the Resurrection yet }
+# The Context link: Jerusalem and Judæa on the land of the Gospels, then Paul's journeys, then the voyage on the map of the Roman world.
+periods:
+  - { chapters: 1-8, period: gospels }
+  - { chapters: 9-26, period: missions }
+  - { chapters: 27-28, period: roman-world }
 eyebrow: The New Testament
 heroQuote:
   text: '“And ye shall be witnesses unto me both in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth.”'
@@ -27,7 +28,7 @@ intro: |
 
   The Lord’s promise in the first chapter is the book’s outline: witnesses “in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth” ([[Acts 1:8]]). At each step the gospel reaches people who stand further outside Israel: Jews from many nations at Pentecost, Samaritans, an Ethiopian who had come to Jerusalem to worship, and then Cornelius, the first Gentile the record shows entering the Church without first becoming a Jew. This companion goes through all twenty-eight chapters and tries to anticipate the questions a careful reader asks: *How was the Church led once Jesus had ascended? What did the Gentiles have to do to belong? Who were these people, and where were these places? Where is this in my life?*
 
-  For the Sadducees, Pharisees and rulers the Apostles answer to, see [The Parties and Leaders](/new-testament/guides/parties-and-leaders/); for the temple courts where they teach and the synagogues where Paul begins, see [Temple and Synagogue in Jesus's Day](/new-testament/guides/temple-and-synagogue/).
+  For the Sadducees, Pharisees and rulers the Apostles answer to, see [The Parties and Leaders](/new-testament/guides/parties-and-leaders/); for the temple courts where they teach and the synagogues where Paul begins, see [Temple and Synagogue in Jesus's Day](/new-testament/guides/temple-and-synagogue/). [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/) has the map and the order of his missions, and [The Roman World](/new-testament/guides/the-roman-world/) says how the governors, courts, soldiers and ships he met with worked.
 
 # From Acts 1:8 as the Bible Dictionary divides the book, with its last part split by Paul's journeys (BRIEF.md,
 # “Divisions”). Keys must not repeat another book’s (the colors are global variables).
