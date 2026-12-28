@@ -1,0 +1,72 @@
+name: 2 Corinthians
+slug: 2-corinthians
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview          # remove when the book should go live
+# After 1 Corinthians (26); the volume a book is listed under comes from abbr.
+order: 27
+abbr: 2-cor              # [[2 Cor. 1:3]] links here
+gospelLibrary: nt/2-cor
+# As for 1 Corinthians: no guide covers the years after the Resurrection yet (content/volumes/new-testament/GUIDES.md).
+noPeriod:
+  - { chapters: 1-13, why: no guide covers the years after the Resurrection yet }
+eyebrow: The New Testament
+heroQuote:
+  text: '“My grace is sufficient for thee: for my strength is made perfect in weakness.”'
+  cite: 'The Lord to Paul, [[2 Cor. 12:9]]'
+description: A phrase-by-phrase companion to Paul's Second Epistle to the Corinthians, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul opens his heart to a Church that has hurt him. He speaks of comfort and forgiveness, of the ministry, of giving to the poor, and of the grace of Jesus Christ that is enough for the weak.
+home:
+  blurb: Paul’s most personal letter, on comfort in trouble, forgiveness, being reconciled to God, generous giving, and strength in weakness.
+
+# Sources for the intro: Bible Dictionary, “Pauline Epistles” (written from Macedonia after the riot at Ephesus; Titus's news;
+# the coolness toward Paul and the opponents who used it) and the letter itself.
+intro: |
+  Paul wrote this letter while he was traveling through Macedonia, not long after he wrote 1 Corinthians. Much had happened in between. He had made a visit to Corinth that ended in sorrow ([[2 Cor. 2:1]]), and he had written to the Saints “with many tears” ([[2 Cor. 2:4]]). Then he waited, so anxious to hear how they had taken it that he could not stay in Troas even when a door was opened to him there ([[2 Cor. 2:12–13]]). At last Titus came with good news. They were sorry, and they longed to see him ([[2 Cor. 7:6–7]]).
+
+  Not everything was mended. Other teachers had come to Corinth and were turning the Saints against Paul. So he writes with relief and affection, then with a request for the poor at Jerusalem, and at the end in his own defense. He would rather talk about his weaknesses than his gifts, because it was in weakness that he had learned what the grace of Christ can do ([[2 Cor. 12:9–10]]).
+
+  It can be a hard letter to follow. Paul changes the subject suddenly, and he answers charges without telling us what they were. This companion goes through all thirteen chapters and tries to anticipate the questions a careful reader asks: *Why did he need to defend himself? What is godly sorrow? What was the thorn in his flesh, and why was it not taken away?*
+
+  For what Paul wrote to these Saints first, see [1 Corinthians](/1-corinthians/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: sccomfort
+    range: [1, 2]
+    name: The God of All Comfort
+    blurb: Paul tells of trouble so heavy that he despaired of life, and of the God who comforted him. He explains why he did not come, and asks the Saints to forgive a man who has been punished enough.
+    color: '#3b6a8c'
+    darkColor: '#8bbbdc'
+  - key: scministry
+    range: [3, 7]
+    name: Treasure in Earthen Vessels
+    blurb: What it is to be a minister of Christ. The veil is taken away, the light shines out of fragile people, and God reconciles the world to Himself through His Son.
+    color: '#8a5230'
+    darkColor: '#dba57f'
+  - key: scgiving
+    range: [8, 9]
+    name: A Cheerful Giver
+    blurb: A gift for the poor at Jerusalem, asked for in the name of the Lord, who was rich and became poor.
+    color: '#4d6e34'
+    darkColor: '#a3c585'
+  - key: scweakness
+    range: [10, 13]
+    name: Strength Made Perfect in Weakness
+    blurb: Paul answers those who say that he is no real apostle. He boasts only of what he has suffered, and of the grace that was sufficient for him.
+    color: '#72457a'
+    darkColor: '#c397cb'
+
+beloved:
+  - { chapter: 1, verse: 3, text: 'the Father of mercies, and the God of all comfort' }
+  - { chapter: 3, verse: 17, text: 'where the Spirit of the Lord is, there is liberty' }
+  - { chapter: 4, verse: 7, text: 'But we have this treasure in earthen vessels' }
+  - { chapter: 4, verse: 18, text: 'the things which are seen are temporal; but the things which are not seen are eternal' }
+  - { chapter: 5, verse: 7, text: '(For we walk by faith, not by sight:)' }
+  - { chapter: 5, verse: 17, text: 'Therefore if any man be in Christ, he is a new creature' }
+  - { chapter: 7, verse: 10, text: 'For godly sorrow worketh repentance to salvation' }
+  - { chapter: 8, verse: 9, text: 'though he was rich, yet for your sakes he became poor' }
+  - { chapter: 9, verse: 7, text: 'for God loveth a cheerful giver' }
+  - { chapter: 12, verse: 9, text: 'My grace is sufficient for thee: for my strength is made perfect in weakness' }
+
+coreSources: []
