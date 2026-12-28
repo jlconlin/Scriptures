@@ -1,0 +1,56 @@
+name: Colossians
+slug: colossians
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview          # remove when the book should go live
+# After Philippians (30); the volume a book is listed under comes from abbr.
+order: 31
+abbr: col                # [[Col. 1:3]] links here
+gospelLibrary: nt/col
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-4, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“And he is before all things, and by him all things consist.”'
+  cite: 'Paul, [[Col. 1:17]]'
+description: A phrase-by-phrase companion to Paul's Epistle to the Colossians, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul tells Saints who were being offered something besides Christ that He is before all things, and then how people who have risen with Him live.
+home:
+  blurb: Paul’s letter to Saints he had never met, on Jesus Christ the Creator and head of the Church, being complete in Him, and putting on the new man.
+
+# Sources for the intro: the letter itself, and Bible Dictionary, “Pauline Epistles” (Epaphras’s visit, what was being taught, written from Rome).
+intro: |
+  Paul had never been to Colosse. A man named Epaphras had taught the gospel there, and he came to Paul, who was in prison, probably at Rome, with news ([[Col. 1:7]]–8). Much of it was good. But some teachers were telling the Saints that they needed more than Christ: rules about food and holy days, and the “worshipping of angels” ([[Col. 2:16]]–18).
+
+  Paul answers by telling them who Jesus Christ is. All things were created by Him, He is the head of the Church, and He is “the firstborn from the dead” ([[Col. 1:16]]–18). There is nothing to add to Him, and those who belong to Him are already “complete in him” ([[Col. 2:10]]). They were buried with Him in baptism and have risen with Him. So the second half of the letter asks them to live as risen people: to put off the old man and put on the new, to forgive as He forgave, and to do everything in His name.
+
+  This companion goes through all four chapters and tries to anticipate the questions a careful reader asks: *If God has a body, why does Paul call Him invisible? What does it mean that Christ is “the firstborn of every creature”? What was nailed to His cross? What were the Colossians being taught, and why did it matter?*
+
+  Colossians and [Ephesians](/ephesians/) were carried by the same messenger, and they share many sentences. For where this letter fits in Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: colabove
+    range: [1, 2]
+    name: Christ before All Things
+    blurb: Christ made all things and holds them together, and He made peace through the blood of His cross. The Saints are complete in Him and need nothing added.
+    color: '#5b4f8c'
+    darkColor: '#b0a5de'
+  - key: colrisen
+    range: [3, 4]
+    name: Risen with Christ
+    blurb: People who have risen with Christ set their hearts on things above, put on mercy, humility and charity, and do everything in His name, at home and among their neighbors.
+    color: '#8a5a34'
+    darkColor: '#dcb08a'
+
+beloved:
+  - { chapter: 1, verse: 10, text: 'That ye might walk worthy of the Lord unto all pleasing' }
+  - { chapter: 1, verse: 17, text: 'And he is before all things, and by him all things consist' }
+  - { chapter: 1, verse: 27, text: 'Christ in you, the hope of glory' }
+  - { chapter: 2, verse: 6, text: 'As ye have therefore received Christ Jesus the Lord, so walk ye in him' }
+  - { chapter: 3, verse: 2, text: 'Set your affection on things above, not on things on the earth' }
+  - { chapter: 3, verse: 14, text: 'And above all these things put on charity, which is the bond of perfectness' }
+  - { chapter: 3, verse: 23, text: 'And whatsoever ye do, do it heartily, as to the Lord, and not unto men' }
+
+coreSources: []
