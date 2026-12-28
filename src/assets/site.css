@@ -798,6 +798,12 @@ section.home-hero { padding-bottom: 0; }
 .map .m-road { fill: none; stroke: color-mix(in srgb, var(--k-history) 70%, transparent); stroke-width: 2; stroke-dasharray: 6 5; stroke-linecap: round; }
 .map .m-water-label { font-style: italic; fill: color-mix(in srgb, var(--div-comfort) 75%, var(--ink)); font-size: 11.5px; }
 .map .m-road-label { font-style: italic; fill: color-mix(in srgb, var(--k-history) 80%, var(--ink)); font-size: 11.5px; }
+.map .m-route { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.map.has-routes text { paint-order: stroke; stroke: color-mix(in srgb, var(--surface) 80%, transparent); stroke-width: 3px; stroke-linejoin: round; }
+.map .m-route-1 { stroke: color-mix(in srgb, #b4532a 85%, var(--ink)); }
+.map .m-route-2 { stroke: color-mix(in srgb, #2f6b9a 80%, var(--ink)); stroke-dasharray: 8 4; }
+.map .m-route-3 { stroke: color-mix(in srgb, #6f4a94 80%, var(--ink)); stroke-dasharray: 2 4.5; stroke-width: 2.6; }
+.map .m-route-4 { stroke: color-mix(in srgb, #b4532a 85%, var(--ink)); stroke-dasharray: 8 4; }
 .map .m-peak { fill: color-mix(in srgb, var(--k-history) 55%, var(--surface)); }
 .map-land text { font-size: 12.5px; paint-order: stroke; stroke: color-mix(in srgb, var(--k-history) 10%, var(--surface)); stroke-width: 4px; stroke-linejoin: round; }
 .map-land .m-sea-label { stroke: none; font-size: 14px; }

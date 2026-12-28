@@ -27,12 +27,6 @@ What importing the author's chronology found (`node scripts/chronology.mjs --che
 
 - **N8. May the full detail of the chronology sit in this public repository?** `content/volumes/new-testament/chronology.yaml` (all 635 events, converted from the private repository) is on disk and ignored by git. *Keep it out:* the site and the writers work from `stories.yaml` alone, and a link between tellings lands on a story's verses. *Commit it:* the links can land on the exact event. *Recommend* keeping it out; nothing needs it yet.
 
-## Romans
-
-Put off on 2026-12-27 (“I can't review images or themes right now”). It does not hold up another book.
-
-- **R2. Theme pages: one, two or none?** Codex recommends none. Fable proposes “Against Israel, for us” (the Spirit and Christ plead for us in chapter 8, Elijah pleads against Israel in chapter 11, and God answers him with the people He has kept) and “Out of Sion” (the stone Israel stumbles over in chapter 9 is the Deliverer who comes to them in chapter 11). *Recommend* considering the first; Codex notes that Christ as both judge and advocate is an old reading, so what is new is Elijah. The full proposals are in `.cache/batch/romans/reports/themes-fable.md` and `themes-codex.md`, to be shown to the author in seven parts before the choice.
-
 ## Answered, awaiting implementation
 
 Nothing.

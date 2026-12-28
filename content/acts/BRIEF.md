@@ -10,8 +10,8 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs acts` prints what the repository shows; the history is `git log -- content/acts`. What a script can't see:
 
-- **Set up in preview** on the branch `claude/acts` (the worktree `.claude/worktrees/acts`). `data/kjv/acts.json` matches the Gospel Library edition (`check-kjv.mjs acts`: 0 verses differ). `footnotes.mjs`, `knowhys.mjs` and `greek.mjs` work for the book.
-- **No period guide.** The New Testament's one period, `gospels`, ends with the Resurrection, so `book.yaml` lists chapters 1–28 under `noPeriod`. A guide on Rome (provinces, citizenship, the appeal to Caesar, travel) is planned with Acts and Paul's letters (`content/volumes/new-testament/GUIDES.md`); it waits for the author. Until then a chapter explains the Roman matter its own verses raise, in the note where it arises.
+- **Live** (author, 2026-12-27: “Let's go live with Acts and Romans”). `data/kjv/acts.json` matches the Gospel Library edition (`check-kjv.mjs acts`: 0 verses differ). `footnotes.mjs`, `knowhys.mjs` and `greek.mjs` work for the book.
+- **Its guides** (2026-12-27) are the volume's: *Paul's Journeys and Letters* and *The Roman World* (`content/volumes/new-testament/GUIDES.md`). Chapters 1–8 open the map of the land of the Gospels, 9–26 the map of the journeys, 27–28 the map of the Roman world. A note still answers its own question and links to the guide's section for more.
 
 - **All 28 chapters are written and reviewed** (2026-12-27): 416 notes, and no question for the author. The picture is approved (candidate 8, 2026-12-27): the Ascension and the calling of Saul on either side of one road, with people allowed for this book; the one theme page chosen is written (`THEME-CANDIDATES.md`).
 - **What one chapter explains in full, and later chapters say in a clause and link:** the power and the gift of the Holy Ghost (2:4), the council (4), the Sadducees (4:2), all things common (2:44), Herod Agrippa I and the other Herods (12:1), the Church's name “Christians” (11:26), Paul's vision as narrative (9), “the Way” (9:2), God-fearers and proselytes (10:2), the Nazarite vow (18:18), Claudius's expulsion of the Jews from Rome (18:2), the gift for Jerusalem (20:4; 21:13), Roman citizenship (22:25), what the appeal to Cæsar did (25:26), the likeness to Joseph Smith's vision (26:16), Paul's death (28:30).
@@ -116,7 +116,7 @@ Searched for this brief: `search-lds.mjs` for some forty terms (RSC full text; B
 
 One chosen (author, 2026-12-27), “The prison He did not open,” is written (`themes/the-prison-he-did-not-open.md`; `THEME-CANDIDATES.md`). Leads seen while drafting, unweighed: the opposition that spreads the word (8:4; 11:19; 28:30–31); doors, prisons and gates; how the Church learns what it had already been told (1:8 to 15). `PAGES.md` decides what earns a page.
 
-## Checks while the book is in preview
+## Checks
 
 - `node scripts/check-kjv.mjs acts`; `PREVIEW=1` build with no warnings; `check-chapter.mjs acts <n>` for each chapter.
 - After each batch: `batch-finish.mjs`, then `sole-commentary.mjs acts <chapters> --quiet` and `check-content.mjs acts --repeats`.
