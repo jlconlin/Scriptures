@@ -14,7 +14,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 - **Chapters 1–10** were written and reviewed on 2026-12-27, all ready, with the language pass. 37 of their 205 parts rest only on a verse-by-verse commentary, most of them on the BYU New Testament Commentary and 30 of them in chapters 3, 4 and 9. The author chose to leave them (2026-12-27): few studies treat those chapters, and in about half of the 37 scripture and the lexicon carry at least as much as the commentary.
 - **Chapters 11–16** were written and reviewed on 2026-12-27, all ready, with the language pass. 15 of their 138 parts rest only on a verse-by-verse commentary, 10 of them in chapter 16, which is mostly travel plans and greetings. For the whole letter the figure is 52 of 343.
 - **The picture** is approved (2026-12-27): candidate 4, the barley sheaf of 15:20 before the uncut field, the loaf and cup, and the bronze mirror of 13:12, which faces the viewer and so reflects the dim sky opposite the sunrise (the author's correction), with its key.
-- **No period guide.** `book.yaml` lists chapters 1–16 under `noPeriod`, as Acts and Romans do.
+- **Its guides** (2026-12-27) are the volume's: *Paul's Journeys and Letters*, whose map every chapter's Context link opens, and *The Roman World*. *Jews and Gentiles in the early Church* waits on this letter and Galatians (`content/volumes/new-testament/GUIDES.md`).
 
 ## What a chapter is for here
 

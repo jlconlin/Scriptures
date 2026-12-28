@@ -7,9 +7,9 @@ status: preview          # remove when the book should go live
 order: 26
 abbr: 1-cor              # [[1 Cor. 1:10]] links here
 gospelLibrary: nt/1-cor
-# As for Acts and Romans: no guide covers the years after the Resurrection yet (content/volumes/new-testament/GUIDES.md).
-noPeriod:
-  - { chapters: 1-16, why: no guide covers the years after the Resurrection yet }
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-16, period: missions }
 eyebrow: The New Testament
 heroQuote:
   text: '“For as in Adam all die, even so in Christ shall all be made alive.”'

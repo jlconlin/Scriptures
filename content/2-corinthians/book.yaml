@@ -7,9 +7,9 @@ status: preview          # remove when the book should go live
 order: 27
 abbr: 2-cor              # [[2 Cor. 1:3]] links here
 gospelLibrary: nt/2-cor
-# As for 1 Corinthians: no guide covers the years after the Resurrection yet (content/volumes/new-testament/GUIDES.md).
-noPeriod:
-  - { chapters: 1-13, why: no guide covers the years after the Resurrection yet }
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-13, period: missions }
 eyebrow: The New Testament
 heroQuote:
   text: '“My grace is sufficient for thee: for my strength is made perfect in weakness.”'

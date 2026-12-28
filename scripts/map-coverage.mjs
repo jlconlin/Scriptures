@@ -13,7 +13,7 @@ import YAML from 'yaml';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const r = (...p) => path.join(ROOT, ...p);
-const OSIS = { genesis: 'Gen', exodus: 'Exod', leviticus: 'Lev', numbers: 'Num', deuteronomy: 'Deut', joshua: 'Josh', judges: 'Judg', ruth: 'Ruth', '1-samuel': '1Sam', '2-samuel': '2Sam', '1-kings': '1Kgs', '2-kings': '2Kgs', ezra: 'Ezra', nehemiah: 'Neh', esther: 'Esth', isaiah: 'Isa', jeremiah: 'Jer', lamentations: 'Lam', ezekiel: 'Ezek', daniel: 'Dan', hosea: 'Hos', joel: 'Joel', amos: 'Amos', obadiah: 'Obad', jonah: 'Jonah', micah: 'Mic', nahum: 'Nah', habakkuk: 'Hab', zephaniah: 'Zeph', haggai: 'Hag', zechariah: 'Zech', malachi: 'Mal', matthew: 'Matt', mark: 'Mark', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Rom' };
+const OSIS = { genesis: 'Gen', exodus: 'Exod', leviticus: 'Lev', numbers: 'Num', deuteronomy: 'Deut', joshua: 'Josh', judges: 'Judg', ruth: 'Ruth', '1-samuel': '1Sam', '2-samuel': '2Sam', '1-kings': '1Kgs', '2-kings': '2Kgs', ezra: 'Ezra', nehemiah: 'Neh', esther: 'Esth', isaiah: 'Isa', jeremiah: 'Jer', lamentations: 'Lam', ezekiel: 'Ezek', daniel: 'Dan', hosea: 'Hos', joel: 'Joel', amos: 'Amos', obadiah: 'Obad', jonah: 'Jonah', micah: 'Mic', nahum: 'Nah', habakkuk: 'Hab', zephaniah: 'Zeph', haggai: 'Hag', zechariah: 'Zech', malachi: 'Mal', matthew: 'Matt', mark: 'Mark', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Rom', '1-corinthians': '1Cor', '2-corinthians': '2Cor' };
 
 const periods = {};
 for (const vol of ['old-testament', 'new-testament']) {
