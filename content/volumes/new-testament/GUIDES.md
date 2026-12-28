@@ -15,6 +15,8 @@ Planned on 2026-11-20; the list and its order were revised on 2026-11-30, when a
 
 Each guide is followed by its linking pass over the notes (`PAGES.md`) once the author sends it live. **Guide 3, Daily life, still waits,** and the harmony is not begun.
 
+**Guides 7 and 8 are being written** (2026-12-27), when Acts and Romans had gone live and the author asked whether their wider world needed guides (“We've expanded our world a lot since the gospels”): *Paul's Journeys and Letters*, with a map and a timeline, and *The Roman World*. **They do not wait for the author** (2026-12-27: “I'm not going to read/review the guides right now so stop waiting for me”): no outline is shown first, and a guide is finished, reviewed and linked with `review: unread`. The word to push the live site is still the author's (`AUTHORING.md`). *Jews and Gentiles in the early Church* (circumcision, the law, those who feared God, meat offered to idols) is held until 1 Corinthians and Galatians show whether the notes repeat it.
+
 ## What the author decided (2026-11-20)
 
 - **No new category of page.** The New Testament's background (customs, the Jewish parties, Rome) goes into volume guides and chapter notes, the two kinds of page the site already has. If the list of guides grows long, the volume's index is grouped under headings; that is a change of layout, not a new kind of page.
@@ -35,6 +37,9 @@ Each guide is followed by its linking pass over the notes (`PAGES.md`) once the 
 5. **The land.** Galilee, Samaria, Judea and the country beyond, with a map.
 
 6. **How the Gospels Came to Us** (a working title; added 2026-11-30, author: “Yes, both”). Who wrote each Gospel and for whom, in a few lines that link to each book's page; why the first three tell so much in the same words; why manuscripts differ, and the passages where they do (the ending of Mark, the woman taken in adultery); and what the Joseph Smith Translation is and where the reader finds it. The reason: the Joseph Smith Translation comes up in 74 of the Gospels' 89 chapters and manuscripts in 37, each note handling its own case, and nothing says once what either is.
+
+7. **Paul's Journeys and Letters.** Where Paul went, in what order and about when, and where each letter falls in it, with a map and a timeline. Its dates follow the Acts brief (Frederick's, always “about”).
+8. **The Roman World.** Provinces and governors, colonies, citizenship, soldiers, the courts and the appeal to Caesar, travel by road and sea, and Rome itself as Acts and the letters meet it.
 
 **The order (2026-11-30),** by how many of the 89 chapters meet each subject: guide 2 first (scribes in 81 chapters, Pharisees in 53), then 4 (synagogue and Passover in 38 each, the Sabbath in 24), then 1 (Herod in 37, Pilate in 22), then 6, then 5, which is worth writing only with its map. **Guide 3, Daily life, waits**: its subjects are scattered (tribute in 28 chapters, the penny in 11, betrothal in 5) and each is answered where it arises; it is written when the notes are seen to repeat something. **Sabbath traditions** are divided: the oral law and the tradition of the elders in guide 2 under the Pharisees, the Sabbath itself in guide 4, each linking to the other. **What Israel expected of the Messiah** (the Son of man, the kingdom of God) is the closing section of guide 1, not a guide of its own. Parables, devils and leprosy stay in the notes; clean and unclean links back to the Old Testament's guide.
 

@@ -102,7 +102,7 @@ A theme page connects chapters in a bigger arc and is the one place on the site 
 - **A guide is background, not an arc and not an argument.** It says what a period, a custom or an institution was, where the text shows it, and what scripture and the Church teach about it. It is a page to consult: “long enough to cover the subject, but short enough to still be interesting” (2026-10-12); about 2,000 words is the measure. Detail goes in the chapter notes the guide links to.
 - **§4 holds in full.** A guide makes no connections of its own, and its ledger has no “Connection made by this page:” row. Sources are not announced in its text (§3).
 - **It explains; it doesn't argue.** No sentence defends, excuses or condemns beyond its source, an evaluative word is a claim with a row, and a hard passage is named plainly and given what the sources give it.
-- **For a guide the author has asked to approve, the author reads the outline before anything is written.** Otherwise the session that writes it needs no outline but its own.
+- **For a guide the author has asked to approve, the author reads the outline before anything is written.** Otherwise the session that writes it needs no outline but its own. **A guide does not wait for the author's reading** (2026-12-27: “I'm not going to read/review the guides right now so stop waiting for me”): when its review, its repairs and its links are done it is finished, `review: unread`, and goes live with the author's next word to push.
 - **The page starts with `status: preview`** and passes `node scripts/check-page.mjs <owner> <file name>` before the reviewer sees it.
 - **Afterwards the chapters link to it**: one sentence at the end of each note that touches the guide's subject, pointing to the section by its id.
 

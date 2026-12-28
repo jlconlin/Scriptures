@@ -1,0 +1,65 @@
+# The map of the New Testament guide Paul's Journeys and Letters (scripts/map.mjs; DEVELOPMENT.md, “Maps”).
+# The three missions of Acts 13–21, from Jerusalem to Macedonia and Greece. A line joins the stops Acts names, in its
+# order; the road or the course between two stops is not recorded, and the guide's caption says so. Where Acts names
+# only a region (16:6; 18:23; 20:1–2) the line runs through it. The voyage to Rome is on the-roman-world.
+title: The three missions of Paul
+box: [21.0, 31.2, 37.4, 41.9]   # west, south, east, north
+width: 820
+riverRank: 6
+key: [22, 520]
+routes:
+  - { name: 'First mission, about A.D. 48–49 (Acts 13–14)', class: m-route-1, via: [Antioch in Syria, Seleucia, Salamis, Paphos, Perga, Antioch in Pisidia, Iconium, Lystra, Derbe, Lystra, Iconium, Antioch in Pisidia, Perga, Attalia, [32.0, 35.9], [34.2, 35.95], Seleucia, Antioch in Syria] }
+  - { name: 'Second mission, about A.D. 50–52 (Acts 15:36–18:22)', class: m-route-2, shift: [0, -3], via: [Antioch in Syria, [36.1, 36.8], Tarsus, Derbe, Lystra, Iconium, [31.3, 39.2], [29.6, 39.8], Troas, Samothrace, Neapolis, Philippi, Amphipolis, Apollonia, Thessalonica, Berea, [22.75, 40.3], [23.5, 39.75], [24.3, 38.95], [24.8, 38.1], [24.2, 37.55], Athens, Corinth, Cenchrea, [24.0, 37.4], [25.6, 37.6], Ephesus, [26.8, 37.3], [27.0, 36.3], [28.6, 35.7], [32.0, 34.2], Caesarea, Jerusalem, [35.15, 32.6], [35.75, 33.6], [36.4, 35.0], Antioch in Syria] }
+  - { name: 'Third mission, about A.D. 53–56 (Acts 18:23–21:17)', class: m-route-3, shift: [0, 3], via: [Antioch in Syria, [36.3, 36.8], Tarsus, Derbe, Lystra, Iconium, Antioch in Pisidia, [29.2, 38.2], Ephesus, [27.1, 38.9], Troas, [25.0, 40.4], Philippi, Thessalonica, Berea, [22.1, 39.4], [22.6, 38.5], Corinth, [22.9, 38.6], [22.4, 39.5], Berea, Thessalonica, Philippi, Troas, Assos, Mitylene, [26.35, 38.4], [26.8, 37.62], Miletus, Coos, Rhodes, Patara, [31.8, 34.3], Tyre, Ptolemais, Caesarea, Jerusalem] }
+places:
+  - { name: Jerusalem, home: true, dx: 9, dy: 4, ancient: [Jerusalem, Zion, Mount Zion], near: [Mount of Olives] }
+  - { name: Damascus, dx: 8, dy: 4 }
+  - { name: Antioch in Syria, label: Antioch, find: Antioch 1, bd: antioch, dx: 8, dy: 2 }
+  - { name: Seleucia, bd: none, dx: -5, dy: 14, small: true }
+  - { name: Tarsus, dx: 6, dy: -8 }
+  - { name: Salamis, bd: none, dx: 7, dy: -4, small: true }
+  - { name: Paphos, bd: none, dx: -7, dy: 12, small: true }
+  - { name: Perga, bd: none, dx: 8, dy: 0, small: true }
+  - { name: Attalia, dx: -7, dy: 0, small: true, bd: none }
+  - { name: Antioch in Pisidia, label: Antioch in Pisidia, find: Antioch 2, bd: antioch, dx: -6, dy: -8 }
+  - { name: Iconium, dx: 8, dy: -6 }
+  - { name: Lystra, bd: none, dx: -7, dy: 13 }
+  - { name: Derbe, bd: none, dx: 2, dy: 18 }
+  - { name: Troas, dx: 8, dy: -5 }
+  - { name: Samothrace, label: Samothracia, bd: none, at: [25.583, 40.45], dx: 7, dy: -4, small: true }
+  - { name: Neapolis, dx: 9, dy: 2, small: true, bd: none }
+  - { name: Philippi, dx: 6, dy: -8 }
+  - { name: Amphipolis, bd: none, dx: -5, dy: -9, small: true }
+  - { name: Apollonia, find: Apollonia, dx: 0, dy: 16, small: true, bd: none }
+  - { name: Thessalonica, dx: -6, dy: -9 }
+  - { name: Berea, bd: none, dx: -8, dy: 0, small: true }
+  - { name: Athens, dx: 7, dy: -6 }
+  - { name: Corinth, dx: -8, dy: 0 }
+  - { name: Cenchrea, bd: none, find: Cenchreae, dx: -6, dy: 15, small: true }
+  - { name: Ephesus, dx: 9, dy: -3 }
+  - { name: Colossae, bd: none, dx: 7, dy: 11, small: true, near: [Laodicea, Hierapolis] }
+  - { name: Assos, dx: 9, dy: 0, small: true, bd: none }
+  - { name: Mitylene, dx: -8, dy: 2, small: true, bd: none }
+  - { name: Miletus, bd: none, dx: 8, dy: 6, small: true }
+  - { name: Coos, find: Cos, bd: none, at: [27.2, 36.84], dx: -7, dy: 5, small: true }
+  - { name: Rhodes, find: Rhodes 2, bd: none, at: [28.21, 36.44], dx: 5, dy: 15, small: true }
+  - { name: Patara, dx: 7, dy: -5, small: true, bd: none }
+  - { name: Tyre, dx: 8, dy: 4 }
+  - { name: Ptolemais, dx: 8, dy: 4, small: true, bd: none }
+  - { name: Caesarea, dx: -8, dy: 0 }
+  - { name: Joppa, dx: -8, dy: 5, small: true }
+labels:
+  - { text: Great Sea, at: [28.2, 33.6], class: m-sea-label }
+  - { text: MACEDONIA, ancient: Macedonia, at: [22.0, 41.45], class: m-region }
+  - { text: ACHAIA, ancient: Achaia, at: [22.2, 37.35], class: m-region }
+  - { text: ASIA, ancient: Asia, at: [28.6, 38.75], class: m-region }
+  - { text: MYSIA, ancient: Mysia, at: [28.3, 40.15], class: m-region }
+  - { text: BITHYNIA, bd: none, ancient: Bithynia, at: [31.0, 40.6], class: m-region }
+  - { text: PHRYGIA, bd: none, ancient: Phrygia, at: [30.6, 38.85], class: m-region }
+  - { text: GALATIA, ancient: Galatia, at: [33.0, 39.5], class: m-region }
+  - { text: LYCIA, ancient: Lycia, bd: none, at: [29.6, 36.72], class: m-region }
+  - { text: PAMPHYLIA, bd: none, ancient: Pamphylia, at: [32.05, 36.72], class: m-region }
+  - { text: CILICIA, ancient: Cilicia, at: [35.5, 37.35], class: m-region }
+  - { text: SYRIA, ancient: [Syria 1, Syria 2], at: [36.7, 34.8], class: m-region }
+  - { text: CYPRUS, ancient: Cyprus, at: [33.1, 35.0], class: m-region }
+  - { text: CRETE, ancient: Crete, at: [24.8, 35.22], class: m-region }

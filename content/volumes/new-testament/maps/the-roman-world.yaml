@@ -1,0 +1,51 @@
+# The map of the New Testament guide The Roman World (scripts/map.mjs; DEVELOPMENT.md, “Maps”).
+# The empire's lands from Rome to Judaea as Acts and the letters name them, with the voyage of Acts 27–28. The line
+# joins the places Acts names; the course between them is not known, and the guide's caption says so.
+title: The Roman world, and Paul's voyage to Rome
+box: [10.6, 30.4, 37.4, 44.2]
+width: 820
+riverRank: 5
+key: [22, 505]
+routes:
+  - { name: 'The voyage to Rome (Acts 27–28)', class: m-route-1, via: [Caesarea, Sidon, [34.9, 34.6], [34.75, 35.8], [33.0, 36.0], [31.0, 36.05], Myra, [28.6, 36.1], Cnidus, [26.9, 35.8], [26.45, 35.2], [25.6, 34.85], Fair Havens, Clauda, [20.0, 35.0], Melita, Syracuse, Rhegium, [15.3, 39.0], Puteoli, The Three Taverns, Rome] }
+places:
+  - { name: Rome, home: true, dx: -9, dy: 0 }
+  - { name: The Three Taverns, label: The Three Taverns, find: Three Taverns, bd: none, dx: 7, dy: 0, small: true, near: [Forum of Appius] }
+  - { name: Puteoli, dx: 7, dy: 4, bd: none }
+  - { name: Rhegium, dx: 7, dy: 4, bd: none, small: true }
+  - { name: Syracuse, dx: 7, dy: 6, bd: none }
+  - { name: Melita, ancient: Malta, at: [14.41, 35.93], bd: none, dx: -7, dy: 12 }
+  - { name: Clauda, ancient: Cauda, at: [24.08, 34.83], bd: none, dx: -6, dy: 12, small: true }
+  - { name: Fair Havens, at: [24.8, 34.93], dx: 4, dy: 16, small: true, bd: none, near: [Lasea] }
+  - { name: Cnidus, dx: -7, dy: 6, small: true, bd: none }
+  - { name: Myra, dx: 0, dy: -9, small: true, bd: none }
+  - { name: Sidon, dx: 7, dy: 4 }
+  - { name: Caesarea, dx: -8, dy: 6 }
+  - { name: Jerusalem, dx: 7, dy: 8, ancient: [Jerusalem, Zion, Mount Zion] }
+  - { name: Antioch, find: Antioch 1, dx: 7, dy: 2 }
+  - { name: Ephesus, dx: 7, dy: -4 }
+  - { name: Philippi, dx: 6, dy: -7 }
+  - { name: Thessalonica, dx: -7, dy: -5 }
+  - { name: Corinth, dx: -8, dy: 0, near: [Cenchreae] }
+  - { name: Athens, dx: 7, dy: -5 }
+  - { name: Alexandria, at: [29.9, 31.2], bd: alexandria, dx: 7, dy: 12 }
+labels:
+  - { text: Great Sea, at: [21.5, 33.3], class: m-sea-label }
+  - { text: Adria, ancient: Adriatic Sea, bd: none, at: [18.4, 37.4], class: m-sea-label }
+  - { text: ITALY, ancient: Italy, bd: none, at: [13.3, 43.0], class: m-region }
+  - { text: ILLYRICUM, bd: none, ancient: Illyricum, at: [17.6, 43.75], class: m-region }
+  - { text: MACEDONIA, ancient: Macedonia, at: [21.6, 41.5], class: m-region }
+  - { text: ACHAIA, ancient: Achaia, at: [22.1, 38.8], class: m-region }
+  - { text: ASIA, ancient: Asia, at: [28.6, 38.8], class: m-region }
+  - { text: GALATIA, ancient: Galatia, at: [32.8, 39.4], class: m-region }
+  - { text: PONTUS, ancient: Pontus, bd: none, at: [35.8, 40.6], class: m-region }
+  - { text: BITHYNIA, bd: none, ancient: Bithynia, at: [31.0, 40.5], class: m-region }
+  - { text: CAPPADOCIA, bd: none, ancient: Cappadocia, at: [35.4, 38.6], class: m-region }
+  - { text: LYCIA, ancient: Lycia, bd: none, at: [29.6, 36.95], class: m-region }
+  - { text: PAMPHYLIA, bd: none, ancient: Pamphylia, at: [31.4, 37.35], class: m-region }
+  - { text: CILICIA, ancient: Cilicia, at: [34.9, 37.2], class: m-region }
+  - { text: SYRIA, ancient: [Syria 1, Syria 2], at: [36.7, 34.6], class: m-region }
+  - { text: JUDAEA, name: Judea, ancient: [Judea 1, Judea 2], at: [35.9, 31.25], class: m-region }
+  - { text: CYPRUS, ancient: Cyprus, at: [33.1, 35.0], class: m-region }
+  - { text: CRETE, ancient: Crete, at: [25.1, 35.5], class: m-region }
+  - { text: CYRENE, ancient: Cyrene, at: [21.9, 32.3], class: m-region }

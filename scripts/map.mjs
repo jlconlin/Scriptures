@@ -11,6 +11,10 @@
 // (`places:` each `{ name, find?, at?, label?, dx?, dy?, home? }`: `find` is the name OpenBible lists the place under
 // when it differs, `at` a [lon, lat] that overrides it), and labels for regions and seas (`labels:` each
 // `{ text, at: [lon, lat], class }`, class one of m-empire, m-region, m-sea-label, m-river-label, m-small).
+// `routes:` draws journeys as smooth lines under the places: each `{ name, class, via: [place name or [lon, lat], …], shift: [x, y]? }`,
+// in the order travelled; a point given by position only bends the line (round a cape), `shift` moves the whole line a
+// few pixels so that two routes on one road both show, and `class` is m-route-1 to m-route-4 (site.css: a colour and a
+// dash each). `key: [x, y]` is where the list of the routes' names is drawn, in pixels.
 // The SVG uses the classes of `.map` in site.css, so it follows the site's light and dark colours.
 // Beside the SVG it writes <name>.places.json, which the build gives the page so a chapter's Context map can show the
 // places that chapter names (site.js “chapter map”): for each place, the verses where OpenBible's ancient-places data
@@ -142,7 +146,30 @@ const labels = (spec.labels ?? []).map((l) => {
   return isRegion(l) ? `<g class="pl region" data-place="${keyOf({ name: regionName(l) })}">${text}</g>` : text;
 }).join('\n  ');
 
-const svg = `<svg viewBox="0 0 ${width} ${height}" role="img" class="map">
+// A journey: a Catmull–Rom curve through its stops, as cubic Béziers.
+const byName = new Map((spec.places ?? []).map((p) => [p.name, p]));
+const routes = (spec.routes ?? []).map((route) => {
+  const [sx, sy] = route.shift ?? [0, 0];
+  const pts = route.via.map((v) => {
+    if (!Array.isArray(v) && !byName.has(v)) throw new Error(`${name}.yaml: the route “${route.name}” names “${v}”, which is not in places:`);
+    const [x, y] = px(Array.isArray(v) ? v : where(byName.get(v)));
+    return [x + sx, y + sy];
+  });
+  let path = `M${r1(pts[0][0])} ${r1(pts[0][1])}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1] ?? pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] ?? p2;
+    const c = (a, b, at, sign) => [at[0] + sign * (b[0] - a[0]) / 8, at[1] + sign * (b[1] - a[1]) / 8];
+    const [c1, c2] = [c(p0, p2, p1, 1), c(p1, p3, p2, -1)];
+    path += `C${[...c1, ...c2, ...p2].map(r1).join(' ')}`;
+  }
+  return `<path d="${path}" class="m-route ${route.class}"/>`;
+}).join('\n  ');
+const routeKey = spec.key ? (spec.routes ?? []).map((route, i) => {
+  const [x, y] = [spec.key[0], spec.key[1] + i * 17];
+  return `<path d="M${x} ${y}h30" class="m-route ${route.class}"/><text x="${x + 38}" y="${y + 4}">${esc(route.name)}</text>`;
+}).join('\n  ') : '';
+
+const svg = `<svg viewBox="0 0 ${width} ${height}" role="img" class="map${spec.routes ? ' has-routes' : ''}">
   <title>${esc(spec.title)}</title>
   <rect width="${width}" height="${height}" class="m-sea"/>
   <path d="${ringPaths(land, 0.35)}" class="m-land" fill-rule="evenodd"/>
@@ -150,10 +177,10 @@ const svg = `<svg viewBox="0 0 ${width} ${height}" role="img" class="map">
   <path d="${ringPaths(mountains, 0.8)}" class="m-mountain" fill-rule="evenodd"/>
   <path d="${ringPaths(lakes, 0.35)}" class="m-lakefill"/>
   <path d="${linePaths(rivers, 0.35)}" class="m-river"/>
-  ${labels}
+  ${[routes, labels].filter(Boolean).join('\n  ')}
   <g class="m-city">
     ${placeMarks}
-  </g>
+  </g>${routeKey ? `\n  ${routeKey}` : ''}
   <text x="${width - 6}" y="${height - 6}" class="m-credit" text-anchor="end">Natural Earth · OpenBible.info (CC BY 4.0)</text>
 </svg>
 `;
