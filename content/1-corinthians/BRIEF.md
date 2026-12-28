@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs 1-corinthians` prints what the repository shows; the history is `git log -- content/1-corinthians`. What a script can't see:
 
-- **Set up in preview** on the branch `claude/1-corinthians`, in the worktree `.claude/worktrees/1-corinthians`. The branch starts from `claude/romans` at `df7b2d32`, because the letter leans on the Acts and Romans chapters and their sources, which are not in `main`. Romans' theme pages are being finished on `claude/romans` at the same time: nothing under `content/romans` or `content/acts` is changed here, and Romans is merged first. `data/kjv/1-corinthians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **Live** (author, 2026-12-27: “When the theme is done, go live with 1 Corinthians”).
 - **Chapters 1–10** were written and reviewed on 2026-12-27, all ready, with the language pass. 37 of their 205 parts rest only on a verse-by-verse commentary, most of them on the BYU New Testament Commentary and 30 of them in chapters 3, 4 and 9. The author chose to leave them (2026-12-27): few studies treat those chapters, and in about half of the 37 scripture and the lexicon carry at least as much as the commentary.
 - **Chapters 11–16** were written and reviewed on 2026-12-27, all ready, with the language pass. 15 of their 138 parts rest only on a verse-by-verse commentary, 10 of them in chapter 16, which is mostly travel plans and greetings. For the whole letter the figure is 52 of 343.
 - **The picture** is approved (2026-12-27): candidate 4, the barley sheaf of 15:20 before the uncut field, the loaf and cup, and the bronze mirror of 13:12, which faces the viewer and so reflects the dim sky opposite the sunrise (the author's correction), with its key.
@@ -161,7 +161,7 @@ Searched for this brief: `search-lds.mjs` for the letter's words and questions (
 
 ## Theme candidates
 
-None chosen. Writers report candidates; `propose-themes` runs with the last batch. `PAGES.md` decides what earns a page.
+One was chosen and is written: `themes/the-same-night.md`. `THEME-CANDIDATES.md` has the author's ruling on the sacrament and what the page must get right.
 
 ## The picture
 
