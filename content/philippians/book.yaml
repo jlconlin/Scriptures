@@ -1,0 +1,57 @@
+name: Philippians
+slug: philippians
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview          # remove when the book should go live
+# After Ephesians (29); the volume a book is listed under comes from abbr.
+order: 30
+abbr: philip             # [[Philip. 1:3]] links here
+gospelLibrary: nt/philip
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-4, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“I press toward the mark for the prize of the high calling of God in Christ Jesus.”'
+  cite: 'Paul, [[Philip. 3:14]]'
+description: A phrase-by-phrase companion to Paul's Epistle to the Philippians, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul writes of his imprisonment and asks the Saints to have the mind of Christ, and then tells what he gave up to know Christ and where his peace comes from.
+home:
+  blurb: Paul’s thank-you letter from prison to old friends, on joy, the humility of Jesus Christ, pressing forward, and the peace of God.
+
+# Sources for the intro: the letter itself, Acts 16, and Bible Dictionary, “Pauline Epistles” (written from Rome; the gift Epaphroditus brought).
+intro: |
+  Philippi was where Paul and Silas had been beaten and locked in the stocks, and had sung hymns at midnight ([[Acts 16:22]]–25). Years later Paul was a prisoner again, probably at Rome, and the Saints at Philippi sent a man named Epaphroditus to him with a gift. This letter is his thanks. It is one of the warmest he wrote: “I thank my God upon every remembrance of you” ([[Philip. 1:3]]).
+
+  He does not know whether he will live or die, and yet joy comes up in every chapter. The letter shows where that joy comes from. At its center is the Savior, who was “in the form of God” and “took upon him the form of a servant,” and was “obedient unto death, even the death of the cross” ([[Philip. 2:6]]–8). Paul asks the Saints to have the same mind toward one another. For himself, he counts everything he once was proud of as loss beside knowing Christ.
+
+  The letter is short, and many of its lines are better known than the letter itself. This companion puts them back in their places, goes through all four chapters, and tries to anticipate the questions a careful reader asks: *How could a prisoner write about joy? What does it mean that Christ “made himself of no reputation”? If salvation is a gift, how do we “work out” our own? What did Paul mean by “I can do all things through Christ”?*
+
+  [Acts 16](/acts/16/) tells how the Church began at Philippi. For where this letter fits in Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: philmind
+    range: [1, 2]
+    name: The Mind of Christ
+    blurb: Paul rejoices that his chains have helped the gospel, and asks the Saints to be humble and united as the Savior was, who took the form of a servant.
+    color: '#8a4f5e'
+    darkColor: '#dba3b0'
+  - key: philpress
+    range: [3, 4]
+    name: Pressing toward the Mark
+    blurb: Paul counts everything loss beside knowing Christ and presses forward. He writes of the peace of God, of being content, and of his thanks for the Philippians’ gift.
+    color: '#3f6f66'
+    darkColor: '#8fc4b9'
+
+beloved:
+  - { chapter: 1, verse: 6, text: 'he which hath begun a good work in you will perform it until the day of Jesus Christ' }
+  - { chapter: 1, verse: 21, text: 'For to me to live is Christ, and to die is gain' }
+  - { chapter: 2, verse: 5, text: 'Let this mind be in you, which was also in Christ Jesus' }
+  - { chapter: 2, verse: 10, text: 'That at the name of Jesus every knee should bow' }
+  - { chapter: 3, verse: 14, text: 'I press toward the mark for the prize of the high calling of God in Christ Jesus' }
+  - { chapter: 4, verse: 4, text: 'Rejoice in the Lord alway: and again I say, Rejoice' }
+  - { chapter: 4, verse: 7, text: 'And the peace of God, which passeth all understanding' }
+  - { chapter: 4, verse: 13, text: 'I can do all things through Christ which strengtheneth me' }
+
+coreSources: []
