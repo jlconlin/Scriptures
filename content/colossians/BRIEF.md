@@ -11,6 +11,8 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 `node scripts/status.mjs colossians` prints what the repository shows; the history is `git log -- content/colossians`. What a script can't see:
 
 - **Set up in preview.** `data/kjv/colossians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **All 4 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; none of its 96 parts rests only on a verse-by-verse commentary.
+- **Waiting for the author:** the picture (`visual.yaml`, candidate 1), whether the letter has a theme page, and going live.
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens.
 
 ## What a chapter is for here
