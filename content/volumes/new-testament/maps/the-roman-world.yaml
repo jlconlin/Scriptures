@@ -22,7 +22,7 @@ places:
   - { name: Sidon, dx: 7, dy: 4 }
   - { name: Caesarea, dx: -8, dy: 6 }
   - { name: Jerusalem, dx: 7, dy: 8, ancient: [Jerusalem, Zion, Mount Zion] }
-  - { name: Antioch, find: Antioch 1, dx: 7, dy: 2 }
+  - { name: Antioch, find: Antioch 1, dx: -8, dy: 2 }
   - { name: Ephesus, dx: 7, dy: -4 }
   - { name: Philippi, dx: 6, dy: -7 }
   - { name: Thessalonica, dx: -7, dy: -5 }
