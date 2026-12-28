@@ -74,10 +74,12 @@ async function findHelps() {
   const toc = await fetchPage(tocUrl, { fresh, tries: 5, wait: 4000 });
   if (toc.error) { console.error(`${toc.error}: ${tocUrl}`); process.exit(1); }
   const entries = [...(glContent(toc.raw)?.content.body ?? '').matchAll(/<a href="([^"]*)"[^>]*><p class="title">([^<]*)<\/p>/g)].map((m) => ({ href: new URL(decode(m[1]), CHURCH).href, title: decode(m[2]) }));
+  // A title may join books with “and” (“Philippians and Colossians”, “1 and 2 Thessalonians”): read as if a semicolon stood there.
+  const parts = (title) => title.replace(/\b([12])\s+(?:and|&)\s+([23])\s+([A-Z]\w+)/g, '$1 $3; $2 $3').split(/;|,?\s+and\s+(?=[A-Z\d])|,\s+(?=(?:[123]\s+)?[A-Z])/).map((p) => p.trim()).filter(Boolean);
   // A title lists passages: "Genesis 6–11; Moses 8", "Exodus 19–20; 24; 31–34", "Ruth; 1 Samuel 1–7". A part with no book name belongs to the one before; a part with no number is the whole book.
   function covers(title) {
     let name = null, hit = false;
-    for (const part of title.split(';').map((p) => p.trim())) {
+    for (const part of parts(title)) {
       const m = part.match(/^(?:(.*?)\s+)?(\d+)(?:\s*[–-]\s*(\d+))?$/);
       if (m?.[1]) name = m[1]; else if (!m) name = part;
       if (name && parseRef(`${name} 1`)?.slug === book.abbr && (!m || (chapter >= +m[2] && chapter <= +(m[3] ?? m[2])))) hit = true;
@@ -86,7 +88,7 @@ async function findHelps() {
   }
   const mine = entries.filter((e) => covers(e.title));
   if (!mine.length) {
-    const near = entries.filter((e) => /\d/.test(e.title) || /^[A-Z]/.test(e.title)).filter((e) => e.title.split(';').some((p) => parseRef(`${p.trim().replace(/\s+\d.*$/, '')} 1`)?.slug === book.abbr)).map((e) => e.title);
+    const near = entries.filter((e) => /\d/.test(e.title) || /^[A-Z]/.test(e.title)).filter((e) => parts(e.title).some((p) => parseRef(`${p.replace(/\s+\d.*$/, '')} 1`)?.slug === book.abbr)).map((e) => e.title);
     return none(`No Scripture Helps chapter covers ${book.name} ${chapter}. ${near.length ? `Its chapters on ${book.name}: ${near.join(' | ')}.` : `Its chapters name no part of ${book.name}.`} (Contents: ${tocUrl})`);
   }
   for (const e of mine) {
