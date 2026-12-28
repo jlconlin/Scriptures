@@ -1,0 +1,58 @@
+name: Ephesians
+slug: ephesians
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview          # remove when the book should go live
+# After Galatians (28); the volume a book is listed under comes from abbr.
+order: 29
+abbr: eph                # [[Eph. 1:3]] links here
+gospelLibrary: nt/eph
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-6, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“Now therefore ye are no more strangers and foreigners, but fellowcitizens with the saints, and of the household of God.”'
+  cite: 'Paul, [[Eph. 2:19]]'
+description: A phrase-by-phrase companion to Paul's Epistle to the Ephesians, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul first praises God for gathering all things together in Christ, and then asks the Saints to live together as people who have been gathered.
+home:
+  blurb: Paul’s letter from prison on God’s plan to gather all things in Christ, the household of God, love in the home, and the whole armour of God.
+
+# Sources for the intro: the letter itself, and Bible Dictionary, “Pauline Epistles” (written from Rome).
+intro: |
+  Paul was a prisoner when he wrote this letter ([[Eph. 3:1]]), probably at Rome. He says little about it. He begins with praise, in one long sentence after another, for what God has planned since “before the foundation of the world” ([[Eph. 1:4]]): to “gather together in one all things in Christ, both which are in heaven, and which are on earth” ([[Eph. 1:10]]).
+
+  Paul had seen that gathering begin. Gentiles who had been “without Christ” and “strangers from the covenants of promise” were now sitting beside Jewish Saints in one Church ([[Eph. 2:12]]). Christ had brought them near by His own blood and made peace between them. The second half of the letter asks them to live like it: to be patient with one another, to tell the truth, to forgive, to love at home as Christ loves, and to stand together against evil in armor that God gives.
+
+  Much of the letter is praise and prayer, and its sentences are some of the longest in scripture. This companion goes through all six chapters, follows what Paul is saying, and tries to anticipate the questions a careful reader asks: *What were we chosen for before the world was? If we are saved by grace, what are good works for? What did Christ’s peace take down? How does Paul ask husbands and wives to treat each other?*
+
+  Paul had lived among the Ephesians for three years; [Acts 19](/acts/19/) and [Acts 20](/acts/20/) tell of it. For where this letter fits in his life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: ephtogether
+    range: [1, 3]
+    name: All Things Together in Christ
+    blurb: God chose a people in Christ before the world was, gives them life by His grace, and makes one household of those who were far off and those who were near.
+    color: '#4a5f8a'
+    darkColor: '#9db1da'
+  - key: ephworthy
+    range: [4, 6]
+    name: Walk Worthy of the Calling
+    blurb: Because Christ has made them one, the Saints are to keep that unity in the Church and at home, put on a new life, and stand in the armor of God.
+    color: '#7a5a2b'
+    darkColor: '#d3b17c'
+
+beloved:
+  - { chapter: 1, verse: 10, text: 'That in the dispensation of the fulness of times he might gather together in one all things in Christ' }
+  - { chapter: 2, verse: 8, text: 'For by grace are ye saved through faith; and that not of yourselves: it is the gift of God' }
+  - { chapter: 2, verse: 14, text: 'For he is our peace' }
+  - { chapter: 2, verse: 19, text: 'Now therefore ye are no more strangers and foreigners' }
+  - { chapter: 3, verse: 19, text: 'And to know the love of Christ, which passeth knowledge' }
+  - { chapter: 4, verse: 5, text: 'One Lord, one faith, one baptism' }
+  - { chapter: 4, verse: 32, text: 'And be ye kind one to another, tenderhearted, forgiving one another' }
+  - { chapter: 5, verse: 25, text: 'Husbands, love your wives, even as Christ also loved the church' }
+  - { chapter: 6, verse: 11, text: 'Put on the whole armour of God' }
+
+coreSources: []
