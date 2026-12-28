@@ -11,6 +11,8 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 `node scripts/status.mjs galatians` prints what the repository shows; the history is `git log -- content/galatians`. What a script can't see:
 
 - **Set up in preview.** `data/kjv/galatians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **All 6 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; 13 of 129 parts (10%) rest only on a verse-by-verse commentary.
+- **Waiting for the author:** the picture (`visual.yaml`, candidate 1), whether the letter has a theme page, and going live.
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens. It has the disputed date, which churches these were, and what Acts leaves out. A note answers its own question and links to the guide's section for more (`[Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/#what-acts-leaves-out)`).
 
 ## What a chapter is for here
