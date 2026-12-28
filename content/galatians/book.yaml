@@ -1,0 +1,64 @@
+name: Galatians
+slug: galatians
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview          # remove when the book should go live
+# After 2 Corinthians (27); the volume a book is listed under comes from abbr.
+order: 28
+abbr: gal                # [[Gal. 1:3]] links here
+gospelLibrary: nt/gal
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-6, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“I live; yet not I, but Christ liveth in me.”'
+  cite: 'Paul, [[Gal. 2:20]]'
+description: A phrase-by-phrase companion to Paul's Epistle to the Galatians, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul defends the gospel he was given, shows from the story of Abraham that God’s promise comes through Christ and not through the law of Moses, and describes the life of people whom Christ has made free.
+home:
+  blurb: Paul’s urgent letter to Saints who were being told that Christ was not enough, on faith, the promise to Abraham, liberty, and the fruit of the Spirit.
+
+# Sources for the intro: the letter itself, and Bible Dictionary, “Pauline Epistles” (which churches, and why he wrote).
+intro: |
+  Paul had taught the gospel in Galatia, and the people there had received him “as an angel of God” ([[Gal. 4:14]]). After he left, other teachers came. They told the Gentile Saints that faith in Christ was not enough, and that they must also be circumcised and keep the law of Moses. Some were ready to do it. When Paul heard, he wrote this letter, and he was too troubled to begin with his usual word of thanks: “I marvel that ye are so soon removed from him that called you” ([[Gal. 1:6]]).
+
+  To Paul everything was at stake: “if righteousness come by the law, then Christ is dead in vain” ([[Gal. 2:21]]). So he tells how the gospel came to him from Jesus Christ. He goes back to Abraham, who trusted God and was given a promise centuries before there was a law of Moses. Then he shows what the freedom Christ gives is for. It is not freedom to do as we please. It is freedom to love and serve one another, led by the Spirit.
+
+  The letter is short, and it moves quickly. This companion goes through all six chapters and tries to anticipate the questions a careful reader asks: *Why did Paul rebuke Peter? If the law of Moses could not save, why did God give it? What does it mean to be crucified with Christ, and what is the fruit of the Spirit?*
+
+  Paul makes the same case at greater length in [Romans](/romans/). For where this letter fits in his travels, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: galgospel
+    range: [1, 2]
+    name: No Other Gospel
+    blurb: Paul tells how the gospel came to him by revelation, and how he stood up for the Gentile Saints at Jerusalem and at Antioch.
+    color: '#8c4a3b'
+    darkColor: '#dd9d8d'
+  - key: galpromise
+    range: [3, 4]
+    name: Heirs of the Promise
+    blurb: Abraham was promised a blessing for all nations long before the law of Moses. The law was a guardian until Christ came, and all who are baptized into Him are Abraham’s children and God’s heirs.
+    color: '#3f6b7a'
+    darkColor: '#8dbccb'
+  - key: galliberty
+    range: [5, 6]
+    name: Called unto Liberty
+    blurb: Christ has made us free, and that freedom is for love. Paul sets the works of the flesh beside the fruit of the Spirit and asks the Saints to carry one another’s burdens.
+    color: '#5a6d2f'
+    darkColor: '#b0c37f'
+
+beloved:
+  - { chapter: 1, verse: 10, text: 'for if I yet pleased men, I should not be the servant of Christ' }
+  - { chapter: 2, verse: 20, text: 'I live; yet not I, but Christ liveth in me' }
+  - { chapter: 3, verse: 27, text: 'For as many of you as have been baptized into Christ have put on Christ' }
+  - { chapter: 3, verse: 28, text: 'for ye are all one in Christ Jesus' }
+  - { chapter: 4, verse: 6, text: 'God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father' }
+  - { chapter: 5, verse: 1, text: 'Stand fast therefore in the liberty wherewith Christ hath made us free' }
+  - { chapter: 5, verse: 22, text: 'But the fruit of the Spirit is love, joy, peace' }
+  - { chapter: 6, verse: 2, text: 'Bear ye one another’s burdens, and so fulfil the law of Christ' }
+  - { chapter: 6, verse: 9, text: 'And let us not be weary in well doing' }
+
+coreSources: []

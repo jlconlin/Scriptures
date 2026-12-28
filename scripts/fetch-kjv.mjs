@@ -486,6 +486,10 @@ const LDS_SPELLINGS = [
 // Spellings that differ between books of the Gospel Library edition, applied after LDS_SPELLINGS
 // (Isaiah has “Rabshakeh” and “Esar-haddon” where 2 Kings has “Rab-shakeh” and “Esarhaddon”).
 const BOOK_SPELLINGS = {
+  colossians: [[/\bstedfastness\b/g, 'steadfastness']], // 2:5
+  philippians: [[/of Caesar(['’])s household/g, 'of Cæsar$1s household']], // 4:22
+  ephesians: [[/and mother; which is the first commandment with promise;/g, 'and mother; (which is the first commandment with promise;)']], // 6:2
+  galatians: [[/churches of Judaea/g, 'churches of Judæa']], // 1:22
   '2-corinthians': [
     [/\bstedfast/g, 'steadfast'], // 1:7; 3:7, 13
     [/toward Judaea/g, 'toward Judæa'], // 1:16
