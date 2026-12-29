@@ -114,7 +114,7 @@ None chosen. `PAGES.md` decides what earns a page.
 
 ## The picture
 
-As for the letters before it: the art director copies the Gospels' `look:` word for word into `visual.yaml` (`content/1-corinthians/visual.yaml` has it) and draws no person. It should not repeat the picture of 1 Thessalonians or of any letter before it.
+Approved (author, 2026-12-29: “Approve the picture”): `visual.yaml`. The first candidates had a hand mill, which the author set aside as too big to turn by hand and then as unrealistic; the letter never mentions one. A tentmaker’s half-finished sewing took its place, since it shows Paul’s own work (3:8–9) and explains the tent.
 
 ## Checks while the book is in preview
 
