@@ -123,7 +123,7 @@ What was searched is in `content/1-timothy/BRIEF.md`; the four letters were surv
 
 ## Theme candidates
 
-None chosen. `PAGES.md` decides what earns a page.
+No theme page (author, 2026-12-29: “No themes”). The one shown was “The Judge Who Stood in the Dock” (Christ the judge of 4:1 and 4:8 is the one who stood beside Paul in court, 4:17, and had been tried Himself, 1 Tim. 6:13). A check of the commentaries first found most of its steps already made: Maclaren (1:12; 4:17), Ellicott (4:8), the *Pulpit Commentary* and Plummer (4:16–17). Not found: the letter read whole as one court speaking toward another. Stott, Towner, Marshall, Knight, Mounce and Kelly could not be opened. What was worth keeping is in chapter 4's note on verse 17 and its `christ`.
 
 ## Checks while the book is in preview
 

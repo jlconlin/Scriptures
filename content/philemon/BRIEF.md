@@ -96,7 +96,7 @@ What was searched is in `content/1-timothy/BRIEF.md`; the four letters were surv
 
 ## Theme candidates
 
-None chosen. `PAGES.md` decides what earns a page.
+No theme page: the letter is one chapter, and a theme page follows an idea across many.
 
 ## Checks while the book is in preview
 

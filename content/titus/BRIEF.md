@@ -110,7 +110,7 @@ What was searched is in `content/1-timothy/BRIEF.md`; the four letters were surv
 
 ## Theme candidates
 
-None chosen. `PAGES.md` decides what earns a page.
+No theme page (author, 2026-12-29: “No themes”). The one shown was “A People of His Own” (1:12 answered by 2:14, 3:3 and 3:14). Momberg and Kok, “Constructing a Christ-centred identity” (*HTS Teologiese Studies* 81, 2025), already argues most of it.
 
 ## Checks while the book is in preview
 

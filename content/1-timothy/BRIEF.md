@@ -142,7 +142,7 @@ Searched for the four letters together: `search-lds.mjs` for some thirty of thei
 
 ## Theme candidates
 
-None chosen. `PAGES.md` decides what earns a page.
+No theme page (author, 2026-12-29: “No themes”). The one shown was shared with 2 Timothy, whose brief describes it; this letter's part was 5:19–21 beside 6:13, the rules for a fair hearing beside the trial before Pilate.
 
 ## Checks while the book is in preview
 
