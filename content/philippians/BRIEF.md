@@ -12,7 +12,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 - **Set up in preview.** `data/kjv/philippians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
 - **All 4 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; 16 of 89 parts (18%) rest only on a verse-by-verse commentary, up from 4% in Ephesians, spread over the *Expositor's Greek Testament* and the *Cambridge Bible*. A repair (`repair-sole-commentary`) has not been run.
-- **Waiting for the author:** the picture (`visual.yaml`, candidate 1), whether the letter has a theme page, and going live.
+- **Waiting for the author:** whether the letter has a theme page, and going live.
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens.
 
 ## What a chapter is for here
