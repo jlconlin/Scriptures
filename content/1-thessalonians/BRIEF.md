@@ -12,6 +12,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 - **The text.** `data/kjv/1-thessalonians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ, after two spellings were added to `fetch-kjv.mjs`).
 - **All 5 chapters are written and reviewed** (2026-12-29), in one batch with nothing left open.
+- **No theme page** (author, 2026-12-29: “Leave it out”). The one shown was “He Comes Himself” (Paul hindered and sending Timothy, 2:17–3:6, beside “the Lord himself shall descend,” 4:16, and 5:10).
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens.
 
 ## What a chapter is for here
