@@ -1,0 +1,54 @@
+name: 2 Thessalonians
+slug: 2-thessalonians
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview
+# After 1 Thessalonians (32); the volume a book is listed under comes from abbr.
+order: 33
+abbr: 2-thes             # [[2 Thes. 2:3]] links here
+gospelLibrary: nt/2-thes
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-3, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“And the Lord direct your hearts into the love of God, and into the patient waiting for Christ.”'
+  cite: 'Paul, [[2 Thes. 3:5]]'
+description: A phrase-by-phrase companion to Paul's Second Epistle to the Thessalonians, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul steadies Saints who were being hurt for their faith and had been told that the day of the Lord was upon them, and then tells them how to wait for it.
+home:
+  blurb: Paul’s second letter to a persecuted church, on the falling away that must come before the Lord’s return, and on working and doing good while they wait.
+
+# Sources for the intro: the letter itself.
+intro: |
+  The Saints at Thessalonica were still being persecuted when Paul wrote to them again ([[2 Thes. 1:4]]). They had also been shaken by a report that the day of Christ was “at hand,” and someone may have used Paul’s own name to spread it ([[2 Thes. 2:1]]–2). Meanwhile some of them were not working at all ([[2 Thes. 3:11]]).
+
+  Paul answers each trouble in turn. The Lord will come and set right what they are suffering. But that day will not come until there has been “a falling away first” ([[2 Thes. 2:3]]). He had told them this in person, and he asks them to hold to what they were taught. Until the Lord comes, they are to earn their own bread and not grow “weary in well doing” ([[2 Thes. 3:12]]–13).
+
+  This companion goes through all three chapters and tries to anticipate the questions a careful reader asks: *Why does Paul speak of “flaming fire” and vengeance? What is the falling away, and who is the “man of sin”? Who or what was holding him back? Would God send anyone a “strong delusion”? Does “if any would not work, neither should he eat” apply to the poor?*
+
+  This letter follows [1 Thessalonians](/1-thessalonians/), which tells how Paul came to leave these people so soon. For where both fit in Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: thesday
+    range: [1, 2]
+    name: Before That Day
+    blurb: The Lord will come with justice for those who suffer, but a falling away must come first. Paul asks the Saints to stand fast and hold to what they were taught.
+    color: '#7a4a5e'
+    darkColor: '#d6a3b8'
+  - key: theswork
+    range: [3, 3]
+    name: Patient Waiting
+    blurb: Paul asks for their prayers, and asks them to work, eat their own bread, and not grow weary in well doing.
+    color: '#4f6d3a'
+    darkColor: '#abc98f'
+
+beloved:
+  - { chapter: 1, verse: 3, text: 'your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth' }
+  - { chapter: 2, verse: 3, text: 'for that day shall not come, except there come a falling away first' }
+  - { chapter: 2, verse: 15, text: 'Therefore, brethren, stand fast, and hold the traditions which ye have been taught' }
+  - { chapter: 3, verse: 5, text: 'And the Lord direct your hearts into the love of God, and into the patient waiting for Christ' }
+  - { chapter: 3, verse: 13, text: 'But ye, brethren, be not weary in well doing' }
+
+coreSources: []
