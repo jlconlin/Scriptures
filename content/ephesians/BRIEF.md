@@ -12,7 +12,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 - **Set up in preview.** `data/kjv/ephesians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
 - **All 6 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; 6 of 138 parts (4%) rest only on a verse-by-verse commentary.
-- **Waiting for the author:** the picture (`visual.yaml`, candidate 1), whether the letter has a theme page, and going live.
+- **Waiting for the author:** whether the letter has a theme page, and going live.
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens. It has where the prison letters may have been written. *Temple and Synagogue* (`04-temple-and-synagogue.md`) has the temple's courts, for 2:14.
 
 ## What a chapter is for here
