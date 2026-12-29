@@ -1,0 +1,55 @@
+name: 1 Thessalonians
+slug: 1-thessalonians
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+status: preview
+# After Colossians (31); the volume a book is listed under comes from abbr.
+order: 32
+abbr: 1-thes             # [[1 Thes. 4:14]] links here
+gospelLibrary: nt/1-thes
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-5, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him.”'
+  cite: 'Paul, [[1 Thes. 4:14]]'
+description: A phrase-by-phrase companion to Paul's First Epistle to the Thessalonians, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul remembers the people he had to leave behind and gives thanks that they have stood firm, and then he teaches them how to live, and what to hope for, until the Lord comes.
+home:
+  blurb: Paul’s letter to Saints he had been forced to leave, on faith under persecution, the dead in Christ, and watching for the day of the Lord.
+
+# Sources for the intro: the letter itself, Acts 17–18, and Bible Dictionary, “Pauline Epistles” (written from Corinth, on Timothy’s return).
+intro: |
+  Paul had not meant to leave Thessalonica when he did. He had preached there on three Sabbaths, and some of the Jews, many Greeks, and “of the chief women not a few” believed ([[Acts 17:2]]–4). Then a mob came looking for him, and the brethren sent him away by night ([[Acts 17:5]]–10). He tried more than once to go back and could not ([[1 Thes. 2:18]]). When he could bear it no longer he sent Timothy to find out whether their faith had lasted ([[1 Thes. 3:1]]–5).
+
+  Timothy came back with good news, and this letter is Paul’s answer. For three chapters he gives thanks and remembers how he had lived among them, as gentle as a nurse with her own children. Then he turns to what they still needed. Some of the Saints had died, and Paul writes to the people who were mourning them. Paul tells them that when Jesus comes, God will bring the dead with Him, and that the living and the dead will be together with the Lord ([[1 Thes. 4:13]]–18).
+
+  This companion goes through all five chapters and tries to anticipate the questions a careful reader asks: *What had happened to these people? Did Paul expect to be alive when Jesus came? What does it mean to be “caught up” to meet Him? If no one knows the day, how can it not overtake us as a thief? How can anyone “pray without ceasing”?*
+
+  [2 Thessalonians](/2-thessalonians/) takes up the same subjects again. For where these letters fit in Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: thesmemory
+    range: [1, 3]
+    name: Standing Fast in the Lord
+    blurb: Paul gives thanks for people who turned from idols and held to their faith in much affliction, and tells them how he has longed to see them.
+    color: '#3f6b7a'
+    darkColor: '#93c3d3'
+  - key: theswaiting
+    range: [4, 5]
+    name: Until the Lord Comes
+    blurb: Paul asks the Saints to live in holiness and love and to comfort one another. The dead in Christ will rise, and the children of light need not fear the day.
+    color: '#8a6a24'
+    darkColor: '#dcc07e'
+
+beloved:
+  - { chapter: 1, verse: 5, text: 'For our gospel came not unto you in word only, but also in power, and in the Holy Ghost, and in much assurance' }
+  - { chapter: 2, verse: 7, text: 'But we were gentle among you, even as a nurse cherisheth her children' }
+  - { chapter: 4, verse: 14, text: 'For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him' }
+  - { chapter: 5, verse: 5, text: 'Ye are all the children of light, and the children of the day' }
+  - { chapter: 5, verse: 17, text: 'Pray without ceasing' }
+  - { chapter: 5, verse: 21, text: 'Prove all things; hold fast that which is good' }
+
+coreSources: []
