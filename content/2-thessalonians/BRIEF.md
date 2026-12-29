@@ -11,7 +11,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 `node scripts/status.mjs 2-thessalonians` prints what the repository shows; the history is `git log -- content/2-thessalonians`. What a script can't see:
 
 - **The text.** `data/kjv/2-thessalonians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
-- **No chapter is written yet.** The three are one batch, after 1 Thessalonians is finished.
+- **All 3 chapters are written and reviewed** (2026-12-29), in one batch with nothing left open.
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens.
 
 ## What a chapter is for here
