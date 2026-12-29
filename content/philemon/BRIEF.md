@@ -11,6 +11,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 `node scripts/status.mjs philemon` prints what the repository shows; the history is `git log -- content/philemon`. What a script can't see:
 
 - **The text.** `data/kjv/philemon.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **Its one chapter is written and reviewed** (2026-12-29), with nothing left open.
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`).
 
 ## What the chapter is for
