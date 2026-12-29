@@ -10,10 +10,10 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs ephesians` prints what the repository shows; the history is `git log -- content/ephesians`. What a script can't see:
 
-- **Set up in preview.** `data/kjv/ephesians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **The text.** `data/kjv/ephesians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
 - **All 6 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; 6 of 138 parts (4%) rest only on a verse-by-verse commentary.
 - **No theme page** (author, 2026-12-28: “Leave it out”). The one shown was “Not Against Flesh and Blood” (2:13–16 beside 6:12: people are not the enemy because Christ killed the enmity).
-- **Waiting for the author:** going live.
+- **Live** (2026-12-28, author: “repair phillippians first, then go live with all five”).
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens. It has where the prison letters may have been written. *Temple and Synagogue* (`04-temple-and-synagogue.md`) has the temple's courts, for 2:14.
 
 ## What a chapter is for here

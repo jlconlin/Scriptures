@@ -10,9 +10,9 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs 2-corinthians` prints what the repository shows; the history is `git log -- content/2-corinthians`. What a script can't see:
 
-- **Set up in preview.** `data/kjv/2-corinthians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **The text.** `data/kjv/2-corinthians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
 - **All 13 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; 29 of 242 parts (12%) rest only on a verse-by-verse commentary.
-- **Waiting for the author:** the picture (`visual.yaml`, candidate 1), whether the letter has a theme page, and going live.
+- **Live** (2026-12-28, author: “repair phillippians first, then go live with all five”), with no theme page (offered, not chosen).
 - **Its guides** are the volume's: *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens, and *The Roman World* (`08-the-roman-world.md`). Read both: the first has the visits, the lost letters, the dates and what Acts leaves out. A note answers its own question and links to the guide's section for more, as Romans' notes do (`[Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/#what-acts-leaves-out)`).
 
 ## What a chapter is for here

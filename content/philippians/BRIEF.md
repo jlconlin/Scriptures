@@ -10,10 +10,10 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs philippians` prints what the repository shows; the history is `git log -- content/philippians`. What a script can't see:
 
-- **Set up in preview.** `data/kjv/philippians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
-- **All 4 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; 16 of 89 parts (18%) rest only on a verse-by-verse commentary, up from 4% in Ephesians, spread over the *Expositor's Greek Testament* and the *Cambridge Bible*. A repair (`repair-sole-commentary`) has not been run.
+- **The text.** `data/kjv/philippians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **All 4 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; no part rests only on a verse-by-verse commentary (16 of 89 did until the repair of 2026-12-28).
 - **No theme page** (author, 2026-12-28: “Neither”). The one shown was “The Death No One Turned Aside” (Epaphroditus spared, 2:27, and Christ “obedient unto death,” 2:8).
-- **Waiting for the author:** going live.
+- **Live** (2026-12-28, author: “repair phillippians first, then go live with all five”).
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens.
 
 ## What a chapter is for here

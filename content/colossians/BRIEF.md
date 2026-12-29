@@ -10,10 +10,10 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs colossians` prints what the repository shows; the history is `git log -- content/colossians`. What a script can't see:
 
-- **Set up in preview.** `data/kjv/colossians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **The text.** `data/kjv/colossians.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
 - **All 4 chapters are written and reviewed** (2026-12-28), in one batch with nothing left open; none of its 96 parts rests only on a verse-by-verse commentary.
 - **No theme page** (author, 2026-12-28: “Leave it out”). The one shown was “The Triumph and the Chain” (2:14–15 with Paul's own bonds, 4:3, 18, and 1:11).
-- **Waiting for the author:** going live.
+- **Live** (2026-12-28, author: “repair phillippians first, then go live with all five”).
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose map every chapter's Context link opens.
 
 ## What a chapter is for here
