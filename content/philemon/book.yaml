@@ -1,0 +1,47 @@
+name: Philemon
+slug: philemon
+status: preview
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After Titus (36); the volume a book is listed under comes from abbr.
+order: 37
+abbr: philem             # [[Philem. 1:16]] links here
+gospelLibrary: nt/philem
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“Not now as a servant, but above a servant, a brother beloved.”'
+  cite: 'Paul, [[Philem. 1:16]]'
+description: A phrase-by-phrase companion to Paul's Epistle to Philemon, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul asks one man to receive another as a brother.
+home:
+  blurb: Paul’s short letter to a slave owner, asking him to take back Onesimus as “a brother beloved.”
+
+# Sources for the intro: the letter itself.
+intro: |
+  This is the shortest of Paul’s letters and the most private. Onesimus was a slave in the household of Philemon. He had left his master, he met Paul in prison, and there he became a Christian. Now Paul is sending him home with this letter ([[Philem. 1:10]]–12).
+
+  Paul could have given an order, and he says so ([[Philem. 1:8]]). Instead he asks “for love’s sake” ([[Philem. 1:9]]) that Philemon receive Onesimus “not now as a servant, but above a servant, a brother beloved,” and he offers to pay whatever Onesimus owes ([[Philem. 1:16]]–19).
+
+  This companion goes through the letter’s one chapter and tries to anticipate the questions a careful reader asks: *Why does Paul send a slave back? Why does he not condemn slavery? What is he really asking Philemon to do? Did Philemon do it?*
+
+  Onesimus also travels in [[Col. 4:9]], with the letter to the church in the same town. For where the letter fits in Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/#letters).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: philembrother
+    range: [1, 1]
+    name: A Brother Beloved
+    blurb: Paul sends Onesimus back to Philemon, asks that he be received as Paul himself would be, and offers to pay what he owes.
+    color: '#7a5540'
+    darkColor: '#d9b39c'
+
+beloved:
+  - { chapter: 1, verse: 7, text: 'For we have great joy and consolation in thy love' }
+  - { chapter: 1, verse: 9, text: 'Yet for love’s sake I rather beseech thee' }
+  - { chapter: 1, verse: 16, text: 'Not now as a servant, but above a servant, a brother beloved' }
+  - { chapter: 1, verse: 18, text: 'If he hath wronged thee, or oweth thee ought, put that on mine account' }
+
+coreSources: []
