@@ -28,6 +28,8 @@ The author's purpose for the New Testament books: “the purpose is to anticipat
 
 **Where answers come from** is `STANDARDS.md` §1's order, with every verse-by-verse commentary opened last (§4 rule 11).
 
+**A lesson from the two letters to Timothy** (2026-12-29): in 1 Timothy 15 of 123 parts, and in 2 Timothy 11 of 81, had only verse-by-verse commentaries behind them besides scripture, and nearly always the *Expositor's Greek Testament*. Most were notes on a Greek phrase or on what a word covers. For such a question open the lexicon (`thayer`), the Bible Dictionary, a Religious Studies Center or BYU study of the subject (not only of this letter), and a prophet's words on the principle before any of these commentaries. A note that then has only the commentary is kept if a reader would stop to ask its question, and otherwise left out.
+
 ## Division
 
 | Key | Chapters | Division |
