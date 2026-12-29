@@ -16,7 +16,7 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
     quote: 'The church at Philippi was the earliest founded by Paul in Europe (Acts 16:11–40).'
   - where: 'setting'
-    claim: 'Epaphroditus sent, and sent home with the letter'
+    claim: 'The Philippians sent Epaphroditus to Paul in prison'
     key: bd-pauline-epistles
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
     quote: 'they sent one of their number, Epaphroditus (Philip. 2:25), to minister to him in their name. The strain of work in the capital proved too severe, and Epaphroditus had to be sent home (2:26–30), taking with him the epistle to the Philippians.'
@@ -25,11 +25,6 @@ claims:
     key: bd-pauline-epistles
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
     quote: 'Its main purpose is to express Paul’s gratitude and affection'
-  - where: 'setting'
-    claim: 'The thanks for their help comes in the last part of the letter'
-    key: bd-pauline-epistles
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
-    quote: 'Thanks for their assistance, and conclusion (4:10–23).'
   - where: 'thread'
     claim: '“In the Lord,” and “the God of peace”'
     key: lds-scriptures
@@ -65,11 +60,6 @@ claims:
     key: thayer
     url: 'https://biblehub.com/greek/4586.htm'
     quote: 'to be venerated for character, honorable'
-  - where: 'section 2 plain'
-    claim: '“Of good report” as kindly spoken'
-    key: thayer
-    url: 'https://biblehub.com/greek/2163.htm'
-    quote: 'things spoken in a kindly spirit, with good-will to others, Philippians 4:8'
   - where: 'section 3 plain'
     claim: '“Flourished again” as new growth'
     key: thayer
@@ -80,11 +70,6 @@ claims:
     key: thayer
     url: 'https://biblehub.com/greek/4790.htm'
     quote: 'to become a partaker together with others'
-  - where: 'section 4 plain'
-    claim: '“I have all” as paid in full'
-    key: egt-philippians
-    url: 'https://biblehub.com/commentaries/egt/philippians/4.htm'
-    quote: 'it was the regular expression in the Papyri to denote the receipt of what was due'
   - where: 'note 4:1 “How people can be a crown”'
     claim: 'The crown as honor'
     key: thayer
@@ -186,6 +171,16 @@ claims:
     url: 'https://biblehub.com/greek/1933.htm'
     quote: 'equitable, fair, mild, gentle'
   - where: 'note 4:5 “What “moderation” means here”'
+    claim: 'Meekness as an attribute of God; Paul’s words on the gentleness of Christ'
+    key: maxwell-meekly-drenched
+    url: 'https://speeches.byu.edu/talks/neal-a-maxwell/meekly-drenched-destiny/'
+    quote: 'Meekness, too, is one of the attributes of Deity. … Paul extolled the “meekness and gentleness of Christ” (2 Corinthians 10:1).'
+  - where: 'note 4:5 “What “moderation” means here”'
+    claim: 'What meekness is, and the strength it shows'
+    key: maxwell-meekly-drenched
+    url: 'https://speeches.byu.edu/talks/neal-a-maxwell/meekly-drenched-destiny/'
+    quote: 'it is the presentation of self in a posture of kindness and gentleness. It reflects certitude, strength, serenity; it reflects a healthy self-esteem and a genuine self-control.'
+  - where: 'note 4:5 “What “moderation” means here”'
     claim: '“At hand” as Christ’s return'
     key: thayer
     url: 'https://biblehub.com/greek/1451.htm'
@@ -196,35 +191,25 @@ claims:
     url: 'https://biblehub.com/commentaries/cambridge/philippians/4.htm'
     quote: 'in the sense of presence, not of coming'
   - where: 'note 4:5 “What “moderation” means here”'
-    claim: 'The LORD is near to those who call'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/ps/145?lang=eng'
-    quote: 'The Lord is nigh unto all them that call upon him, to all that call upon him in truth.'
-  - where: 'note 4:5 “What “moderation” means here”'
     claim: 'The noun in 2 Corinthians 10:1'
     key: thayer
     url: 'https://biblehub.com/greek/1932.htm'
     quote: 'mildness, gentleness, fairness'
   - where: 'note 4:5 “What “moderation” means here”'
-    claim: 'The same word for the nearness of God in the psalm (144 in the Greek numbering)'
-    key: thayer
-    url: 'https://biblehub.com/greek/1451.htm'
-    quote: 'in another sense, of God in Psalm 144:18'
-  - where: 'note 4:5 “What “moderation” means here”'
     claim: 'The Lord’s coming as a reason for patience'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/james/5?lang=eng'
     quote: 'Be ye also patient; stablish your hearts: for the coming of the Lord draweth nigh.'
+  - where: 'note 4:5 “What “moderation” means here”'
+    claim: 'The psalm with the same Greek for “near”'
+    key: cambridge-philippians
+    url: 'https://biblehub.com/commentaries/cambridge/philippians/4.htm'
+    quote: 'Thou art near, O Lord”; where the Greek is the same.'
   - where: 'note 4:6 “Do not be anxious”'
     claim: 'The word means to be anxious; the same as Matthew 6:25'
     key: thayer
     url: 'https://biblehub.com/greek/3309.htm'
     quote: 'to be anxious; to be troubled with cares: absolutely, Matthew 6:27, 31; Luke 12:25; μηδέν μεριμνᾶτε, be anxious about nothing, Philippians 4:6'
-  - where: 'note 4:6 “Do not be anxious”'
-    claim: 'Gratitude in distress'
-    key: uchtdorf-grateful-circumstances
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2014/04/grateful-in-any-circumstances?lang=eng'
-    quote: 'Being grateful in times of distress does not mean that we are pleased with our circumstances. It does mean that through the eyes of faith we look beyond our present-day challenges.'
   - where: 'note 4:6 “Do not be anxious”'
     claim: 'Anxiety as a natural emotion'
     key: aburto-cloud-sunshine
@@ -270,6 +255,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=eng'
     quote: 'Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you.'
+  - where: 'note 4:7 “A peace that stands guard”'
+    claim: 'The verse compared with John 14:27'
+    key: cambridge-philippians
+    url: 'https://biblehub.com/commentaries/cambridge/philippians/4.htm'
+    quote: 'Cp. Colossians 3:15 (where read, “the peace of Christ”); John 14:27.'
   - where: 'note 4:8 “More than pleasant thoughts”'
     claim: '“Think on” with a view to obtaining'
     key: thayer
@@ -305,6 +295,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/philip/4?lang=eng'
     quote: 'Those things, which ye have both learned, and received, and heard, and seen in me, do'
+  - where: 'note 4:8 “More than pleasant thoughts”'
+    claim: '“Of good report” as high in tone'
+    key: egt-philippians
+    url: 'https://biblehub.com/commentaries/egt/philippians/4.htm'
+    quote: 'Exactly = our “high-toned”.'
   - where: 'note 4:10 “Is Paul complaining that they were late?”'
     claim: '“Flourished again” is said of new growth'
     key: thayer
@@ -431,25 +426,50 @@ claims:
     url: 'https://biblehub.com/commentaries/egt/philippians/4.htm'
     quote: 'God’s treatment of them corresponds to their treatment of Paul. They had ministered to his χρεία. so that he could say πεπλήρωμαι.'
   - where: 'note 4:19 “What God promises to those who give”'
-    claim: 'God repays what was done to His servant'
-    key: egt-philippians
-    url: 'https://biblehub.com/commentaries/egt/philippians/4.htm'
-    quote: 'My God shall repay what has been done to me His servant for the Gospel’s sake.'
+    claim: 'The talk opens with this verse'
+    key: cuthbert-nature-needs
+    url: 'https://speeches.byu.edu/talks/derek-a-cuthbert/nature-needs/'
+    quote: 'Anciently, the Apostle Paul gave firm assurance that “my God shall supply all your need[s]” (Philippians 4:19).'
+  - where: 'note 4:19 “What God promises to those who give”'
+    claim: 'God wants to fill our needs'
+    key: cuthbert-nature-needs
+    url: 'https://speeches.byu.edu/talks/derek-a-cuthbert/nature-needs/'
+    quote: 'All of these can be fulfilled by a loving and beneficent Heavenly Father. Indeed, he wants to fulfill our needs.'
+  - where: 'note 4:19 “What God promises to those who give”'
+    claim: 'Knowledge among the needs'
+    key: cuthbert-nature-needs
+    url: 'https://speeches.byu.edu/talks/derek-a-cuthbert/nature-needs/'
+    quote: 'I will select a few of the many needs, beginning with knowledge'
+  - where: 'note 4:19 “What God promises to those who give”'
+    claim: 'Friends and family, peace of mind, spiritual guidance'
+    key: cuthbert-nature-needs
+    url: 'https://speeches.byu.edu/talks/derek-a-cuthbert/nature-needs/'
+    quote: 'the need for friends and family, the need to love and be loved, the need for peace of mind and happiness and purpose in life. … and the need to have spiritual guidance to help us make decisions'
+  - where: 'note 4:19 “What God promises to those who give”'
+    claim: 'Service meets the needs of those who serve'
+    key: cuthbert-nature-needs
+    url: 'https://speeches.byu.edu/talks/derek-a-cuthbert/nature-needs/'
+    quote: 'As we set out to help others in their needs … we find that our needs have been met by the by-products of service.'
   - where: 'note 4:19 “What God promises to those who give”'
     claim: '“Full” and “supply” are one verb'
     key: thayer
     url: 'https://biblehub.com/greek/4137.htm'
     quote: 'to cause to abound, to furnish or supply liberally: πεπλήρωμαι, I abound, I am liberally supplied'
   - where: 'note 4:19 “What God promises to those who give”'
-    claim: 'Temporal need first, but not only'
-    key: cambridge-philippians
-    url: 'https://biblehub.com/commentaries/cambridge/philippians/4.htm'
-    quote: 'is, surely, that of temporal poverty'
-  - where: 'note 4:19 “What God promises to those who give”'
     claim: 'Enough to go on giving'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/9?lang=eng'
     quote: 'that ye, always having all sufficiency in all things, may abound to every good work'
+  - where: 'note 4:19 “What God promises to those who give”'
+    claim: '2 Corinthians 9:8 compared; God is able to supply givers so they may give'
+    key: cambridge-philippians
+    url: 'https://biblehub.com/commentaries/cambridge/philippians/4.htm'
+    quote: 'where the first reference seems to be to God’s ability to supply to His self-denying servants always more from which they may still spare and give'
+  - where: 'note 4:19 “What God promises to those who give”'
+    claim: 'Service and the need we have of one another'
+    key: cuthbert-nature-needs
+    url: 'https://speeches.byu.edu/talks/derek-a-cuthbert/nature-needs/'
+    quote: 'The secret of fulfilling almost all of these needs is the realization that we all need each other, and we all need God.'
   - where: 'note 4:22 “Saints in the emperor’s service”'
     claim: 'Slaves and freedmen'
     key: cambridge-philippians
