@@ -486,6 +486,11 @@ const LDS_SPELLINGS = [
 // Spellings that differ between books of the Gospel Library edition, applied after LDS_SPELLINGS
 // (Isaiah has “Rabshakeh” and “Esar-haddon” where 2 Kings has “Rab-shakeh” and “Esarhaddon”).
 const BOOK_SPELLINGS = {
+  '1-timothy': [[/\bHymenaeus\b/g, 'Hymenæus']], // 1:20
+  '2-timothy': [
+    [/\bHymenaeus\b/g, 'Hymenæus'], // 2:17
+    [/The cloke that/g, 'The cloak that'], // 4:13
+  ],
   '1-thessalonians': [
     [/\ba cloke of covetousness/g, 'a cloak of covetousness'], // 2:5
     [/which in Judaea are/g, 'which in Judæa are'], // 2:14

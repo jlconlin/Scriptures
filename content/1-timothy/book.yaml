@@ -1,0 +1,55 @@
+name: 1 Timothy
+slug: 1-timothy
+status: preview
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After 2 Thessalonians (33); the volume a book is listed under comes from abbr.
+order: 34
+abbr: 1-tim              # [[1 Tim. 2:5]] links here
+gospelLibrary: nt/1-tim
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-6, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“For there is one God, and one mediator between God and men, the man Christ Jesus.”'
+  cite: 'Paul, [[1 Tim. 2:5]]'
+description: A phrase-by-phrase companion to Paul's First Epistle to Timothy, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Paul tells a younger leader what the Church is and who may serve in it, and then how to serve it himself.
+home:
+  blurb: Paul’s first letter to Timothy at Ephesus, on teaching, prayer, bishops and deacons, the care of widows, and money.
+
+# Sources for the intro: the letter itself.
+intro: |
+  Paul had left Timothy at Ephesus to deal with people who were teaching something other than the gospel ([[1 Tim. 1:3]]–4). He hoped to come back soon. In case he was delayed, he wrote so that Timothy would know “how thou oughtest to behave thyself in the house of God, which is the church of the living God” ([[1 Tim. 3:14]]–15).
+
+  Much of the letter is therefore practical: how the Saints should pray, what to look for in a bishop or a deacon, which widows the Church should support, how to correct an older man. Under the instructions runs one conviction. God “will have all men to be saved” ([[1 Tim. 2:4]]), and Paul offers himself as the proof, since he was once a persecutor and obtained mercy ([[1 Tim. 1:13]]–16).
+
+  This companion goes through all six chapters and tries to anticipate the questions a careful reader asks: *What was wrong with “endless genealogies”? Why does Paul tell women to be silent, and what does it mean that they are “saved in childbearing”? Were these bishops and deacons like ours? Who forbids people to marry? Is money the root of all evil?*
+
+  Paul’s last letter, [2 Timothy](/2-timothy/), is to the same man, and [Titus](/titus/) covers some of the same ground for the churches in Crete. For where they fit in Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/#after-acts).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: timhouse
+    range: [1, 3]
+    name: The House of God
+    blurb: Timothy is to stop the false teaching, see that prayer is offered for everyone, and choose bishops and deacons whose lives can bear looking at.
+    color: '#3f6470'
+    darkColor: '#9cc4d1'
+  - key: timgodliness
+    range: [4, 6]
+    name: Exercise unto Godliness
+    blurb: Paul turns to Timothy’s own example, to the care of widows and elders, and to contentment and the love of money.
+    color: '#7d5a2b'
+    darkColor: '#d8b581'
+
+beloved:
+  - { chapter: 1, verse: 5, text: 'Now the end of the commandment is charity out of a pure heart' }
+  - { chapter: 1, verse: 15, text: 'Christ Jesus came into the world to save sinners; of whom I am chief' }
+  - { chapter: 2, verse: 5, text: 'one mediator between God and men, the man Christ Jesus' }
+  - { chapter: 4, verse: 12, text: 'Let no man despise thy youth; but be thou an example of the believers' }
+  - { chapter: 6, verse: 6, text: 'But godliness with contentment is great gain' }
+  - { chapter: 6, verse: 12, text: 'Fight the good fight of faith, lay hold on eternal life' }
+
+coreSources: []
