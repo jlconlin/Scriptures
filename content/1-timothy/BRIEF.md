@@ -11,6 +11,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 `node scripts/status.mjs 1-timothy` prints what the repository shows; the history is `git log -- content/1-timothy`. What a script can't see:
 
 - **The text.** `data/kjv/1-timothy.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ, after one spelling was added to `fetch-kjv.mjs`).
+- **All 6 chapters are written and reviewed** (2026-12-29), in one batch with nothing left open.
 - **Its guide** is the volume's *Paul's Journeys and Letters* (`content/volumes/new-testament/guides/07-pauls-journeys.md`), whose section “After Acts” tells what is and isn't known of Paul's last years.
 
 ## What a chapter is for here
