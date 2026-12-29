@@ -1,0 +1,54 @@
+name: 2 Timothy
+slug: 2-timothy
+status: preview
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After 1 Timothy (34); the volume a book is listed under comes from abbr.
+order: 35
+abbr: 2-tim              # [[2 Tim. 4:7]] links here
+gospelLibrary: nt/2-tim
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-4, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“I have fought a good fight, I have finished my course, I have kept the faith.”'
+  cite: 'Paul, [[2 Tim. 4:7]]'
+description: A phrase-by-phrase companion to Paul's Second Epistle to Timothy, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: From prison Paul asks Timothy to be unashamed and to endure, and then warns him of what is coming and says goodbye.
+home:
+  blurb: The last letter from Paul in the New Testament, written in chains to Timothy, on courage, scripture, and finishing the course.
+
+# Sources for the intro: the letter itself.
+intro: |
+  Paul is in chains, and he expects to die. “The time of my departure is at hand,” he writes ([[2 Tim. 4:6]]). Friends have left him, one of them because he “loved this present world” ([[2 Tim. 4:10]]), and he asks Timothy to come before winter and to bring his cloak and his books ([[2 Tim. 4:13]], 21).
+
+  The letter is more personal than the first. Paul remembers Timothy’s tears, and the faith of his mother and grandmother ([[2 Tim. 1:4]]–5). He asks him not to be ashamed of the gospel or of a teacher in prison, to pass on what he has heard to people who can teach it to others, and to hold to the scriptures he has known from childhood when others turn away from the truth.
+
+  This companion goes through all four chapters and tries to anticipate the questions a careful reader asks: *What does it mean to “stir up the gift of God”? How could God save us “before the world began”? What are the “last days” Paul describes? What did he mean by “all scripture”? How could he face death as he did?*
+
+  For the earlier letter to the same man, see [1 Timothy](/1-timothy/). For what is known of the end of Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/#after-acts).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: timunashamed
+    range: [1, 2]
+    name: Be Not Ashamed
+    blurb: Paul asks Timothy to stir up the gift he was given, to share in the hardship, and to teach people who will teach others.
+    color: '#6b4a7a'
+    darkColor: '#c9a6d8'
+  - key: timfinished
+    range: [3, 4]
+    name: The Course Finished
+    blurb: Perilous times will come. Timothy is to hold to the scriptures and preach the word, and Paul is ready to go.
+    color: '#8a4b3c'
+    darkColor: '#e0a797'
+
+beloved:
+  - { chapter: 1, verse: 7, text: 'For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind' }
+  - { chapter: 1, verse: 12, text: 'for I know whom I have believed' }
+  - { chapter: 2, verse: 15, text: 'Study to shew thyself approved unto God, a workman that needeth not to be ashamed' }
+  - { chapter: 3, verse: 15, text: 'from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation' }
+  - { chapter: 4, verse: 7, text: 'I have fought a good fight, I have finished my course, I have kept the faith' }
+
+coreSources: []
