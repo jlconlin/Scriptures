@@ -136,7 +136,7 @@ None chosen. `PAGES.md` decides what earns a page.
 
 ## The picture
 
-As for the letters before it: the art director copies the Gospels' `look:` word for word into `visual.yaml` (`content/1-corinthians/visual.yaml` has it) and draws no person. It should not repeat the pictures of the letters before it (`content/{romans,1-corinthians,2-corinthians,galatians,ephesians,philippians,colossians}/visual.yaml`), and it should leave 2 Thessalonians something of its own.
+Approved (author, 2026-12-29: “The open gate”): `visual.yaml`. The first candidate, stone coffins under bright clouds, was set aside: it made the picture about death, when the letter is about people who are waiting for someone they love.
 
 ## Checks while the book is in preview
 
