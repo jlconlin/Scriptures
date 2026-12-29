@@ -11,6 +11,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 `node scripts/status.mjs titus` prints what the repository shows; the history is `git log -- content/titus`. What a script can't see:
 
 - **The text.** `data/kjv/titus.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
+- **All 3 chapters are written and reviewed** (2026-12-29), in one batch with nothing left open.
 - **Its guide** is the volume's *Paul's Journeys and Letters*, section “After Acts” (`content/volumes/new-testament/guides/07-pauls-journeys.md`).
 
 ## What a chapter is for here
