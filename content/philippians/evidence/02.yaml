@@ -10,21 +10,26 @@ claims:
     key: bd-pauline-epistles
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
     quote: 'They were all written from Rome.'
+  - where: 'when'
+    claim: 'Dated A.D. 60 and 62'
+    key: bd-pauline-epistles
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng'
+    quote: 'Philip., Col., Eph., Philem., Heb. (A.D. 60, 62)'
   - where: 'setting'
-    claim: 'Paul was in prison, probably at Rome; Epaphroditus brought help from the Philippians'
+    claim: 'Paul was in prison, probably at Rome'
     key: judd-condescension-paul
     url: 'https://rsc.byu.edu/shedding-light-new-testament/condescension-god-according-paul'
     quote: 'imprisoned probably in Rome.[8] While Paul was in prison, he received a visit from Epaphroditus'
-  - where: 'setting'
-    claim: 'Paul sent him home with the letter'
-    key: judd-condescension-paul
-    url: 'https://rsc.byu.edu/shedding-light-new-testament/condescension-god-according-paul'
-    quote: 'Paul sent Epaphroditus back to Philippi with a letter of gratitude.'
   - where: 'setting'
     claim: 'Philippi a colony'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=eng'
     quote: 'Philippi, which is the chief city of that part of Macedonia, and a colony'
+  - where: 'setting'
+    claim: 'A Roman colony'
+    key: bd-philippi
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/philippi?lang=eng'
+    quote: 'It is described as a Roman “colony”; it contained a body of Roman citizens'
   - where: 'thread'
     claim: 'The hymn follows Christ from premortality to exaltation'
     key: judd-condescension-paul
@@ -40,21 +45,21 @@ claims:
     key: egt-philippians
     url: 'https://biblehub.com/commentaries/egt/philippians/2.htm'
     quote: 'Cf. Revelation 12:11, οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου, and chap. Php 2:8.'
-  - where: 'thread'
-    claim: '“Seek” in 2:21 set beside “look” in 2:4'
-    key: ellicott-philippians
-    url: 'https://biblehub.com/commentaries/ellicott/philippians/2.htm'
-    quote: 'To “look upon” here is something more than “to seek” (as in Philippians 2:21).'
-  - where: 'section 1 plain'
-    claim: 'If these have any effect'
-    key: egt-philippians
-    url: 'https://biblehub.com/commentaries/egt/philippians/2.htm'
-    quote: 'if fellowship in the spirit, if compassion and pity have any effect'
   - where: 'section 1 plain'
     claim: 'Rivalry'
     key: thayer
     url: 'https://biblehub.com/greek/2052.htm'
     quote: 'a desire to put oneself forward, a partisan and factious spirit'
+  - where: 'section 1 plain'
+    claim: 'Encouragement'
+    key: thayer
+    url: 'https://biblehub.com/greek/3874.htm'
+    quote: 'exhortation, admonition, encouragement: Acts 15:31 (others refer this to 4); 1 Corinthians 14:3; 2 Corinthians 8:17; Philippians 2:1'
+  - where: 'section 1 plain'
+    claim: 'Share in the Spirit'
+    key: thayer
+    url: 'https://biblehub.com/greek/2842.htm'
+    quote: 'the share which one has in anything, participation; with the genitive of the thing in which he shares: πνεύματος, Philippians 2:1'
   - where: 'section 2 plain'
     claim: 'Emptied Himself'
     key: thayer
@@ -65,11 +70,6 @@ claims:
     key: thayer
     url: 'https://biblehub.com/greek/5251.htm'
     quote: 'to exalt to the highest rank'
-  - where: 'section 2 plain'
-    claim: 'Those under the earth'
-    key: thayer
-    url: 'https://biblehub.com/greek/2709.htm'
-    quote: 'of those who dwell in the world below, i. e. departed souls'
   - where: 'section 3 plain'
     claim: 'Hold out the word of life'
     key: thayer
@@ -111,15 +111,35 @@ claims:
     url: 'https://biblehub.com/greek/5303.htm'
     quote: 'your absence, owing to which something was lacking in the service conferred on me'
   - where: 'note 2:1 “Why Paul keeps saying “if””'
-    claim: 'An appeal: if these things have any effect with you'
-    key: egt-philippians
-    url: 'https://biblehub.com/commentaries/egt/philippians/2.htm'
-    quote: 'If exhortation in Christ, if the appeal of love, if fellowship in the spirit, if compassion and pity have any effect.'
-  - where: 'note 2:1 “Why Paul keeps saying “if””'
     claim: 'Bowels as the seat of tender affection, like our “heart”'
     key: thayer
     url: 'https://biblehub.com/greek/4698.htm'
     quote: 'by the Hebrews as the seat of the tenderer affections, especially kindness, benevolence, compassion'
+  - where: 'note 2:1 “Why Paul keeps saying “if””'
+    claim: 'The Greek “if” can introduce something certain, as in Romans 8:31'
+    key: thayer
+    url: 'https://biblehub.com/greek/1487.htm'
+    quote: 'when a conclusion is drawn from something that is quite certain, εἰ with the indicative is used argumentatively'
+  - where: 'note 2:1 “Why Paul keeps saying “if””'
+    claim: 'A share in the Spirit'
+    key: thayer
+    url: 'https://biblehub.com/greek/2842.htm'
+    quote: 'the share which one has in anything, participation; with the genitive of the thing in which he shares: πνεύματος, Philippians 2:1'
+  - where: 'note 2:1 “Why Paul keeps saying “if””'
+    claim: 'In their trials they are to follow the Savior’s compassion'
+    key: judd-condescension-paul
+    url: 'https://rsc.byu.edu/shedding-light-new-testament/condescension-god-according-paul'
+    quote: 'Paul counseled them that in such circumstances they should follow the compassionate example of the Savior Himself'
+  - where: 'note 2:1 “Why Paul keeps saying “if””'
+    claim: 'They are partakers of grace with him'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/philip/1?lang=eng'
+    quote: 'ye all are partakers of my grace'
+  - where: 'note 2:1 “Why Paul keeps saying “if””'
+    claim: 'The “if” of this verse assumes that the four things exist'
+    key: meyer-philippians
+    url: 'https://biblehub.com/commentaries/meyer/philippians/2.htm'
+    quote: 'four stimulative elements, the existence of which, assumed by εἰ'
   - where: 'note 2:3 “Does humility mean thinking less of yourself?”'
     claim: '“Strife” is putting oneself forward and party spirit'
     key: thayer
@@ -140,27 +160,27 @@ claims:
     key: uchtdorf-pride-priesthood
     url: 'https://www.churchofjesuschrist.org/study/general-conference/2010/10/pride-and-the-priesthood?lang=eng'
     quote: 'Humility does not mean convincing ourselves that we are worthless, meaningless, or of little value.'
-  - where: 'note 2:5 “Why Paul turns to a hymn about Christ”'
+  - where: 'note 2:5 “Why Paul tells the story of Christ here”'
     claim: '“Mind” as a habit of thought expressed by deeds'
     key: thayer
     url: 'https://biblehub.com/greek/5426.htm'
     quote: 'some habit of thought (expressed by deeds) exists in one, Philippians 2:5'
-  - where: 'note 2:5 “Why Paul turns to a hymn about Christ”'
+  - where: 'note 2:5 “Why Paul tells the story of Christ here”'
     claim: 'The hymn shows the example the Saints are to follow'
     key: judd-condescension-paul
     url: 'https://rsc.byu.edu/shedding-light-new-testament/condescension-god-according-paul'
     quote: 'So that the Philippian Christians might know what example the Savior set for them to emulate, Paul quoted to them a hymn or poem about Jesus Christ.'
-  - where: 'note 2:5 “Why Paul turns to a hymn about Christ”'
+  - where: 'note 2:5 “Why Paul tells the story of Christ here”'
     claim: 'Rhythm'
     key: judd-condescension-paul
     url: 'https://rsc.byu.edu/shedding-light-new-testament/condescension-god-according-paul'
     quote: 'is cast in rhythmical prose, not in poetical meter.'
-  - where: 'note 2:5 “Why Paul turns to a hymn about Christ”'
+  - where: 'note 2:5 “Why Paul tells the story of Christ here”'
     claim: 'Words used nowhere else in Paul'
     key: wayment-creator-savior-hymns
     url: 'https://rsc.byu.edu/thou-art-christ-son-living-god/each-person-has-hymn-creator-savior-hymns'
     quote: 'the passage contains a number of terms used nowhere else in Paul’s letters'
-  - where: 'note 2:5 “Why Paul turns to a hymn about Christ”'
+  - where: 'note 2:5 “Why Paul tells the story of Christ here”'
     claim: 'Not certain that it is a hymn'
     key: wayment-creator-savior-hymns
     url: 'https://rsc.byu.edu/thou-art-christ-son-living-god/each-person-has-hymn-creator-savior-hymns'
@@ -275,6 +295,16 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/15?lang=eng'
     quote: 'the flesh becoming subject even unto death, the will of the Son being swallowed up in the will of the Father'
+  - where: 'note 2:8 “Why Paul adds “even the death of the cross””'
+    claim: 'Cicero on the cross, in his own speech'
+    key: cicero-pro-rabirio
+    url: 'https://cts.perseids.org/read/latinLit/phi0474/phi012/perseus-eng3/16'
+    quote: 'the mere name of the gibbet, should be far removed, not only from the persons of Roman citizens—from their thoughts, and eyes, and ears'
+  - where: 'note 2:8 “Why Paul adds “even the death of the cross””'
+    claim: 'The most important part of His obedience'
+    key: judd-condescension-paul
+    url: 'https://rsc.byu.edu/shedding-light-new-testament/condescension-god-according-paul'
+    quote: 'the most crucial aspect of the Savior’s obedience was that “he became obedient unto death, even the death of the cross”'
   - where: 'note 2:9 “How could God exalt one who was already God?”'
     claim: 'Exaltation came through mortality, obedience, death and resurrection'
     key: judd-condescension-paul
@@ -291,15 +321,15 @@ claims:
     url: 'https://rsc.byu.edu/shedding-light-new-testament/condescension-god-according-paul'
     quote: '“every tongue should confess” that Jesus Christ is the Lord Jehovah, the God of Israel'
   - where: 'note 2:9 “How could God exalt one who was already God?”'
-    claim: 'Restored to His divine place'
-    key: frederick-judd-revelation-paul
-    url: 'https://rsc.byu.edu/thou-art-christ-son-living-god/revelation-jesus-christ-paul-presenting-deeper-full-christology'
-    quote: 'restoring him to his former divine status'
-  - where: 'note 2:9 “How could God exalt one who was already God?”'
-    claim: 'Received a fulness and all power'
+    claim: 'God exalted the One who was slain and raised'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng'
-    quote: 'And he received all power, both in heaven and on earth, and the glory of the Father was with him'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/acts/5?lang=eng'
+    quote: 'Him hath God exalted with his right hand to be a Prince and a Saviour'
+  - where: 'note 2:9 “How could God exalt one who was already God?”'
+    claim: 'Elder McConkie on the exaltation of Christ'
+    key: judd-condescension-paul
+    url: 'https://rsc.byu.edu/shedding-light-new-testament/condescension-god-according-paul'
+    quote: 'The eternal exaltation of Christ himself—though he was a God and had power and intelligence like unto his Father'
   - where: 'note 2:10 “Who will bow, and does bowing save them?”'
     claim: '“Under the earth” means the dead'
     key: thayer
@@ -325,16 +355,11 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
     quote: 'but where God and Christ dwell they cannot come, worlds without end'
-  - where: 'note 2:12 “Do we save ourselves?”'
-    claim: 'Not the sum of our own righteousness'
-    key: oaks-what-think-ye-1988
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/1988/10/what-think-ye-of-christ?lang=eng'
-    quote: 'Could that familiar expression mean that the sum total of our own righteousness will win us salvation and exaltation?'
-  - where: 'note 2:12 “Do we save ourselves?”'
-    claim: 'Grace is needed after all our obedience'
-    key: oaks-what-think-ye-1988
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/1988/10/what-think-ye-of-christ?lang=eng'
-    quote: 'But after all our obedience and good works, we cannot be saved from the effect of our sins without the grace extended by the atonement of Jesus Christ.'
+  - where: 'note 2:10 “Who will bow, and does bowing save them?”'
+    claim: 'Not to honor the Son is not to honor the Father'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/john/5?lang=eng'
+    quote: 'He that honoureth not the Son honoureth not the Father which hath sent him'
   - where: 'note 2:12 “Do we save ourselves?”'
     claim: 'To work out: every effort toward a result'
     key: thayer
@@ -365,6 +390,26 @@ claims:
     key: bednar-be-honest
     url: 'https://www.churchofjesuschrist.org/study/new-era/2005/10/be-honest?lang=eng'
     quote: 'But how are we to do that? Note the answer that follows in verse 13'
+  - where: 'note 2:12 “Do we save ourselves?”'
+    claim: 'The verse quoted against relying on our own merits'
+    key: oaks-what-think-ye-1988
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1988/10/what-think-ye-of-christ?lang=eng'
+    quote: 'attain eternal life solely on our own merits?'
+  - where: 'note 2:12 “Do we save ourselves?”'
+    claim: 'Keeping the commandments is not sufficient'
+    key: oaks-what-think-ye-1988
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1988/10/what-think-ye-of-christ?lang=eng'
+    quote: 'We can forget that keeping the commandments, which is necessary, is not sufficient.'
+  - where: 'note 2:12 “Do we save ourselves?”'
+    claim: 'We cannot earn salvation'
+    key: oaks-what-think-ye-1988
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1988/10/what-think-ye-of-christ?lang=eng'
+    quote: 'Man cannot earn his own salvation.'
+  - where: 'note 2:12 “Do we save ourselves?”'
+    claim: 'Grace through the Atonement saves from sin'
+    key: oaks-what-think-ye-1988
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1988/10/what-think-ye-of-christ?lang=eng'
+    quote: 'we cannot be saved from the effect of our sins without the grace extended by the atonement of Jesus Christ'
   - where: 'note 2:15 “Stars in a dark sky”'
     claim: 'Lights are stars; the word of Genesis 1'
     key: thayer
@@ -376,16 +421,6 @@ claims:
     url: 'https://biblehub.com/commentaries/cambridge/philippians/2.htm'
     quote: 'A continued allusion to the words (see last note) of Moses; a beautiful inversion of them.'
   - where: 'note 2:15 “Stars in a dark sky”'
-    claim: 'In the midst of the world, not withdrawn from it'
-    key: cambridge-philippians
-    url: 'https://biblehub.com/commentaries/cambridge/philippians/2.htm'
-    quote: 'not in selfish or timid isolation from the duties and difficulties of life'
-  - where: 'note 2:15 “Stars in a dark sky”'
-    claim: 'Murmuring against one another'
-    key: cambridge-philippians
-    url: 'https://biblehub.com/commentaries/cambridge/philippians/2.htm'
-    quote: 'amongst and against one another'
-  - where: 'note 2:15 “Stars in a dark sky”'
     claim: '“Nation” means generation'
     key: thayer
     url: 'https://biblehub.com/greek/1074.htm'
@@ -395,26 +430,56 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/deut/32?lang=eng'
     quote: 'they are a perverse and crooked generation'
+  - where: 'note 2:15 “Stars in a dark sky”'
+    claim: 'Disciples shine as beacons to dispel despair'
+    key: maxwell-shine-as-lights
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1983/04/shine-as-lights-in-the-world?lang=eng'
+    quote: 'God bless you faithful brothers and sisters for shining “as lights in the world” (Philip. 2:15), as beacons to dispel despair.'
+  - where: 'note 2:15 “Stars in a dark sky”'
+    claim: 'Paul’s warnings against contention in his other letters'
+    key: belnap-process-apostasy
+    url: 'https://rsc.byu.edu/shedding-light-new-testament/process-apostasy-new-testament-book-mormon'
+    quote: 'Elsewhere, Paul speaks of the contentions, strifes, and envyings that can characterize both offensive behavior and the taking of offense'
+  - where: 'note 2:15 “Stars in a dark sky”'
+    claim: 'Philippians 2:14 belongs with them'
+    key: belnap-process-apostasy
+    url: 'https://rsc.byu.edu/shedding-light-new-testament/process-apostasy-new-testament-book-mormon'
+    quote: 'To the Philippians he warns: “Do all things without murmurings and disputings” (Philippians 2:14).'
+  - where: 'note 2:15 “Stars in a dark sky”'
+    claim: 'Murmuring against one another suits the context better than murmuring against God'
+    key: cambridge-philippians
+    url: 'https://biblehub.com/commentaries/cambridge/philippians/2.htm'
+    quote: 'This reference suits the context, and the indications of the whole Epistle as to the besetting sins of Philippi, better than the reference to murmurs and doubts as towards God.'
   - where: 'note 2:17 “A life poured out like wine”'
     claim: 'Offered: poured out as a drink offering, of a violent death'
     key: thayer
     url: 'https://biblehub.com/greek/4689.htm'
     quote: 'is figuratively used of one whose blood is poured out in a violent death for the cause of God: Philippians 2:17'
   - where: 'note 2:17 “A life poured out like wine”'
-    claim: 'The drink offering is secondary to the Philippians’ own sacrifice'
-    key: ellicott-philippians
-    url: 'https://biblehub.com/commentaries/ellicott/philippians/2.htm'
-    quote: 'Such libation was held to be a subsidiary or preparatory element of the sacrifice.'
-  - where: 'note 2:17 “A life poured out like wine”'
     claim: 'Wine offered with the animal'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/ot/num/15?lang=eng'
     quote: 'And thou shalt bring for a drink offering half an hin of wine'
   - where: 'note 2:17 “A life poured out like wine”'
-    claim: 'Paul’s death would serve the Philippians’ own offering'
-    key: ellicott-philippians
-    url: 'https://biblehub.com/commentaries/ellicott/philippians/2.htm'
-    quote: 'conducing to the self-sacrifice of the Philippians by faith'
+    claim: 'The sacrifice is their faith, which Paul builds up like an offering'
+    key: thayer
+    url: 'https://biblehub.com/greek/2378.htm'
+    quote: 'in the work of exciting, nourishing, increasing, your faith, as if in providing a sacrifice to be offered to God'
+  - where: 'note 2:17 “A life poured out like wine”'
+    claim: 'The drink offering at the temple in New Testament times'
+    key: seely-fruit-vine
+    url: 'https://byustudies.byu.edu/article/the-fruit-of-the-vine-wine-at-masada-and-in-the-new-testament'
+    quote: 'At the conclusion of the morning and evening sacrifices, a priest poured out the drink offering of wine—called a libation—on the base of the altar'
+  - where: 'note 2:17 “A life poured out like wine”'
+    claim: 'Willing to give his own soul for the Thessalonians'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/1-thes/2?lang=eng'
+    quote: 'we were willing to have imparted unto you, not the gospel of God only, but also our own souls, because ye were dear unto us'
+  - where: 'note 2:17 “A life poured out like wine”'
+    claim: 'His death would crown their sacrifice'
+    key: egt-philippians
+    url: 'https://biblehub.com/commentaries/egt/philippians/2.htm'
+    quote: 'is really the climax of their sacrifice, the libation which crowns it'
   - where: 'note 2:21 “Had everyone but Timothy failed Paul?”'
     claim: '“All” means those available to send'
     key: cambridge-philippians
@@ -431,10 +496,15 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bd/timothy?lang=eng'
     quote: 'Timothy was perhaps Paul’s most trusted and capable assistant, as in Philip. 2:19–23.'
   - where: 'note 2:21 “Had everyone but Timothy failed Paul?”'
-    claim: 'What is Christ’s: the interests of His disciples'
-    key: cambridge-philippians
-    url: 'https://biblehub.com/commentaries/cambridge/philippians/2.htm'
-    quote: 'The interests of His disciples laid upon them by His Apostle.'
+    claim: 'Timothy put the Lord’s work above his own interests, as Paul did'
+    key: matthews-great-faith
+    url: 'https://rsc.byu.edu/lectures-faith-historical-perspective/discussion-lecture-6'
+    quote: 'was a man like Paul, dedicated to the work of the Lord above his own interests'
+  - where: 'note 2:21 “Had everyone but Timothy failed Paul?”'
+    claim: 'Some around Paul preached out of love'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/philip/1?lang=eng'
+    quote: 'But the other of love, knowing that I am set for the defence of the gospel.'
   - where: 'note 2:25 “Who Epaphroditus was”'
     claim: 'Brought help from Philippi and was sent home'
     key: judd-condescension-paul
