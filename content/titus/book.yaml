@@ -1,0 +1,53 @@
+name: Titus
+slug: titus
+status: preview
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After 2 Timothy (35); the volume a book is listed under comes from abbr.
+order: 36
+abbr: titus              # [[Titus 3:5]] links here
+gospelLibrary: nt/titus
+# The Context link opens the map and timeline of Paul’s missions (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-3, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“Not by works of righteousness which we have done, but according to his mercy he saved us.”'
+  cite: 'Paul, [[Titus 3:5]]'
+description: A phrase-by-phrase companion to Paul's Epistle to Titus, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Titus is to choose good leaders for the churches of Crete, and to teach their members how people live who have been saved by grace.
+home:
+  blurb: Paul’s letter to Titus in Crete, on choosing elders, and on the grace of God that teaches people to do good.
+
+# Sources for the intro: the letter itself.
+intro: |
+  Paul had left Titus on the island of Crete to “set in order the things that are wanting, and ordain elders in every city” ([[Titus 1:5]]). The churches there were being unsettled by people who taught for money, “whole houses” at a time ([[Titus 1:11]]), and one of the Cretans’ own poets had said hard things about their character ([[Titus 1:12]]).
+
+  Paul answers with leaders and with teaching. He tells Titus what sort of person to ordain, and how older men and women, younger ones, and servants can live so as to “adorn the doctrine of God our Saviour” ([[Titus 2:10]]). The reason he gives each time is what God has done: His grace “hath appeared to all men” ([[Titus 2:11]]), and He saved us “not by works of righteousness which we have done, but according to his mercy” ([[Titus 3:5]]).
+
+  This companion goes through all three chapters and tries to anticipate the questions a careful reader asks: *Did Paul really call all Cretans liars? What does it mean that God promised eternal life “before the world began”? Why does he tell servants to obey their masters? If works do not save us, why does he keep asking for them?*
+
+  [1 Timothy](/1-timothy/) covers some of the same ground for the church at Ephesus. For where the letter fits in Paul’s life, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/#after-acts).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: titusorder
+    range: [1, 1]
+    name: Set in Order
+    blurb: Titus is to ordain elders who hold fast to the word they were taught, because others are teaching for money.
+    color: '#4c5f8a'
+    darkColor: '#a9bbe3'
+  - key: titusgrace
+    range: [2, 3]
+    name: The Grace That Teaches
+    blurb: God’s grace has appeared, and it teaches people of every age and condition how to live. His mercy saves them, and they are to be careful to do good.
+    color: '#4d7048'
+    darkColor: '#a8cfa2'
+
+beloved:
+  - { chapter: 1, verse: 2, text: 'In hope of eternal life, which God, that cannot lie, promised before the world began' }
+  - { chapter: 2, verse: 11, text: 'For the grace of God that bringeth salvation hath appeared to all men' }
+  - { chapter: 2, verse: 13, text: 'Looking for that blessed hope' }
+  - { chapter: 3, verse: 5, text: 'but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost' }
+
+coreSources: []
