@@ -110,7 +110,7 @@ What was searched is in `content/1-thessalonians/BRIEF.md`; the two letters were
 
 ## Theme candidates
 
-None chosen. `PAGES.md` decides what earns a page.
+No theme page (author, 2026-12-29: “Leave it out”). The one shown was “Glorified in His Saints” (1:10, 1:12 and 2:14 beside the man of sin's self-exaltation, 2:4).
 
 ## The picture
 
