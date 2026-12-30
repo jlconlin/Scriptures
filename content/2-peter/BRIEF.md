@@ -165,7 +165,8 @@ Changes in chapters 1 and 3; none in 2. Chapter 3's are the most useful in the t
 - `blumell-judd-pierce-hebrews` [47–52].
 - `sc-ntm-2-peter-intro`†, *New Testament Minute: 2 Peter*, introduction only, `https://scripturecentral.org/archive/books/book-chapter/introduction-2-peter`: outline [11–24], Jude [7]. Its call of Jude as “Peter's fellow Apostle” is not the site's view.
 - `byus-rendition-2-peter`†, BYU Studies *New Rendition*, `https://byustudies.byu.edu/online-book/the-second-epistle-of-peter-a-new-rendition/2-peter-1-120` (and `2-peter-2-120`, `2-peter-3-120`).
-- Commentaries, `https://biblehub.com/commentaries/<name>/2_peter/<chapter>.htm`, all loading: `cambridge`† (best first stop), `egt`† (chapter 2 beside Jude), `ellicott`†, `vws`† (words in 1:5–7), `alford`†, `meyer`†, `barnes`†, `bengel`†, `pulpit`†, `jfb`†.
+- **A lesson from James** (2026-12-30): the *Cambridge Bible* stood behind about half of that letter's parts, because it answers almost any question in one call. Open it for the questions it answers best, not first and not by habit: begin with the studies above, then the lexicon, the Bible Dictionary, and the other commentaries, each for what it is good at.
+- Commentaries, `https://biblehub.com/commentaries/<name>/2_peter/<chapter>.htm`, all loading: `cambridge`† (the readings set out, and a choice), `egt`† (chapter 2 beside Jude), `ellicott`†, `vws`† (words in 1:5–7), `alford`†, `meyer`†, `barnes`†, `bengel`†, `pulpit`†, `jfb`†.
 - `skinner-peter-chief-apostle`; `jackson-nt-prophecies-apostasy` (chapter 2, found and not opened); `bd-peter-epistles`†; `bd-election`; `bd-hell`; `bd-noah`.
 - **Talks:** David A. Bednar, “Exceeding Great and Precious Promises,” Oct. 2017 (1:4); Robert D. Hales, “Becoming a Disciple of Our Lord Jesus Christ,” Apr. 2017 (1:5–7); Patrick Kearon, “God's Intent Is to Bring You Home,” Apr. 2024 (3:9).
 

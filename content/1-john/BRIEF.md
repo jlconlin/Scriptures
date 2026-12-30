@@ -175,6 +175,7 @@ Opened or sampled, except those marked “not opened.” *Come, Follow Me* and t
 
 - `blumell-kraus-johannine`†: Blumell and Kraus, *New Testament Minute: 1 John* (Scripture Central, 2023), `https://scripturecentral.org/archive/books/book-chapter/13-john`; give it `"verseByVerse": true`. The Latter-day Saint one: Restoration scripture, the JST. Surer than it should be about docetism and the date of the words in 5:7.
 - `byu-1-john-rendition`†: BYU's new rendition, `byustudies.byu.edu/online-book/the-first-epistle-of-john-a-new-rendition/1-john-<1–5>-133`. A modern Latter-day Saint translation, with almost no notes. Good for a hard sentence.
+- **A lesson from James** (2026-12-30): the *Cambridge Bible* stood behind about half of that letter's parts, because it answers almost any question in one call. Open it for the questions it answers best, not first and not by habit: begin with the studies above, then the lexicon, the Bible Dictionary, and the other commentaries, each for what it is good at.
 - *Cambridge Bible* (Plummer): the argument, and honest caution on 5:6–8 and 5:16. *Expositor's Greek Testament*: tense and image. *Vincent's Word Studies*: single words. *International Critical Commentary* (Brooke): manuscripts, the fullest. *Meyer* and *Alford*: the competing readings side by side. *Ellicott* and *Barnes*: plain explanation.
 - `thayer`, `greek-nt`, and `node scripts/greek.mjs`.
 
