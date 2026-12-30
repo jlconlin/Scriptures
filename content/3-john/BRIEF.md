@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs 3-john` prints what the repository shows; the history is `git log -- content/3-john`. What a script can't see:
 
-- **The chapter is written, checked and reviewed** (2026-12-30), with nothing left open, and Codex has read it. One chapter, 14 verses; the text is `data/kjv/3-john.json`.
+- **The chapter is written, checked and reviewed** (2026-12-30), with nothing left open, and Codex has read it. One chapter, 14 verses; the text is `data/kjv/3-john.json`. The book went live on 2026-12-30 (author: “Now”, asked when the seven letters should go live).
 - **A one-chapter book has one page**, so the `intro`, `heroQuote`, `divisions` and `beloved` of `book.yaml` are not shown. Whatever the reader needs from them belongs in the chapter's `setting`.
 - **Its guide.** The Context link opens *The Roman World*, for its sections on households and on travel.
 

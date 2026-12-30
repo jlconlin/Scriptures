@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs james` prints what the repository shows; the history is `git log -- content/james`. What a script can't see:
 
-- **All five chapters are written, checked and reviewed** (2026-12-30), in one batch with nothing left open. Codex has read each one and all five side by side.
+- **All five chapters are written, checked and reviewed** (2026-12-30), in one batch with nothing left open. Codex has read each one and all five side by side. The book went live on 2026-12-30 (author: “Now”, asked when the seven letters should go live).
 - **The text.** `data/kjv/james.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
 - **Its guide** is the volume's *Paul's Journeys and Letters*, for the council at Jerusalem and Paul's last visit there, the two scenes in which Acts shows James leading. The guide does not discuss this letter.
 
@@ -202,7 +202,7 @@ Searched: `search-lds.mjs` for some eighteen of the letter's words and questions
 
 None chosen; proposed at the end.
 
-## Checks while the book is in preview
+## Checks after a change
 
 - `node scripts/check-kjv.mjs james`; `PREVIEW=1` build with no warnings; `check-chapter.mjs james <n>` for each chapter.
 - **One batch:** 1–5 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `JAM`), `source-spread.mjs james --quiet` and `check-content.mjs james --repeats`.

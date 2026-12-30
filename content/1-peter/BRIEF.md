@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs 1-peter` prints what the repository shows; the history is `git log -- content/1-peter`. What a script can't see:
 
-- **All five chapters are written, checked and reviewed** (2026-12-30), in one batch with nothing left open. Codex has read each one and all five side by side.
+- **All five chapters are written, checked and reviewed** (2026-12-30), in one batch with nothing left open. Codex has read each one and all five side by side. The book went live on 2026-12-30 (author: “Now”, asked when the seven letters should go live).
 - **The text** is `data/kjv/1-peter.json`, checked against the Gospel Library edition with `check-kjv.mjs`.
 - **Its guide** is the volume's *The Roman World* (`/new-testament/guides/the-roman-world/`). Its map labels all five provinces of [[1 Pet. 1:1]] and Rome, and it tells of Nero's persecution of the Christians in the city, so the Context link opens it for every chapter.
 

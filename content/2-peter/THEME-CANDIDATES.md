@@ -8,7 +8,7 @@ The page is `content/2-peter/themes/the-word-spoken-beforehand.md`. **Written on
 
 **What the research and the review changed.** The core is not wholly new: Duncan Heaster's commentary on 2 Peter already ties the letter's remembering to [[Luke 22:61]]; he is credited on the page, and the page makes no claim to be new. Luke says that Peter remembered the warning, not the prayer, so the page does not say that a remembered word rescued him; the Lord did. The letter does one of the things the Lord did for Peter, telling beforehand, and not all of them. Peter is not counted among the “us” of [[2 Pet. 3:9]], where the better Greek reading is “you”; the page turns on [[2 Pet. 3:15]]. President Kimball's “remember,” the 116 pages and [[Hel. 5:12]] were left out, and Alma's remembering ([[Alma 36:17–19]]) was added.
 
-**When 2 Peter goes live,** the notes on [[Luke 22:61]] and [[John 21:18]] can link to the page; until then a link from a live book would lead nowhere.
+**Not done:** the notes on [[Luke 22:61]] and [[John 21:18]] can link to the page now that 2 Peter is live.
 
 What follows is the candidate as the author read it, before any of that.
 
