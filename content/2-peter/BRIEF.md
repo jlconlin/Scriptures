@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs 2-peter` prints what the repository shows; the history is `git log -- content/2-peter`. What a script can't see:
 
-- **No chapter is written yet.** The three are one batch.
+- **All three chapters are written, checked and reviewed** (2026-12-30), in one batch with nothing left open. Codex has read each one and all three side by side.
 - **The text** is `data/kjv/2-peter.json`, checked against the Gospel Library edition with `check-kjv.mjs`.
 - **Its guide** is the volume's *The Roman World*, for Peter's death at Rome. The letter names no place, and no note says it was written there.
 
