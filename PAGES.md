@@ -25,6 +25,19 @@ A theme page connects chapters in a bigger arc and is the one place on the site 
 - **Few, not many** (2026-10-11). `THEME-CANDIDATES.md` is a short list of proposed arcs, about ten at most, proposed after the book is written; it is not a record of everything noticed. **A candidate is put to the author in seven parts** (2026-11-29), so that it is judged by reading it and not from an abstract: what the reader will know of Jesus Christ that they did not before (“This is the test that ranks a candidate”); the reader's question; the answer in two or three plain sentences; three to five scenes that can be told, in order, with what changes from the first to the last; where it reaches a disciple's life; who has made the connection before, as far as was searched, and what is new in it; and the paragraph the essay would open with. A word, image or kind of passage that merely recurs is not a candidate.
 - **The page links, it doesn't repeat.** Verse-level detail that is not part of the argument stays in the chapter notes, and the page points to them; what the argument needs, the page carries itself, so the essay can be read whole without following a link. When a chapter touches a theme that has a page, the chapter links to it.
 
+### On trial for Hebrews: a page that explains a known insight
+
+The author, 2026-12-29: “I don't want to copy everything that can be found elsewhere, but there might be some room to include the same kind of insights,” because the site is to be “my primary repository for reference and learning”; and then, “I want to try this for Hebrews.” Until the author has read one and decided, this holds for Hebrews only, on its own branch. Everywhere else “It says something new” stands.
+
+A Hebrews theme page may explain a connection that scholars or the Church have already made. “It says something new” and “Nothing is forced” do not rule it out; the rest of this section still applies, above all that the reader comes away knowing the Savior better. It must also pass four tests:
+
+- **It changes how several chapters read.** A point that belongs to one passage is a note.
+- **It brings together what is scattered:** several studies, scripture and the prophets. If one article already does the job, a note says it and links to the article.
+- **The Gospel Library, a teaching manual or another page of this site does not already do it.** Search the other books' theme pages as well as the chapter notes; where one covers part of the ground, link to it and don't argue it again.
+- **It says whose insight it is.** The explanation is in the site's own words and order, never one author's outline, each borrowed idea is credited where it is used, and nothing known is presented as the site's discovery. A connection the page adds of its own is marked in the ledger as always (instruction 4, below).
+
+Three such pages at most for the book, and none is written before the author chooses it. It is written, checked and reviewed as any theme page is; “Argue one insight” becomes “explain one insight,” and the reviewer does not fail it for being known.
+
 ## How a theme page is written
 
 **Six instructions, and no rules about form** (2026-10-26; the voice in instruction 2 is the one “How it reads” describes). The writer of a theme page is given these:
