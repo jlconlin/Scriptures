@@ -20,7 +20,7 @@ Proposed on 2026-12-29. Fable proposed two and was not certain that either was n
 
 ## Pages that explain a known insight (on trial; author, 2026-12-29: “Top four”)
 
-`PAGES.md`, “On trial for Hebrews.” Written one at a time, in this order. Each explains what others have already seen and says whose it is; what each covers is the coordinator's proposal, which the research may cut.
+`PAGES.md`, “On trial for Hebrews.” Researched, written and reviewed together (author, 2026-12-29: “do everything in parallel”). Each explains what others have already seen and says whose it is; what each covers is the coordinator's proposal, which the research may cut.
 
 1. **Faith** (3–4; 6:12; 10:38–12:2). What Hebrews means by faith, and why its list of the faithful ends in Jesus. It stays with what this letter says and is not a general lesson on faith. What became of the people of chapter 11 belongs to “Received Not the Promise”; link to it.
 2. **Melchizedek** (5–7). Why Christ is a priest after this order, and what that means for us.
