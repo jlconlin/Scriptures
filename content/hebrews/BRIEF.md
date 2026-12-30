@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs hebrews` prints what the repository shows; the history is `git log -- content/hebrews`. What a script can't see:
 
-- **All thirteen chapters are written, checked and reviewed** (2026-12-29). Codex has not read chapter 9, nor the thirteen side by side, so repeats between chapters are unchecked; the picture and the theme candidates wait for that.
+- **All thirteen chapters are written, checked and reviewed** (2026-12-29). Codex has read each one and all thirteen side by side, and its findings are settled.
 - **The text.** `data/kjv/hebrews.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ, after one spelling was added to `fetch-kjv.mjs`).
 - **Its guides** are the volume's *Paul's Journeys and Letters* (the authorship question in a table row) and *Temple and Synagogue* (the worship the letter argues from).
 
