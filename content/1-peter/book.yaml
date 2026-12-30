@@ -1,0 +1,55 @@
+name: 1 Peter
+slug: 1-peter
+status: preview
+order: 40
+abbr: 1-pet
+gospelLibrary: nt/1-pet
+# The Context link opens the volume guide whose map has the letter's five provinces and Rome (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-5, period: roman-world }
+eyebrow: The New Testament
+heroQuote:
+  text: '“But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people.”'
+  cite: '[[1 Pet. 2:9]]'
+description: A phrase-by-phrase companion to the First Epistle of Peter, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Peter tells suffering Saints who they are, and then how to live among people who may hurt them.
+home:
+  blurb: Peter’s letter of hope to Saints who suffer for their faith, with his witness that Christ preached to the spirits in prison.
+
+# Sources for the intro: the letter itself.
+intro: |
+  Peter writes to Christians scattered across five Roman provinces in what is now Turkey ([[1 Pet. 1:1]]). Their neighbors “speak against” them “as evildoers” ([[1 Pet. 2:12]]), and some of them are suffering for the name of Christ ([[1 Pet. 4:16]]). Peter calls it a “fiery trial,” and he doesn’t want them to think it strange ([[1 Pet. 4:12]]).
+
+  He begins by telling them who they are. They have been born again “unto a lively hope” ([[1 Pet. 1:3]]). They were redeemed “with the precious blood of Christ” ([[1 Pet. 1:19]]). They are living stones in God’s house, and a people of His own ([[1 Pet. 2:5]], [[1 Pet. 2:9]]). Then he shows them how to live when others treat them badly, and he keeps pointing to Jesus, who suffered first and left “an example, that ye should follow his steps” ([[1 Pet. 2:21]]). Along the way he says that Christ, after His death, “went and preached unto the spirits in prison” ([[1 Pet. 3:19]]). President Joseph F. Smith was pondering those words when he received the vision that is now [[D&C 138]].
+
+  This companion goes through all five chapters and tries to anticipate the questions a careful reader asks: *Did Peter write this himself? What is a “peculiar people”? Does Peter ask servants and wives to put up with cruelty? Who are the spirits in prison? How does baptism save us? Whose sins does charity cover? Why does he write from “Babylon”?*
+
+  For the provinces, the city of Rome and the troubles of the Christians there, see [The Roman World](/new-testament/guides/the-roman-world/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: onepetpeople
+    range: [1, 2]
+    name: A People of God
+    blurb: God has given the Saints new birth and a living hope. They are redeemed by the blood of Christ and built on Him as living stones.
+    color: '#2f6b6b'
+    darkColor: '#93cfcb'
+  - key: onepetsuffer
+    range: [3, 5]
+    name: If Ye Suffer for Righteousness’ Sake
+    blurb: How to live with those who may do harm. Christ suffered too, and He carried the gospel even to the dead. The chief Shepherd cares for His flock.
+    color: '#84502f'
+    darkColor: '#e0b08c'
+
+beloved:
+  - { chapter: 1, verse: 3, text: 'begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead' }
+  - { chapter: 1, verse: 8, text: 'Whom having not seen, ye love' }
+  - { chapter: 2, verse: 9, text: 'But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people' }
+  - { chapter: 2, verse: 24, text: 'by whose stripes ye were healed' }
+  - { chapter: 3, verse: 15, text: 'be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear' }
+  - { chapter: 3, verse: 19, text: 'By which also he went and preached unto the spirits in prison' }
+  - { chapter: 4, verse: 6, text: 'For for this cause was the gospel preached also to them that are dead' }
+  - { chapter: 4, verse: 16, text: 'Yet if any man suffer as a Christian, let him not be ashamed' }
+  - { chapter: 5, verse: 7, text: 'Casting all your care upon him; for he careth for you' }
+
+coreSources: []
