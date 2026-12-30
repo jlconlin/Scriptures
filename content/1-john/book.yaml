@@ -1,0 +1,63 @@
+name: 1 John
+slug: 1-john
+status: preview
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After 2 Peter (41); the volume a book is listed under comes from abbr.
+order: 42
+abbr: 1-jn             # [[1 Jn. 4:19]] links here
+gospelLibrary: nt/1-jn
+# No guide discusses John's letters. The Context link opens the volume guide on the cities, households and idols
+# their readers lived among (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-5, period: roman-world }
+eyebrow: The New Testament
+heroQuote:
+  text: '“Beloved, let us love one another: for love is of God.”'
+  cite: '[[1 Jn. 4:7]]'
+description: A phrase-by-phrase companion to the First Epistle of John, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: God is light and God is love, and those who are born of Him learn to live as His Son did.
+home:
+  blurb: John’s witness of the Savior he had seen and touched, written so that the Saints may know they have eternal life.
+
+# Sources for the intro: the letter itself.
+intro: |
+  Some people had left. They had belonged to the Church, and now they were teaching that Jesus was not the Christ and had not come in the flesh ([[1 Jn. 2:19]], 22; [[1 Jn. 4:3]]). John writes to the Saints who stayed. He begins with what he knows for himself: he has heard, seen and touched “the Word of life” ([[1 Jn. 1:1]]).
+
+  He writes so that they “may know” that they have eternal life ([[1 Jn. 5:13]]). He gives them three signs to look for, and he keeps coming back to them: they believe in the Son of God, they keep His commandments, and they love one another. Behind all three is what God did first: “We love him, because he first loved us” ([[1 Jn. 4:19]]).
+
+  This companion goes through all five chapters and tries to anticipate the questions a careful reader asks: *If those who are born of God do not sin, what about me? What is an antichrist? How can a commandment be both old and new? What does it mean that “we shall be like him”? Has no one ever seen God? What are the water and the blood? What is the “sin unto death”?*
+
+  The letter sounds like the Gospel of [John](/john/), and the two are best read together. For the cities and households its readers lived in, see [The Roman World](/new-testament/guides/the-roman-world/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: onejnlight
+    range: [1, 2]
+    name: Walking in the Light
+    blurb: God is light. Those who walk with Him confess their sins, trust their advocate, keep His commandments, and hold to what they heard from the beginning.
+    color: '#7d5f24'
+    darkColor: '#dcbf7f'
+  - key: onejnlove
+    range: [3, 4]
+    name: Children of God
+    blurb: The Father calls us His children, and one day we shall be like His Son. Until then the family likeness is love, because God is love.
+    color: '#7a4356'
+    darkColor: '#dda8b9'
+  - key: onejnwitness
+    range: [5, 5]
+    name: The Witness of the Son
+    blurb: Faith in the Son of God overcomes the world. The Spirit bears witness of Him, and whoever has the Son has life.
+    color: '#3a6472'
+    darkColor: '#9ac6d4'
+
+beloved:
+  - { chapter: 1, verse: 7, text: 'the blood of Jesus Christ his Son cleanseth us from all sin' }
+  - { chapter: 1, verse: 9, text: 'If we confess our sins, he is faithful and just to forgive us our sins' }
+  - { chapter: 2, verse: 1, text: 'we have an advocate with the Father, Jesus Christ the righteous' }
+  - { chapter: 3, verse: 2, text: 'when he shall appear, we shall be like him; for we shall see him as he is' }
+  - { chapter: 4, verse: 8, text: 'He that loveth not knoweth not God; for God is love' }
+  - { chapter: 4, verse: 18, text: 'There is no fear in love; but perfect love casteth out fear' }
+  - { chapter: 4, verse: 19, text: 'We love him, because he first loved us' }
+
+coreSources: []
