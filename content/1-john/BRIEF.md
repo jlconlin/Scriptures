@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs 1-john` prints what the repository shows; the history is `git log -- content/1-john`. What a script can't see:
 
-- **Nothing is written yet.** Five chapters, 105 verses.
+- **All five chapters are written, checked and reviewed** (2026-12-30), in one batch with nothing left open: 105 verses. Codex has read each one and all five side by side.
 - **The text** is `data/kjv/1-john.json`. [[1 Jn. 2:23]] has the word “[but]” in brackets, as the Church's edition does; keep the brackets when quoting that half of the verse.
 - **Its guide.** None of the volume's guides discusses John's letters. The Context link opens *The Roman World* (house churches, travellers, idols, Ephesus), the nearest help there is. *How the Gospels Came to Us* has the authorship and date of John's Gospel.
 
