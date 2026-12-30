@@ -155,5 +155,5 @@ As for the letters before it: the art director copies the Gospels' `look:` word 
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs ephesians`; `PREVIEW=1` build with no warnings; `check-chapter.mjs ephesians <n>` for each chapter.
-- **One batch:** 1–6 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `EP`), `sole-commentary.mjs ephesians 1 2 3 4 5 6 --quiet` and `check-content.mjs ephesians --repeats`.
+- **One batch:** 1–6 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `EP`), `source-spread.mjs ephesians 1 2 3 4 5 6 --quiet` and `check-content.mjs ephesians --repeats`.
 - Look for these across chapters: the same `when`; who the letter was for told once; *mystery* explained once, in 3; the temple barrier once, in 2; grace as Romans says it; submission governed by 5:21; nothing that reads as a judgment on Jews.

@@ -128,5 +128,5 @@ As for the letters before it: the art director copies the Gospels' `look:` word 
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs philippians`; `PREVIEW=1` build with no warnings; `check-chapter.mjs philippians <n>` for each chapter.
-- **One batch:** 1–4 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `PP`), `sole-commentary.mjs philippians 1 2 3 4 --quiet` and `check-content.mjs philippians --repeats`.
+- **One batch:** 1–4 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `PP`), `source-spread.mjs philippians 1 2 3 4 --quiet` and `check-content.mjs philippians --repeats`.
 - Look for these across chapters: the same `when`; the founding of the church told once; the gift and Epaphroditus told once each; nothing at 3:2–8 that reads as a judgment on Jews; joy not remarked on in every section.

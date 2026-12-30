@@ -152,5 +152,5 @@ As for Acts, Romans and 1 Corinthians: the art director copies the Gospels' `loo
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs 2-corinthians`; `PREVIEW=1` build with no warnings; `check-chapter.mjs 2-corinthians <n>` for each chapter.
-- **One batch:** 1–13 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `D`), `sole-commentary.mjs 2-corinthians <chapters> --quiet` and `check-content.mjs 2-corinthians --repeats`.
+- **One batch:** 1–13 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `D`), `source-spread.mjs 2-corinthians <chapters> --quiet` and `check-content.mjs 2-corinthians --repeats`.
 - Look for these across chapters: the story of the visits told once, in chapter 1; the same `when`; the opponents described alike in 3, 10, 11 and 12; the collection's history told once, in 8; the irony heard in 11 and 12.

@@ -147,5 +147,5 @@ No theme page (author, 2026-12-29: “No themes”). The one shown was shared wi
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs 1-timothy`; `PREVIEW=1` build with no warnings; `check-chapter.mjs 1-timothy <n>` for each chapter.
-- **One batch:** 1–6 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `1TI`), `sole-commentary.mjs 1-timothy 1 2 3 4 5 6 --quiet` and `check-content.mjs 1-timothy --repeats`.
+- **One batch:** 1–6 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `1TI`), `source-spread.mjs 1-timothy 1 2 3 4 5 6 --quiet` and `check-content.mjs 1-timothy --repeats`.
 - Look for these across chapters: the same `when`; authorship raised once; bishop and elder described the same way in 3 and 5; 2:9–15 in agreement with 1 Corinthians and Ephesians; no church named at 4:1–3; “God our Saviour” explained once.

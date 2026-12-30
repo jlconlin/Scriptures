@@ -101,4 +101,4 @@ No theme page: the letter is one chapter, and a theme page follows an idea acros
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs philemon`; `PREVIEW=1` build with no warnings; `check-chapter.mjs philemon 1`.
-- **One batch of one chapter,** with `lastBatch: true`. Then `batch-finish.mjs` (prefix `PHM`) and `sole-commentary.mjs philemon 1 --quiet`.
+- **One batch of one chapter,** with `lastBatch: true`. Then `batch-finish.mjs` (prefix `PHM`) and `source-spread.mjs philemon 1 --quiet`.

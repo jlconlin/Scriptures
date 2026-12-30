@@ -142,5 +142,5 @@ Approved (author, 2026-12-29: “The open gate”): `visual.yaml`. The first can
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs 1-thessalonians`; `PREVIEW=1` build with no warnings; `check-chapter.mjs 1-thessalonians <n>` for each chapter.
-- **One batch:** 1–5 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `1TH`), `sole-commentary.mjs 1-thessalonians 1 2 3 4 5 --quiet` and `check-content.mjs 1-thessalonians --repeats`.
+- **One batch:** 1–5 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `1TH`), `source-spread.mjs 1-thessalonians 1 2 3 4 5 --quiet` and `check-content.mjs 1-thessalonians --repeats`.
 - Look for these across chapters: the same `when`; the flight from Thessalonica told once; the Second Coming in five `christ` sections that don't repeat one another; 2:14–16 with nothing that reads as a judgment on Jews; 4:13–18 still a comfort.

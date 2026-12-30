@@ -170,5 +170,5 @@ As for Acts and Romans: the art director copies the Gospels' `look:` word for wo
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs 1-corinthians`; `PREVIEW=1` build with no warnings; `check-chapter.mjs 1-corinthians <n>` for each chapter.
-- **Two batches:** 1–10, then 11–16 with `lastBatch: true`. After each: `batch-finish.mjs` (prefix `C`), then `sole-commentary.mjs 1-corinthians <chapters> --quiet` and `check-content.mjs 1-corinthians --repeats`.
+- **Two batches:** 1–10, then 11–16 with `lastBatch: true`. After each: `batch-finish.mjs` (prefix `C`), then `source-spread.mjs 1-corinthians <chapters> --quiet` and `check-content.mjs 1-corinthians --repeats`.
 - Look for these across chapters: each shared thing explained once, where the table says; the same `when`; the slogans treated alike in 6, 7, 8 and 10; women in worship said the same way in 11 and 14; the JST quoted alike wherever it appears.
