@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs james` prints what the repository shows; the history is `git log -- content/james`. What a script can't see:
 
-- **No chapter is written yet** (2026-12-30).
+- **All five chapters are written, checked and reviewed** (2026-12-30), in one batch with nothing left open. Codex has read each one and all five side by side.
 - **The text.** `data/kjv/james.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ).
 - **Its guide** is the volume's *Paul's Journeys and Letters*, for the council at Jerusalem and Paul's last visit there, the two scenes in which Acts shows James leading. The guide does not discuss this letter.
 
