@@ -6,6 +6,17 @@ Proposed on 2026-12-29. Fable proposed two and was not certain that either was n
 
 ### 1. Received Not the Promise
 
+**Written 2026-12-29** (`content/hebrews/themes/received-not-the-promise.md`, `review: unread`). What the research and review changed from the proposal below:
+
+- [[Heb. 2:14–15]] is dropped: its “bondage” is the fear of the living, and that of [[D&C 138:50]] is the spirits' separation from their bodies.
+- “Finisher” is only a support: the title is about faith first.
+- The spirits of D&C 138 were not yet “made perfect”; the page rests on what the Lord gave them, “power to come forth, after his resurrection” ([[D&C 138:51]]).
+- The letter does not name the spirits of 12:23, so the page does not say they are the people of chapter 11. Their ending comes from [[D&C 133:54–55]], and the page does not say that Abraham rose with Christ, since the verse does not plainly say it.
+- Moses is not listed among the dead, because he was translated (Bible Dictionary, “Moses”).
+- Still not found in what was searched: a source that sets D&C 138 beside 11:39–40 or 12:22–24. BYU Studies and *Interpreter* were searched by title and on the web, not in full text.
+
+The proposal as chosen:
+
 - **What the reader will know of Jesus Christ:** His one offering reaches back to everyone who died trusting God, and He went to them; no one who died in faith is left holding a promise that was not kept.
 - **The reader's question:** chapter 11 says the faithful all died and “received not the promise.” Did they ever get it?
 - **The answer:** yes. One chapter later they are “the spirits of just men made perfect,” in the city Abraham had looked for. Between the two verses the letter names Jesus, “the author and finisher of our faith.” Latter-day revelation shows Him coming to them.

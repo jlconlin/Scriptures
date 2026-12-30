@@ -205,7 +205,7 @@ Searched: `search-lds.mjs` for some forty of the letter's words and questions; `
 
 ## Theme candidates
 
-One chosen (2026-12-29), “Received Not the Promise”: see `THEME-CANDIDATES.md`.
+One chosen and written (2026-12-29), “Received Not the Promise”: see `THEME-CANDIDATES.md`.
 
 ## Checks while the book is in preview
 
