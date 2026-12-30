@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs jude` prints what the repository shows; the history is `git log -- content/jude`. What a script can't see:
 
-- **The chapter is not written yet.** One chapter, 25 verses, one batch.
+- **The chapter is written, checked and reviewed** (2026-12-30), with nothing left open: one chapter, 25 verses. Codex has read it.
 - **The text** is `data/kjv/jude.json`, checked against the Gospel Library edition with `check-kjv.mjs`.
 - **It has no Context link** (`noPeriod`): the letter names no place, its readers and date are unknown, and a map would suggest more than anyone knows.
 - **One-chapter book.** The chapter is served at `/jude/`, where `intro`, `heroQuote`, `divisions` and `beloved` from `book.yaml` don't show. So `setting` must carry what the introduction says: who Jude was, why he wrote, and what the letter does. It may run to about 250 words.
