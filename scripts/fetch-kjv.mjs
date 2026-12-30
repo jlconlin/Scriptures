@@ -486,6 +486,15 @@ const LDS_SPELLINGS = [
 // Spellings that differ between books of the Gospel Library edition, applied after LDS_SPELLINGS
 // (Isaiah has “Rabshakeh” and “Esar-haddon” where 2 Kings has “Rab-shakeh” and “Esarhaddon”).
 const BOOK_SPELLINGS = {
+  '1-peter': [
+    [/a cloke of maliciousness/g, 'a cloak of maliciousness'], // 2:16
+    [/\bstedfast\b/g, 'steadfast'], // 5:9
+  ],
+  '2-peter': [
+    [/riot in the daytime/g, 'riot in the day time'], // 2:13
+    [/\bstedfastness\b/g, 'steadfastness'], // 3:17
+  ],
+  '1-john': [[/hath not the Father: he that/g, 'hath not the Father: [but] he that']], // 2:23
   '1-timothy': [[/\bHymenaeus\b/g, 'Hymenæus']], // 1:20
   '2-timothy': [
     [/\bHymenaeus\b/g, 'Hymenæus'], // 2:17
