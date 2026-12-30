@@ -128,5 +128,5 @@ No theme page (author, 2026-12-29: “No themes”). The one shown was “The Ju
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs 2-timothy`; `PREVIEW=1` build with no warnings; `check-chapter.mjs 2-timothy <n>` for each chapter.
-- **One batch:** 1–4 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `2TI`), `sole-commentary.mjs 2-timothy 1 2 3 4 --quiet` and `check-content.mjs 2-timothy --repeats`.
+- **One batch:** 1–4 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `2TI`), `source-spread.mjs 2-timothy 1 2 3 4 --quiet` and `check-content.mjs 2-timothy --repeats`.
 - Look for these across chapters: the same `when`; Paul's imprisonment told once; Lois and Eunice explained once; the last days read both ways; no church named at 3:5; 3:16 with nothing said against anyone's Bible.

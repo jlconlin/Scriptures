@@ -166,5 +166,5 @@ As for Acts, Romans and the Corinthian letters: the art director copies the Gosp
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs galatians`; `PREVIEW=1` build with no warnings; `check-chapter.mjs galatians <n>` for each chapter.
-- **One batch:** 1–6 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `GA`), `sole-commentary.mjs galatians 1 2 3 4 5 6 --quiet` and `check-content.mjs galatians --repeats`.
+- **One batch:** 1–6 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `GA`), `source-spread.mjs galatians 1 2 3 4 5 6 --quiet` and `check-content.mjs galatians --repeats`.
 - Look for these across chapters: the story told once, in chapter 1; the same `when`; the other teachers named alike; justification said the same way in 2, 3 and 5, and as Romans says it; Abraham explained once; Hagar and Ishmael spoken of with respect; nothing that reads as a judgment on Jews.

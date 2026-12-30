@@ -115,5 +115,5 @@ No theme page (author, 2026-12-29: “No themes”). The one shown was “A Peop
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs titus`; `PREVIEW=1` build with no warnings; `check-chapter.mjs titus <n>` for each chapter.
-- **One batch:** 1–3 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `TIT`), `sole-commentary.mjs titus 1 2 3 --quiet` and `check-content.mjs titus --repeats`.
+- **One batch:** 1–3 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `TIT`), `source-spread.mjs titus 1 2 3 --quiet` and `check-content.mjs titus --repeats`.
 - Look for these across chapters: the same `when`; elder and bishop as 1 Timothy 3 has them; 1:12 neither defended nor enlarged on; grace and works held together the same way in 2 and 3.

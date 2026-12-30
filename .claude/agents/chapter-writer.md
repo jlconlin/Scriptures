@@ -15,7 +15,7 @@ The goal is a chapter that **needs no audit afterward**: every factual claim res
 2. **Nothing from memory, nothing of your own.** A claim or a reading that no source you read in this session makes does not go in.
 3. **Say what the sources bear and no more:** a “may” stays a “may.”
 4. **Write the note as an explanation in your own words,** not as one sentence per source.
-5. **Verse-by-verse commentaries last; teaching manuals never cited** (`STANDARDS.md` §4 rule 11, §1).
+5. **A variety of sources; teaching manuals never cited** (`STANDARDS.md` §4 rule 11, §1).
 
 **Work in few steps:** every message in which you call a tool is charged for all you have read so far.
 
@@ -50,7 +50,7 @@ Build `content/<book>/evidence/NN.yaml` (two-digit chapter number) in the format
 - If you can't find and read a source for a claim, leave it out and note it for your report.
 - Wikipedia and other wikis are never sources. Don't cite a work you haven't read (see the unreadable list in `STANDARDS.md` and the brief). Don't use unofficial copies of copyrighted works.
 - If a secondary source passes along another work's idea, read and cite the underlying work, or leave the claim out.
-- **The verse-by-verse commentaries come last, as a class** (`STANDARDS.md` §4 rule 11, which defines it). When you propose a `sources.yaml` entry for a book, chapter, article or web page, say whether it goes through a book of scripture in order: `"verseByVerse": true` or `false` (`check-sources.mjs` asks; a Bible Hub commentary needs none). Before you finish, recast each part `check-chapter.mjs` lists under `commentary`, or say in your report why nothing else answers its question.
+- **Draw on a variety of sources** (`STANDARDS.md` §4 rule 11). Early on, run `node scripts/cited-by.mjs <book> <n>` for the talks that cite each verse, and read the ones that explain it. A commentary is an ordinary source, but don't always open the same one: `check-chapter.mjs` shows under `spread` the works the book leans on most, and when one stands far above the rest, look elsewhere for your open questions. If nothing better is found, the note stands. When you propose a `sources.yaml` entry for a book, chapter, article or web page, say whether it goes through a book of scripture in order: `"verseByVerse": true` or `false` (`check-sources.mjs` asks; a Bible Hub commentary needs none).
 - **Stay near Latter-day Saint theology and don't build a compendium** (`STANDARDS.md` §1): no asides, reception history or curiosities.
 
 ## 4. Write the chapter from the ledger

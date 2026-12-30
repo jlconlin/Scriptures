@@ -119,5 +119,5 @@ Approved (author, 2026-12-29: “Approve the picture”): `visual.yaml`. The fir
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs 2-thessalonians`; `PREVIEW=1` build with no warnings; `check-chapter.mjs 2-thessalonians <n>` for each chapter.
-- **One batch:** 1–3 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `2TH`), `sole-commentary.mjs 2-thessalonians 1 2 3 --quiet` and `check-content.mjs 2-thessalonians --repeats`.
+- **One batch:** 1–3 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `2TH`), `source-spread.mjs 2-thessalonians 1 2 3 --quiet` and `check-content.mjs 2-thessalonians --repeats`.
 - Look for these across chapters: the same `when`; the Apostasy explained once, in 2; no church named or blamed; the man of sin given one reading; 3:10 not turned against the poor.

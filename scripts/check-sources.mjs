@@ -6,7 +6,7 @@
 // title (a missing entry still returns a page, headed only “Bible Dictionary”); a wiki or popular-history host; a PDF with no
 // text layer; a title that shares no significant word with the page's title or first heading (a page with no title of its own:
 // with its first paragraphs). An author whose surname is not on the page is noted, not flagged: not every page names it.
-// A proposed book, chapter, article or web page without "verseByVerse": true or false is flagged (sole-commentary.mjs reads it;
+// A proposed book, chapter, article or web page without "verseByVerse": true or false is flagged (source-spread.mjs reads it;
 // a Bible Hub commentary needs none: its address says it).
 // Exit code 1 if anything is flagged. Reading the pages still has to be done by the one who cites them.
 // Usage: node scripts/check-sources.mjs <book> <chapter numbers...>   the entries in .cache/batch/<book>/proposed/NN.yaml
@@ -61,7 +61,7 @@ for (const { key, entry, from } of todo) {
   if (!entry) { console.log('  ⚑ not in sources.yaml'); flagged++; continue; }
   console.log(`  entry: ${clean(entry.title)}${entry.author ? ` | ${clean(entry.author)}` : ''}${entry.pub ? ` | ${clean(entry.pub)}` : ''}`);
   // A proposed book, chapter, article or web page says whether it goes through a book of scripture verse by verse
-  // (scripts/sole-commentary.mjs), so the class is known when the work first enters the site, not found by name later.
+  // (scripts/source-spread.mjs), so the class is known when the work first enters the site, not found by name later.
   if (from.includes('proposed') && /^(?:book|chapter|article|web)$/.test(entry.type ?? '') && typeof entry.verseByVerse !== 'boolean' && !/biblehub\.com\/commentaries\//.test(entry.url ?? '')) {
     console.log('  ⚑ say whether this work goes through a book of scripture verse by verse, as a commentary does: add "verseByVerse":true or "verseByVerse":false');
     flagged++;

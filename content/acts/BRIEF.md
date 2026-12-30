@@ -119,7 +119,7 @@ One chosen (author, 2026-12-27), “The prison He did not open,” is written (`
 ## Checks
 
 - `node scripts/check-kjv.mjs acts`; `PREVIEW=1` build with no warnings; `check-chapter.mjs acts <n>` for each chapter.
-- After each batch: `batch-finish.mjs`, then `sole-commentary.mjs acts <chapters> --quiet` and `check-content.mjs acts --repeats`.
+- After each batch: `batch-finish.mjs`, then `source-spread.mjs acts <chapters> --quiet` and `check-content.mjs acts --repeats`.
 - Look for these across chapters: the three vision accounts explained once each and agreeing (9, 22, 26); Cornelius told in 10, retold in 11 and 15; “the Jews” used of a people; dates agreeing with the convention above; Saul/Paul.
 - Matthew 27 (Judas), Luke 24 and Mark 16 (the Ascension), Joel 2, Isaiah 53, Amos 9 and Psalms 2, 16 and 110 already have notes: Acts agrees with them and links.
 

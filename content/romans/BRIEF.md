@@ -160,6 +160,6 @@ The New Testament does not use the Old Testament's house style (`content/volumes
 ## Checks
 
 - `node scripts/check-kjv.mjs romans`; `PREVIEW=1` build with no warnings; `check-chapter.mjs romans <n>` for each chapter.
-- After the batch: `batch-finish.mjs`, then `sole-commentary.mjs romans --quiet` and `check-content.mjs romans --repeats`.
+- After the batch: `batch-finish.mjs`, then `source-spread.mjs romans --quiet` and `check-content.mjs romans --repeats`.
 - Look for these across chapters: each shared word explained once, where the table says; faith and works said the same way in 2, 3, 4, 6 and 10; election the same in 8, 9 and 11; “the Jews” never used of a people under judgment; the JST quoted alike wherever it appears; one `when`.
 - Genesis 15 and 25, Exodus 4, 9 and 33, Deuteronomy 30 and 32, Isaiah 28 and 59, Jeremiah 18, Hosea 1–2 and Habakkuk 2 have notes that already speak of Romans: this book agrees with them and links.

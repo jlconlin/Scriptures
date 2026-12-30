@@ -141,5 +141,5 @@ As for the letters before it: the art director copies the Gospels' `look:` word 
 ## Checks while the book is in preview
 
 - `node scripts/check-kjv.mjs colossians`; `PREVIEW=1` build with no warnings; `check-chapter.mjs colossians <n>` for each chapter.
-- **One batch:** 1–4 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `CO`), `sole-commentary.mjs colossians 1 2 3 4 --quiet` and `check-content.mjs colossians --repeats`.
+- **One batch:** 1–4 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `CO`), `source-spread.mjs colossians 1 2 3 4 --quiet` and `check-content.mjs colossians --repeats`.
 - Look for these across chapters: the same `when`; the false teaching told once, in 2; *firstborn* explained once; Ephesians linked and not repeated; *ordinances* at 2:14 not left to be misread; nothing that reads as a judgment on Jews.
