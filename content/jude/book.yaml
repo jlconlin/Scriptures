@@ -1,0 +1,44 @@
+name: Jude
+slug: jude
+status: preview
+order: 45
+abbr: jude
+gospelLibrary: nt/jude
+# No Context link: the letter names no place, and its date and readers are unknown (BRIEF.md, “State of the book”).
+noPeriod:
+  - { chapters: 1, why: Jude names no place and cannot be dated }
+eyebrow: The New Testament
+heroQuote:
+  text: '“Earnestly contend for the faith which was once delivered unto the saints.”'
+  cite: '[[Jude 1:3]]'
+description: A phrase-by-phrase companion to the Epistle of Jude, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Jude warns the Saints of men who have crept in among them, and trusts them to God, who can keep them from falling.
+home:
+  blurb: A short, urgent letter from the brother of James, asking the Saints to contend for the faith and to have compassion.
+
+# Sources for the intro: the letter itself. A one-chapter book does not show this; the chapter's setting carries it.
+intro: |
+  Jude calls himself “the servant of Jesus Christ, and brother of James” ([[Jude 1:1]]). He had meant to write about “the common salvation.” Instead he has to ask the Saints to “earnestly contend for the faith which was once delivered unto the saints,” because certain men have “crept in unawares” ([[Jude 1:3]]–4).
+
+  He answers those men with a rush of examples: Israel in the wilderness, angels who fell, Sodom, Cain, Balaam and Core, and a prophecy of Enoch. Then he turns back to the Saints. They are to build up their faith, pray, and keep themselves “in the love of God,” and to have compassion on others ([[Jude 1:20]]–22). God is “able to keep you from falling” ([[Jude 1:24]]).
+
+  This companion goes through the letter’s one chapter and tries to anticipate the questions a careful reader asks: *Who was Jude? Which angels left their first estate? Why did Michael and the devil dispute about the body of Moses? Where did Jude find a prophecy of Enoch?*
+
+  Much of the letter is also in [[2 Pet. 2]].
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: judecontend
+    range: [1, 1]
+    name: Contend for the Faith
+    blurb: Certain men have crept in and turned grace into license. Jude calls the Saints to hold to the faith, to show mercy, and to trust God to keep them.
+    color: '#34557a'
+    darkColor: '#a0c0e2'
+
+beloved:
+  - { chapter: 1, verse: 3, text: 'earnestly contend for the faith which was once delivered unto the saints' }
+  - { chapter: 1, verse: 21, text: 'Keep yourselves in the love of God' }
+  - { chapter: 1, verse: 22, text: 'And of some have compassion, making a difference' }
+  - { chapter: 1, verse: 24, text: 'Now unto him that is able to keep you from falling' }
+
+coreSources: []
