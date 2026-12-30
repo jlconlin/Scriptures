@@ -174,7 +174,7 @@ Changes in chapters 1 and 3; none in 2. Chapter 3's are the most useful in the t
 
 ## Theme candidates
 
-None chosen; proposed at the end, after the three chapters are reviewed. Read 1 Peter, 2 Peter and Jude together for them.
+The author chose one, *The Word Spoken Beforehand* (2026-12-30); it is in `THEME-CANDIDATES.md` in this folder.
 
 ## Checks
 
