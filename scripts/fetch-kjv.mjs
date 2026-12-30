@@ -496,6 +496,7 @@ const BOOK_SPELLINGS = {
     [/which in Judaea are/g, 'which in Judæa are'], // 2:14
   ],
   colossians: [[/\bstedfastness\b/g, 'steadfastness']], // 2:5
+  hebrews: [[/\bstedfast\b/g, 'steadfast']], // 2:2; 3:14; 6:19
   philippians: [[/of Caesar(['’])s household/g, 'of Cæsar$1s household']], // 4:22
   ephesians: [[/and mother; which is the first commandment with promise;/g, 'and mother; (which is the first commandment with promise;)']], // 6:2
   galatians: [[/churches of Judaea/g, 'churches of Judæa']], // 1:22

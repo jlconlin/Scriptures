@@ -1,0 +1,62 @@
+name: Hebrews
+slug: hebrews
+status: preview
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After Philemon (37); the volume a book is listed under comes from abbr.
+order: 38
+abbr: heb              # [[Heb. 4:16]] links here
+gospelLibrary: nt/heb
+# The Context link opens the volume guide that discusses who wrote Hebrews (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-13, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need.”'
+  cite: '[[Heb. 4:16]]'
+description: A phrase-by-phrase companion to the Epistle to the Hebrews, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: The Son who became our brother is the high priest who opens the way to God, and His people walk that way by faith.
+home:
+  blurb: Jesus Christ as the great high priest, whose own blood opens the way into God’s presence, and the faith that follows Him there.
+
+# Sources for the intro: the letter itself.
+intro: |
+  The first readers of this letter had once suffered for their faith and “took joyfully the spoiling of your goods” ([[Heb. 10:34]]). Now they were tired. Some had stopped meeting with the Saints ([[Heb. 10:25]]), and the writer was afraid that others would drift away altogether ([[Heb. 2:1]]; [[Heb. 3:12]]).
+
+  His answer is to show them Jesus Christ. The Son of God is greater than the angels and greater than Moses, and yet He took “flesh and blood” so that He could call us brethren ([[Heb. 2:11]]–14). He is the high priest to whom the whole tabernacle pointed: the priest, the offering, and the way through the veil. Because He has gone in, His people may “come boldly” ([[Heb. 4:16]]). Most of the letter explains the Old Testament, and it reads best with [Leviticus](/leviticus/) and [Psalms](/psalms/) close by.
+
+  This companion goes through all thirteen chapters and tries to anticipate the questions a careful reader asks: *Did Paul write this? Why compare Jesus with angels? Who was Melchizedek, and how could he be “without father, without mother”? How could the Son of God be “made perfect”? Is there really no way back for those who fall away? What does it mean to enter God’s rest?*
+
+  For where the letter fits among the others, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/), and for the worship it describes, see [Temple and Synagogue](/new-testament/guides/temple-and-synagogue/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: hebson
+    range: [1, 4]
+    name: The Son and His Brethren
+    blurb: God has spoken by His Son, who is greater than angels and Moses and who became like us. Israel in the wilderness is the warning, and God’s rest is still open.
+    color: '#3d5f7d'
+    darkColor: '#9fc3e0'
+  - key: hebpriest
+    range: [5, 10]
+    name: The Great High Priest
+    blurb: Christ is a priest for ever after the order of Melchizedek. He offers Himself once, brings the new covenant, and opens the way through the veil.
+    color: '#7a3f46'
+    darkColor: '#dfa3aa'
+  - key: hebfaith
+    range: [11, 13]
+    name: Running with Patience
+    blurb: The faithful of old looked for a better country. With them as witnesses, the Saints run their own race, looking to Jesus.
+    color: '#5b6b35'
+    darkColor: '#bccb90'
+
+beloved:
+  - { chapter: 1, verse: 3, text: 'the brightness of his glory, and the express image of his person' }
+  - { chapter: 4, verse: 15, text: 'in all points tempted like as we are, yet without sin' }
+  - { chapter: 4, verse: 16, text: 'Let us therefore come boldly unto the throne of grace' }
+  - { chapter: 5, verse: 8, text: 'Though he were a Son, yet learned he obedience by the things which he suffered' }
+  - { chapter: 11, verse: 1, text: 'Now faith is the substance of things hoped for, the evidence of things not seen' }
+  - { chapter: 12, verse: 2, text: 'Looking unto Jesus the author and finisher of our faith' }
+  - { chapter: 13, verse: 8, text: 'Jesus Christ the same yesterday, and to day, and for ever' }
+
+coreSources: []
