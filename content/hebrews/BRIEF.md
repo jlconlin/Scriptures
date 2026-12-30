@@ -10,7 +10,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 `node scripts/status.mjs hebrews` prints what the repository shows; the history is `git log -- content/hebrews`. What a script can't see:
 
-- **All thirteen chapters are written, checked and reviewed** (2026-12-29). Codex has read each one and all thirteen side by side, and its findings are settled.
+- **All thirteen chapters are written, checked and reviewed** (2026-12-29). Codex has read each one and all thirteen side by side, and its findings are settled. The book went live on 2026-12-29 (author: “merge Hebrews to main and go live when it's done”).
 - **The text.** `data/kjv/hebrews.json` matches the Gospel Library edition (`check-kjv.mjs`: 0 verses differ, after one spelling was added to `fetch-kjv.mjs`).
 - **Its guides** are the volume's *Paul's Journeys and Letters* (the authorship question in a table row) and *Temple and Synagogue* (the worship the letter argues from).
 
@@ -207,7 +207,7 @@ Searched: `search-lds.mjs` for some forty of the letter's words and questions; `
 
 One chosen and written (2026-12-29), “Received Not the Promise”: see `THEME-CANDIDATES.md`.
 
-## Checks while the book is in preview
+## Checks after a change
 
 - `node scripts/check-kjv.mjs hebrews`; `PREVIEW=1` build with no warnings; `check-chapter.mjs hebrews <n>` for each chapter.
 - **One batch:** 1–13 with `lastBatch: true`. Then `batch-finish.mjs` (prefix `HEB`), `source-spread.mjs hebrews --quiet` and `check-content.mjs hebrews --repeats`.
