@@ -17,3 +17,14 @@ Proposed on 2026-12-29. Fable proposed two and was not certain that either was n
 ## Set aside
 
 “He Is Faithful That Promised” (2:14–18 to 13:5–6): its thesis is common in Protestant preaching and only the arrangement was new. The other arcs tested and dropped are named in the two lists.
+
+## Pages that explain a known insight (on trial; author, 2026-12-29: “Top four”)
+
+`PAGES.md`, “On trial for Hebrews.” Written one at a time, in this order. Each explains what others have already seen and says whose it is; what each covers is the coordinator's proposal, which the research may cut.
+
+1. **Faith** (3–4; 6:12; 10:38–12:2). What Hebrews means by faith, and why its list of the faithful ends in Jesus. It stays with what this letter says and is not a general lesson on faith. What became of the people of chapter 11 belongs to “Received Not the Promise”; link to it.
+2. **Melchizedek** (5–7). Why Christ is a priest after this order, and what that means for us.
+3. **Made perfect** (2:10; 5:9; 7:19, 28; 9:9; 10:1, 14; 11:40; 12:23). How the sinless Son could be made perfect, and how He makes us so.
+4. **The new covenant** (7:22; 8–10; 12:24; 13:20). What was wrong with the first, and what Christ's changes in us.
+
+Considered and not chosen: the warnings and the assurances; once for all; God's rest; seated and still pleading. Left to pages that exist: the veil (Leviticus, *Them That Come Nigh Me*), “without the gate” (Leviticus, *I Will Be Sanctified*), the city to come (“Received Not the Promise”).

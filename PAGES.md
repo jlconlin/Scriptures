@@ -36,7 +36,7 @@ A Hebrews theme page may explain a connection that scholars or the Church have a
 - **The Gospel Library, a teaching manual or another page of this site does not already do it.** Search the other books' theme pages as well as the chapter notes; where one covers part of the ground, link to it and don't argue it again.
 - **It says whose insight it is.** The explanation is in the site's own words and order, never one author's outline, each borrowed idea is credited where it is used, and nothing known is presented as the site's discovery. A connection the page adds of its own is marked in the ledger as always (instruction 4, below).
 
-Three such pages at most for the book, and none is written before the author chooses it. It is written, checked and reviewed as any theme page is; “Argue one insight” becomes “explain one insight,” and the reviewer does not fail it for being known.
+Few, not many: the author chose four for Hebrews (2026-12-29, `content/hebrews/THEME-CANDIDATES.md`), written one at a time, and none is written before the author chooses it. It is written, checked and reviewed as any theme page is; “Argue one insight” becomes “explain one insight,” and the reviewer does not fail it for being known.
 
 ## How a theme page is written
 
