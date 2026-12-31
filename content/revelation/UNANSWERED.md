@@ -24,3 +24,13 @@ Questions a reader would ask that no source read answered, by chapter: a list fo
 - **9:** 9:1: Which angel receives the key in the Joseph Smith Translation?; 9:19: What do the horses' tails, like serpents with heads, signify?; 9:8: Why do the locusts have hair like women's hair?.
 - **10:** 10:9: why D&C 77:14 calls the little book “an ordinance”; 10:4: why John was told not to write what the thunders said.
 - **11:** 11:13: why a tenth of the city and seven thousand people (the sources only guess); 11:1: who gives John the reed.
+- **12:** 12:15-16: what the flood and the earth that swallowed it stand for. No revelation explains it, and the note says so.
+- **13:** 13:3: which event the wounded and healed head refers to; 13:7: why God allows the beast to overcome the Saints; 13:11: what the two horns signify beyond the likeness to a lamb; 13:15: whether the image speaks literally; 13:18: what the number 666 means.
+- **14:** 14:18: who is the angel with power over fire, and why does he come from the altar?; 14:13: what exactly does "from henceforth" mean? (partly answered; readers differ).
+- **15:** 15:7: which of the four beasts gives the angels the bowls, and why one of them does.
+- **16:** 16:12: who the kings of the east are; no source read says; 16:2: whether each plague is literal; not revealed, and the note says so.
+- **17:** 17:10: Who are the seven kings, and which is the one that 'is'?; 17:12: Who are the ten kings?; 17:6: Why was John so astonished? He gives no reason; 17:17: How does God's putting it in the kings' hearts fit with their own choice?.
+- **18:** 18:4: whose voice speaks from heaven. The sources differ or decline to say, and the note says that John doesn't tell us.
+- **20:** 20:1: Who is the angel with the key? John doesn't say; Michael is given only as possible; 20:3: Why does God purpose to loose Satan, beyond what D&C 29:22 and 88:111 say?; 20:8: Who are the people who join Gog and Magog after a thousand years of peace?.
+- **21:** 21:21: why each gate is a single pearl (from the writer's report; the sources read only moralize); 21:24: how the kings and nations come to be there after chapters 19 and 20 (answered only in part; John does not explain it).
+- **22:** Which of the lines after verse 5 the Lord speaks in person and which the angel speaks for Him (22:6-20): the sources differ, and the note on 22:9 says it is hard to tell.
