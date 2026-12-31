@@ -1,0 +1,24 @@
+# The map of Revelation's guide The Seven Churches and Rome (scripts/map.mjs; DEVELOPMENT.md, “Maps”).
+# Patmos and the seven cities of Rev. 1:11. The line joins the cities in the order the Lord names them; it is not a
+# road any source records, and the guide's caption says so.
+title: Patmos and the seven churches of Asia
+box: [25.7, 36.9, 30.0, 39.75]   # west, south, east, north
+width: 820
+riverRank: 8
+key: [500, 625]
+routes:
+  - { name: 'The order of the letters (Rev. 1:11)', class: m-route-1, via: [Ephesus, Smyrna, Pergamos, Thyatira, Sardis, Philadelphia, Laodicea] }
+places:
+  - { name: Patmos, home: true, at: [26.541667, 37.325], ancient: Patmos, dx: -8, dy: 16 }
+  - { name: Ephesus, dx: 9, dy: 5 }
+  - { name: Smyrna, bd: none, dx: 10, dy: 5 }
+  - { name: Pergamos, bd: none, at: [27.18421, 39.13216], ancient: Pergamum, dx: -6, dy: -9 }
+  - { name: Thyatira, dx: 8, dy: -6 }
+  - { name: Sardis, bd: none, dx: -6, dy: 18 }
+  - { name: Philadelphia, bd: none, dx: 8, dy: -6 }
+  - { name: Laodicea, dx: -8, dy: 12 }
+  - { name: Hierapolis, dx: 7, dy: -5, small: true, bd: none }
+  - { name: Colossae, dx: 8, dy: 9, small: true, bd: none }
+labels:
+  - { text: ASIA, ancient: Asia, at: [29.0, 39.2], class: m-region }
+  - { text: Ægean Sea, bd: none, at: [26.05, 38.0], class: m-sea-label }
