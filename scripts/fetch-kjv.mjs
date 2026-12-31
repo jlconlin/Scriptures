@@ -506,6 +506,15 @@ const BOOK_SPELLINGS = {
   ],
   colossians: [[/\bstedfastness\b/g, 'steadfastness']], // 2:5
   hebrews: [[/\bstedfast\b/g, 'steadfast']], // 2:2; 3:14; 6:19
+  revelation: [
+    [/Nicolaitanes/g, 'Nicolaitans'], // 2:6, 15
+    [/LORD God Almighty/g, 'Lord God Almighty'], // 4:8; 11:17
+    [/Nephthalim/g, 'Nepthalim'], // 7:6
+    [/Alas, alas that/g, 'Alas, alas, that'], // 18:10
+    [/Alleluia\. {2}And/g, 'Alleluia. And'], // 19:3
+    [/chrysolyte/g, 'chrysolite'], // 21:20
+    [/twelve pearls: every/g, 'twelve pearls; every'], // 21:21
+  ],
   philippians: [[/of Caesar(['’])s household/g, 'of Cæsar$1s household']], // 4:22
   ephesians: [[/and mother; which is the first commandment with promise;/g, 'and mother; (which is the first commandment with promise;)']], // 6:2
   galatians: [[/churches of Judaea/g, 'churches of Judæa']], // 1:22

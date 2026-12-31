@@ -1,0 +1,70 @@
+name: Revelation
+slug: revelation
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+order: 46
+abbr: rev              # [[Rev. 5:6]] links here
+gospelLibrary: nt/rev
+# The Context link; it moves to the book's own guides when they are written (BRIEF.md, “The guides”).
+periods:
+  - { chapters: 1-22, period: roman-world }
+eyebrow: The New Testament
+heroQuote:
+  text: '“Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.”'
+  cite: '[[Rev. 3:20]]'
+description: A phrase-by-phrase companion to the Revelation of John, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: The risen Lord walks among His churches, the Lamb opens the sealed book, and evil has its day and falls. Then God comes to live with His people.
+home:
+  blurb: What John saw on Patmos, from the Lamb who opens the sealed book to the city where God wipes away all tears.
+
+# Sources for the intro: Revelation itself.
+intro: |
+  John was on the island of Patmos “for the word of God, and for the testimony of Jesus Christ” ([[Rev. 1:9]]), and the Saints he wrote to were in trouble too. Some had been killed, some would soon be in prison, and some were giving way. To them the Lord sent this book.
+
+  Its first words say what it is: “The Revelation of Jesus Christ” ([[Rev. 1:1]]). John sees Him walking among the churches, and then as a Lamb that had been slain, the only one in heaven or earth worthy to open the book in God’s hand ([[Rev. 5:5]]–6). As the seals are opened the visions grow hard to follow, with their beasts and trumpets and falling stars. The ending is plain. The Lamb overcomes, the dead are raised and judged, and God wipes away all tears ([[Rev. 21:4]]).
+
+  This companion goes through all twenty-two chapters and tries to anticipate the questions a careful reader asks: *Has any of this happened yet? Is it meant literally? Who are the four beasts, and the 144,000? What is the mark of the beast? Who is the woman clothed with the sun? What is Babylon? Why does a book about the Lamb hold so much destruction?* Some of the answers have been revealed. Where they have not, the notes say so.
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: revchurches
+    range: [1, 3]
+    name: The Lord among the Churches
+    blurb: John sees the risen Christ and writes what He says to seven churches. He knows what each has done, and He promises a great deal to those who overcome.
+    color: '#3d5f7d'
+    darkColor: '#9fc3e0'
+  - key: revseals
+    range: [4, 11]
+    name: The Lamb and the Sealed Book
+    blurb: In heaven only the Lamb can open the book with seven seals. As He opens them the earth is shaken, trumpets sound, and God marks those who are His.
+    color: '#5b6b35'
+    darkColor: '#bccb90'
+  - key: revdragon
+    range: [12, 16]
+    name: The Dragon and the Beasts
+    blurb: The war that began in heaven goes on against the Saints on earth. An angel brings the everlasting gospel, and seven vials are poured out.
+    color: '#7a3f46'
+    darkColor: '#dfa3aa'
+  - key: revking
+    range: [17, 20]
+    name: The Coming of the King
+    blurb: Babylon falls in an hour. The King of kings comes, Satan is bound for a thousand years, and the dead stand before God.
+    color: '#6b4f7d'
+    darkColor: '#cbb0de'
+  - key: revcity
+    range: [21, 22]
+    name: The New Jerusalem
+    blurb: There is a new heaven and a new earth. The holy city comes down, God lives with His people, and the tree of life is open to them.
+    color: '#8a6420'
+    darkColor: '#e3c07a'
+
+beloved:
+  - { chapter: 3, verse: 20, text: 'Behold, I stand at the door, and knock' }
+  - { chapter: 5, verse: 12, text: 'Worthy is the Lamb that was slain' }
+  - { chapter: 7, verse: 14, text: 'have washed their robes, and made them white in the blood of the Lamb' }
+  - { chapter: 12, verse: 11, text: 'they overcame him by the blood of the Lamb, and by the word of their testimony' }
+  - { chapter: 14, verse: 6, text: 'having the everlasting gospel to preach unto them that dwell on the earth' }
+  - { chapter: 20, verse: 12, text: 'I saw the dead, small and great, stand before God' }
+  - { chapter: 21, verse: 4, text: 'God shall wipe away all tears from their eyes' }
+
+coreSources: []
