@@ -3,7 +3,6 @@ title: After the Order of the Son
 blurb: By the law of Moses Jesus couldn’t have been a priest at all. Hebrews finds the answer in one line of a psalm, a line that names Melchizedek, and Restoration scripture tells us whose order it was first.
 icon: christ
 sources: [lds-scriptures, jst-heb-7, jst-gen-14, bd-melchizedek-priesthood, draper-rhodes-hebrews, blumell-judd-pierce-hebrews, sc-knowhy-643, sc-knowhy-120, sc-knowhy-803, welch-melchizedek-alma-13, judd-melchizedek, jsp-discourse-1843-08-27-willard-richards, renlund-priesthood-atoning-power, mcconkie-doctrine-priesthood, barnes-hebrews, ellicott-hebrews, thayer, vincent-hebrews]
-status: preview
 review: unread
 ---
 

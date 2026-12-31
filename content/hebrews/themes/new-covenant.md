@@ -3,7 +3,6 @@ title: By Means of Death
 blurb: What could be wrong with a covenant that God made? Hebrews answers by quoting Jeremiah’s promise of a new one twice, and in between it tells about the death of Jesus Christ.
 icon: christ
 sources: [lds-scriptures, jst-matt-26, draper-hebrews-9, draper-rhodes-hebrews, ellicott-hebrews, meyer-hebrews, egt-hebrews, bd-law-of-moses, nelson-everlasting-covenant, hopkin-covenant, seely-covenant-renewal, smith-saxton-letter, christofferson-converted]
-status: preview
 review: unread
 ---
 

@@ -3,7 +3,6 @@ title: Being Made Perfect
 blurb: Hebrews says that Jesus never sinned, and also that He was “made perfect.” It says that He has perfected us too, and most of us know we aren’t. In this letter the word means finished, or brought all the way to a goal.
 icon: christ
 sources: [lds-scriptures, thayer, gs-perfect, westcott-hebrews, peterson-perfected-2024, draper-rhodes-hebrews, vincent-hebrews, egt-hebrews, cambridge-hebrews, ellicott-hebrews, nelson-perfection-pending, bd-septuagint, lxx-rahlfs, bowen-brethren-hebrews-2, rau-beyond-perfectionist, jst-heb-7, greek-nt, holland-perfect-eventually, holland-exquisite-gift]
-status: preview
 review: unread
 ---
 

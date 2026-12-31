@@ -3,8 +3,7 @@ title: Looking unto Jesus
 blurb: Hebrews 11 is full of people who trusted God, and the list doesn’t end where the chapter does. The last name is Jesus. The letter had already called Him faithful, and it says He can bring the rest of us to the end.
 icon: christ
 sources: [lds-scriptures, draper-rhodes-hebrews, egt-hebrews, ellicott-hebrews, lxx-rahlfs, jst-heb-11, thayer, meyer-hebrews, vincent-hebrews, cambridge-hebrews, carter-belief-promise, blumell-judd-pierce-hebrews, interpreter-moroni-rhetoric, holland-cast]
-status: preview
-review: unread
+review: read
 ---
 
 Most of us go to Hebrews 11 to learn about faith. It starts with a definition, and then come the people: Abel, Enoch, Noah, Abraham and Sarah, Moses, Rahab. It’s easy to stop reading when the chapter ends, but the writer hasn’t finished.[@egt-hebrews] In his next sentence he pictures all those people around us as “a cloud of witnesses,” and he tells us where to look while we run: “Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross” ([[Heb. 12:1–2]]).
