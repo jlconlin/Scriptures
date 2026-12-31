@@ -8,7 +8,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 ## State of the book
 
-`node scripts/status.mjs revelation` prints what the repository shows; the history is `git log -- content/revelation`. What a script can't see: the three guides were written, reviewed and read by Codex before the chapters (2026-12-30), so that the notes link to them from the first draft; the author has not read them (`review: unread`).
+`node scripts/status.mjs revelation` prints what the repository shows; the history is `git log -- content/revelation`. What a script can't see: the three guides were written, reviewed and read by Codex before the chapters (2026-12-30), so that the notes link to them from the first draft; the author has not read them (`review: unread`). All 22 chapters are written, reviewed and committed (2026-12-31). The picture is a candidate waiting for the author (`visual.yaml`, `status: proposed`). The branch is not merged and nothing is live.
 
 ## The guides
 
@@ -213,7 +213,7 @@ This book is unusually well served by Latter-day Saint scholarship, but much of 
 
 ## Theme candidates
 
-None yet. They are proposed after the last batch (`AUTHORING.md`, “Theme candidates at the end of a book”).
+Proposed to the author on 2026-12-31 from Fable's list and Codex's (`.cache/batch/revelation/reports/themes-fable.md`, `themes-codex.md`). None is chosen yet; no page is written before the author chooses.
 
 ## Checks after a change
 
