@@ -15,7 +15,7 @@ A theme page may make connections between passages that no published source make
 
 ## 1. Read first
 
-1. `STANDARDS.md` §1–§5, and `PAGES.md` (“What earns a theme page,” the six instructions and “How it reads” under “How a theme page is written,” “Where the meaning comes from,” and for a guide “How a guide is written”; “§8” below means that file). They are the standard the reviewer will hold the page to.
+1. `STANDARDS.md` §1–§5, and `PAGES.md` (“How it reads,” “What earns a theme page,” the six instructions under “How a theme page is written,” “Where the meaning comes from,” and for a guide “How a guide is written”; “§8” below means that file). They are the standard the reviewer will hold the page to.
 2. The outline and the whole dossier.
 3. For a theme page, `content/hebrews/themes/faith.md`, all of it, last before you write: it is the model for the voice (`PAGES.md`, “How it reads”).
 4. What the chapters already explain, so you link to it and don't repeat it: the dossier's “what the site already says” section, or `node scripts/occurrences.mjs <book> "<word>" --site`; open a chapter file (`content/<book>/chapters/NN.yaml`) only for a note you need to read whole.

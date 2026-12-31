@@ -31,7 +31,7 @@ The proposal as chosen:
 
 ## Pages that explain a known insight (author, 2026-12-29: “Top four”; live 2026-12-30)
 
-`PAGES.md`, “Hebrews: a page that explains a known insight.” Researched, written and reviewed together (author, 2026-12-29: “do everything in parallel”). Each explains what others have already seen and says whose it is; what each covers is the coordinator's proposal, which the research may cut.
+`PAGES.md`, “A page that explains a known insight.” Researched, written and reviewed together (author, 2026-12-29: “do everything in parallel”). Each explains what others have already seen and says whose it is; what each covers is the coordinator's proposal, which the research may cut.
 
 1. **Faith** (3–4; 6:12; 10:38–12:2). What Hebrews means by faith, and why its list of the faithful ends in Jesus. It stays with what this letter says and is not a general lesson on faith. What became of the people of chapter 11 belongs to “Received Not the Promise”; link to it.
 2. **Melchizedek** (5–7). Why Christ is a priest after this order, and what that means for us.
