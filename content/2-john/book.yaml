@@ -1,0 +1,47 @@
+name: 2 John
+slug: 2-john
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After 1 John (42); the volume a book is listed under comes from abbr.
+order: 43
+abbr: 2-jn             # [[2 Jn. 1:6]] links here
+gospelLibrary: nt/2-jn
+# No guide discusses John's letters. The Context link opens the volume guide on the households the Saints met in
+# and the travellers who stayed there (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1, period: roman-world }
+eyebrow: The New Testament
+heroQuote:
+  text: '“And this is love, that we walk after his commandments.”'
+  cite: '[[2 Jn. 1:6]]'
+description: A phrase-by-phrase companion to the Second Epistle of John, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: The elder asks a lady and her children to keep loving one another and to hold to the truth about Christ.
+home:
+  blurb: A short letter to “the elect lady and her children,” asking them to love one another and to beware of false teachers.
+
+# A one-chapter book shows only its chapter page, so the intro below is not displayed (BRIEF.md, “State of the book”).
+# Sources for the intro: the letter itself.
+intro: |
+  Someone who calls himself “the elder” writes to “the elect lady and her children” ([[2 Jn. 1:1]]). He has met some of the children and found them “walking in truth,” and it has made him glad ([[2 Jn. 1:4]]).
+
+  He asks for one thing and warns of another. They are to love one another, as they have been taught from the beginning ([[2 Jn. 1:5]]). They are not to take in teachers who deny that Jesus Christ came in the flesh ([[2 Jn. 1:7]], 10). The rest he will say “face to face” ([[2 Jn. 1:12]]).
+
+  This companion goes through the letter’s one chapter and tries to anticipate the questions a careful reader asks: *Who is the elder? Is the elect lady a woman or a congregation? What is “the doctrine of Christ”? Does John really tell the Saints to turn people away from their homes?*
+
+  The letter is best read after [1 John](/1-john/), which explains much of it. For the households where the Saints met, see [The Roman World](/new-testament/guides/the-roman-world/#households).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: twojntruth
+    range: [1, 1]
+    name: Walking in Truth
+    blurb: The elder rejoices in a family that walks in truth, asks them to love one another, and warns them against teachers who deny that Christ came in the flesh.
+    color: '#4a5f86'
+    darkColor: '#aabfe3'
+
+beloved:
+  - { chapter: 1, verse: 4, text: 'I rejoiced greatly that I found of thy children walking in truth' }
+  - { chapter: 1, verse: 6, text: 'And this is love, that we walk after his commandments' }
+  - { chapter: 1, verse: 8, text: 'that we lose not those things which we have wrought, but that we receive a full reward' }
+
+coreSources: []

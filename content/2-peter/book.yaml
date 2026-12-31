@@ -1,0 +1,52 @@
+name: 2 Peter
+slug: 2-peter
+order: 41
+abbr: 2-pet
+gospelLibrary: nt/2-pet
+# The Context link opens the volume guide that tells of Peter's death at Rome (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1-3, period: roman-world }
+eyebrow: The New Testament
+heroQuote:
+  text: '“Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature.”'
+  cite: '[[2 Pet. 1:4]]'
+description: A phrase-by-phrase companion to the Second Epistle of Peter, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: Peter’s last letter holds out God’s promises, and then warns of those who would talk the Saints out of them.
+home:
+  blurb: Peter’s farewell, with its promise that we may share the divine nature and its answer to those who say the Lord will never come.
+
+# Sources for the intro: the letter itself.
+intro: |
+  Peter knows that he will soon die. “Shortly I must put off this my tabernacle,” he writes, “even as our Lord Jesus Christ hath shewed me” ([[2 Pet. 1:14]]). This letter is what he wants the Saints to remember when he is gone ([[2 Pet. 1:15]]).
+
+  He starts with what God has promised, that His people may be “partakers of the divine nature” ([[2 Pet. 1:4]]), and he tells them how to grow toward it. He was on the mount and heard the Father’s voice, and he says that they have “also a more sure word of prophecy” ([[2 Pet. 1:18]]–19). Then he warns them. Teachers will come who make a profit from them ([[2 Pet. 2:3]]), and scoffers will ask, “Where is the promise of his coming?” ([[2 Pet. 3:4]]). Peter answers that the Lord is patient, “not willing that any should perish, but that all should come to repentance” ([[2 Pet. 3:9]]).
+
+  This companion goes through all three chapters and tries to anticipate the questions a careful reader asks: *Did Peter write this? What does it mean to share the divine nature? How is a calling and election made sure? May I interpret scripture for myself? Why hasn’t the Lord come yet? Will the earth be destroyed? What did Peter think of Paul’s letters?*
+
+  Much of the second chapter is also in the [Epistle of Jude](/jude/). For Rome in Peter’s last years, see [The Roman World](/new-testament/guides/the-roman-world/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: twopetpromise
+    range: [1, 1]
+    name: Exceeding Great and Precious Promises
+    blurb: God’s people may share His nature. Peter tells them how to grow, and what he saw and heard on the mount.
+    color: '#6a5a1f'
+    darkColor: '#d8c583'
+  - key: twopetwarning
+    range: [2, 3]
+    name: False Teachers and Scoffers
+    blurb: Some will sell the Saints a false freedom, and some will laugh at their hope. The Lord knows how to deliver His people, and He is coming.
+    color: '#5f4a7c'
+    darkColor: '#c5b1e2'
+
+beloved:
+  - { chapter: 1, verse: 4, text: 'exceeding great and precious promises: that by these ye might be partakers of the divine nature' }
+  - { chapter: 1, verse: 10, text: 'give diligence to make your calling and election sure' }
+  - { chapter: 1, verse: 16, text: 'were eyewitnesses of his majesty' }
+  - { chapter: 1, verse: 21, text: 'holy men of God spake as they were moved by the Holy Ghost' }
+  - { chapter: 3, verse: 8, text: 'one day is with the Lord as a thousand years, and a thousand years as one day' }
+  - { chapter: 3, verse: 9, text: 'not willing that any should perish, but that all should come to repentance' }
+  - { chapter: 3, verse: 18, text: 'But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ' }
+
+coreSources: []

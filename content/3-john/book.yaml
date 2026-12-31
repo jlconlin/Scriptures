@@ -1,0 +1,47 @@
+name: 3 John
+slug: 3-john
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After 2 John (43); the volume a book is listed under comes from abbr.
+order: 44
+abbr: 3-jn             # [[3 Jn. 1:4]] links here
+gospelLibrary: nt/3-jn
+# No guide discusses John's letters. The Context link opens the volume guide on the households the Saints met in
+# and the travellers who stayed there (content/volumes/new-testament/periods.yaml).
+periods:
+  - { chapters: 1, period: roman-world }
+eyebrow: The New Testament
+heroQuote:
+  text: '“I have no greater joy than to hear that my children walk in truth.”'
+  cite: '[[3 Jn. 1:4]]'
+description: A phrase-by-phrase companion to the Third Epistle of John, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: One man opens his house to the Lord’s messengers, and another shuts them out.
+home:
+  blurb: A short letter to Gaius, who took in travelling Saints when another man in the church refused them.
+
+# A one-chapter book shows only its chapter page, so the intro below is not displayed (BRIEF.md, “State of the book”).
+# Sources for the intro: the letter itself.
+intro: |
+  Some Saints had gone out for the Lord’s sake, “taking nothing of the Gentiles” ([[3 Jn. 1:7]]). They needed somewhere to stay. Gaius took them in, though they were strangers to him, and they went back and told the church about it ([[3 Jn. 1:5]]–6).
+
+  Another man, Diotrephes, would not receive them. He spoke against John, and he put out of the church those who wanted to help ([[3 Jn. 1:9]]–10). So John writes to Gaius to thank him, to ask him to keep on, and to say that he hopes to come himself ([[3 Jn. 1:14]]).
+
+  This companion goes through the letter’s one chapter and tries to anticipate the questions a careful reader asks: *Who were Gaius, Diotrephes and Demetrius? Why did the travellers refuse help from the Gentiles? How could a local man turn away an Apostle’s messengers? What does that say about the Church in John’s last years?*
+
+  The other side of the question, when *not* to take a teacher in, is in [2 John](/2-john/). For how people travelled and where they stayed, see [The Roman World](/new-testament/guides/the-roman-world/#travel).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: threejnhelpers
+    range: [1, 1]
+    name: Fellowhelpers to the Truth
+    blurb: Gaius is thanked for taking in travelling Saints, Diotrephes is reproved for refusing them, and Demetrius is commended.
+    color: '#56683a'
+    darkColor: '#b9cc98'
+
+beloved:
+  - { chapter: 1, verse: 4, text: 'I have no greater joy than to hear that my children walk in truth' }
+  - { chapter: 1, verse: 8, text: 'that we might be fellowhelpers to the truth' }
+  - { chapter: 1, verse: 11, text: 'follow not that which is evil, but that which is good' }
+
+coreSources: []

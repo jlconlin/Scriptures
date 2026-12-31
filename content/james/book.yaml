@@ -1,0 +1,63 @@
+name: James
+slug: james
+
+# Site-level fields (see "Adding a new book" in DEVELOPMENT.md)
+# After Hebrews (38); the volume a book is listed under comes from abbr.
+order: 39
+abbr: james              # [[James 1:5]] links here
+gospelLibrary: nt/james
+# The Context link opens the volume guide whose timeline covers the years James led the Church in Jerusalem: the council of
+# Acts 15 and Paul's last visit there (content/volumes/new-testament/periods.yaml; BRIEF.md, “State of the book”).
+periods:
+  - { chapters: 1-5, period: missions }
+eyebrow: The New Testament
+heroQuote:
+  text: '“If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.”'
+  cite: '[[James 1:5]]'
+description: A phrase-by-phrase companion to the Epistle of James, grounded in the restored gospel of Jesus Christ.
+divisionsBlurb: James asks for a faith that can be seen, in what the Saints do, in how they speak, and in how they wait for the Lord.
+home:
+  blurb: James’s letter to the scattered Saints, on asking God for wisdom, doing the word and not only hearing it, and praying for one another.
+
+# Sources for the intro: the letter itself; “probably” for the writer is bd-james.
+intro: |
+  Many Latter-day Saints know one verse of this letter by heart: “If any of you lack wisdom, let him ask of God” ([[James 1:5]]). It sent [Joseph Smith](/joseph-smith-history/1/) into the woods to pray. James, probably the brother of the Lord, wrote it to “the twelve tribes which are scattered abroad” ([[James 1:1]]), people who were being tried and who needed to know what to do.
+
+  Much of the letter is about people divided against themselves. They hear the word and don’t do it ([[James 1:22]]). They tell a hungry man to be “warmed and filled” and give him nothing ([[James 2:16]]). They bless God and curse men with the same mouth ([[James 3:10]]). James calls such a person “double minded” ([[James 1:8]]), and he believes that God can make him whole, because God “giveth more grace” ([[James 4:6]]). He names Jesus Christ only twice, but he often sounds like the [Sermon on the Mount](/matthew/5/).
+
+  This companion goes through all five chapters and tries to anticipate the questions a careful reader asks: *Does God send temptation? Does James contradict Paul about faith and works? How can breaking one commandment make someone “guilty of all”? What scripture is he quoting about the spirit that “lusteth to envy”? What does the promise to the sick mean for someone who was not healed?*
+
+  For the council at Jerusalem where James spoke, and the years around it, see [Paul’s Journeys and Letters](/new-testament/guides/pauls-journeys/).
+
+# BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
+divisions:
+  - key: jasdoers
+    range: [1, 2]
+    name: Doers of the Word
+    blurb: God gives wisdom to those who ask, and tempts no one. Those who hear His word are to do it, without favoring the rich, because faith without works is dead.
+    color: '#3f6a5c'
+    darkColor: '#9fd0bf'
+  - key: jaswisdom
+    range: [3, 4]
+    name: The Wisdom from Above
+    blurb: A small tongue can start a great fire, and quarrels begin in what people want. The wisdom that comes from God makes peace, and He gives grace to the humble.
+    color: '#7c5430'
+    darkColor: '#dfb88f'
+  - key: jaspatience
+    range: [5, 5]
+    name: Patient unto the Coming of the Lord
+    blurb: The Lord hears the workers whose wages were held back. The Saints wait for Him as a farmer waits for rain, and pray for the sick and for one another.
+    color: '#5a4f86'
+    darkColor: '#bdb3e6'
+
+beloved:
+  - { chapter: 1, verse: 5, text: 'If any of you lack wisdom, let him ask of God' }
+  - { chapter: 1, verse: 17, text: 'Every good gift and every perfect gift is from above' }
+  - { chapter: 1, verse: 22, text: 'be ye doers of the word, and not hearers only' }
+  - { chapter: 1, verse: 27, text: 'To visit the fatherless and widows in their affliction' }
+  - { chapter: 2, verse: 26, text: 'For as the body without the spirit is dead, so faith without works is dead also' }
+  - { chapter: 3, verse: 17, text: 'the wisdom that is from above is first pure, then peaceable, gentle, and easy to be entreated' }
+  - { chapter: 4, verse: 8, text: 'Draw nigh to God, and he will draw nigh to you' }
+  - { chapter: 5, verse: 16, text: 'The effectual fervent prayer of a righteous man availeth much' }
+
+coreSources: []
