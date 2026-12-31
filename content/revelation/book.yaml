@@ -5,9 +5,10 @@ slug: revelation
 order: 46
 abbr: rev              # [[Rev. 5:6]] links here
 gospelLibrary: nt/rev
-# The Context link; it moves to the book's own guides when they are written (BRIEF.md, “The guides”).
+# The Context link opens the book's own guides (content/volumes/new-testament/periods.yaml).
 periods:
-  - { chapters: 1-22, period: roman-world }
+  - { chapters: 1-3, period: seven-churches }
+  - { chapters: 4-22, period: visions }
 eyebrow: The New Testament
 heroQuote:
   text: '“Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.”'
@@ -24,6 +25,8 @@ intro: |
   Its first words say what it is: “The Revelation of Jesus Christ” ([[Rev. 1:1]]). John sees Him walking among the churches, and then as a Lamb that had been slain, the only one in heaven or earth worthy to open the book in God’s hand ([[Rev. 5:5]]–6). As the seals are opened the visions grow hard to follow, with their beasts and trumpets and falling stars. The ending is plain. The Lamb overcomes, the dead are raised and judged, and God wipes away all tears ([[Rev. 21:4]]).
 
   This companion goes through all twenty-two chapters and tries to anticipate the questions a careful reader asks: *Has any of this happened yet? Is it meant literally? Who are the four beasts, and the 144,000? What is the mark of the beast? Who is the woman clothed with the sun? What is Babylon? Why does a book about the Lamb hold so much destruction?* Some of the answers have been revealed. Where they have not, the notes say so.
+
+  Three guides go with it. [Reading Revelation](/revelation/guides/reading-revelation/) is about the symbols, [The Visions in Order](/revelation/guides/the-visions-in-order/) walks through the whole book in one sitting, and [The Seven Churches and Rome](/revelation/guides/the-seven-churches/) is about the people who read it first.
 
 # BRIEF.md, “Divisions.” Keys must not repeat another book’s (the colors are global variables).
 divisions:
