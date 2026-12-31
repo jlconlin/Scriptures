@@ -22,6 +22,7 @@ Be skeptical. The page was written by a model that writes fluently, and a weak c
 **1. Is it a theme?** (`PAGES.md`, “What earns a theme page.”)
 - Is it broader than a chapter, and does it connect chapters in an arc? Say in one sentence what changes from the first passage to the last. If you can't, that is a finding.
 - **Does it have a thesis, and does it argue it?** (§8, instruction 1.) State the essay's thesis in one sentence from its opening. If the opening has none, that is a finding. Then ask whether the body argues it in an order a reader can follow, or only arranges evidence. A page that marks its connections and leaves the insight for the reader to supply does not pass, however well sourced.
+- A page may explain an insight others have already seen (`PAGES.md`, “A page that explains a known insight”): don't fail it for being known; hold it to the four tests there, and say so if one article, the Gospel Library or another page of the site already does the job.
 - Is the insight one a reader would not see chapter by chapter, and does it change how a passage, and the Savior's work in it, is understood? A page that regroups what the chapter notes already say does not hold up (compare the chapters).
 - Does it help the reader understand the bigger story that points to Jesus Christ? Is the connection to Christ carried by the sources, or asserted?
 - Would any section be better as a chapter note?
