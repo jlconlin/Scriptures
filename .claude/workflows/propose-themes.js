@@ -50,7 +50,7 @@ Write, plainly:
    4. The scenes, three to five, in order, each with its reference and a line on what happens, and what changes from the first to the last.
    5. Where the same thing reaches a disciple's life now, as scripture and the prophets state it (name the verse or the teaching; never a question to the reader).
    6. Who has made this connection before, as far as you know and as far as you searched, and exactly what in it is new.
-   7. The opening paragraph the essay would have: about 120 words, in the voice of a believing scholar writing for an educated reader, beginning from the question and with Him as its subject, with no citation and at most one short quotation. The author will judge the candidate largely by this paragraph, so write it as well as you can.
+   7. The opening paragraph the essay would have: about 120 words, in the voice of a believer explaining it to a friend (content/hebrews/themes/faith.md is the model), beginning from the question and with Him as its subject, with no citation and at most one short quotation. The author will judge the candidate largely by this paragraph, so write it as well as you can.
 2. “Considered and set aside”: the other arcs you tested, one line each with the reason (already well known; a word-link only; no development; lives in one chapter; the notes already carry it).
 
 Your final response is a short summary: how many you propose, their titles${many ? ' by book' : ''}, and which you think strongest.`
