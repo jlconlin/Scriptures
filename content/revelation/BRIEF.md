@@ -8,7 +8,7 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 ## State of the book
 
-`node scripts/status.mjs revelation` prints what the repository shows; the history is `git log -- content/revelation`. What a script can't see: the three guides were written, reviewed and read by Codex before the chapters (2026-12-30), so that the notes link to them from the first draft; the author has not read them (`review: unread`). All 22 chapters are written, reviewed and committed (2026-12-31). The author approved the picture (2026-12-31). The branch is not merged and nothing is live.
+`node scripts/status.mjs revelation` prints what the repository shows; the history is `git log -- content/revelation`. What a script can't see: the three guides were written, reviewed and read by Codex before the chapters (2026-12-30), so that the notes link to them from the first draft; the author has not read them (`review: unread`). All 22 chapters are written, reviewed and committed (2026-12-31). The author approved the picture (2026-12-31). The book went live on 2026-12-31 (author: “Put it live”).
 
 ## The guides
 
