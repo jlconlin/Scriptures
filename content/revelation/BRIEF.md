@@ -213,7 +213,7 @@ This book is unusually well served by Latter-day Saint scholarship, but much of 
 
 ## Theme candidates
 
-The author chose nine on 2026-12-31 (“I like all 9 of them”): seven that explain a known insight and two new connections. `THEME-CANDIDATES.md` has them, with which page tells each scene they share.
+The author chose nine on 2026-12-31 (“I like all 9 of them”): seven that explain a known insight and two new connections. `THEME-CANDIDATES.md` has them, with which page tells each scene they share. All nine are written, reviewed and linked from the notes, and are unread by the author.
 
 ## Checks after a change
 
