@@ -213,7 +213,7 @@ This book is unusually well served by Latter-day Saint scholarship, but much of 
 
 ## Theme candidates
 
-Proposed to the author on 2026-12-31 from Fable's list and Codex's (`.cache/batch/revelation/reports/themes-fable.md`, `themes-codex.md`). None is chosen yet; no page is written before the author chooses.
+The author chose nine on 2026-12-31 (“I like all 9 of them”): seven that explain a known insight and two new connections. `THEME-CANDIDATES.md` has them, with which page tells each scene they share.
 
 ## Checks after a change
 
