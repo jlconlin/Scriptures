@@ -2,7 +2,6 @@
 title: Reading Revelation
 blurb: "What kind of book this is, how a vision in symbols speaks, what its numbers mean, what the Restoration has explained and what hasn't been explained. A list at the end gives many of the symbols the book explains itself."
 icon: key
-status: preview
 review: unread
 sources: [lds-scriptures, bd-revelation-of-john, gs-revelation-of-john, kirby-revelation, apocalyptic-imagination, halverson-apocalyptic, draper-five-considerations, draper-understanding-images, frederick-paradoxical-lamb, frederick-section-77, lund-jst-revelation, jst-rev-1, jst-rev-5, jst-rev-12, draper-rhodes-revelation, wjs-1843-04-08, mcconkie-understanding-revelation, oaks-preparation-second-coming]
 ---

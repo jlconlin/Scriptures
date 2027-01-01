@@ -2,7 +2,6 @@
 title: The Visions in Order
 blurb: "What comes after what in Revelation: the seven letters, the seals, the trumpets and the vials, the places where the story stops or goes back, and which parts the Lord has dated for us. A table at the end has it all on one page."
 icon: scroll
-status: preview
 review: unread
 sources: [lds-scriptures, bd-revelation-of-john, mcconkie-understanding-revelation, kirby-revelation, lund-jst-revelation, draper-five-considerations, draper-rhodes-revelation, cambridge-revelation, jst-rev-12, sc-knowhy-247]
 ---

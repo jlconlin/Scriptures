@@ -2,7 +2,6 @@
 title: The Seven Churches and Rome
 blurb: "Who first opened this book: Patmos and the seven cities on a map, what each city was known for, and what it cost to be a Saint there, with idols at the dinner table and temples to the emperor in some of the towns."
 icon: compass
-status: preview
 review: unread
 sources: [lds-scriptures, bd-patmos, cambridge-revelation, ramsay-seven-churches, kirby-revelation, bd-ephesus, tacitus-annals, draper-rhodes-revelation, bd-thyatira, todd-seven-cities, blomberg-unveiling-revelation, drake-christianity-second-century, bd-nicolaitans, bd-jezebel, suetonius-domitian, dio-roman-history, pliny-letters, apocalyptic-imagination, bd-revelation-of-john, irenaeus-against-heresies, eusebius-church-history, sc-knowhy-666, huntsman-john-revelator, bd-roman-empire, draper-understanding-images, mcconkie-understanding-revelation]
 ---
