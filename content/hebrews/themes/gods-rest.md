@@ -3,7 +3,7 @@ title: Into His Rest
 blurb: Hebrews says that Israel missed God’s rest and that we still have a chance at it, but it doesn’t stop to tell us what the rest is. It does tell us who has gone in ahead of us.
 icon: christ
 sources: [lds-scriptures, belnap-skinner-sinai, jst-ex-34, cambridge-hebrews, egt-hebrews, draper-rhodes-hebrews, gs-rest, renlund-personal-preparation, jst-heb-4, nelson-overcome-world]
-review: unread
+review: read
 ---
 
 “Come unto me, all ye that labour and are heavy laden, and I will give you rest” ([[Matt. 11:28]]). Most of us have leaned on that promise at one time or another. But what was the Savior offering? Is the rest He gives something we get after we die, or can we have it on an ordinary Tuesday when everything is going wrong?
