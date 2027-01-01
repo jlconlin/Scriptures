@@ -38,4 +38,12 @@ The proposal as chosen:
 3. **Made perfect** (2:10; 5:9; 7:19, 28; 9:9; 10:1, 14; 11:40; 12:23). How the sinless Son could be made perfect, and how He makes us so.
 4. **The new covenant** (7:22; 8–10; 12:24; 13:20). What was wrong with the first, and what Christ's changes in us.
 
-Considered and not chosen: the warnings and the assurances; once for all; God's rest; seated and still pleading. Left to pages that exist: the veil (Leviticus, *Them That Come Nigh Me*), “without the gate” (Leviticus, *I Will Be Sanctified*), the city to come (“Received Not the Promise”).
+Five more (author, 2026-12-30: “I want all four”; “I want a veil essay in hebrews as it is a natural place to look”; “Write all five and go live”). The researchers thought rest, once for all, and seated largely covered by the chapter notes; each page is kept to the one thing the notes don't do.
+
+5. **Better Things of You** (`better-things.md`; 2:1; 3–4; 6:4–20; 10:26–39; 12:14–24). Who the warnings are for, and the hope set beside them. Joseph Smith on the sin against the Holy Ghost is cited from the reports of 7 April 1844, not the combined text of 1971.
+6. **Once for All** (`once-for-all.md`; 7:27; 9:12, 26–28; 10:2, 10–25; 13:15–16). The offering is not repeated; our coming to it is.
+7. **After So Long a Time** (`gods-rest.md`; 3:7–4:16). God's rest told as one invitation, with Alma 12–13. The oath of D&C 84:24 belongs to Sinai (JST Ex. 34:2) and that of Numbers 14 to the land; keep them apart.
+8. **He Ever Liveth** (`he-ever-liveth.md`; 1:3; 7:25; 8:1–2; 9:24; 10:12; 13:21). Paying is finished; bringing us home is not.
+9. **Within the Veil** (`within-the-veil.md`; 6:19–20; 9:3–24; 10:19–23). The letter's three mentions of the veil in order. Who might come near in Leviticus stays with *Them That Come Nigh Me*. Of the temple it says only what the Church publishes.
+
+Left to pages that exist: “without the gate” (Leviticus, *I Will Be Sanctified*), the city to come (“Received Not the Promise”).
