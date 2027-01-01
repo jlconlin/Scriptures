@@ -26,7 +26,7 @@ claims:
     url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2?lang=eng'
     quote: 'save it be through the merits, and mercy, and grace of the Holy Messiah'
   - where: 'section “The crowd no one could count”'
-    claim: 'Connection made by this page: 5:3 and 7:9 have the same Greek words for “no one could” (oudeis ēdynato, read with scripts/greek.mjs), and the page sets the search that finds nobody beside the crowd nobody can number'
+    claim: 'Connection made by this page: 5:3 and 7:9 have the same Greek words for “no one could” (oudeis ēdynato, read with scripts/greek.mjs; the words stand also at 14:3 and 15:8), and the page sets the search that finds nobody beside the crowd nobody can number'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/rev/7?lang=eng'
     quote: 'a great multitude, which no man could number'
@@ -51,12 +51,12 @@ claims:
     url: 'https://biblehub.com/commentaries/cambridge/revelation/19.htm'
     quote: 'None of His followers have need to bear part in the battle: indeed they seem to bear no arms'
   - where: 'section “The ones who ride behind Him”'
-    claim: 'The Lord says He trod the winepress alone, in the words of Rev. 19:15'
+    claim: 'Christ, when He delivers up the kingdom to the Father, says He trod the winepress alone, in the words of Rev. 19:15'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
     quote: 'I have overcome and have trodden the wine-press alone, even the wine-press of the fierceness of the wrath of Almighty God.'
   - where: 'section “The ones who ride behind Him”'
-    claim: 'The same words of the Lamb of God'
+    claim: 'The seventh angel says the same of the Lamb of God'
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng'
     quote: 'The Lamb of God hath overcome and trodden the wine-press alone'
@@ -95,3 +95,8 @@ claims:
     key: lds-scriptures
     url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/john/17?lang=eng'
     quote: 'be with me where I am'
+  - where: 'section “The ones who ride behind Him”'
+    claim: 'Elder Holland applies the winepress words to the Savior’s solitary task of our salvation'
+    key: holland-none-with-him
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2009/04/none-were-with-him?lang=eng'
+    quote: 'the Savior’s solitary task of shouldering alone the burden of our salvation'
