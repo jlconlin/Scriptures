@@ -1,77 +1,75 @@
 ---
 title: Better Things of You
-blurb: Hebrews has some of the most frightening warnings in the New Testament, and a person who has sinned may read them and wonder if it’s too late. Who are they for, and why does the writer sound so hopeful so soon afterward?
+blurb: Some verses in Hebrews can scare a person who has sinned and is sorry. Were they written about you? The writer put hope right beside them, and the hope and the warning are both about Jesus.
 icon: christ
-sources: [lds-scriptures, vincent-hebrews, draper-rhodes-hebrews, cambridge-hebrews, egt-hebrews, barnes-hebrews, wjs-1844-04-07, renlund-joyful-choice, renlund-divine-nature, packer-brilliant-morning, uchtdorf-safe-return, holland-laborers]
+sources: [lds-scriptures, cambridge-hebrews, draper-rhodes-hebrews, wjs-1844-04-07, egt-hebrews, ellicott-hebrews, renlund-joyful-choice, packer-brilliant-morning, uchtdorf-safe-return]
 review: unread
 ---
 
-Some verses in Hebrews can keep a person awake at night. It says that “it is impossible” to bring certain people back to repentance ([[Heb. 6:4–6]]). It says that if we sin on purpose after we know the truth, “there remaineth no more sacrifice for sins” ([[Heb. 10:26]]). It says that Esau wanted the blessing and couldn’t get it, “though he sought it carefully with tears” ([[Heb. 12:17]]).
+The Savior once spoke to people who had just lived through a terrible destruction. They were the more righteous ones, and He still asked them, “Will ye not now return unto me, and repent of your sins, and be converted, that I may heal you?” ([[3 Ne. 9:13]]). You would like to believe that He is asking you too. Then you open Hebrews and read this: “If we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins” ([[Heb. 10:26]]). Or this, about people who fall away: it is “impossible” to “renew them again unto repentance” ([[Heb. 6:4–6]]).
 
-If you have done something you knew was wrong, you may read those and ask, “Is that me? Have I gone too far?”
+If you have done something you knew was wrong, it’s hard not to think that the writer means you.
 
-If you want to come back to Christ and you’re willing to repent, these verses aren’t closing the door on you. They are serious warnings, though, and the best way to understand them is to look at what the writer says next. Again and again, when he has frightened his readers, he turns around and gives them a reason to hope. He warns them because he thinks that they can still make it.
+He does mean to warn us. But he keeps putting hope beside his warnings, and after the two that frighten people most he starts encouraging his readers almost at once.[@cambridge-hebrews] The warning and the hope are about the same person. Jesus gave Himself for our sins, and nobody else can do that for us. So it would be terrible to lose Him, and if we’re afraid, He is the one to go to.
 
 ## Drifting
 
-The first warning isn’t about a terrible sin at all. “We ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip” ([[Heb. 2:1]]). In Greek it’s the people who slip. They drift, the way a boat does when nobody is steering.[@vincent-hebrews] Nobody has to be angry at God for that to happen. All they have to do is “neglect so great salvation” ([[Heb. 2:3]]).
+The first warning is a quiet one. “We ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip” ([[Heb. 2:1]]). Nobody here has rebelled. They have stopped paying attention,[@draper-rhodes-hebrews] the way a boat drifts when nobody is watching it.
 
-From there the danger grows. In chapter 3 a heart can be “hardened through the deceitfulness of sin” ([[Heb. 3:13]]). In chapter 5 the readers have become “dull of hearing” ([[Heb. 5:11]]). Chapter 6 talks about people who fall away, and chapter 10 about people who have “trodden under foot the Son of God” ([[Heb. 10:29]]).
+Is that so dangerous? The writer thinks it is. Under the law of Moses every sin had its penalty, he says, and now the Lord has come Himself and told us how to be saved. “How shall we escape, if we neglect so great salvation?” ([[Heb. 2:2–3]]). When someone has given you that much, you have a great deal to lose by wandering away.
 
-The writer doesn’t say that his readers have gone that far. But they were tired, some of them had stopped coming to meetings ([[Heb. 10:25]]), and he could see which way they were drifting. It’s a good deal easier to turn around early.
+Before the chapter ends he tells them about the One they’re drifting from. “In that he himself hath suffered being tempted, he is able to succour them that are tempted” ([[Heb. 2:18]]). He seems to take it for granted that they’re being tempted.
 
-## Who can’t be brought back?
+Then he spends two chapters on the Israelites who wouldn’t trust God in the wilderness. ([*Into His Rest*](/hebrews/themes/gods-rest/) tells that story.) By the end of it his readers must have been worried, and that is when he tells them about Jesus, who knows what it’s like to be weak.[@draper-rhodes-hebrews] “Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need” ([[Heb. 4:16]]).
 
-Here is the hardest warning of all:
+## The people who can’t be renewed
 
-> For it is impossible for those who were once enlightened, and have tasted of the heavenly gift, and were made partakers of the Holy Ghost, And have tasted the good word of God, and the powers of the world to come, If they shall fall away, to renew them again unto repentance; seeing they crucify to themselves the Son of God afresh, and put him to an open shame. ([[Heb. 6:4–6]])
+The next warning is the one that keeps people awake. He is talking about people “who were once enlightened, and have tasted of the heavenly gift, and were made partakers of the Holy Ghost.” If they fall away it is impossible to bring them back to repentance, “seeing they crucify to themselves the Son of God afresh, and put him to an open shame” ([[Heb. 6:4–6]]).
 
-The Lord used almost the same words when He told Joseph Smith about the sons of perdition. They are people who “know my power, and have been made partakers thereof,” and who then “deny the truth and defy my power” ([[D&C 76:31]]). They have “crucified him unto themselves and put him to an open shame” ([[D&C 76:35]]). Joseph Smith taught that to commit this sin a person has to receive the Holy Ghost, have the heavens opened to him, know God, and then sin against Him. It’s like saying that the sun doesn’t shine while you are looking at it. He said that this was true of many apostates in his day, and he was talking about people who, he said, were trying to kill him.[@wjs-1844-04-07]
+Who are they? The Lord has used nearly the same words in our own day, and He was describing the sons of perdition. They have known His power. They have “denied the Holy Spirit after having received it,” and have denied the Son, “having crucified him unto themselves and put him to an open shame.” For them “there is no forgiveness in this world nor in the world to come” ([[D&C 76:31–35]]).
 
-So the verse is about people who knew Christ and deliberately became His enemies. It isn’t about faults and mistakes.[@draper-rhodes-hebrews] The warning in chapter 10 is about the same kind of person, and the sin there is one that he goes on committing.[@egt-hebrews] Christ’s offering is the only one there is, and he has thrown it away. (The notes at [[Heb. 6:4]] and [[Heb. 10:26]] go through these verses more closely.)
+Joseph Smith talked about them in April 1844, less than three months before he was killed. Several men were writing down what he said, and if we put their notes together we get this. A person who commits that sin has received the Holy Ghost, has had the heavens opened to him, and knows God. Then he turns against Him. He denies Jesus Christ with his eyes open, like a man who looks at the sun and says that it isn’t shining. Joseph didn’t think it never happened. “This is the case with many apostates in this Church,” Wilford Woodruff wrote down. Many who had left the Church wanted him dead, he said, and William Clayton wrote down that “you cant renew them to repentence.”[@wjs-1844-04-07] He said “many.” He didn’t say it of everyone who leaves.
 
-President Boyd K. Packer said how far forgiveness reaches for everyone else:
+So we shouldn’t water the verse down. “Impossible” doesn’t mean “very hard.”[@cambridge-hebrews] But these aren’t people who have faults, or who made a mistake and wish they hadn’t. They had known the gifts and powers of the Spirit, and they walked away from their covenants on purpose.[@draper-rhodes-hebrews] And they haven’t stopped. What they are doing to Jesus they keep on doing.[@cambridge-hebrews]
 
-> Save for those few who defect to perdition after having known a fulness, there is no habit, no addiction, no rebellion, no transgression, no offense exempted from the promise of complete forgiveness.[@packer-brilliant-morning]
+Now look at how the writer talks to his readers. All through those verses he has been saying “they.” He didn’t want to accuse the people he was writing to.[@draper-rhodes-hebrews] Then he says “you”: “But, beloved, we are persuaded better things of you” ([[Heb. 6:9]]).
 
-Later in the talk he said it again, and that time he put “no apostasy” on the list.[@packer-brilliant-morning]
+What better things? They have “fled for refuge to lay hold upon the hope set before us,” he says, and that hope goes in where Jesus has gone ([[Heb. 6:18–20]]). The people he had been describing had put Jesus to shame in front of everyone. These people had run to Him.
 
-## What about Esau?
+## No more sacrifice
 
-Esau is the one who seems to have tried to come back and been refused. But what was he crying for? In Genesis he had sold his birthright for something to eat, and later his father gave the blessing to Jacob. “Bless me, even me also, O my father,” he said, and he wept ([[Gen. 27:38]]). He wanted the blessing, and it had already been given to someone else. Hebrews doesn’t say that he asked God to forgive him and was turned down. When it says that “he found no place of repentance,” it means that he couldn’t undo what had been done.[@barnes-hebrews][@egt-hebrews]
+By chapter 10 he has explained that the old sacrifices couldn’t take sins away, and that Jesus “offered one sacrifice for sins for ever” ([[Heb. 10:12]]). Because of that we can come to God with “boldness.” “Let us draw near,” he says ([[Heb. 10:19–22]]). And because of that there is also the verse we started with. If we go on sinning on purpose, “there remaineth no more sacrifice for sins.” This time he does say “we.”[@draper-rhodes-hebrews]
 
-He does show us that some things can’t be undone just because we’re sorry later. A person can be completely forgiven and still have lost something. Some of these readers may have been tempted to let go of Christ so that life would get easier, and the writer wanted them to see what they would be trading away. Two Latter-day Saint scholars take it as a sterner warning than that, that people who treat God’s grace as worthless can put themselves beyond repentance.[@draper-rhodes-hebrews]
+He means that there isn’t another one. Jesus made the only sacrifice that can save us, and if somebody throws it away he won’t find a different one. As long as he stays that way, he has nothing.[@cambridge-hebrews] The writer doesn’t make it sound any better than it is. All that person can look for is judgment, he says, and “it is a fearful thing to fall into the hands of the living God” ([[Heb. 10:27–31]]).
 
-## What he says next
+What has he done? He has “trodden under foot the Son of God, and hath counted the blood of the covenant, wherewith he was sanctified, an unholy thing” ([[Heb. 10:29]]). That is the same blood that lets us come near to God ten verses earlier. It had made this man holy once. Now he says it’s worth nothing.
 
-Now look at what comes after the warnings.
+So the writer isn’t talking about someone who was tempted and gave in.[@ellicott-hebrews] He is talking about someone who keeps on sinning because he wants to, until he has thrown his covenant away.[@egt-hebrews] He says exactly what the sin is so that good people who already worry too much won’t worry more.[@draper-rhodes-hebrews]
 
-After the one about drifting, he tells them that Jesus was tempted Himself, so “he is able to succour them that are tempted” ([[Heb. 2:18]]). After he has warned them about the people who died in the wilderness, he says, “Let us therefore come boldly unto the throne of grace, that we may obtain mercy” ([[Heb. 4:16]]).
+But some of us don’t worry enough. Maybe I know it’s wrong, and I’ve already decided to do it and repent afterward. Elder Dale G. Renlund had these verses in mind when he said, “While God promises to freely forgive, willfully sinning and counting on the Savior’s mercy to allow easy repentance is abhorrent to God.”[@renlund-joyful-choice] To plan it that way is to treat what Jesus suffered as if it were cheap. And the Lord has told even “those who are sanctified” to “take heed,” because a person can fall from grace ([[D&C 20:32–34]]).
 
-After the people who can’t be brought back, he says, “But, beloved, we are persuaded better things of you, and things that accompany salvation, though we thus speak. For God is not unrighteous to forget your work and labour of love” ([[Heb. 6:9–10]]). It’s the only time in the letter that he calls them “beloved.” Then he tells them that God swore an oath so that they could have “strong consolation,” and that their hope is “an anchor of the soul” ([[Heb. 6:18–19]]).
+Then the writer turns to them again. He reminds them of everything they went through for Christ when they were new, and he says it again, this time putting himself in with them: “We are not of them who draw back unto perdition; but of them that believe to the saving of the soul” ([[Heb. 10:39]]).
 
-After “it is a fearful thing to fall into the hands of the living God” ([[Heb. 10:31]]), he reminds them how brave they used to be. “Cast not away therefore your confidence,” he says, and “we are not of them who draw back unto perdition” ([[Heb. 10:35]], [[Heb. 10:39]]). And after Esau he tells them where they are standing now: “ye are come unto mount Sion, and unto the city of the living God … and to Jesus the mediator of the new covenant” ([[Heb. 12:22–24]]).
+## Esau, and the blood that speaks
 
-Others have noticed this in chapters 6 and 10. One commentary says that he “mingles appeal and encouragement with the sternest warnings.”[@cambridge-hebrews]
+There is one more warning, and it comes with a story. Esau walked in from the field one day so hungry that he thought he would die. His brother Jacob was cooking, and Jacob wanted to be paid. Esau swore away his birthright for bread and a bowl of lentils. He ate, “and rose up, and went his way” ([[Gen. 25:29–34]]).
 
-Why does he do it? If he only warned them, they might give up. If he only comforted them, they might keep on drifting. Think of a parent shouting at a child who is running toward the street. It sounds harsh, and nobody shouts like that at a child they’ve given up on.
+Years later their father gave Jacob the blessing too. When Esau found out, he cried. “Bless me, even me also, O my father” ([[Gen. 27:34–38]]). Hebrews says that “he found no place of repentance, though he sought it carefully with tears” ([[Heb. 12:17]]).
 
-And look at what the hope rests on. He does mention the good that they have done. But mostly he talks about God, who can’t lie ([[Heb. 6:18]]), and about Jesus, who has gone in ahead of them. “Let us hold fast the profession of our faith without wavering,” he says, “(for he is faithful that promised)” ([[Heb. 10:23]]).
+That line has frightened a lot of people. But what Esau wanted with all those tears was most likely the blessing.[@cambridge-hebrews] We can be sorry about what we’ve lost and still not be sorry for what we’ve done. Still, the writer tells the story to warn us. We can treat what God gives us the way Esau did, as if it were worth about a bowl of soup, and put ourselves past repenting and lose our place with God for ever.[@draper-rhodes-hebrews] Hebrews doesn’t tell us how things ended for Esau himself[@cambridge-hebrews] (see the note at [[Heb. 12:17]]).
 
-## When the warning is for us
+And then, once more, hope. You have come “to Jesus the mediator of the new covenant,” the writer says, “and to the blood of sprinkling, that speaketh better things than that of Abel” ([[Heb. 12:24]]). When Cain killed Abel, the Lord told him that his brother’s blood was crying out from the ground ([[Gen. 4:10]]). It was crying for vengeance. The blood of Jesus asks for us to be forgiven.[@cambridge-hebrews]
 
-It would be a mistake to decide that these verses are only about somebody else. The Lord said in the revelation on Church government that “there is a possibility that man may fall from grace and depart from the living God,” and that “even … those who are sanctified” should take heed ([[D&C 20:32–34]]).
+“See that ye refuse not him that speaketh,” he says next. We won’t escape if we turn away from Him ([[Heb. 12:25]]). He asked at the beginning how we could escape if we neglected so great a salvation, and he is still asking. Jesus is offering us mercy, and the danger is that we’ll say no.
 
-One way we need them is when we are planning a sin and planning to repent of it afterward. Elder Dale G. Renlund wrote, in a note to one of his talks, that “willfully sinning and counting on the Savior’s mercy to allow easy repentance is abhorrent to God.”[@renlund-joyful-choice] Another is when we keep putting it off. Amulek begged people not to “procrastinate the day of your repentance until the end” ([[Alma 34:33]]).
+## Is it too late for me?
 
-The writer also wants us to watch out for each other. “Exhort one another daily,” he says ([[Heb. 3:13]]). “Let us consider one another” ([[Heb. 10:24]]). He asks them to look after each other so that nobody misses the grace of God ([[Heb. 12:15]]). People who are drifting don’t always notice it, and a friend might.
+There is a sin that won’t be forgiven. It belongs to people who have known God by the Holy Ghost and then turned against His Son, knowing what they were doing. President Boyd K. Packer said so, and in the same sentence he told everyone else what they can count on. “Save for those few who defect to perdition after having known a fulness, there is no habit, no addiction, no rebellion, no transgression, no offense exempted from the promise of complete forgiveness.” Later in the talk he said it again, and added apostasy and crime to the list.[@packer-brilliant-morning]
 
-## If you’re afraid that it’s too late
+That promise is for people who repent, and repenting is more than feeling bad. “By this ye may know if a man repenteth of his sins—behold, he will confess them and forsake them” ([[D&C 58:43]]). If the sin is serious, we need to confess it to our bishop or branch president too. Elder Dieter F. Uchtdorf said that, and he also said that Satan may take verses about God’s justice and use them to make us think there isn’t any mercy.[@uchtdorf-safe-return]
 
-President Dieter F. Uchtdorf said that Satan wants us to believe we are beyond forgiveness, and that he “might even misuse words from the scriptures that emphasize the justice of God, in order to imply that there is no mercy.”[@uchtdorf-safe-return] These could easily be some of those words.
+And don’t wait. Hebrews says “while it is called To day” ([[Heb. 3:13]]). Amulek begged people not to put it off until the end ([[Alma 34:33]]). If you read these warnings and decide that they’re about somebody else, and that you can repent some other time, you have misunderstood them as badly as the person who thinks it’s too late.
 
-The Lord told Alma, “as often as my people repent will I forgive them their trespasses against me” ([[Mosiah 26:30]]). Elder Renlund, the same one who gave us that stern sentence about planning to sin, also said that when we sincerely repent “no spiritual scar remains, no matter what we have done, how serious it was, or how many times we repeated it.”[@renlund-divine-nature] It does have to be real repentance. We confess our sins and forsake them ([[D&C 58:43]]).
+So is it too late for you? Think about the people in chapters 6 and 10. They have turned against Jesus. They say His blood is worth nothing, and they mean to go on that way. If you’re sorry, and you mean to give up what you’ve been doing, and you want Him to make you clean, you are facing the other way. The Gospels and the Epistles never shut the door on someone like that.[@cambridge-hebrews]
 
-Elder Jeffrey R. Holland said to people who have made covenants and broken them, “repent and repair them. It is never too late so long as the Master of the vineyard says there is time.” Then he added, “Don’t delay. It’s getting late.”[@holland-laborers]
-
-That is about how Hebrews says it too. It is still “To day” ([[Heb. 3:13]]). Jesus is at the throne of grace, He knows how hard it is to be tempted, and the person who wrote these warnings expected his readers to come.
+You will still have to do the repenting. But Hebrews tells you where to start. Go to the throne of grace. Jesus is there. He was tempted and never sinned, and He gives mercy to people who come. The man who wrote those hard verses thought better things of the people he was writing to. He thought they would go.

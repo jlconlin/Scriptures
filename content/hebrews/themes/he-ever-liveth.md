@@ -1,63 +1,69 @@
 ---
 title: He Ever Liveth
-blurb: Hebrews says four times that Jesus sat down at God’s right hand, because His offering was finished. It also says that He lives to plead for us. If the work is done, what is He doing now?
+blurb: Hebrews says four times that Jesus sat down, because His sacrifice is finished. Then what is He doing now? The same letter says that He is alive, that He is speaking for us, and that He will never stop.
 icon: christ
-sources: [lds-scriptures, draper-rhodes-hebrews, renlund-choose-2018, tanner-advocate-high-priest, vincent-hebrews, holland-peaceable-things, maclaren-hebrews-enthroned, ellicott-acts, living-christ]
+sources: [lds-scriptures, draper-rhodes-hebrews, maclaren-hebrews-enthroned, ellicott-acts, tanner-advocate-high-priest, renlund-choose-2018]
 review: unread
 ---
 
-The first thing Hebrews tells us about Jesus after His death is that He sat down. “When he had by himself purged our sins, sat down on the right hand of the Majesty on high” ([[Heb. 1:3]]). It says so again in chapter 8, in chapter 10 and in chapter 12 ([[Heb. 8:1]]; [[Heb. 10:12]]; [[Heb. 12:2]]).
+Just before He died, Jesus said, “It is finished” ([[John 19:30]]). Three days later He rose from the dead, and then He went up to His Father. Hebrews tells us what He did when He got there. He sat down. The letter says so four times ([[Heb. 1:3]]; [[Heb. 8:1]]; [[Heb. 10:12]]; [[Heb. 12:2]]).
 
-People sit down when they’ve finished. But in between, the letter tells us that Jesus “ever liveth to make intercession” for those who come to God by Him ([[Heb. 7:25]]), and that He has gone into heaven “now to appear in the presence of God for us” ([[Heb. 9:24]]). That sounds like someone who is still busy. So is His work finished, or isn’t it?
+If you are on your knees tonight because something has gone badly wrong, that may not sound like good news. He did His work a long time ago, and now He is sitting down. So what is He doing for you today?
 
-Paying for our sins is finished. Bringing us home isn’t, and that is what He is doing now.
+Hebrews answers that too. “He ever liveth to make intercession” for us, it says ([[Heb. 7:25]]). What Jesus finished was the sacrifice. Nobody will ever have to offer it again. But He isn’t finished with us. He sat down beside His Father’s throne, and that is where He works from now, bringing what He won on the cross to the people He won it for.
 
-## Why He sat down
+## The priests who stood
 
-The priests under the law stood up to do their work, and Hebrews says that they were never done. Every day they offered “the same sacrifices, which can never take away sins: but this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God” ([[Heb. 10:11–12]]). He is sitting because His sacrifice worked and nothing has to be added to it.[@draper-rhodes-hebrews]
+Why does the letter care so much about His sitting down? One reason is that the priests in Israel did their work standing up, and they never got to the end of it. “Every priest standeth daily ministering and offering oftentimes the same sacrifices, which can never take away sins” ([[Heb. 10:11]]). Once a year the high priest took blood into the most holy place, and a year later he had to do it again ([[Heb. 9:25]]).
 
-So whatever He is doing for us in heaven, He isn’t making up for something that He left undone.
+And while the sacrifices went on and on, the priests kept dying. Hebrews says that this is why there had to be so many of them ([[Heb. 7:23]]). You could bring your offering to the same priest for twenty years, and then one morning somebody else would be there.
 
-His seat also tells us who He is. It is at the right hand of God’s throne, the place of highest honor. The person who speaks up for us there is the King.
+With Jesus it’s the other way around. “This man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God” ([[Heb. 10:12]]). He is sitting because it worked.[@draper-rhodes-hebrews] The price has been paid, and nothing you or I do will ever be added to it. ([*Being Made Perfect*](/hebrews/themes/made-perfect/) says more about what that one offering does for us.) The sacrifice is over, and this time the priest is the one who goes on. He “continueth ever” ([[Heb. 7:24]]).
 
-## “Have miracles ceased?”
+What does a priest do when he is going to live for ever and there are no more sacrifices to make?
 
-It would be easy to think that because Jesus had gone up to heaven and sat down, we shouldn’t expect much from Him anymore. Mormon didn’t think so:
+## Stephen looks up
 
-> … have miracles ceased because Christ hath ascended into heaven, and hath sat down on the right hand of God, to claim of the Father his rights of mercy which he hath upon the children of men? … And because he hath done this, my beloved brethren, have miracles ceased? Behold I say unto you, Nay; neither have angels ceased to minister unto the children of men. ([[Moro. 7:27–29]])
+Stephen got to see. He was on trial in Jerusalem, accused of speaking against the temple and the law of Moses ([[Acts 6:13–14]]), and what he said to the council made them furious. He looked up, “and saw the glory of God, and Jesus standing on the right hand of God” ([[Acts 7:55]]). He told them what he was seeing. They dragged him out of the city and threw stones at him until he died.
 
-Look at what Mormon thinks the seat is for. Jesus sat down there “to claim” something. He has earned the right to show mercy, and He is using it. “He advocateth the cause of the children of men,” Mormon says, “and he dwelleth eternally in the heavens” ([[Moro. 7:28]]).
+Hebrews says that Jesus is sitting, and Stephen saw Him standing. Why? Luke doesn’t tell us. One older commentary suggests that He had stood up to help Stephen and to welcome him.[@ellicott-acts] That may be right, but it is only a suggestion.
 
-Hebrews has the same idea. Right after it says that our high priest is “set on the right hand of the throne,” it calls Him “a minister of the sanctuary” ([[Heb. 8:1–2]]). He is on the throne, and He is serving.
+What we do know is what Stephen did. With the stones coming at him he talked to the Lord he had just seen. “Lord Jesus, receive my spirit,” he said. Then he got down on his knees and asked Him to forgive the men who were doing it ([[Acts 7:59–60]]). It was the worst hour of his life, and Jesus was there.
 
-## What He says to the Father
+## A priest on a throne
 
-We don’t have to guess what He says for us, because He told Joseph Smith:
+About halfway through the letter the writer stops to tell us his main point. We have a high priest “who is set on the right hand of the throne of the Majesty in the heavens; a minister of the sanctuary” ([[Heb. 8:1–2]]). He is sitting on the right hand of God, and He is serving there. Hebrews doesn’t see any problem in saying both at once. Resting, for Him, doesn’t mean doing nothing.[@maclaren-hebrews-enthroned]
+
+What does He do there? He appears “in the presence of God for us” ([[Heb. 9:24]]). He speaks up for us with His Father. And He helps people who are being tempted. He can do that because He has been tempted Himself, and He knows what it costs ([[Heb. 2:18]]). He can be “touched with the feeling of our infirmities,” Hebrews says, and so we are told to “come boldly unto the throne of grace” and “find grace to help in time of need” ([[Heb. 4:15–16]]). When we bring our trouble to God’s throne, Jesus is right there beside it.
+
+He can save everyone who comes to God through Him, and save them “to the uttermost,” because “he ever liveth” ([[Heb. 7:25]]). There will never be a morning when you come to God through Jesus and find that somebody else has taken His place. ([*After the Order of the Son*](/hebrews/themes/melchizedek/) is about the priesthood He holds.)
+
+## Have miracles ceased?
+
+It’s still easy to hear “sat down” as “stopped.” Mormon took that up once, when he was teaching followers of Christ in a synagogue: “Have miracles ceased because Christ hath ascended into heaven, and hath sat down on the right hand of God, to claim of the Father his rights of mercy which he hath upon the children of men?” ([[Moro. 7:27]])
+
+His answer was no. Miracles hadn’t stopped, and angels hadn’t stopped coming ([[Moro. 7:29]]). Jesus sat down there *to claim* something, Mormon says. He has earned the right to show mercy, and He is using it. “He advocateth the cause of the children of men” ([[Moro. 7:28]]).
+
+Mormon does say that miracles can stop. If they do, it will be because people have stopped believing, and those people “are as though there had been no redemption made” ([[Moro. 7:37–38]]). It won’t be because Jesus has stopped working.
+
+## What He says for us
+
+What does He say when He speaks for us? Hebrews doesn’t tell us, but in 1831 the Lord told Joseph Smith. These are His words:
 
 > Father, behold the sufferings and death of him who did no sin, in whom thou wast well pleased; behold the blood of thy Son which was shed, the blood of him whom thou gavest that thyself might be glorified; wherefore, Father, spare these my brethren that believe on my name, that they may come unto me and have everlasting life. ([[D&C 45:4–5]])
 
-He doesn’t say that we deserve it. He points to what He has already done, and He asks for us because of that.
+He doesn’t say that we meant well, or that we did our best. He talks about what He did. Everything He points to, His suffering and His death and His blood, happened long ago and is finished. That is how both things Hebrews says can be true. The sacrifice was made once, and He is still pleading for us because of it. And He asks for more than letting us off. He wants us to come to Him and live.[@tanner-advocate-high-priest]
 
-Does the Father need to be talked into it? It’s easy to imagine Him as angry and Jesus as standing in the way. Scripture does say that the Father turns away His wrath from people who repent when He looks on His Son, and the same verse calls the Father “gracious and merciful” ([[D&C 109:53]]). And listen to the words of the prayer again: “thy Son,” “whom thou gavest.” The Father gave Him to us in the first place. Elder Dale G. Renlund said that Christ’s advocacy “is not adversarial,” and that He wouldn’t ask for “anything other than what the Father has wanted all along.”[@renlund-choose-2018] The Lord told some of His early elders that He was their advocate with the Father, and in the same breath He said, “it is his good will to give you the kingdom” ([[D&C 29:5]]).
+Does the Father have to be talked into it? It’s easy to picture Him angry and Jesus standing in the way. But look at the prayer again. “Whom thou gavest,” Jesus says. It was the Father who gave Him to us. Jesus told His disciples, “the Father himself loveth you, because ye have loved me, and have believed that I came out from God” ([[John 16:27]]). Elder Dale G. Renlund said that Jesus would never ask for “anything other than what the Father has wanted all along.”[@renlund-choose-2018]
 
-Then why plead at all? Part of the reason, Elder Renlund said, is for us. It reminds us that He has paid for our sins and that nobody is outside the reach of God’s mercy.[@renlund-choose-2018] John S. Tanner, who has written about Christ as our advocate, sees Him claiming what is His by covenant, the right to redeem those who repent.[@tanner-advocate-high-priest]
+God’s anger at sin is real, though, and scripture says that it is turned away from people who repent, because of His Son. When the Kirtland Temple was dedicated, Joseph Smith prayed for the mob that had driven the Saints out of their homes. If they would repent, he said, “thou art gracious and merciful, and wilt turn away thy wrath when thou lookest upon the face of thine Anointed” ([[D&C 109:50–53]]). John S. Tanner has thought about how these fit together. He believes that Jesus isn’t so much calming His Father down as claiming what His blood paid for, the right to redeem people who repent.[@tanner-advocate-high-priest] ([*Against Israel, for Us*](/romans/themes/against-israel-for-us/) has more about His pleading.)
 
-In that prayer He asks for “these my brethren that believe on my name.” Hebrews says that He saves those “that come unto God by him” ([[Heb. 7:25]]). Elder Renlund names what that takes: believing in Him, repenting, being baptized, and enduring to the end.[@renlund-choose-2018] He is willing to speak for anyone who will come to God that way. (The note on [Hebrews 7:25](/hebrews/7/) and the page [*Against Israel, for Us*](/romans/themes/against-israel-for-us/) have more about this.)
+Is He speaking for everyone? Lehi said that He makes “intercession for all the children of men; and they that believe in him shall be saved” ([[2 Ne. 2:9]]). Nobody is left out of what He offers. But in His prayer He asks for those “that believe on my name,” and Elder Renlund says whom He forgives and heals and speaks for: people who believe in Him, repent, are baptized, and endure to the end.[@renlund-choose-2018]
 
-## More than asking for forgiveness
+## Until
 
-The word “intercession” can make us think only of a court. An older commentary says that the Greek word here means stepping in to help, and that it takes in everything Christ does in making our concerns His own.[@vincent-hebrews]
+The Father told Him, “Sit on my right hand, until I make thine enemies thy footstool” ([[Heb. 1:13]]). So there is an “until.” He is waiting for the day when His enemies are beaten ([[Heb. 10:13]]). He is a king there as well as a priest, and one day He will come back for the people who are looking for Him ([[Heb. 9:28]]).
 
-Hebrews tells us about some of it. He is “able to succour them that are tempted,” which means to come and help them, because He has been tempted Himself ([[Heb. 2:18]]). He gives us “grace to help in time of need” ([[Heb. 4:16]]). And at the very end the writer prays that God will “make you perfect in every good work to do his will, working in you that which is wellpleasing in his sight, through Jesus Christ” ([[Heb. 13:21]]).
+In the meantime there are two things to remember when you pray. If you’re afraid that what you did can’t have been paid for, He sat down. He suffered “for all, that they might not suffer if they would repent” ([[D&C 19:16]]), and repenting is the part He has left to us. If you’re afraid that you’re on your own, He is alive. He calls Himself “your advocate, who knoweth the weakness of man and how to succor them who are tempted” ([[D&C 62:1]]).
 
-So He asks the Father to forgive us, and through Him God also works in us until we can live where He lives. Hebrews says that He is able to save us “to the uttermost” ([[Heb. 7:25]]).
-
-There is a moment in Acts when someone got to see Him there. Stephen was about to be killed for his testimony. He looked up “and saw the glory of God, and Jesus standing on the right hand of God” ([[Acts 7:55]]). Standing? The Bible doesn’t explain it. Alexander Maclaren, a Scottish preacher of the 1800s, pictured the Lord jumping to His feet to answer Stephen.[@maclaren-hebrews-enthroned] Others have thought that He rose to help Stephen and welcome him.[@ellicott-acts] What we do know is that Stephen saw Him there, and that he prayed to Him as he died.
-
-## Today
-
-One of those prayers was for the men with the stones: “Lord, lay not this sin to their charge” ([[Acts 7:60]]). Jesus had prayed the same way on the cross: “Father, forgive them; for they know not what they do” ([[Luke 23:34]]). Elder Jeffrey R. Holland said of that prayer, “As our advocate with the Father, He is still making that same plea today—in your behalf and in mine.”[@holland-peaceable-things]
-
-The apostles of our own time have testified that He is there now. “He is the great King Immanuel,” they wrote, “who stands today on the right hand of His Father.”[@living-christ]
-
-When you’re trying to repent and can’t think of any reason that God should listen to you, remember that you aren’t the only one speaking. Jesus finished paying for you a long time ago. He is with the Father today, and He is asking for you by what He did.
+He has even told us where He wants all of this to end. “To him that overcometh will I grant to sit with me in my throne” ([[Rev. 3:21]]). He overcame first and sat down with His Father, and He wants us to overcome and sit with Him.
