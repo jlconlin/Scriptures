@@ -42,7 +42,7 @@ Five more (author, 2026-12-30: “I want all four”; “I want a veil essay in 
 
 5. **Better Things of You** (`better-things.md`; 2:1; 3–4; 6:4–20; 10:26–39; 12:14–24). Who the warnings are for, and the hope set beside them. Joseph Smith on the sin against the Holy Ghost is cited from the reports of 7 April 1844, not the combined text of 1971.
 6. **Once for All** (`once-for-all.md`; 7:27; 9:12, 26–28; 10:2, 10–25; 13:15–16). The offering is not repeated; our coming to it is.
-7. **After So Long a Time** (`gods-rest.md`; 3:7–4:16). God's rest told as one invitation, with Alma 12–13. The oath of D&C 84:24 belongs to Sinai (JST Ex. 34:2) and that of Numbers 14 to the land; keep them apart.
+7. **Into His Rest** (`gods-rest.md`; 3:7–4:16). God's rest is being with Him, and Jesus has gone in ahead of us. First written by Opus alone as “After So Long a Time”; replaced 2026-12-31 by Fable's essay rewritten by Opus (author, of the three: “much better; maybe as good as the faith essay”). The oath of D&C 84:24 belongs to Sinai (JST Ex. 34:2) and that of Numbers 14 to the land; keep them apart.
 8. **He Ever Liveth** (`he-ever-liveth.md`; 1:3; 7:25; 8:1–2; 9:24; 10:12; 13:21). Paying is finished; bringing us home is not.
 9. **Within the Veil** (`within-the-veil.md`; 6:19–20; 9:3–24; 10:19–23). The letter's three mentions of the veil in order. Who might come near in Leviticus stays with *Them That Come Nigh Me*. Of the temple it says only what the Church publishes.
 

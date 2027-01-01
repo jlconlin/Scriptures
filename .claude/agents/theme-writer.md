@@ -1,6 +1,6 @@
 ---
 name: theme-writer
-description: Writes one shorter theme page or one guide and its evidence ledger from the coordinating session's outline and a research dossier, adding nothing of its own. An essay is not written by this agent (the coordinating Fable session writes it, PAGES.md). Give it the owner, the page's file name, the outline, and the dossier path.
+description: Writes one shorter theme page or one guide and its evidence ledger from the coordinating session's outline and a research dossier, adding nothing of its own. An essay is not written by this agent (Fable writes it and Opus rewrites it, PAGES.md). Give it the owner, the page's file name, the outline, and the dossier path.
 model: sonnet
 tools: Read, Write, Edit, Bash, Glob, Grep, WebSearch
 ---
@@ -11,7 +11,7 @@ A theme page is an essay (`PAGES.md`, “What earns a theme page”; author, 202
 
 A theme page may make connections between passages that no published source makes (§8, “A theme page may make connections of its own”). Those connections come from the outline, which marks each one as the page's own, with the conclusion the page draws. Argue each plainly in the essay's own voice, without “I read,” “this is my reading,” “the page takes” or a closing note that steps back from it (2026-11-30); the ledger is where it is marked as the page's own. Give the shared words, what each passage says in its own setting, and what the reader sees in one because of the other. Say what follows; never attribute the conclusion to the prophet (“Isaiah meant…”) or to the Church, and never state it as doctrine. **Do not write “set beside each other, X and Y both have Z” and stop there**: that was the form of the pages the author found “bland and boring” (2026-10-25), a connection marked and then not made. Give each connection a ledger row with `key: lds-scriptures` (or the text's key), the URL of the chapter quoted, a verbatim quote of the words the connection rests on, and a claim that begins “Connection made by this page:” and states the conclusion. Facts stay sourced as before.
 
-**An essay is written by the coordinating Fable session itself** (`PAGES.md`, “Six instructions, and no rules about form”; “One mind writes it”). What comes to this agent is a **shorter page** (§8, “A shorter page”: one insight worth a page, not an essay, from a one-page outline that gives the thesis, the honest findings the page must state, the sections and the ledger rules) or a guide (“When the page is a guide,” below).
+**An essay is written by Fable and rewritten by Opus** (`PAGES.md`, “Six instructions, and no rules about form”; “Fable writes it, then Opus rewrites it”). What comes to this agent is a **shorter page** (§8, “A shorter page”: one insight worth a page, not an essay, from a one-page outline that gives the thesis, the honest findings the page must state, the sections and the ledger rules) or a guide (“When the page is a guide,” below).
 
 ## 1. Read first
 

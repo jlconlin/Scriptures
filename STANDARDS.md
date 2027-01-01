@@ -132,7 +132,7 @@ Anything new (a kind, a section, a label) gets a plain, non-clever name, and goe
 
 ## 8. Guides and theme pages
 
-In `PAGES.md`, under the same section names (“What earns a theme page,” “How a theme page is written,” “One mind writes it,” “A shorter page,” “Where a page stands,” “Where the meaning comes from,” “How a guide is written”). A chapter's writer, checker and reviewer need only this from it: chapter notes make no connections of their own (a theme page may), and when a chapter touches a theme or a guide that has a page, the chapter links to it.
+In `PAGES.md`, under the same section names (“What earns a theme page,” “How a theme page is written,” “Fable writes it, then Opus rewrites it,” “A shorter page,” “Where a page stands,” “Where the meaning comes from,” “How a guide is written”). A chapter's writer, checker and reviewer need only this from it: chapter notes make no connections of their own (a theme page may), and when a chapter touches a theme or a guide that has a page, the chapter links to it.
 
 ## 9. Research tools and access
 
