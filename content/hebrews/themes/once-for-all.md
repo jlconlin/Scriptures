@@ -6,9 +6,9 @@ sources: [lds-scriptures, draper-hebrews-9, draper-rhodes-hebrews, bd-sacrifices
 review: unread
 ---
 
-Jesus died for us one time. Hebrews says it over and over: He offered Himself “once for all” ([[Heb. 10:10]]), and now “there is no more offering for sin” ([[Heb. 10:18]]).
+Every Sunday we take the sacrament, the same as we did the week before. Most of us have something to repent of when we do, and it may be the same thing as last week. Some of us repented of something years ago and still feel sick when we think about it.
 
-Then Sunday comes, and we take the sacrament again, the same as last week. Most of us have something to repent of when we do, and it may be the same thing as last week. Some of us have repented of something years ago and still feel sick when we think about it. So we read in Hebrews that people who had really been made clean would have “no more conscience of sins” ([[Heb. 10:2]]), and we wonder. If what He did worked, and it’s finished, why are we still doing this?
+Then we open Hebrews. Jesus offered Himself “once for all,” it says ([[Heb. 10:10]]), and now “there is no more offering for sin” ([[Heb. 10:18]]). People who had really been made clean would have “no more conscience of sins” ([[Heb. 10:2]]). If what He did worked, and it’s finished, why are we still doing this?
 
 It is finished. Hebrews never backs away from that. But the same letter keeps telling us to come to Him, and it says so to people who already had. He doesn’t have to make His offering again. We have to keep coming to it, because that is how we receive what He did.
 

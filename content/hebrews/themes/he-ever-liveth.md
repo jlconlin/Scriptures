@@ -6,7 +6,7 @@ sources: [lds-scriptures, draper-rhodes-hebrews, maclaren-hebrews-enthroned, ell
 review: unread
 ---
 
-Just before He died, Jesus said, “It is finished” ([[John 19:30]]). Three days later He rose from the dead, and then He went up to His Father. Hebrews tells us what He did when He got there. He sat down. The letter says so four times ([[Heb. 1:3]]; [[Heb. 8:1]]; [[Heb. 10:12]]; [[Heb. 12:2]]).
+Four times Hebrews tells us that Jesus sat down. He had died for us and risen and gone up to His Father, and there He took His seat at the right hand of God ([[Heb. 1:3]]; [[Heb. 8:1]]; [[Heb. 10:12]]; [[Heb. 12:2]]).
 
 If you are on your knees tonight because something has gone badly wrong, that may not sound like good news. He did His work a long time ago, and now He is sitting down. So what is He doing for you today?
 

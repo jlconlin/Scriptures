@@ -6,11 +6,9 @@ sources: [lds-scriptures, cambridge-hebrews, belnap-dwell-among, kearon-gods-int
 review: unread
 ---
 
-The night before He died, Jesus told His apostles, “I am the way, the truth, and the life: no man cometh unto the Father, but by me” ([[John 14:6]]). Hebrews tells us the same thing, and it does it by talking about a curtain.
+There is a line in Hebrews that is easy to read right past, because it’s so hard to picture. We can go into the holiest place of all, it says, “through the veil, that is to say, his flesh” ([[Heb. 10:20]]). How do you go through a curtain that is somebody’s flesh?
 
-The curtain is the veil that hung in the tabernacle, in front of the room where God’s presence was. Hebrews brings it up three times. First our hope goes in behind it ([[Heb. 6:19]]). Then we hear how it kept people out ([[Heb. 9:3–8]]). And then, in chapter 10, we are told to go in ourselves, “through the veil, that is to say, his flesh” ([[Heb. 10:20]]).
-
-That last one is hard to picture. How do you go through a curtain that is somebody’s flesh? It helps to start with the curtain.
+The veil was the curtain that hung in the tabernacle, in front of the room where God’s presence was. Hebrews brings it up three times. First our hope goes in behind it ([[Heb. 6:19]]). Then we hear how it kept people out ([[Heb. 9:3–8]]). By the third time, in chapter 10, we are being told to go in ourselves, because Jesus has gone in ahead of us. To see what that means, it helps to start with the curtain.
 
 ## What the curtain was
 
@@ -52,7 +50,7 @@ Most have thought that the veil stands for His flesh.[@westcott-hebrews, 319–2
 
 Others think that “his flesh” goes with the word “way.” The veil is still the veil, and the way through it is His life as a man. He went in as one of us, and we go in by sharing in what He did.[@westcott-hebrews, 320]
 
-The verse can be read either way, and the two aren’t far apart. Either way we get to God because the Son of God took a body, gave it up for us, and lives. The Church teaches that the veil in the temple is a symbol of Jesus Christ.[@general-handbook-26-garment] That is a long way from a curtain that told everybody to stay back. He was “in all points tempted like as we are, yet without sin” ([[Heb. 4:15]]), and He is the one we come to God by ([[Heb. 7:25]]).
+The verse can be read either way, and the two aren’t far apart. Either way we get to God because the Son of God took a body, gave it up for us, and lives. He had told His apostles the same thing the night before He died: “I am the way, the truth, and the life: no man cometh unto the Father, but by me” ([[John 14:6]]). The Church teaches that the veil in the temple is a symbol of Jesus Christ.[@general-handbook-26-garment] That is a long way from a curtain that told everybody to stay back. He was “in all points tempted like as we are, yet without sin” ([[Heb. 4:15]]), and He is the one we come to God by ([[Heb. 7:25]]).
 
 ## Let us draw near
 

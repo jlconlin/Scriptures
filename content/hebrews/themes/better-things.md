@@ -6,9 +6,7 @@ sources: [lds-scriptures, cambridge-hebrews, draper-rhodes-hebrews, wjs-1844-04-
 review: unread
 ---
 
-The Savior once spoke to people who had just lived through a terrible destruction. They were the more righteous ones, and He still asked them, “Will ye not now return unto me, and repent of your sins, and be converted, that I may heal you?” ([[3 Ne. 9:13]]). You would like to believe that He is asking you too. Then you open Hebrews and read this: “If we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins” ([[Heb. 10:26]]). Or this, about people who fall away: it is “impossible” to “renew them again unto repentance” ([[Heb. 6:4–6]]).
-
-If you have done something you knew was wrong, it’s hard not to think that the writer means you.
+If you have done something you knew was wrong, there are verses in Hebrews that are hard to read. “If we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins” ([[Heb. 10:26]]). Chapter 6 talks about people who fall away, and says it is “impossible” to “renew them again unto repentance” ([[Heb. 6:4–6]]). It’s hard not to think that the writer means you.
 
 He does mean to warn us. But he keeps putting hope beside his warnings, and after the two that frighten people most he starts encouraging his readers almost at once.[@cambridge-hebrews] The warning and the hope are about the same person. Jesus gave Himself for our sins, and nobody else can do that for us. So it would be terrible to lose Him, and if we’re afraid, He is the one to go to.
 
@@ -70,6 +68,6 @@ That promise is for people who repent, and repenting is more than feeling bad. �
 
 And don’t wait. Hebrews says “while it is called To day” ([[Heb. 3:13]]). Amulek begged people not to put it off until the end ([[Alma 34:33]]). If you read these warnings and decide that they’re about somebody else, and that you can repent some other time, you have misunderstood them as badly as the person who thinks it’s too late.
 
-So is it too late for you? Think about the people in chapters 6 and 10. They have turned against Jesus. They say His blood is worth nothing, and they mean to go on that way. If you’re sorry, and you mean to give up what you’ve been doing, and you want Him to make you clean, you are facing the other way. The Gospels and the Epistles never shut the door on someone like that.[@cambridge-hebrews]
+So is it too late for you? Think about the people in chapters 6 and 10. They have turned against Jesus. They say His blood is worth nothing, and they mean to go on that way. If you’re sorry, and you mean to give up what you’ve been doing, and you want Him to make you clean, you are facing the other way. The Gospels and the Epistles never shut the door on someone like that.[@cambridge-hebrews] After His death Jesus spoke to people who had lived through a terrible destruction, and He asked them, “Will ye not now return unto me, and repent of your sins, and be converted, that I may heal you?” ([[3 Ne. 9:13]])
 
 You will still have to do the repenting. But Hebrews tells you where to start. Go to the throne of grace. Jesus is there. He was tempted and never sinned, and He gives mercy to people who come. The man who wrote those hard verses thought better things of the people he was writing to. He thought they would go.
