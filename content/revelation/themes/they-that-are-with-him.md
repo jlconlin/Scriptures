@@ -2,66 +2,74 @@
 title: They That Are with Him
 blurb: John cried because no one could open the book. Only Jesus could do what had to be done for us, and He did it alone. All through Revelation He says what He did it for, that we could be with Him.
 icon: christ
-sources: [lds-scriptures, draper-apocalyptic, cambridge-revelation, alford-revelation, lane-winepress, holland-none-with-him, nelson-come-again]
+sources: [lds-scriptures, cambridge-revelation, draper-apocalyptic, holland-none-with-him, lane-winepress, alford-revelation, kirby-revelation, nelson-come-again]
 review: unread
 ---
 
-Why did John cry? He was in heaven, looking at the throne of God, and God was holding a book sealed with seven seals. An angel called out, “Who is worthy to open the book?” They looked in heaven and on earth and under the earth, and nobody was. “And I wept much,” John says ([[Rev. 5:1–4]]).
+There is a moment in Revelation when John breaks down and cries. He has been taken up into heaven, and he sees God on His throne holding a book sealed with seven seals. An angel calls out, “Who is worthy to open the book?” No one in heaven, on the earth or under it is able. “And I wept much,” John says ([[Rev. 5:1–4]]).
 
-Then Jesus Christ came and took the book. He is the only one in Revelation who could have. He had died to redeem us, and no one else in heaven or earth could do that. But it isn’t the only thing He says about Himself in this book. Just before this, He had told one of His churches what He wanted to do with everything He had won. “To him that overcometh will I grant to sit with me in my throne” ([[Rev. 3:21]]). Jesus did alone what only He could do. He did it so that we could be with Him.
+Then one of the elders tells him to stop crying and look. John looks, and he sees Jesus Christ, “a Lamb as it had been slain,” who comes to the throne and takes the book ([[Rev. 5:5–7]]).
+
+Why did it have to be Him? And what does John’s crying have to do with us? It takes the rest of Revelation to answer, but the answer is short. There was something that only Jesus could do for us, and He did it alone. He did it so that we could be with Him, and He shares everything He won.
 
 ## No one was found
 
-It would help to know what John thought was about to be lost. He had been promised that he would see “things which must be hereafter” ([[Rev. 4:1]]), and the book was shut. If nobody could open it, the promise would fail.[@cambridge-revelation] More than that, the book held what God was going to do in the world, and with nobody able to open it and carry it out, His plan would be left undone.[@draper-apocalyptic]
+What was John afraid of losing? He had been told to come up and see “things which must be hereafter” ([[Rev. 4:1]]), and now the book was shut and it looked as if the promise would fail.[@cambridge-revelation] There was more at stake than what John would get to see. What God meant to do for this earth was in that book, and if nobody could open it, His will would go undone.[@draper-apocalyptic]
 
-The angel wasn’t asking for a volunteer. Heaven was full of good and powerful beings, and none of them was able.[@draper-apocalyptic] The strong angel who asked the question couldn’t do it, and neither could the elders on their thrones, or John, who was an Apostle. Lehi taught his son Jacob the same thing plainly: no one can live in God’s presence “save it be through the merits, and mercy, and grace of the Holy Messiah” ([[2 Ne. 2:8]]).
+The angel wasn’t asking who was willing. Heaven was full of good and powerful beings, and none of them had it in him to do this, not even the angels.[@draper-apocalyptic] John was one of the Lord’s Apostles, and he couldn’t do it either. Lehi had told his son Jacob why. “There is no flesh that can dwell in the presence of God, save it be through the merits, and mercy, and grace of the Holy Messiah” ([[2 Ne. 2:8]]).
 
-So when the Lamb takes the book, the first thing heaven sings about isn’t how strong He is. It’s what He did: “thou wast slain, and hast redeemed us to God by thy blood” ([[Rev. 5:9]]). And the song keeps going. The next line is about the people He redeemed: “and hast made us unto our God kings and priests” ([[Rev. 5:10]]). In one breath they praise Him for doing what nobody else could do, and for giving the good of it to other people.
+So what made Jesus able? When He takes the book, those around the throne fall down and sing to Him, and the song says it: “Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast redeemed us to God by thy blood” ([[Rev. 5:9]]). He could open it because He had died for us. The song doesn’t stop there. Its next words are about the people He died for: “And hast made us unto our God kings and priests” ([[Rev. 5:10]]). Heaven can’t praise Him for what He did without saying what it did for us.
 
-## He had already said “with me”
+## “With me”
 
-Go back a page or two and you’ll find Him talking about it. In Sardis there were a few people who hadn’t soiled their clothes, and He said, “they shall walk with me in white: for they are worthy” ([[Rev. 3:4]]). To Laodicea, which He had just told to repent, He said that if anyone would hear His voice and open the door, “I will come in to him, and will sup with him, and he with me” ([[Rev. 3:20]]). Then came the promise about His throne.
+He had already said what He wanted. Before John was shown the throne, Jesus gave him letters for seven churches, and three times in those letters He talks about having His people with Him.
 
-He wants to walk with us, eat with us and have us sit beside Him. Those are things you want with people you love.
+He tells the church in Sardis that it is dead, though it has a name for being alive. But a few people there hadn’t soiled their clothes. “They shall walk with me in white,” He says of them ([[Rev. 3:1–4]]). He calls the church in Laodicea lukewarm and tells it to repent ([[Rev. 3:16–19]]). Then He says this to it: “Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me” ([[Rev. 3:20]]). And then: “To him that overcometh will I grant to sit with me in my throne, even as I also overcame, and am set down with my Father in his throne” ([[Rev. 3:21]]). ([*To Him That Overcometh*](/revelation/themes/to-him-that-overcometh/) is about that promise.)
 
-But did you notice what He called the people in Sardis? He said they were *worthy*. That’s the word John hears two chapters later, when no one is worthy. How can both be true? They’re worthy of different things. No one but Jesus was fit to redeem the world and open God’s book. The people in Sardis were fit to walk with Him, because they had kept clean, and it was He who made them clean to begin with (see the note at [[Rev. 3:4]]). We don’t have to be able to do what He did. He asks us to repent, to open the door, and to stay faithful.
+He wants to walk with us, and eat with us, and have us sit beside Him. Those are things we want with people we love.
 
-## The crowd no one could count
+None of it happens without us. The few in Sardis had kept their clothes clean. Laodicea has to repent, and somebody inside has to hear Him and open the door. The throne is for those who overcome. But think about who is standing at that door. He is the only one in heaven or earth who could take the book from God’s hand, and He is outside a lukewarm church, knocking, hoping to be asked in for supper.
 
-After six of the seals are opened, people are hiding from God and from the Lamb, and asking, “who shall be able to stand?” ([[Rev. 6:17]]). It sounds as though the answer will be the same as before. No one.
+## “Watch with me”
 
-Then John looks up and sees “a great multitude, which no man could number,” from every nation, and they are standing in front of the throne ([[Rev. 7:9]]). In chapter 5 no one *could* open the book. Here no one *could* count the people. The Greek words for “no one could” are the same. No one could do what He did, and now no one can count the people He did it for.
+John had heard Him ask for company before, and John had let Him down.
 
-One of the elders tells John how they got there. They had come through great tribulation, and they had “washed their robes, and made them white in the blood of the Lamb” ([[Rev. 7:14]]). They had suffered, and that mattered. But it isn’t what made their robes white. ([*Washed White*](/revelation/themes/washed-white/) looks at what they did and what He did.) “Therefore are they before the throne of God,” the elder says, and the Lamb Himself will feed them and lead them to water ([[Rev. 7:15–17]]).
+On the night before He died, Jesus went to Gethsemane. He told most of His disciples to sit and wait, and He took three of them farther in: Peter, James and John ([[Mark 14:32–33]]). “My soul is exceeding sorrowful, even unto death,” He told them. “Tarry ye here, and watch with me” ([[Matt. 26:38]]). Then He went on a little way by Himself, fell on His face and prayed.
 
-## The ones who ride behind Him
+When He came back, they were asleep. “What, could ye not watch with me one hour?” ([[Matt. 26:40]]). It happened twice more. Then men came with swords to arrest Him, and “all the disciples forsook him, and fled” ([[Matt. 26:56]]). John did come back. He stood at the foot of the cross with the Savior’s mother.[@holland-none-with-him] But the friends Jesus had asked to stay awake near Him hadn’t managed even that.
 
-Near the end, kings go to war against the Lamb, and He overcomes them. An angel tells John who is on His side: “they that are with him are called, and chosen, and faithful” ([[Rev. 17:14]]). President Russell M. Nelson quoted that as a description of the people who will be with the Savior when He comes again, and then he said that now is the time to get ready to be one of them.[@nelson-come-again]
+Suppose they had stayed awake all night. They still couldn’t have carried any of it. They needed what He was doing as much as anyone did, and people who need to be redeemed can’t help pay for it. No one could be with Him in it, because He was doing it for every one of us.[@lane-winepress]
 
-We see them in chapter 19. Heaven opens and Jesus rides out on a white horse, “and the armies which were in heaven followed him upon white horses, clothed in fine linen, white and clean” ([[Rev. 19:14]]). The Saints seem to be in that army, and there may be angels with them.[@alford-revelation] You would expect an army to do some fighting. John doesn’t mention a single weapon among them, and they never strike a blow.[@cambridge-revelation] They’ve already done their fighting. They overcame “by the blood of the Lamb, and by the word of their testimony” ([[Rev. 12:11]]). His robe has blood on it and theirs are clean. He is the one who “treadeth the winepress of the fierceness and wrath of Almighty God” ([[Rev. 19:15]]).
+There are words in scripture for this. Isaiah saw the Lord coming with His clothes stained red, like someone who had been treading grapes, and heard Him say, “I have trodden the winepress alone; and of the people there was none with me” ([[Isa. 63:3]]). In Isaiah that is the Lord coming to judge the world, and it is the same in the revelation to Joseph Smith that repeats it: “I have trodden the wine-press alone, and have brought judgment upon all people; and none were with me” ([[D&C 133:50]]). Elder Jeffrey R. Holland heard something more in those words. He said that the Savior could rightly say them about “the Savior’s solitary task of shouldering alone the burden of our salvation,”[@holland-none-with-him] He was speaking of the garden and the cross.
 
-Two revelations in our own day use that line, and both of them add a word, “alone.” Christ will say it when He gives the kingdom to His Father: “I have overcome and have trodden the wine-press alone” ([[D&C 76:107]]). An angel will say it about Him when the last trumpet sounds ([[D&C 88:106]]). In another revelation He says it the way Isaiah did: “I have trodden the wine-press alone, and have brought judgment upon all people; and none were with me” ([[D&C 133:50]]; [[Isa. 63:3]]).
+So the man crying in heaven because no one was able had reason to know that it was true. He was one of the three who slept.
 
-That is the Lord coming in judgment. But Elder Jeffrey R. Holland heard something else in those words too, how alone He was when He suffered for us.[@holland-none-with-him]
+## The army that follows Him
 
-None were with me. Those are hard words to hear from Someone who had been saying “with me” since chapter 3. And John had been there. He was one of the three friends Jesus took with Him into Gethsemane, and Jesus had asked them, “tarry ye here, and watch with me.” They fell asleep. Before the night was over all of the disciples had run away ([[Matt. 26:37–40]]; [[Matt. 26:56]]). John did come back, and he stood by the cross ([[John 19:26]]). But no one could have gone through it with Him, even someone who stayed awake. Every one of us needed Him to do it, and nobody who needed it done could help Him do it.[@lane-winepress]
+Near the end of Revelation the kings of the earth go to war against the Lamb. An angel tells John how it will come out, and who is on the Lamb’s side: “the Lamb shall overcome them: for he is Lord of lords, and King of kings: and they that are with him are called, and chosen, and faithful” ([[Rev. 17:14]]).
 
-## What He did with it
+Two chapters later John sees it. Heaven opens and Jesus rides out on a white horse, “and the armies which were in heaven followed him upon white horses, clothed in fine linen, white and clean” ([[Rev. 19:14]]). His Saints appear to be in that army, along with the angels.[@alford-revelation]
 
-A person who had won something that way, by himself, with no help from the people he was saving, could be forgiven for keeping it.
+It’s a strange army. John doesn’t mention a weapon in anyone’s hand, and they take no part in the fighting.[@cambridge-revelation] They had fought already, in their own lives, where they overcame “by the blood of the Lamb, and by the word of their testimony” ([[Rev. 12:11]]), and their clean clothes show that those battles are over.[@kirby-revelation] This one is His. He is the one who “treadeth the winepress of the fierceness and wrath of Almighty God” ([[Rev. 19:15]]). ([*The Lamb*](/revelation/themes/the-lamb/) tells how He wins.) They ride behind Him and share a victory they didn’t win.
 
-Look at what comes next in one of those revelations. “The Lamb of God hath overcome and trodden the wine-press alone,” the angel says, and the next verse says, “the saints shall be filled with his glory, and receive their inheritance and be made equal with him” ([[D&C 88:106–107]]). He did it alone. He isn’t keeping it to Himself.
+Twice the Doctrine and Covenants repeats that line about the winepress, and both times it adds the word “alone.” The first is what Christ will say when He hands the finished kingdom to His Father: “I have overcome and have trodden the wine-press alone” ([[D&C 76:107]]). The second is an angel’s announcement, and it is worth reading with the verse after it. “The Lamb of God hath overcome and trodden the wine-press alone,” the angel says. “And then shall the angels be crowned with the glory of his might, and the saints shall be filled with his glory, and receive their inheritance and be made equal with him” ([[D&C 88:106–107]]).
 
-That’s how Revelation ends too. The Saints who were killed for Him live again, and they “reigned with Christ” ([[Rev. 20:4]]). Back when the seventh trumpet sounded, voices in heaven had said of the Lord and His Christ, “he shall reign for ever and ever” ([[Rev. 11:15]]). In the last chapter, in the holy city, it’s said about His servants: “they shall reign for ever and ever” ([[Rev. 22:5]]). What was said of Him is said of them. They see His face, and His name is on their foreheads ([[Rev. 22:4]]).
+He did it alone, and the very next thing we hear is that His Saints have what He has.
 
-It should be said that Jesus isn’t the only one in this book with a following. The beast has people with him too, and they lose when he does ([[Rev. 19:19–21]]). That’s why the angel’s three words matter. He does the calling and the choosing, but we can set our hearts on something else (see the note at [[Rev. 17:14]]), and staying faithful is up to us.
+Who gets to ride behind Him? The angel’s three words answer that. He calls and He chooses, but a person can be called and not stay (see the note at [[Rev. 17:14]]), and the third word is “faithful.” President Russell M. Nelson quoted the verse as a description of those who will be with the Lord in the day when He comes and reigns, and said that now is the time to prepare.[@nelson-come-again] Jesus isn’t the only one in Revelation with followers. The beast has an army too, and it goes down with him ([[Rev. 19:19–21]]).
+
+## The city
+
+Revelation ends with people who are with Him.
+
+John sees a crowd too large to count standing in front of the throne and the Lamb, and he is told that they are there because their robes were washed in the Lamb’s blood ([[Rev. 7:9–15]]; [*Washed White*](/revelation/themes/washed-white/) tells how). He sees those who were killed for their testimony of Jesus alive again, and “they lived and reigned with Christ” ([[Rev. 20:4]]). Last of all he sees the holy city, where the throne of God and of the Lamb is. “His servants shall serve him,” John writes. “And they shall see his face; and his name shall be in their foreheads.” They “shall reign for ever and ever” ([[Rev. 22:3–5]]).
+
+John had heard Jesus ask for this. Just before they went out to the garden, the Savior prayed aloud with His Apostles around Him: “Father, I will that they also, whom thou hast given me, be with me where I am” ([[John 17:24]]). That night they left Him. Years later John was shown a city full of people who were with Him where He is.
 
 ## Where we are in this book
 
-It’s easy to read Revelation like someone watching from a long way off. There are beasts and bowls and trumpets, and it’s hard to see what any of it has to do with an ordinary person trying to keep a covenant.
+It’s easy to read Revelation from a distance, as if it were all beasts and trumpets. But we are in it. We’re inside the door at Laodicea, and He is knocking. If we repent and stay faithful, we’re in the crowd in front of the throne and in the army behind Him, wearing clean clothes we couldn’t have cleaned ourselves.
 
-We’re in it, though. We are in the crowd nobody could count, if we will let Him wash us. We’re behind Him in clean clothes that we couldn’t have gotten clean by ourselves. We’re at the door in Laodicea, deciding whether to open it.
+What about the part we can’t do? It’s done. Nobody has to open the book again. And because He went through it with no one beside Him, we aren’t left to go through our own troubles that way. Elder Holland said, “because Jesus walked such a long, lonely path utterly alone, we do not have to do so.”[@holland-none-with-him] The revelation that says “none were with me” goes on to say of His redeemed, “In all their afflictions he was afflicted,” and “in his love, and in his pity, he redeemed them, and bore them, and carried them all the days of old” ([[D&C 133:53]]).
 
-And we aren’t by ourselves. Elder Holland said that “because Jesus walked such a long, lonely path utterly alone, we do not have to do so.”[@holland-none-with-him] You may be going through something that no one around you understands. He has been where no one could be with Him, and He went there so that He could be with you. The same revelation that says “none were with me” goes on to say this about His people: “In all their afflictions he was afflicted,” and “in his love, and in his pity, he redeemed them, and bore them, and carried them all the days of old” ([[D&C 133:53]]).
-
-On the night before He died, Jesus prayed out loud where John could hear Him. “Father, I will that they also, whom thou hast given me, be with me where I am” ([[John 17:24]]). A few hours later His friends had left Him, just as He’d said they would, though He had also said, “I am not alone, because the Father is with me” ([[John 16:32]]). Many years after that, John saw that prayer answered, in a city full of people who were with Him.
+Elder Holland asked one thing more. The Savior walked alone once, and He shouldn’t have to again. We can stand by Him now “at all times and in all things, and in all places,” as He stood by us.[@holland-none-with-him] That is what He asked of three friends in the garden, and He asks it of us.
