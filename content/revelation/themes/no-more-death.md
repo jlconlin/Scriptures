@@ -62,7 +62,7 @@ In the next chapter there is a new heaven and a new earth, and a great voice say
 
 People read that verse at funerals, and it can sound like a wish. By the time John hears it, he has already seen death thrown away.
 
-It’s said about “his people” ([[Rev. 21:3]]). A few verses later God says who won’t be there, and there is the second death again ([[Rev. 21:7–8]]). And He offers the water of life to anyone who is thirsty ([[Rev. 21:6]]). All of us will be raised from the dead whether we come or not. But this is a promise to people who belong to Him.
+It’s said about “his people” ([[Rev. 21:3]]). A few verses later God offers the water of life to anyone who is thirsty ([[Rev. 21:6]]), and then He says who won’t be there, and there is the second death again ([[Rev. 21:7–8]]). All of us will be raised from the dead whether we come or not. But this is a promise to people who belong to Him.
 
 Elder Paul V. Johnson’s daughter Alisa died after she had had cancer for almost eight years. About a year later he spoke in general conference. “I thought my heart would break,” he said. He said that because the Savior rose, we can be sure that the other things He promised are real too, and then he went through some of them. This verse was one.[@johnson-no-more-death]
 
