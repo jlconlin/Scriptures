@@ -1,112 +1,197 @@
 page: better-things
 claims:
   - where: 'opening'
-    claim: 'Connection made by this page: each warning (2:1–3; 3:7–4:13; 5:11–6:8; 10:26–31; 12:14–17) is read with the hope that follows it (2:18; 4:14–16; 6:9–20; 10:32–39; 12:22–24), as the work of a writer who expects his readers to come through. Cambridge, Ellicott and Draper and Rhodes note the alternation at 6:9 and 10:32; no source read follows it through the whole letter'
+    claim: 'The Cambridge Bible, at Heb. 10:32: the writer follows his sternest warnings with encouragement here (chapter 10) as in 6:9–12. It says this of those two places only'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/10.htm'
+    quote: 'Here, as in Hebrews 6:9-12, he mingles appeal and encouragement with the sternest warnings.'
+  - where: 'opening'
+    claim: 'Connection made by this page: the warnings of Hebrews (2:1–3; 3:7–4:13; 6:4–8; 10:26–31; 12:14–29) and the hope set beside each are about one thing, the single sacrifice of Christ. The danger in each is losing Him, by neglect (2:3) or by turning against Him, and the remedy the writer gives in each is coming to Him. The older commentaries and Draper and Rhodes note the turn from warning to hope one passage at a time; the researcher found no source that reads all five as one pattern or gives this reason for it'
     key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/6?lang=eng'
-    quote: 'But, beloved, we are persuaded better things of you, and things that accompany salvation, though we thus speak.'
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/10?lang=eng'
+    quote: 'For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins,'
   - where: 'section “Drifting”'
-    claim: 'Vincent: drifting, and inattention rather than design'
-    key: vincent-hebrews
-    url: 'https://biblehub.com/commentaries/vws/hebrews/2.htm'
-    quote: 'Lapse from truth and goodness is more often the result of inattention than of design.'
-  - where: 'section “Drifting”'
-    claim: 'Connection made by this page: the warnings are read as a growing danger, from drifting (2:1) to trampling on the Son of God (10:29)'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/2?lang=eng'
-    quote: 'How shall we escape, if we neglect so great salvation'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'D&C 76: those who know His power and defy it'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
-    quote: 'all those who know my power, and have been made partakers thereof'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'D&C 76 uses the words of Heb. 6:6'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng'
-    quote: 'having crucified him unto themselves and put him to an open shame.'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'Draper and Rhodes on 6:4–8: deliberate abandonment, not faults'
+    claim: 'Draper and Rhodes on 2:1: the readers had grown inattentive to what was revealed through the Son'
     key: draper-rhodes-hebrews
     url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-16'
-    quote: 'Theirs is not a matter of faults or errors but of deliberate abandonment of principles and covenants'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'Expositor’s on 10:26: willful sin continued in'
+    quote: 'His readers had become inattentive to the gospel principles revealed by and through the Son.'
+  - where: 'section “Drifting”'
+    claim: 'Connection made by this page: in 2:3 the danger is measured by the greatness of the salvation and by who announced it, after 2:2 has said that under the law every transgression was repaid; the warnings of chapters 6, 10 and 12 (6:6; 10:29; 12:25) are measured the same way, by what is done to the Son'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/2?lang=eng'
+    quote: 'How shall we escape, if we neglect so great salvation; which at the first began to be spoken by the Lord, and was confirmed unto us by them that heard him;'
+  - where: 'section “Drifting”'
+    claim: 'Draper and Rhodes on 4:14–16: having made his readers anxious, the writer uses the anxiety to assure them'
+    key: draper-rhodes-hebrews
+    url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-16'
+    quote: 'Using the anxiety he has created, the author now turns to assure his readers that they can make a more than adequate response to what is demanded of them.'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'Wilford Woodruff’s report of Joseph Smith, 7 April 1844: what a person must do to commit the unpardonable sin (“know God” is in this report), and that this was the case with many apostates in the Church, men who never ceased trying to hurt him. “Many,” so not all who leave'
+    key: wjs-1844-04-07
+    url: 'https://rsc.byu.edu/words-joseph-smith/7-april-1844-2-sunday-afternoon-grove-1-4-mile-east-temple'
+    quote: 'they must receive the Holy Ghost have the heavens opened unto them, [52] & know God, [53] & then sin against him, this is the case with many apostates in this Church, they never seease to try to hurt me'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'The first report printed on the page (the Joseph Smith diary entry): all sin forgiven except the sin against the Holy Ghost; the sinner denies the plan of salvation with his eyes open; “like many of the apostates”'
+    key: wjs-1844-04-07
+    url: 'https://rsc.byu.edu/words-joseph-smith/7-april-1844-2-sunday-afternoon-grove-1-4-mile-east-temple'
+    quote: 'forgiven except the sin against the Holy Ghost.—Got to deny the plan of salvation. &c. with his eyes open. Like many of the apostates'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'Thomas Bullock’s report of the same sermon: the sinner denies Christ with the heavens open, as a man who says the sun does not shine while he sees it (the image is in this report only); “like many of the apostates”'
+    key: wjs-1844-04-07
+    url: 'https://rsc.byu.edu/words-joseph-smith/7-april-1844-2-sunday-afternoon-grove-1-4-mile-east-temple'
+    quote: 'he has got to say that the Sun does not shine while he sees it he has got to deny J. C. when the heavens are open to him. & from that time they begin to be enemies like many of the apostates of the Church of J. C. of L.D.S.'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'William Clayton’s report of the same sermon: the apostates of that day thirst for his blood; “You cant renew them to repentence” (the editors’ note 117 identifies Heb. 6:4–6). The page says the reports taken together say this, not that each has every detail'
+    key: wjs-1844-04-07
+    url: 'https://rsc.byu.edu/words-joseph-smith/7-april-1844-2-sunday-afternoon-grove-1-4-mile-east-temple'
+    quote: 'They go to far the spirit leaves them hence they seek to kill me they thirst for my blood—they never cease—he has got the same spirit that crucified Jesus. You cant renew them to repentence [117]— awful is the consequence. Advise all to be careful what they do'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'The editors of The Words of Joseph Smith: the sermon is the King Follett discourse, given when apostate feeling was growing'
+    key: wjs-1844-04-07
+    url: 'https://rsc.byu.edu/words-joseph-smith/7-april-1844-2-sunday-afternoon-grove-1-4-mile-east-temple'
+    quote: 'the King Follett discourse was delivered at a time when both anti-Mormon and apostate sentiment was intensifying'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'The Cambridge Bible: “impossible” in 6:4 is not to be turned into “very difficult”'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/6.htm'
+    quote: 'they argued, wrongly, that the “impossible” of Hebrews 6:4 could only mean “very difficult,” a translation which is actually given to the word in some Latin Versions. The solution of the difficulty is not to be arrived at by tampering with plain words.'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'Draper and Rhodes on 6:4–8: not faults or errors but deliberate abandonment of covenants and of the gifts of the Spirit once enjoyed'
+    key: draper-rhodes-hebrews
+    url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-16'
+    quote: 'Theirs is not a matter of faults or errors but of deliberate abandonment of principles and covenants, a willful walking away from the gifts and powers of the Spirit they once enjoyed.'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'The Cambridge Bible: “seeing they crucify” is a present participle, so the apostasy is continuing'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/6.htm'
+    quote: 'Thus the words imply not only an absolute, but a continuous apostasy, for the participle is changed from the past into the present tense. While men continue in wilful and willing sin they preclude all possibility of the action of grace.'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'Draper and Rhodes: the writer says “they” so as not to accuse his readers'
+    key: draper-rhodes-hebrews
+    url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-16'
+    quote: 'The author wisely chose to use the third-person plural they so as not to accuse his readers of so serious an evil.'
+  - where: 'section “The people who can’t be renewed”'
+    claim: 'Connection made by this page: the passage that begins with those who put the Son of God to an open shame (6:6) ends with those who have fled to Him for refuge (6:18–20), and the two are set side by side as the two things the chapter shows people doing with Christ'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/6?lang=eng'
+    quote: 'we might have a strong consolation, who have fled for refuge to lay hold upon the hope set before us'
+  - where: 'section “No more sacrifice”'
+    claim: 'Draper and Rhodes on 10:26: the writer changes from “they” (6:4–8) to “we,” including himself'
+    key: draper-rhodes-hebrews
+    url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-713'
+    quote: 'If anyone, including himself, should fall away through persistent willful sinning after gaining the knowledge they have along with the degree of the Lord’s power they have enjoyed, there is no forgiveness.'
+  - where: 'section “No more sacrifice”'
+    claim: 'The Cambridge Bible on 10:26: there is one atoning sacrifice, which they have repudiated, and it cannot be done over again'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/10.htm'
+    quote: 'They have rejected the work of Christ, and it cannot be done for them over again. There is one atoning sacrifice and that they have repudiated.'
+  - where: 'section “No more sacrifice”'
+    claim: 'The Cambridge Bible, the limit it sets: so long as they continue in that state they are out of God’s covenant and there is no other means of grace. Draper and Rhodes say of the same verse “there is no forgiveness” (row above), and the page quotes 10:27 and 10:31 for what the writer expects'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/10.htm'
+    quote: 'he only says that they have, so long as they continue in such a state, put themselves out of God’s covenant, and that there are no other covenanted means of grace.'
+  - where: 'section “No more sacrifice”'
+    claim: 'Connection made by this page: the blood by which we have boldness to enter (10:19) is the blood the apostate of 10:29 counts unholy, so the hope and the warning of the chapter rest on the same thing'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/10?lang=eng'
+    quote: 'Having therefore, brethren, boldness to enter into the holiest by the blood of Jesus,'
+  - where: 'section “No more sacrifice”'
+    claim: 'The Expositor’s Greek Testament on 10:26: wilful sin continued in amounts to apostasy, repudiation of the covenant'
     key: egt-hebrews
     url: 'https://biblehub.com/commentaries/egt/hebrews/10.htm'
     quote: 'Wilful sin, continued in, means apostasy, repudiation of the covenant.'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'President Packer on how far forgiveness reaches'
+  - where: 'section “No more sacrifice”'
+    claim: 'Ellicott on 10:26: the verse does not speak of falling under temptation'
+    key: ellicott-hebrews
+    url: 'https://biblehub.com/commentaries/ellicott/hebrews/10.htm'
+    quote: 'It is not, “If we fall under temptation and commit sin;” but, “If we are sinning wilfully.”'
+  - where: 'section “No more sacrifice”'
+    claim: 'Draper and Rhodes: the writer details the sin so as not to increase the anxiety of the overly sensitive faithful'
+    key: draper-rhodes-hebrews
+    url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-713'
+    quote: 'In an attempt not to increase the anxiety among the overly sensitive faithful among his readers, he details specifically the aspects of such a gross sin that falling away entails.'
+  - where: 'section “No more sacrifice”'
+    claim: 'Elder Renlund, note 28 of the talk, cites Heb. 6:4–6 and 10:26–27 for sinning wilfully while counting on easy repentance; the same sentence says God promises to forgive freely'
+    key: renlund-joyful-choice
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2016/10/repentance-a-joyful-choice?lang=eng'
+    quote: 'While God promises to freely forgive, willfully sinning and counting on the Savior’s mercy to allow easy repentance is abhorrent to God (see Hebrews 6:4–6; 10:26–27).'
+  - where: 'section “No more sacrifice”'
+    claim: 'Connection made by this page: planned sin with planned repentance treats the Savior’s blood as cheap, which is why the warning of 10:29 reaches it. The reason given is the page’s, not Elder Renlund’s; the page gives no verdict on what kind of sin it is'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/10?lang=eng'
+    quote: 'and hath counted the blood of the covenant, wherewith he was sanctified, an unholy thing'
+  - where: 'section “Esau, and the blood that speaks”'
+    claim: 'The Cambridge Bible on 12:17: what Esau sought with tears is best taken as the lost blessing'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/12.htm'
+    quote: 'It seems simpler therefore, and quite admissible, to regard “for he found no place for repentance” as a parenthesis, and refer “it” to the lost blessing.'
+  - where: 'section “Esau, and the blood that speaks”'
+    claim: 'Draper and Rhodes apply Esau’s loss to the Saints (they do not say what Esau sought): the Saints could put themselves beyond repentance and lose their place for ever'
+    key: draper-rhodes-hebrews
+    url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-713'
+    quote: 'By having disrespect for God’s grace, they too could put themselves beyond repentance’s grasp and eternally lose their place in the heavenly Jerusalem.'
+  - where: 'section “Esau, and the blood that speaks”'
+    claim: 'The Cambridge Bible: Esau’s sorrow, if it failed, was remorse for what he had lost and not godly sorrow for sin (behind “Being sorry for what we have lost isn’t the same as repenting”)'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/12.htm'
+    quote: 'His “repentance,” if it failed, could only have been a spurious repentance—remorse for earthly foolishness, not godly sorrow for sin'
+  - where: 'section “Esau, and the blood that speaks”'
+    claim: 'The Cambridge Bible: the verse says nothing of Esau’s final fate'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/12.htm'
+    quote: 'The text gives no ground for pronouncing on Esau’s future fate, to which the writer makes no allusion whatever.'
+  - where: 'section “Esau, and the blood that speaks”'
+    claim: 'The Cambridge Bible on 12:24, quoting Erasmus: Abel’s blood cried for vengeance, Christ’s for remission; the allusion is to Gen. 4:10'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/12.htm'
+    quote: '“The blood of Abel cried for vengeance; that of Christ for remission” (Erasmus).'
+  - where: 'section “Esau, and the blood that speaks”'
+    claim: 'Connection made by this page: the blood of sprinkling in 12:24 is read with the blood of 10:19 and 10:29, and the “escape” of 12:25 with the “escape” of 2:3, so that the last warning repeats the first (the Church’s footnote 3a at Heb. 2:3 sends the reader to 10:29 and 12:25)'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/nt/heb/12?lang=eng'
+    quote: 'much more shall not we escape, if we turn away from him that speaketh from heaven'
+  - where: 'section “Is it too late for me?”'
+    claim: 'President Packer: only those who defect to perdition after knowing a fulness are excepted from the promise of complete forgiveness'
     key: packer-brilliant-morning
     url: 'https://www.churchofjesuschrist.org/study/general-conference/1995/10/the-brilliant-morning-of-forgiveness?lang=eng'
     quote: 'Save for those few who defect to perdition after having known a fulness, there is no habit, no addiction, no rebellion, no transgression, no offense exempted from the promise of complete forgiveness.'
-  - where: 'section “What he says next”'
-    claim: 'Cambridge on 10:32: the pattern'
-    key: cambridge-hebrews
-    url: 'https://biblehub.com/commentaries/cambridge/hebrews/10.htm'
-    quote: 'he mingles appeal and encouragement with the sternest warnings.'
-  - where: 'section “What he says next”'
-    claim: 'Draper and Rhodes on 6:9: he softens his tone after the warning'
-    key: draper-rhodes-hebrews
-    url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-16'
-    quote: 'the author now greatly softens his tone.'
-  - where: 'section “When the warning is for us”'
-    claim: 'D&C 20: falling from grace is possible'
-    key: lds-scriptures
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/20?lang=eng'
-    quote: 'But there is a possibility that man may fall from grace and depart from the living God;'
-  - where: 'section “When the warning is for us”'
-    claim: 'Elder Renlund on planned sin'
-    key: renlund-joyful-choice
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2016/10/repentance-a-joyful-choice?lang=eng'
-    quote: 'willfully sinning and counting on the Savior’s mercy to allow easy repentance is abhorrent to God'
-  - where: 'section “If you’re afraid that it’s too late”'
-    claim: 'President Uchtdorf: Satan misuses scripture to take away hope'
+  - where: 'section “Is it too late for me?”'
+    claim: 'President Packer, the sentence before it: relief from guilt can be earned through repentance'
+    key: packer-brilliant-morning
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1995/10/the-brilliant-morning-of-forgiveness?lang=eng'
+    quote: 'The gospel teaches us that relief from torment and guilt can be earned through repentance.'
+  - where: 'section “Is it too late for me?”'
+    claim: 'President Packer repeats the promise later in the talk, adding apostasy and crime'
+    key: packer-brilliant-morning
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/1995/10/the-brilliant-morning-of-forgiveness?lang=eng'
+    quote: 'I repeat, save for the exception of the very few who defect to perdition, there is no habit, no addiction, no rebellion, no transgression, no apostasy, no crime exempted from the promise of complete forgiveness.'
+  - where: 'section “Is it too late for me?”'
+    claim: 'Elder Uchtdorf: Satan may misuse scriptures on God’s justice to imply there is no mercy'
     key: uchtdorf-safe-return
     url: 'https://www.churchofjesuschrist.org/study/general-conference/2007/04/point-of-safe-return?lang=eng'
     quote: 'Satan might even misuse words from the scriptures that emphasize the justice of God, in order to imply that there is no mercy.'
-  - where: 'section “If you’re afraid that it’s too late”'
-    claim: 'Elder Renlund: no scar remains after sincere repentance'
-    key: renlund-divine-nature
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2022/04/36renlund?lang=eng'
-    quote: 'When we sincerely repent, no spiritual scar remains, no matter what we have done, how serious it was, or how many times we repeated it.'
-  - where: 'section “If you’re afraid that it’s too late”'
-    claim: 'Elder Holland: repent and repair covenants; don’t delay'
-    key: holland-laborers
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/2012/04/the-laborers-in-the-vineyard?lang=eng'
-    quote: 'If you have made them and broken them, repent and repair them. It is never too late so long as the Master of the vineyard says there is time.'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'Joseph Smith (contemporary report): what the sin against the Holy Ghost requires, and that many apostates had done it'
-    key: wjs-1844-04-07
-    url: 'https://rsc.byu.edu/words-joseph-smith/7-april-1844-2-sunday-afternoon-grove-1-4-mile-east-temple'
-    quote: 'then sin against him, this is the case with many apostates in this Church'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'Joseph Smith (contemporary report): the sun does not shine while he sees it'
-    key: wjs-1844-04-07
-    url: 'https://rsc.byu.edu/words-joseph-smith/7-april-1844-2-sunday-afternoon-grove-1-4-mile-east-temple'
-    quote: 'he has got to say that the Sun does not shine while he sees it'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'Joseph Smith (contemporary report): these apostates sought to kill him'
-    key: wjs-1844-04-07
-    url: 'https://rsc.byu.edu/words-joseph-smith/7-april-1844-2-sunday-afternoon-grove-1-4-mile-east-temple'
-    quote: 'hence they seek to kill me they thirst for my blood'
-  - where: 'section “Who can’t be brought back?”'
-    claim: 'President Packer’s second statement includes apostasy'
-    key: packer-brilliant-morning
-    url: 'https://www.churchofjesuschrist.org/study/general-conference/1995/10/the-brilliant-morning-of-forgiveness?lang=eng'
-    quote: 'no transgression, no apostasy, no crime exempted from the promise of complete forgiveness.'
-  - where: 'section “What about Esau?”'
-    claim: 'Barnes: Esau could not change the blessing once given'
-    key: barnes-hebrews
-    url: 'https://biblehub.com/commentaries/barnes/hebrews/12.htm'
-    quote: 'It does not mean that Esau earnestly sought to repent and could not, but that when once the blessing had passed the lips of his father, he found it impossible to change it.'
-  - where: 'section “What about Esau?”'
-    claim: 'Expositor’s: what he sought with tears was the blessing'
-    key: egt-hebrews
-    url: 'https://biblehub.com/commentaries/egt/hebrews/12.htm'
-    quote: 'Esau sought the blessing with tears'
-  - where: 'section “What about Esau?”'
-    claim: 'Draper and Rhodes: the sterner reading'
-    key: draper-rhodes-hebrews
-    url: 'https://scripturecentral.org/archive/books/book-chapter/hebrews-713'
-    quote: 'By having disrespect for God’s grace, they too could put themselves beyond repentance’s grasp'
+  - where: 'section “Is it too late for me?”'
+    claim: 'Elder Uchtdorf, the same talk: true repentance is the condition of forgiveness'
+    key: uchtdorf-safe-return
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2007/04/point-of-safe-return?lang=eng'
+    quote: 'True repentance, however, is the condition required so that God’s forgiveness can come into our lives.'
+  - where: 'section “Is it too late for me?”'
+    claim: 'Elder Uchtdorf, the same talk: serious sins are confessed to the priesthood leader also'
+    key: uchtdorf-safe-return
+    url: 'https://www.churchofjesuschrist.org/study/general-conference/2007/04/point-of-safe-return?lang=eng'
+    quote: 'If our sins are serious, we must also confess them to our authorized priesthood leader.'
+  - where: 'section “Is it too late for me?”'
+    claim: 'Connection made by this page: putting off repentance because the warnings seem not to apply misreads them as badly as despair does. Alma 34:33 and Heb. 3:13 give the urgency; setting the two misreadings side by side is the page’s'
+    key: lds-scriptures
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/34?lang=eng'
+    quote: 'I beseech of you that ye do not procrastinate the day of your repentance until the end'
+  - where: 'section “Is it too late for me?”'
+    claim: 'The Cambridge Bible on 6:6: to close the gate of repentance against a contrite sinner contradicts the Gospels and the Epistles'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/6.htm'
+    quote: 'On the other hand to close the gate of repentance against any contrite sinner is to contradict all the Gospels and all the Epistles alike, as well as the Law and the Prophets.'
+  - where: 'section “Is it too late for me?”'
+    claim: 'Connection made by this page: the people the warnings of chapters 6 and 10 describe (not the drifters of chapter 2, or those who plan sin) have turned against Christ and treat His blood as worthless, and a sinner who is sorry, means to give up the sin and wants to be cleansed by it is facing the other way. The page does not say that such a person has therefore repented, or pronounce on anyone’s state; it adds the conditions of D&C 58:43. The Cambridge Bible says nearly this of Esau (“apostasy,” when it desires to repent, ceases to be apostasy)'
+    key: cambridge-hebrews
+    url: 'https://biblehub.com/commentaries/cambridge/hebrews/12.htm'
+    quote: 'On the other hand, “apostasy,” when it desires to repent, ceases to be apostasy'
