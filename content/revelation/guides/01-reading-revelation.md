@@ -1,6 +1,6 @@
 ---
 title: Reading Revelation
-blurb: "What kind of book this is, how a vision in symbols speaks, what its numbers mean, what the Restoration has explained and what hasn't been explained. A list at the end gives many of the symbols the book explains itself."
+blurb: "What kind of book this is, how a vision in symbols speaks, what its numbers mean, what the Restoration has explained and what hasn't been explained."
 icon: key
 review: unread
 sources: [lds-scriptures, bd-revelation-of-john, gs-revelation-of-john, kirby-revelation, apocalyptic-imagination, halverson-apocalyptic, draper-five-considerations, draper-understanding-images, frederick-paradoxical-lamb, frederick-section-77, lund-jst-revelation, jst-rev-1, jst-rev-5, jst-rev-12, draper-rhodes-revelation, wjs-1843-04-08, mcconkie-understanding-revelation, oaks-preparation-second-coming]
@@ -67,22 +67,6 @@ People have often tried to match John's images with the rulers and wars of their
 
 <h2 id="explained">Symbols the book explains itself</h2>
 
-It's worth knowing how often John, or someone speaking to him, simply tells us. When a picture has been explained once, it nearly always means the same thing when it comes back.[@draper-five-considerations]
+It's worth knowing how often John, or someone speaking to him, simply tells us. The seven candlesticks are “the seven churches” ([[Rev. 1:20]]). The dragon is “that old serpent, called the Devil, and Satan” ([[Rev. 12:9]]). When a picture has been explained once, it nearly always means the same thing when it comes back.[@draper-five-considerations]
 
-| The symbol | What the book says it is | Where |
-|---|---|---|
-| Seven stars | “the angels of the seven churches,” who are their leaders in the Joseph Smith Translation | [[Rev. 1:20]] |
-| Seven candlesticks | “the seven churches” | [[Rev. 1:20]] |
-| Seven lamps before the throne | “the seven Spirits of God” | [[Rev. 4:5]] |
-| Golden vials full of “odours” (incense) | “the prayers of saints” | [[Rev. 5:8]] |
-| People in white robes | those who “came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb” | [[Rev. 7:13–14]] |
-| Two olive trees and two candlesticks | the two witnesses | [[Rev. 11:3–4]] |
-| The great dragon | “that old serpent, called the Devil, and Satan” | [[Rev. 12:9]] |
-| Three spirits like frogs | “the spirits of devils, working miracles” | [[Rev. 16:13–14]] |
-| The beast's seven heads | “seven mountains,” and also “seven kings” | [[Rev. 17:9–10]] |
-| Its ten horns | “ten kings, which have received no kingdom as yet” | [[Rev. 17:12]] |
-| The waters the woman sits on | “peoples, and multitudes, and nations, and tongues” | [[Rev. 17:15]] |
-| The woman on the beast | “that great city, which reigneth over the kings of the earth” | [[Rev. 17:18]] |
-| Fine linen, clean and white | “the righteousness of saints” | [[Rev. 19:8]] |
-| The lake of fire | “the second death” | [[Rev. 20:14]] |
-| The bride, the Lamb's wife | “the holy Jerusalem, descending out of heaven from God” | [[Rev. 21:9–10]] |
+[The Pictures John Saw](/revelation/guides/the-pictures-john-saw/) goes through them, along with the ones that the book doesn't explain. Keep it open while you read.
