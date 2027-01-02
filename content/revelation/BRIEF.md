@@ -8,21 +8,24 @@ Related files: `OPEN-QUESTIONS.md` at the top of the repository; `UNANSWERED.md`
 
 ## State of the book
 
-`node scripts/status.mjs revelation` prints what the repository shows; the history is `git log -- content/revelation`. What a script can't see: the three guides were written, reviewed and read by Codex before the chapters (2026-12-30), so that the notes link to them from the first draft; the author has not read them (`review: unread`). All 22 chapters are written, reviewed and committed (2026-12-31). The author approved the picture (2026-12-31). The book went live on 2026-12-31 (author: “Put it live”).
+`node scripts/status.mjs revelation` prints what the repository shows; the history is `git log -- content/revelation`. What a script can't see: the first three guides were written, reviewed and read by Codex before the chapters (2026-12-30), so that the notes link to them from the first draft; the fourth came after the book was live (2027-01-01). All 22 chapters are written, reviewed and committed (2026-12-31). The author approved the picture (2026-12-31). The book went live on 2026-12-31 (author: “Put it live”).
 
 ## The guides
 
-Three, in `content/revelation/guides/`. They belong to the book and not to the volume, because their content is true of this book only (`PAGES.md`, “How a guide is written”).
+Four, in `content/revelation/guides/`. They belong to the book and not to the volume, because their content is true of this book only (`PAGES.md`, “How a guide is written”).
 
 | File | Title | What it holds | Section ids the chapters link to |
 |---|---|---|---|
-| `01-reading-revelation` | Reading Revelation | What kind of book this is and who wrote it, to whom; how a vision in symbols speaks; the symbols the book explains itself; its numbers; what the Restoration explains (D&C 77, the JST, 1 Nephi 14); what is not explained | `kind-of-book`, `symbols`, `explained`, `numbers`, `restoration`, `not-explained` |
+| `01-reading-revelation` | Reading Revelation | What kind of book this is and who wrote it, to whom; how a vision in symbols speaks; its numbers; what the Restoration explains (D&C 77, the JST, 1 Nephi 14); what is not explained | `kind-of-book`, `symbols`, `explained`, `numbers`, `restoration`, `not-explained` |
 | `02-the-visions-in-order` | The Visions in Order | The whole book as one walk: what comes after what, where the story pauses, where it goes back, and which parts D&C 77 dates; ends with a table | `the-whole`, `seals`, `trumpets`, `pause`, `vials`, `babylon-and-the-king`, `new-jerusalem`, `table` |
 | `03-the-seven-churches` | The Seven Churches and Rome | Patmos and the seven cities, with a map; meat offered to idols, the worship of the emperors, Nero and Domitian: the pressure the first readers were under | `map`, `patmos`, `the-cities`, `idols`, `emperor`, `persecution`, `when` |
+| `04-the-pictures-john-saw` | The Pictures John Saw | What each picture is and who explained it (the book, D&C 77, the JST, the Old Testament, a scholar, or nobody), grouped by whose the pictures are; each links to the essay that goes further | `using`, `christ`, `heaven`, `his-people`, `enemy`, `judgments`, `city` |
 
 **A chapter answers its own verse and links; it does not retell a guide.** A note whose question is “what does seven mean?” or “where are we in the vision?” answers in a sentence and links to the section: `[Reading Revelation](/revelation/guides/reading-revelation/#numbers)`.
 
-**Held, not planned:** a guide to where John's images come from in the Old Testament. Each chapter says it at the verse and links to the site's note there. It is written only if the notes are seen to repeat themselves. A glossary of symbols is not written at all: the author set one aside for the Old Testament (2026-10-23), and a list of meanings teaches a reader to decode this book rather than to read it.
+**Held, not planned:** a guide to where John's images come from in the Old Testament. Each chapter says it at the verse and links to the site's note there. It is written only if the notes are seen to repeat themselves.
+
+**The guide to the symbols (2027-01-01).** This brief had refused a glossary, because a list of meanings teaches a reader to decode this book rather than to read it. The author then asked for one: “It is a complicated book that readers (ahem, me) need help with. Particularly with the symbolism. Can we write a guide that will help them. The guide can help make connections with the theme too.” *The Pictures John Saw* keeps the old concern in its shape: the pictures are grouped as Christ's, His people's and the enemy's, and every entry says who gave the meaning or that nobody has. The Old Testament decision of 2026-10-23 is untouched.
 
 ## What a chapter is for here
 

@@ -16,6 +16,12 @@ Seven explain a known insight (`PAGES.md`, “A page that explains a known insig
 8. **Out of Egypt Again** (`out-of-egypt-again.md`; 1:5–6; 5:6–10; 7:3; 8:6–12; 11:6, 8; 12:6, 14; 15:2–4; 16; 18:4; 21:3). Why the book keeps sounding like Exodus. The Lamb who delivers His people is the One who brought Israel out of Egypt.
 9. **Fear Not** (`fear-not.md`; 1:9–18; 5:1–7; 17:1–14; 19:9–10; 22:8–9, 16–20). John is afraid, grieves, is bewildered and twice kneels to an angel, and what he is told each time.
 
+## Added and rewritten (2027-01-01)
+
+The author asked for a review of the nine essays' tone and of whether the list was sufficient, and then for “all that done.” Five were lightly edited for voice. Four were written again by Fable and rewritten by Opus (*The Lamb*, *To Him That Overcometh*, *They That Are with Him*, *A Copy of the Lamb*); a reader who was not told which was which preferred the new version of each. One gap was filled:
+
+10. **No More Death** (`no-more-death.md`; 1:18; 2:10; 6:8–11; 14:13; 20:4–6, 12–15; 21:3–8). What becomes of death in the book. Jesus has its keys; it is kept inside limits, gives back everyone it holds, and is gone. Resurrection comes to all, and it is not the same as escaping the second death.
+
 ## What the research changed
 
 - **No Temple Therein:** the proposal had the vision walk inward from the court to the Holy of Holies. The furnishings don't come in that order (1:12 starts in the Holy Place, 6:9 goes back to the court), so the walk was dropped.
@@ -39,6 +45,7 @@ The nine share ground, so each scene has one page that tells it in full. The oth
 | “Sit with me in my throne” (3:21) | To Him That Overcometh | *They That Are with Him*: that He shares the throne |
 | The plagues | The Wrath of the Lamb (why) | *Out of Egypt Again*: why they look like Egypt's |
 | The bride's dress (19:7–8) | Washed White | *A Copy of the Lamb*: her beside the other woman |
+| The keys (1:18), the pale horse (6:8), “Blessed are the dead” (14:13), death and hell cast into the lake (20:13–14) | No More Death | *Fear Not*: the keys as the reason not to fear; *To Him That Overcometh*: the second death, which Smyrna was promised would not hurt them |
 | The wound that healed (13:3) | A Copy of the Lamb | *The Lamb*: a sentence |
 | God's tent among them (21:3) | No Temple Therein | *Out of Egypt Again*: the end of the road from Egypt |
 
