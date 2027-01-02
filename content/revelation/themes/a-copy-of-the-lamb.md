@@ -6,11 +6,13 @@ sources: [lds-scriptures, bd-antichrist, vincent-revelation, draper-rhodes-revel
 review: unread
 ---
 
-Revelation tells us who Jesus Christ is before it shows us His enemies. On the first page He is the One “that loved us, and washed us from our sins in his own blood” ([[Rev. 1:5]]). A few chapters later John sees Him as a Lamb that has been killed and is alive, and all of heaven is singing to Him because He redeemed us ([[Rev. 5:6–9]]).
+Many of us are a little afraid of chapter 13. What is the mark of the beast, and could I take it without knowing?
 
-So when a beast comes up out of the sea in chapter 13, it looks strangely familiar. It has been wounded to death, and it lives. It has a throne, and the world worships it. Its followers wear its name on their foreheads. Why would something evil look so much like the Savior? Because it wants what belongs to Him. The Bible Dictionary has a word for anything that counterfeits the gospel and sets itself up against Christ. It calls it an antichrist.[@bd-antichrist]
+The beast comes up out of the sea, and the odd thing about it is that it looks familiar. It has been wounded to death, and it lives. It has a throne, and the world worships it. Its followers wear its name on their foreheads. We have seen all of that before. Earlier in the book John saw Jesus Christ as a Lamb that had been killed and was alive, and all of heaven was singing to Him because He redeemed us ([[Rev. 5:6–9]]).
 
-Many of us come to these chapters worried. What is the mark of the beast, and could I take it without knowing? The place to start is with Jesus. If you put the beast and Babylon beside Him, what they are missing is the very thing He does for us. The better we know Him, the easier it is to see.
+Why would something evil look so much like the Savior? Because it wants what belongs to Him. The Bible Dictionary has a word for anything that counterfeits the gospel and sets itself up against Christ. It calls it an antichrist.[@bd-antichrist]
+
+So the way to understand the beast, and the mark, and Babylon too, is to put each of them beside Jesus. What they are missing turns out to be the very thing that He does for us. The better we know Him, the easier it is to see.
 
 ## He was killed for us
 
