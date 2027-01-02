@@ -8,7 +8,7 @@ review: unread
 
 Many of us are a little afraid of chapter 13. What is the mark of the beast, and could I take it without knowing?
 
-The beast comes up out of the sea, and the odd thing about it is that it looks familiar. It has been wounded to death, and it lives. It has a throne, and the world worships it. Its followers wear its name on their foreheads. We have seen all of that before. Earlier in the book John saw Jesus Christ as a Lamb that had been killed and was alive, and all of heaven was singing to Him because He redeemed us ([[Rev. 5:6–9]]).
+The beast comes up out of the sea, and the odd thing about it is that it looks familiar. It has been wounded to death, and it lives. It has a throne, and the world worships it. Its followers are marked, and God’s servants were sealed in their foreheads six chapters back ([[Rev. 7:3]]). We have seen something like this before. Earlier in the book John saw Jesus Christ as a Lamb that had been killed and was alive, and all of heaven was singing to Him because He redeemed us ([[Rev. 5:6–13]]).
 
 Why would something evil look so much like the Savior? Because it wants what belongs to Him. The Bible Dictionary has a word for anything that counterfeits the gospel and sets itself up against Christ. It calls it an antichrist.[@bd-antichrist]
 
