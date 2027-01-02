@@ -8,7 +8,7 @@ review: unread
 
 A lot of people are a little afraid of the book of Revelation. Others just get lost in it. They read about a dragon, and a beast with seven heads, and they decide that it’s for somebody else.
 
-It might help to look at John. He was the one it was shown to, and he was an Apostle. He had leaned on Jesus at the last supper ([[John 13:23]]).[@bd-john] If this was too much for him, we shouldn’t be surprised when it’s too much for us. He falls down. He cries. He stares at something he doesn’t understand. He kneels to an angel and has to be told to get up, and then he does it again. John didn’t have to put any of that in. But he did, and because he did, we can watch what somebody says to him each time. Mostly it’s something about Jesus. Twice it’s “worship God.”
+It might help to look at John. He was the one it was shown to, and he was an Apostle. He had leaned on Jesus at the last supper ([[John 13:23]]).[@bd-john] If this was too much for him, we shouldn’t be surprised when it’s too much for us. He falls down. He cries. He stares at something he doesn’t understand. He kneels to an angel and has to be told to get up, and then he does it again. John didn’t have to put any of that in. But he did, and because he did, we can see what he is told each time. Mostly it’s something about Jesus. Twice it’s “worship God.”
 
 ## “Fear not”
 
@@ -44,9 +44,9 @@ Three chapters later he does it again. He has seen the holy city and the river a
 
 How could he make the same mistake twice? We aren’t told. The First Presidency and the Twelve once explained something that helps with the second time. The angel had been speaking in the Lord’s name, as if he were the Lord, saying things like “I come quickly.” That’s how messengers from God sometimes talk, and John was about to worship the one who was speaking.[@father-and-son-1916] He may have thought he was kneeling to the Lord. Either way, nothing says that he was turning away from Him.
 
-It’s still a mistake, and the angel stops him both times. Good people can do this. Somebody teaches us the gospel, or helps us through a hard time, and we’re so grateful that we start to lean on them in a way that only God can hold. A good messenger will say what this one said. I’m a servant like you. Worship God.
+It’s still a mistake, and the angel stops him both times. Good people can do this. Someone teaches us the gospel, or helps us through a hard time, and we’re so grateful that we start to lean on them in a way that only God can hold. A good messenger will say what this one said. I’m a servant like you. Worship God.
 
-What I like about it is that nobody sends John away. He isn’t told that he has failed and someone else will have to finish the book. The next thing the angel says to him is, “Seal not the sayings of the prophecy of this book” ([[Rev. 22:10]]). He’s still trusted with it.
+But nobody sends John away. He isn’t told that he has failed and someone else will have to finish the book. The next thing the angel says to him is, “Seal not the sayings of the prophecy of this book” ([[Rev. 22:10]]). He’s still trusted with it.
 
 ## How the book ends
 
@@ -62,6 +62,6 @@ The Lord hadn’t gotten any less powerful between the first chapter and the las
 
 President Russell M. Nelson talked about how hard it is to keep our minds on the Savior. It takes real work, he said, to try to look to Him in every thought. “But when we do, our doubts and fears flee.”[@nelson-drawing-power-2017] He was thinking of what the Lord told Joseph Smith and Oliver Cowdery: “Look unto me in every thought; doubt not, fear not” ([[D&C 6:36]]). The Lord said to them in the next verse, “Behold the wounds which pierced my side.” He asked them to be faithful and to keep the commandments, too. It’s something to do as well as something to feel.
 
-So if Revelation frightens you, or if it loses you, you’re reading it about the way John lived it. You can fall down, and you can cry, and you can stare at something and not have any idea what it means. John wasn’t left there. Somebody told him about Jesus, or told him to worship God. Elder W. Craig Zwick said that when He lays His hand on us, we can be alive in Him, as John was.[@zwick-hold-thy-hand]
+So if Revelation frightens you, or if it loses you, you’re reading it about the way John lived it. You can fall down, and you can cry, and you can stare at something and not have any idea what it means. John wasn’t left there. He was told about Jesus, or told to worship God. Elder W. Craig Zwick said that when He lays His hand on us, we can be alive in Him, as John was.[@zwick-hold-thy-hand]
 
 John wrote at the very beginning that there’s a blessing for the people who read this book and hear it, and keep what’s in it ([[Rev. 1:3]]). He didn’t say that we had to understand all of it first.

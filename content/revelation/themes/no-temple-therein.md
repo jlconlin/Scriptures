@@ -20,15 +20,15 @@ They don’t come in the order you would walk past them. John isn’t giving a t
 
 Almost nobody ever went in there. The high priest did, by himself, one day a year, and never without blood ([[Heb. 9:7]]). Everyone else waited outside. They knew that God had come to live with them, and they also knew that there was a wall, and a curtain, and that they were on the other side of it.
 
-It wasn’t that God didn’t want them. The temple told them something true about being sinful people near a holy God. Sin was what kept them out, and nobody got past it without a sacrifice. So somebody had to go in for them, with blood.
+It wasn’t that God didn’t want them. The temple told them something true about being sinful people near a holy God. Sin was what kept them out, and no one got past it without a sacrifice. So someone had to go in for them, with blood.
 
 ## He went in first
 
-The writer of Hebrews says who that somebody is. “Christ is not entered into the holy places made with hands, … but into heaven itself, now to appear in the presence of God for us” ([[Heb. 9:24]]). When Jesus died, the veil of the temple tore in two from top to bottom ([[Matt. 27:51]]). John had been standing by the cross that day. (The essay on Hebrews, [*Within the Veil*](/hebrews/themes/within-the-veil/), follows Him in.)
+The writer of Hebrews says who that was. “Christ is not entered into the holy places made with hands, … but into heaven itself, now to appear in the presence of God for us” ([[Heb. 9:24]]). When Jesus died, the veil of the temple tore in two from top to bottom ([[Matt. 27:51]]). John had been standing by the cross that day. (The essay on Hebrews, [*Within the Veil*](/hebrews/themes/within-the-veil/), follows Him in.)
 
 So when John sees heaven’s temple, he sees who is there. He sees a Lamb that looks as though it has been killed, right by the throne ([[Rev. 5:6]]). The blood has already been offered. It was His own.
 
-And He had promised to bring people in with Him. In one of the letters at the beginning He said, “Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out” ([[Rev. 3:12]]). The high priest had to leave when he was finished, and wait another year. Pillars don’t leave.
+And He had promised to bring people in with Him. In one of the letters at the beginning He said, “Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out” ([[Rev. 3:12]]). The high priest had to leave when he was finished, and wait another year. A pillar is there to stay.
 
 ## A city shaped like a room
 
@@ -44,7 +44,7 @@ And they see His face. When Moses asked to see God’s glory, the Lord told him 
 
 ## Then why do we build them?
 
-If there’s no temple in the holy city, somebody might wonder whether temples matter very much. They matter for the same reason a road does. You don’t need it after you’ve gotten home, but you’re not going to get home without it.
+If there’s no temple in the holy city, we might wonder whether temples matter very much. They matter for the same reason a road does. You don’t need it after you’ve gotten home, but you’re not going to get home without it.
 
 The Lord has told us to build temples until then. He told Joseph Smith that a New Jerusalem would be built before He comes, and there would be a temple in it, and His glory would fill it ([[D&C 84:2–5]]). During the Millennium there will be temples too, getting people ready. When there isn’t one anymore, it will be because the work is finished.[@draper-rhodes-revelation] (It isn’t certain just when the city without a temple comes. It seems to be after the Millennium, when the earth has become a celestial world,[@odriscoll-ether-13] though it has also been taken for the city that comes when the Savior does.[@ensign-three-temples-1991])
 
@@ -58,6 +58,6 @@ There is one more thing about that city. It has a wall, but the gates are never 
 
 It doesn’t mean that nothing matters anymore. Two verses later John says that nothing that defiles can come in, or anyone who makes a lie, “but they which are written in the Lamb’s book of life” ([[Rev. 21:27]]). God hasn’t stopped being holy. What has changed is the people. They’ve been washed ([[Rev. 7:14]]), and they can walk in through an open gate.
 
-The Lord told the Saints in Kirtland how to start. “Every soul who forsaketh his sins and cometh unto me, and calleth on my name, and obeyeth my voice, and keepeth my commandments, shall see my face and know that I am” ([[D&C 93:1]]). It’s a plain list. None of it is glamorous. And at the end of it is a promise that the high priest didn’t have, when he went in once a year with the blood of a sacrifice. They’ll see His face.
+The Lord told the Saints in Kirtland how to start. “Every soul who forsaketh his sins and cometh unto me, and calleth on my name, and obeyeth my voice, and keepeth my commandments, shall see my face and know that I am” ([[D&C 93:1]]). At the end of that list is a promise that the high priest didn’t have, when he went in once a year with the blood of a sacrifice. They’ll see His face.
 
-Jesus said He was going to get a place ready for us, “that where I am, there ye may be also” ([[John 14:3]]). At the end of Revelation John gets to see a place where that has come true. There wasn’t a temple in it. He was there.
+Jesus said He was going to get a place ready for us, “that where I am, there ye may be also” ([[John 14:3]]). At the end of Revelation John gets to see a place where that has come true. It didn’t need a temple, because He was there.

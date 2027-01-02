@@ -16,7 +16,7 @@ Listen to the verse again. “*They* have washed their robes.” It sounds as if
 
 Revelation seems happy to say it both ways. In the first chapter John thanks Jesus for it: He “washed us from our sins in his own blood” ([[Rev. 1:5]]). (Some Greek copies have a word there that means “loosed us,” which is only one letter different.[@ellicott-revelation] It may be the older reading,[@cambridge-revelation] though not everyone thinks so. Either way, He’s the One who did it.) In chapter 7 the people did the washing. But even there, they owed it to the blood of the Lamb and not to their own blood.[@egt-revelation]
 
-That last part is worth stopping on, because these people had been through terrible things. We might think that what they suffered is what made them clean. The elder doesn’t say that. He says where they came from, and then he says what they did about their robes. Suffering can bring a person to the Savior, but it can’t do what He does.
+That last part matters, because these people had been through terrible things. We might think that what they suffered is what made them clean. The elder doesn’t say that. He says where they came from, and then he says what they did about their robes. Suffering can bring a person to the Savior, but it can’t do what He does.
 
 And what can’t we do? Elder David A. Bednar has said it plainly. All our good desires and good works, as necessary as they are, can never produce clean hands and a pure heart. The Atonement of Jesus Christ does that.[@bednar-clean-hands]
 
@@ -60,4 +60,4 @@ Is it the same robe that the crowd washed in chapter 7? John uses different word
 
 On the last page of the book there’s a blessing for the people who may come to the tree of life and go in through the gates. In our King James Bible it’s for those “that do his commandments.” The blessing is in [[Rev. 22:14]], and the older Greek copies have it for people who wash their robes.[@blumell-greek-text-kjv] By the time you get there, you can see how well the two go together. We can’t be faithful to the end and not need to be washed, and we can’t be washed and not try to keep His commandments.
 
-What I love about the crowd in white is that there are so many of them. John couldn’t count them. They came from everywhere, and every one of those robes had needed washing, and every one of them came clean. Elder Jeffrey R. Holland told us that if we’ll be faithful, there’s a robe of righteousness waiting for each of us, made white in the blood of the Lamb.[@holland-other-prodigal] He even said that it’s been tailored to fit.
+Think again about that crowd in white. John couldn’t count them. They came from everywhere, and every one of those robes had needed washing, and every one of them came clean. Elder Jeffrey R. Holland told us that if we’ll be faithful, there’s a robe of righteousness waiting for each of us, made white in the blood of the Lamb.[@holland-other-prodigal] He even said that it’s been tailored to fit.
